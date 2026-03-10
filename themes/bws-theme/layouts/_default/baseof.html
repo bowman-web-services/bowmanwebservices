@@ -482,25 +482,42 @@
             font-size: 0.9rem;
         }
 
-        /* ===== SERVICE GRID ===== */
-        .service-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 1.5rem;
+        /* ===== SERVICES PAGE ===== */
+        .svc-page-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-mid);
+            font-weight: 400;
+            text-align: center;
+            margin-top: -0.5rem;
+            margin-bottom: 0;
         }
-
-        .service-card {
+        .svc-intro {
+            max-width: 720px;
+            margin: 0 auto 2.5rem;
+            text-align: center;
+            color: var(--text-mid);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        .svc-intro p { margin: 0; }
+        .svc-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        .svc-card {
             background: var(--bg);
             border: 1px solid var(--border);
             border-radius: var(--radius);
-            padding: 2rem 1.75rem;
-            text-align: center;
-            transition: all var(--transition);
+            padding: 2rem 1.5rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.3s ease;
             position: relative;
             overflow: hidden;
         }
-
-        .service-card::before {
+        .svc-card::before {
             content: '';
             position: absolute;
             top: 0;
@@ -509,54 +526,64 @@
             height: 3px;
             background: var(--primary);
             transform: scaleX(0);
-            transition: transform var(--transition);
+            transition: transform 0.3s ease;
         }
-
-        .service-card:hover {
-            box-shadow: var(--shadow-lg);
+        .svc-card:hover {
+            box-shadow: 0 12px 40px rgba(26, 86, 219, 0.12);
             transform: translateY(-4px);
             border-color: var(--primary-light);
         }
-
-        .service-card:hover::before {
+        .svc-card:hover::before {
             transform: scaleX(1);
         }
-
-        .service-icon {
-            width: 56px;
-            height: 56px;
+        .svc-card-icon {
+            width: 52px;
+            height: 52px;
             background: var(--primary-bg);
             border-radius: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin: 0 auto 1.25rem;
-            font-size: 1.5rem;
+            margin-bottom: 1.25rem;
+            color: var(--primary);
         }
-
-        .service-card h3 {
+        .svc-card-title {
             font-size: 1.05rem;
             font-weight: 700;
             color: var(--secondary);
             margin-bottom: 0.5rem;
         }
-
-        .service-card p {
-            color: var(--text-light);
-            font-size: 0.9rem;
+        .svc-card-desc {
+            color: var(--text-mid);
+            font-size: 0.88rem;
             line-height: 1.6;
-            margin-bottom: 0;
+            margin-bottom: 1.25rem;
+            flex-grow: 1;
         }
-
-        .service-card a {
+        .svc-card-link {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--primary);
             text-decoration: none;
-            color: inherit;
+            transition: color 0.2s;
         }
-
-        .service-card a::after {
-            content: '';
-            position: absolute;
-            inset: 0;
+        .svc-card-link:hover {
+            color: var(--primary-dark);
+        }
+        @media (max-width: 1100px) {
+            .svc-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        @media (max-width: 768px) {
+            .svc-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 500px) {
+            .svc-grid {
+                grid-template-columns: 1fr;
+            }
         }
 
         /* ===== PROOF BANNER ===== */
@@ -868,20 +895,11 @@
                 border-top: 1px solid rgba(255,255,255,0.06) !important;
             }
 
-            .service-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 1rem;
-            }
-
-            .service-card {
-                padding: 1.5rem 1rem;
-            }
+            /* service grid responsive handled by .svc-grid */
         }
 
         @media (max-width: 480px) {
-            .service-grid {
-                grid-template-columns: 1fr;
-            }
+            /* service grid 1-col handled by .svc-grid */
 
             .site-title {
                 font-size: 1rem;
