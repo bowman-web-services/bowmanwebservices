@@ -1,60 +1,87 @@
 ---
 title: "Performance-Based SEO"
-description: "You only pay when you rank. No retainers. No bullshit."
-subtitle: "Most agencies charge whether they get results or not. I don't."
+description: "Stop paying for promises. Pay for results. 25 years of SEO experience, 749K+ impressions, $0 ad spend."
 icon: "🎯"
 weight: 5
+draft: false
 ---
+
+## Stop Paying for Promises. Start Paying for Results.
+
+Most SEO agencies charge $1,500 to $5,000 per month. They send you reports full of jargon. They promise "it takes time." Six months later, your phone still isn't ringing and you're out $15,000.
+
+I do it differently.
+
+**You pay when you rank. Not before.**
 
 ## How It Works
 
-1. **We Talk** — You tell me what you need. I tell you if I can help.
-2. **I Audit** — I look at your site, your competitors, and the opportunity.
-3. **We Agree on Terms** — Specific rankings, specific keywords, specific timeframes.
-4. **I Work** — On-page optimization, content, technical fixes, whatever it takes.
-5. **You Pay When You Rank** — Not before. Not monthly. When we hit the targets.
+**Step 1: We talk.** I look at your business, your market, your competition. I tell you straight up if I can help or not. No sales pitch.
 
-## Why I Can Do This
+**Step 2: I build.** Website, content, local SEO, Google Business Profile - whatever it takes. You don't pay monthly retainers while I "work on it."
 
-**I don't have agency overhead.** No office. No account managers. No layers between you and the person doing the work.
+**Step 3: You rank.** When your phone rings, when leads come in, when you're on page one - that's when you pay.
 
-**I've done it for myself.** I rank my own businesses first. DaytonaHandy.com. DaytonaBeachMassages.com. SandosPromo.com. I know what works because I've done it with my own money on the line.
-
-**I've been doing this for 25 years.** I've watched SEO evolve from meta keyword stuffing to AI-generated content. I know what Google rewards and what it punishes.
-
-## What It Costs
-
-Every project is different, but here's the general structure:
-
-- **Setup Fee**: $500-1,000 depending on scope
-- **Performance Fee**: Based on ranking improvements or lead volume
-- **Monthly Reporting**: Transparent metrics you can verify yourself
-
-## Who This Is For
-
-- Local service businesses (plumbers, electricians, handymen, contractors)
-- Professional services (attorneys, accountants, medical practices)
-- Hospitality and tourism (hotels, resorts, vacation rentals)
-- Anyone who's been burned by agencies that took money without delivering results
-
-## Who This Is NOT For
-
-- People who want overnight results (SEO takes time)
-- Businesses in extremely competitive national markets (local is my strength)
-- Anyone who isn't willing to participate in the process
+**Step 4: We maintain.** SEO isn't set-and-forget. I keep you ranking, you keep paying for results.
 
 ## The Proof
 
-Don't take my word for it. Look at the data:
+I've been doing this for 25 years. No ads. No agency fluff. Just rankings.
 
-- **DaytonaHandy.com**: 189,977 impressions, Page 1 for "handyman daytona beach"
-- **DaytonaBeachMassages.com**: Position #3 for "foot massage daytona beach" with a 5-page site
-- **SandosPromo.com**: 96,028 impressions in early stage, ranking for "timeshare promotions"
+- 749,000+ impressions across my portfolio
+- $0 ad spend - all organic
+- Position #3 for competitive local keywords
+- 7 active properties I've built and ranked
 
-[See all case studies →](/case-studies/)
+One site: 5 pages, $12 domain, position #3 in its market.
+
+Another: 189,000 impressions, built for a local handyman business that now turns away work.
+
+I don't show you fancy dashboards. I show you results.
+
+## Enterprise-Level SEO: Vacation Clubs & Resorts
+
+Local businesses aren't the only ones I rank.
+
+I've built and ranked properties in the vacation promotion industry - an arena dominated by massive hotel chains and OTAs with million-dollar ad budgets. 100% organic SEO. No paid ads.
+
+**SandosPromo.com** - Built from scratch to promote four Sandos resort properties across Mexico. Bilingual (English/Spanish), AI-powered phone systems, fully automated booking flow. Currently ranking for vacation club promotional keywords across North America.
+
+**IWantToTravelTo.com** - Travel content site with 379,000+ impressions organically. Built to capture search traffic hemisphere-wide for destination and resort queries.
+
+**What this means for bigger companies:**
+
+If you're a resort, hotel group, or vacation club looking for someone to own your search results across multiple markets and languages - I've done it. Not with a 50-person agency. Just me, AI systems, and 25 years of knowing what actually moves the needle.
+
+You want hemisphere-wide search dominance without the agency markup? Let's talk.
+
+## Who This Is For
+
+- Local service businesses (handyman, HVAC, plumbers, contractors, attorneys, medical)
+- Resorts and vacation clubs looking to dominate organic search
+- Business owners tired of writing checks to agencies that don't deliver
+- People who want to own their website, their content, their rankings
+- Anyone ready to pay for results instead of promises
+
+## Who This Is NOT For
+
+- People who want page one tomorrow (SEO takes 3-6 months minimum)
+- Businesses looking for the cheapest option (cheap SEO is scam SEO)
+- Anyone who wants to "just try it for a month"
+- People who won't answer their phone when it rings
+
+## The Deal
+
+You own everything. The website, the content, the phone number, the rankings. I'm not holding your business hostage.
+
+3-year terms. You pay for performance. Stop paying, I stop working. Simple.
+
+If you want to buy me out and take it all in-house, there's a buyout option. No drama.
 
 ## Ready?
 
-No sales pitch. No pressure. Just a conversation.
+**Call me: [386-384-8445](tel:3863848445)**
 
-[Contact me →](/contact/)
+Or fill out the contact form. I'll get back to you within 24 hours - usually faster.
+
+No pressure. No pitch. Just a straight conversation about whether I can help your business.
