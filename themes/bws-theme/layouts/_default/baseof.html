@@ -654,7 +654,7 @@
 
         /* ===== FOOTER ===== */
         footer {
-            background: var(--secondary);
+            background: #0c1222;
             color: #94a3b8;
             padding: 4rem 0 2rem;
         }
@@ -670,33 +670,58 @@
 
         .footer-grid {
             display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr;
-            gap: 3rem;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 0;
         }
 
-        .footer-brand {
-            font-size: 0.9rem;
-            line-height: 1.8;
+        .footer-col {
+            padding: 0 2rem;
+            border-right: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .footer-col:first-child {
+            padding-left: 0;
+        }
+
+        .footer-col:last-child {
+            padding-right: 0;
+            border-right: none;
         }
 
         .footer-logo {
             color: #fff;
             font-weight: 800;
-            font-size: 1.15rem;
-            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
             display: block;
+            line-height: 1.3;
         }
 
         .footer-logo .accent {
             color: var(--accent);
         }
 
+        .footer-tagline {
+            color: #64748b;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-contact-item {
+            display: block;
+            margin-bottom: 0.35rem;
+            font-size: 0.88rem;
+        }
+
         footer h4 {
             color: #fff;
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             margin-bottom: 1rem;
             text-transform: uppercase;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.1em;
             font-weight: 700;
         }
 
@@ -705,15 +730,19 @@
         }
 
         footer li {
-            margin-bottom: 0.5rem;
-            font-size: 0.9rem;
+            margin-bottom: 0.45rem;
+            font-size: 0.88rem;
+        }
+
+        .footer-stat {
+            color: var(--accent);
+            font-weight: 700;
         }
 
         .social-icons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.6rem;
-            margin-top: 1.25rem;
+            display: grid;
+            grid-template-columns: repeat(4, 36px);
+            gap: 0.5rem;
         }
 
         .social-icon {
@@ -731,28 +760,45 @@
         .social-icon:hover {
             background: var(--primary);
             color: #fff;
+            transform: translateY(-2px);
         }
 
         .social-icon svg {
-            width: 18px;
-            height: 18px;
+            width: 16px;
+            height: 16px;
             fill: currentColor;
         }
 
         .copyright {
             border-top: 1px solid rgba(255,255,255,0.08);
-            padding-top: 2rem;
+            padding-top: 1.5rem;
             margin-top: 3rem;
             text-align: center;
-            font-size: 0.8rem;
-            color: #64748b;
+            font-size: 0.78rem;
+            color: #475569;
         }
 
         /* ===== RESPONSIVE ===== */
         @media (max-width: 1024px) {
             .footer-grid {
                 grid-template-columns: 1fr 1fr;
-                gap: 2.5rem;
+                gap: 2rem;
+            }
+
+            .footer-col {
+                border-right: none;
+                padding: 0;
+            }
+
+            .footer-col:nth-child(odd) {
+                padding-right: 2rem;
+                border-right: 1px solid rgba(255,255,255,0.08);
+            }
+
+            .footer-col:nth-child(3),
+            .footer-col:nth-child(4) {
+                padding-top: 2rem;
+                border-top: 1px solid rgba(255,255,255,0.08);
             }
 
             .header-socials {
@@ -801,6 +847,18 @@
             .footer-grid {
                 grid-template-columns: 1fr;
                 gap: 2rem;
+            }
+
+            .footer-col {
+                padding: 0 !important;
+                border-right: none !important;
+                border-top: none !important;
+                padding-top: 0 !important;
+            }
+
+            .footer-col + .footer-col {
+                padding-top: 1.5rem !important;
+                border-top: 1px solid rgba(255,255,255,0.06) !important;
             }
 
             .service-grid {
@@ -913,9 +971,35 @@
     <footer>
         <div class="container">
             <div class="footer-grid">
-                <div class="footer-brand">
+                <div class="footer-col">
+                    <h4>Company</h4>
                     <span class="footer-logo">Bowman <span class="accent">Web Services</span> LLC</span>
-                    <p>AI-powered lead generation and SEO for local businesses in Volusia County, Florida and beyond. No retainers. You only pay when you rank.</p>
+                    <div class="footer-tagline">AI Lead Generation Specialist</div>
+                    <a href="tel:386-384-8445" class="footer-contact-item">386-384-8445</a>
+                    <a href="mailto:contact@bowmanwebservices.com" class="footer-contact-item">contact@bowmanwebservices.com</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="/services/ai-voice-systems/">AI Voice Systems</a></li>
+                        <li><a href="/services/lead-generation/">Lead Generation</a></li>
+                        <li><a href="/services/performance-seo/">Performance SEO</a></li>
+                        <li><a href="/services/local-seo/">Local SEO</a></li>
+                        <li><a href="/services/website-development/">Website Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Proof</h4>
+                    <ul>
+                        <li><span class="footer-stat">749K+</span> Impressions</li>
+                        <li><span class="footer-stat">$0</span> Ad Spend</li>
+                        <li><span class="footer-stat">25+</span> Years Experience</li>
+                        <li><span class="footer-stat">7</span> Active Properties</li>
+                        <li><span class="footer-stat">#3</span> Position Rankings</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
                     <div class="social-icons">
                         <a href="https://www.facebook.com/HotelMarketingStrategies#" class="social-icon" title="Facebook" target="_blank" rel="noopener">
                             <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
@@ -943,34 +1027,9 @@
                         </a>
                     </div>
                 </div>
-                <div>
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="/services/performance-seo/">Performance SEO</a></li>
-                        <li><a href="/services/ai-automation/">AI Automation</a></li>
-                        <li><a href="/services/website-development/">Web Development</a></li>
-                        <li><a href="/services/lead-generation/">Lead Generation</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>Proof</h4>
-                    <ul>
-                        <li><a href="/case-studies/daytona-handy/">DaytonaHandy.com</a></li>
-                        <li><a href="/case-studies/massage-site/">5-Page Miracle</a></li>
-                        <li><a href="/case-studies/sandos-promo/">SandosPromo.com</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>Contact</h4>
-                    <ul>
-                        <li><a href="tel:386-384-8445">386-384-8445</a></li>
-                        <li><a href="mailto:contact@bowmanwebservices.com">contact@bowmanwebservices.com</a></li>
-                        <li>Volusia County, FL</li>
-                    </ul>
-                </div>
             </div>
             <div class="copyright">
-                &copy; {{ now.Year }} Bowman Web Services LLC. All rights reserved.
+                &copy; 2026 Bowman Web Services LLC. All rights reserved.
             </div>
         </div>
     </footer>
