@@ -1,31 +1,75 @@
 ---
 title: "AI Voice Systems"
-description: "AI phone answering that captures leads 24/7. Never miss a call again."
+description: "24/7 AI phone answering for small business. Qualifies leads, books appointments, never misses a call."
 icon: "📞"
 weight: 1
+draft: false
 ---
 
-## Never Miss Another Call
+# AI Voice Systems
 
-Every missed call is a missed customer. AI voice agents answer your phone 24/7, handle common questions, capture caller information, and send you instant notifications.
+## Your Phone Answered 24/7. By AI That Actually Works.
 
-## What You Get
+You're losing leads right now. Every call that goes to voicemail, every call after hours, every call while you're on a job - that's money walking away.
 
-- **Natural conversation** — callers don't know it's AI
-- **Lead capture** — name, number, reason for calling
-- **Instant alerts** — text or Telegram notification within seconds
-- **Appointment booking** — schedule directly into your calendar
-- **After-hours coverage** — nights, weekends, holidays
+AI voice systems fix that.
 
-## Built on Battle-Tested Tech
+---
 
-I use Telnyx AI voice agents — the same stack powering my SandosPromo.com booking line. It works because I use it myself.
+## How It Works
 
-## Who This Is For
+When someone calls your business number, AI answers. Not a robotic menu. Not "press 1 for sales." A conversational AI that sounds human and handles the call.
 
-- Service businesses who miss calls while on jobs
-- Restaurants that can't answer during rush
-- Professional offices wanting after-hours coverage
-- Anyone tired of voicemail and phone tag
+**The AI can:**
 
-[Let's set up your AI phone system →](/contact/)
+- Answer questions about your services and pricing
+- Qualify leads (budget, timeline, location, job type)
+- Book appointments directly to your calendar
+- Send you instant notifications via text, email, or Telegram
+- Transfer to you live if the caller requests
+- Handle calls in English and Spanish
+
+**You get:**
+
+- Every lead captured, 24/7/365
+- Qualified leads only - tire-kickers filtered out
+- More time on jobs instead of answering phones
+- Professional image without hiring a receptionist
+
+---
+
+## Real Example: Daytona Handy
+
+My handyman business gets about 80 calls a month. Before AI, I missed roughly 70 of them - I was on a ladder, under a sink, or driving.
+
+Now? AI answers every call. Qualifies the lead. Books the estimate. Sends me a Telegram notification with all the details.
+
+I call back qualified leads when I'm ready. No more phone tag. No more lost jobs.
+
+---
+
+## What It Costs
+
+**Setup fee** for building your custom AI agent - script, voice, knowledge base, integrations.
+
+**Monthly fee** for the phone system, AI usage, and ongoing optimization.
+
+Way less than hiring a receptionist. Way more reliable than voicemail.
+
+---
+
+## Not For Everyone
+
+This isn't for businesses that need live human support for complex issues. It's not a replacement for a full call center.
+
+It's for service businesses, contractors, and local shops that miss calls and lose leads because they're busy working.
+
+If that's you, let's talk.
+
+---
+
+## Ready to Stop Missing Calls?
+
+Call me: **[386-384-8445](tel:3863848445)**
+
+(Yes, AI might answer. See how it works firsthand.)
