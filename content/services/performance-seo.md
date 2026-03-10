@@ -2,6 +2,8 @@
 title: "Performance-Based SEO"
 description: "You only pay when you rank. No retainers. No bullshit."
 subtitle: "Most agencies charge whether they get results or not. I don't."
+icon: "🎯"
+weight: 5
 ---
 
 ## How It Works

@@ -1,6 +1,8 @@
 ---
 title: "Website Development"
 description: "Fast, secure websites built on modern technology. No WordPress bloat."
+icon: "💻"
+weight: 7
 ---
 
 ## Not Another WordPress Site

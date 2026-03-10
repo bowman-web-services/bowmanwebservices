@@ -1,6 +1,8 @@
 ---
-title: "Local SEO Services"
-description: "Rank in your city for the services you offer. Performance-based pricing available."
+title: "Local SEO"
+description: "Rank in your city for the services you offer. Map pack and organic."
+icon: "📍"
+weight: 6
 ---
 
 ## Be Found When People Search

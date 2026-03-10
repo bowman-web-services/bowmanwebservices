@@ -1,6 +1,8 @@
 ---
-title: "AI-Powered Business Automation"
-description: "Phone systems, lead capture, and workflow automation that work 24/7"
+title: "Marketing Automation"
+description: "Workflow automation, lead capture, and follow-up sequences that run 24/7."
+icon: "⚙️"
+weight: 3
 ---
 
 ## What If Your Business Never Missed a Call?
