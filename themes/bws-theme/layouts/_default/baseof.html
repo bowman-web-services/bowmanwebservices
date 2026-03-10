@@ -895,6 +895,176 @@
                 font-size: 0.7rem;
             }
         }
+
+        /* Case Studies Cards */
+        .cs-banner {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            border-radius: var(--radius);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #fff;
+        }
+        .cs-banner h2 {
+            font-size: 1.1rem;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            opacity: 0.85;
+        }
+        .cs-banner .cs-banner-stats {
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+        .cs-banner .cs-stat {
+            text-align: center;
+        }
+        .cs-banner .cs-stat-number {
+            font-size: 2.2rem;
+            font-weight: 800;
+            display: block;
+            line-height: 1.2;
+        }
+        .cs-banner .cs-stat-label {
+            font-size: 0.85rem;
+            opacity: 0.8;
+            font-weight: 400;
+        }
+        .cs-card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        .cs-card {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2rem;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+        .cs-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(26, 86, 219, 0.12);
+            border-color: var(--primary-light);
+        }
+        .cs-card-site {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .cs-card-hero {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--secondary);
+            line-height: 1.1;
+            margin-bottom: 0.25rem;
+        }
+        .cs-card-hero-label {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        .cs-card-stats {
+            font-size: 0.9rem;
+            color: var(--text-mid);
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        .cs-card-summary {
+            font-size: 0.9rem;
+            color: var(--text);
+            line-height: 1.6;
+            margin-bottom: 1.25rem;
+            flex-grow: 1;
+        }
+        .cs-card-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 1.25rem;
+        }
+        .cs-tag {
+            background: var(--primary-bg);
+            color: var(--primary);
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.25rem 0.6rem;
+            border-radius: 20px;
+            letter-spacing: 0.02em;
+        }
+        .cs-tag.cs-tag-warning {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        .cs-tag.cs-tag-new {
+            background: #ecfdf5;
+            color: #065f46;
+        }
+        .cs-card-btn {
+            display: inline-block;
+            background: var(--primary);
+            color: #fff;
+            padding: 0.6rem 1.25rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            text-align: center;
+            transition: background 0.2s;
+        }
+        .cs-card-btn:hover {
+            background: var(--primary-dark);
+            color: #fff;
+        }
+        .cs-cta {
+            text-align: center;
+            padding: 2.5rem 1rem;
+        }
+        .cs-cta h2 {
+            font-size: 1.8rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+        }
+        .cs-cta p {
+            color: var(--text-mid);
+            margin-bottom: 1.5rem;
+        }
+        .cs-cta a {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        @media (max-width: 900px) {
+            .cs-card-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .cs-card-grid {
+                grid-template-columns: 1fr;
+            }
+            .cs-banner .cs-stat-number {
+                font-size: 1.6rem;
+            }
+            .cs-banner .cs-banner-stats {
+                gap: 1.5rem;
+            }
+            .cs-card-hero {
+                font-size: 2rem;
+            }
+        }
     </style>
 
     {{ block "head" . }}{{ end }}
