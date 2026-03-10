@@ -73,9 +73,21 @@
             font-weight: 700;
             font-size: 1.25rem;
         }
-        
+
         .logo span {
             color: var(--accent);
+        }
+
+        .header-brand {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header-tagline {
+            color: #94a3b8;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
         }
 
         .header-left {
@@ -348,7 +360,12 @@
     <header>
         <div class="container">
             <div class="header-left">
-                <a href="/" class="logo">Bowman<span>Web</span></a>
+                <div class="header-brand">
+                    <a href="/" class="logo">Bowman <span>Web Services</span> LLC</a>
+                    {{ with .Site.Params.tagline }}
+                    <span class="header-tagline">{{ . }}</span>
+                    {{ end }}
+                </div>
                 {{ with .Site.Params.phone }}
                 <div class="header-phone">
                     <a href="tel:{{ . }}">{{ . }}</a>
