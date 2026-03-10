@@ -1,0 +1,44 @@
+baseURL = 'https://bowmanwebservices.com/'
+languageCode = 'en-us'
+title = 'Bowman Web Services | Performance-Based SEO & AI Automation'
+theme = 'bws-theme'
+
+[params]
+  description = "Results-driven SEO and AI automation for local businesses. No retainers. You only pay when you rank."
+  author = "Tom Bowman"
+  email = "contact@bowmanwebservices.com"
+  # phone = "TBD - 386 or 800"
+  location = "Volusia County, Florida"
+  
+[params.social]
+  # github = "bowman-web-services"
+  
+[menu]
+  [[menu.main]]
+    name = "Services"
+    url = "/services/"
+    weight = 1
+  [[menu.main]]
+    name = "Case Studies"
+    url = "/case-studies/"
+    weight = 2
+  [[menu.main]]
+    name = "Locations"
+    url = "/locations/"
+    weight = 3
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 4
+  [[menu.main]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 5
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS"]

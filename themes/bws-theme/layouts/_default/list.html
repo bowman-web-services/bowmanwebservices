@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section style="padding-top: 3rem;">
+    <div class="container">
+        <h1 class="section-title">{{ .Title }}</h1>
+        {{ with .Content }}<div style="margin-bottom: 2rem;">{{ . }}</div>{{ end }}
+        
+        <div class="card-grid">
+            {{ range .Pages }}
+            <div class="card">
+                <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
+                {{ with .Description }}<p>{{ . }}</p>{{ end }}
+                <a href="{{ .Permalink }}">Learn more →</a>
+            </div>
+            {{ end }}
+        </div>
+    </div>
+</section>
+{{ end }}
