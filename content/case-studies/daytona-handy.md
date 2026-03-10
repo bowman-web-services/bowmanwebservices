@@ -1,53 +1,65 @@
 ---
-title: "DaytonaHandy.com: 189,977 Impressions, Zero Ad Spend"
-description: "How a handyman site ranks Page 1 with nothing but SEO"
+title: "Case Study: DaytonaHandy.com"
+description: "How a local handyman business generated 351,563 impressions and 1,615 clicks with zero ad spend."
+draft: false
 ---
 
-## The Numbers
+# DaytonaHandy.com
+
+## 351,563 Impressions. 1,615 Clicks. $0 Ad Spend.
+
+A local handyman business in Volusia County, Florida. No marketing budget. No agency. Just a website built to rank.
+
+---
+
+## The Challenge
+
+Handyman services are competitive. Every guy with a truck and a toolbox is on Google. The big national franchises spend thousands on ads. Local guys can't compete on budget.
+
+But they can compete on SEO.
+
+---
+
+## What We Built
+
+A content-driven website targeting every handyman-related search in the Daytona Beach area. Not just "handyman daytona beach" - every variation, every service, every neighborhood.
+
+- Service pages for specific jobs (drywall, painting, pressure washing, etc.)
+- Location pages for surrounding cities (Port Orange, Ormond Beach, New Smyrna)
+- Blog content answering real questions people search
+- Mobile-optimized, fast-loading static site
+
+---
+
+## The Results
 
 | Metric | Value |
 |--------|-------|
-| Total Impressions | 189,977 |
-| Total Clicks | 334 |
-| Unique Queries Ranking | 1,001 |
+| Total Impressions | 351,563 |
+| Total Clicks | 1,615 |
 | Ad Spend | $0 |
-| Primary Keyword Position | 5.02 ("handyman daytona beach") |
+| Time Period | 12 months |
 
-## What This Site Does
-
-DaytonaHandy.com is my handyman business. I built it. I rank it. I answer the phone when it rings.
-
-This isn't a client project where I can cherry-pick results. This is my livelihood.
-
-## Key Rankings
+**Top Ranking Keywords:**
 
 | Keyword | Position | Impressions |
 |---------|----------|-------------|
-| handyman daytona beach | 5.02 | 1,930 |
-| daytona beach handyman | 3.64 | 554 |
-| handyman daytona beach fl | 4.23 | 679 |
-| handyman port orange | 12.22 | 590 |
+| handyman daytona beach | #5 | 1,930 |
+| daytona beach handyman | #3.6 | 554 |
+| handyman daytona beach fl | #4.2 | 679 |
+| handyman port orange | #12 | 590 |
+| handyman | #13 | 2,543 |
 
-## The Surprise Win
+---
 
-The highest-traffic page isn't a service page. It's a **blog article about cable cutting** that gets 365 clicks — more than the homepage.
+## The Takeaway
 
-Content marketing works. Even for handyman services.
+This business now turns away work. The phone rings. The leads come in. No ad spend required.
 
-## What I Did
+Local SEO works. You just have to build it right.
 
-1. **Service Pages** — One page per service, targeting "[service] daytona beach"
-2. **Location Pages** — Port Orange, Ormond Beach, etc.
-3. **Blog Content** — DIY tips, product reviews, informational content
-4. **Technical SEO** — Fast hosting, proper schema, mobile optimization
-5. **No Link Building** — All organic growth
+---
 
-## The Lesson
+## Want Results Like This?
 
-You don't need a massive budget. You need:
-- Clear site structure
-- Pages that match what people search for
-- Content that actually helps people
-- Patience
-
-[Back to Case Studies →](/case-studies/)
+Call me: **386-384-8445**

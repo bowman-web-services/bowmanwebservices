@@ -1,59 +1,80 @@
 ---
-title: "SandosPromo.com: Full-Stack Vacation Booking"
-description: "AI phone + Hugo static site + automation = complete lead system"
+title: "Case Study: SandosPromo.com"
+description: "A bilingual vacation club promotional site with AI phone systems. 124,157 impressions ranking for timeshare and resort keywords."
+draft: false
 ---
 
-## The Numbers
+# SandosPromo.com
+
+## 124,157 Impressions. Bilingual. AI-Powered. Fully Automated.
+
+This is what enterprise-level vacation club marketing looks like when one person builds it instead of a 50-person agency.
+
+---
+
+## The Challenge
+
+Vacation club promotions are dominated by massive hotel chains and OTAs with million-dollar ad budgets. Getting organic visibility for "timeshare promotions" or "vacation club deals" means competing with Expedia, Booking.com, and every resort marketing team in North America.
+
+The traditional approach: spend hundreds of thousands on paid ads and buy leads from vendors who sell the same leads to your competitors.
+
+Our approach: build owned assets that rank organically.
+
+---
+
+## What We Built
+
+A complete promotional booking system for four Sandos resort properties across Mexico:
+
+- **Bilingual website** - Full English and Spanish content targeting both US/Canada and Mexican markets
+- **AI phone systems** - Telnyx-powered voice agents handling calls 24/7 in both languages
+- **Automated booking flow** - Website to qualification to booking to confirmation, no manual data entry
+- **Content strategy** - Blog posts, resort guides, and destination content built to rank
+
+---
+
+## The Results
 
 | Metric | Value |
 |--------|-------|
-| Total Impressions | 96,028 |
-| Total Clicks | 159 |
-| Site Age | New (2025) |
-| Tech Stack | Hugo + Netlify + Telnyx AI |
-| Languages | English + Spanish |
+| Total Impressions | 124,157 |
+| Total Clicks | 633 |
+| Ad Spend | $0 |
+| Languages | 2 (EN/ES) |
+| Resorts Covered | 4 |
 
-## What This Is
-
-SandosPromo is a vacation club promotional booking site. It connects people looking for discount resort vacations with Sandos properties in Mexico.
-
-This is the model I'm now applying to client projects.
-
-## The Tech Stack
-
-- **Hugo** — Static site generator, no WordPress bloat
-- **Netlify** — Free hosting, instant deploys, global CDN
-- **Telnyx AI** — Phone system that answers 24/7, captures leads
-- **N8N** — Automation that sends leads to Airtable and Telegram
-- **Bilingual** — Full English and Spanish content
-
-## Current Rankings
+**Top Ranking Keywords:**
 
 | Keyword | Position | Impressions |
 |---------|----------|-------------|
-| all-inclusive timeshare promotions | 16.87 | 382 |
-| mexico timeshare promotions | 13.92 | 685 |
-| cancun timeshare promotions | 15.18 | 709 |
-| timeshare presentation deals 2025 | 27.16 | 238 |
+| all-inclusive timeshare promotions | #16.9 | 382 |
+| mexico timeshare promotions | #13.9 | 685 |
+| timeshare presentation deals 2025 | #27 | 238 |
+| cancun timeshare promotions | #15.2 | 709 |
+| cancun timeshare presentation | #24.4 | 447 |
 
-## Why This Matters
+---
 
-This isn't just a website. It's a **complete business system**:
+## What Makes This Different
 
-1. Site ranks for commercial keywords
-2. AI answers calls and captures information
-3. Leads go to Airtable automatically
-4. I get Telegram notifications instantly
-5. No manual work once it's set up
+**Owned assets.** The website, phone numbers, AI agents, booking systems - all owned, not rented from an agency.
 
-## The Lesson
+**Bilingual from day one.** Not a translation plugin. Real Spanish content targeting Mexican nationals with MXN pricing, plus US/Canada content with USD pricing.
 
-Websites aren't enough anymore. You need:
-- Content that ranks
-- Ways to capture leads 24/7
-- Automation that doesn't require you to be present
-- Systems that scale without adding employees
+**AI qualification.** Leads get qualified by voice AI before they ever reach a human. No more wasting sales team hours on tire-kickers.
 
-This is what I build for clients.
+**Zero ad spend.** Every impression, every click, every booking comes from organic search.
 
-[Back to Case Studies →](/case-studies/)
+---
+
+## The Takeaway
+
+You don't need a big agency to compete in vacation club marketing. You need someone who knows SEO, understands AI automation, and builds systems that work 24/7.
+
+---
+
+## Want This For Your Resort?
+
+Call me: **386-384-8445**
+
+Or email: **contact@bowmanwebservices.com**

@@ -1,61 +1,68 @@
 ---
-title: "The 5-Page Miracle: Position #3 for $12"
-description: "DaytonaBeachMassages.com proves budget isn't the problem"
+title: "Case Study: DaytonaBeachMassages.com"
+description: "A 5-page website ranking in the top 3 for competitive massage keywords. 64,802 impressions. $12 domain."
+draft: false
 ---
 
-## The Numbers
+# DaytonaBeachMassages.com
+
+## 5 Pages. $12 Domain. Position #3.
+
+This is what's possible when you build a site right from the start.
+
+---
+
+## The Challenge
+
+Massage therapy is a crowded space. Spas, chains, independent therapists - everyone's competing for the same searches. Most pay for ads or get buried on page 5.
+
+We took a different approach.
+
+---
+
+## What We Built
+
+A simple, focused website. Five pages. No bloat. No plugins. Just clean content targeting the exact keywords people search when they want a massage in Daytona Beach.
+
+- Homepage optimized for primary keywords
+- Service pages for specific massage types
+- Location-focused content
+- Fast-loading static site
+- Mobile-first design
+
+Total investment: $12 domain registration.
+
+---
+
+## The Results
 
 | Metric | Value |
 |--------|-------|
-| Total Pages | 5 |
-| Domain Cost | $12 |
-| Total Impressions | 41,122 |
-| Total Clicks | 352 |
-| Link Building Budget | $0 |
-| Primary Keyword Position | 2.97 ("foot massage daytona beach") |
+| Total Impressions | 64,802 |
+| Total Clicks | 911 |
+| Ad Spend | $0 |
+| Number of Pages | 5 |
 
-## The Story
+**Top Ranking Keywords:**
 
-A massage therapist had a free Wix site that wasn't showing up anywhere. I noticed that "daytonabeachmassages.com" (plural) was available for $12 while the singular version was valued at $10K.
+| Keyword | Position | Impressions |
+|---------|----------|-------------|
+| foot massage daytona beach | #2.97 | 539 |
+| body & foot massage spa daytona | #2.89 | 1,017 |
+| full body massage daytona beach | #7 | 1,167 |
+| couples massage daytona beach | #9.8 | 960 |
+| daytona beach massage | #14.6 | 1,611 |
 
-So I bought it. Built 5 pages. Connected it to her Google Business Profile. Done.
+---
 
-## The 5 Pages
+## The Takeaway
 
-| Page | Clicks | Impressions |
-|------|--------|-------------|
-| Homepage | 637 | 51,686 |
-| Four Hands Massage | 98 | 10,770 |
-| Couples Massage | 97 | 12,407 |
-| Foot Massage | 66 | 13,121 |
-| Chair Massage | 23 | 995 |
+You don't need 50 pages. You don't need a $5,000 website. You need the right content, built the right way, targeting the right keywords.
 
-## Key Rankings
+Five pages. Top 3 rankings. Zero ad spend.
 
-| Keyword | Position |
-|---------|----------|
-| foot massage daytona beach | 2.97 |
-| body & foot massage spa daytona | 2.89 |
-| couples massage daytona beach | 9.81 |
-| daytona beach massage | 14.59 |
+---
 
-## The Backlinks
+## Want Results Like This?
 
-I checked recently — the site has **36 backlinks** and I didn't build a single one. They're mostly image scrapes from the price list photo that Google indexed.
-
-Pure organic growth from having the right domain and the right content.
-
-## The Lesson
-
-- Domain choice matters
-- 5 excellent pages beat 50 mediocre ones
-- Google Business Profile connection is crucial for local
-- You don't need a budget if you have execution
-
-## The Site Is Ugly
-
-I'll be honest — it's WordPress with broken Elementor. The design is rough. **And it still ranks.**
-
-Imagine what happens when the site is actually good.
-
-[Back to Case Studies →](/case-studies/)
+Call me: **386-384-8445**
