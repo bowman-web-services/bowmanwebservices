@@ -1369,6 +1369,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="header-right">
                     <nav>
                         <ul>
+                            <li><a href="/" title="Home" style="display:inline-flex;align-items:center;padding:0.4rem 0.5rem;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></li>
                             {{ range .Site.Menus.main }}
                             <li><a href="{{ .URL }}">{{ .Name }}</a></li>
                             {{ end }}
@@ -1384,6 +1385,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="mobile-menu" id="mobile-menu">
             <ul>
+                <li><a href="/">Home</a></li>
                 {{ range .Site.Menus.main }}
                 <li><a href="{{ .URL }}">{{ .Name }}</a></li>
                 {{ end }}
