@@ -2,12 +2,8 @@
 title: "About"
 description: "Tom Bowman - 28 years in business. 15+ years building websites that rank. One guy with AI doing the work of a full agency."
 draft: false
+hero_subtitle: "One Guy. 28 Years in Business. AI-Powered."
 ---
-
-# About
-
-## One Guy. 28 Years in Business. AI-Powered.
-
 I'm Tom Bowman. I run Bowman Web Services out of the Daytona Beach area.
 
 No team. No office. No account managers. Just me, AI systems, and nearly three decades of figuring out how to make businesses work.

@@ -4,12 +4,8 @@ description: "AI-powered website chat, SMS, and social messaging. Instant respon
 icon: "💬"
 weight: 2
 draft: false
+hero_subtitle: "Instant Responses. Every Platform. All Hours."
 ---
-
-# AI Chat & Messaging
-
-## Instant Responses. Every Platform. All Hours.
-
 Someone lands on your website at 11pm. They have a question. No chat widget? They leave. Slow response? They leave. They go to your competitor who answered faster.
 
 AI chat fixes that.

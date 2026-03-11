@@ -4,12 +4,8 @@ description: "Stop losing leads to bad follow-up. Automated CRM, pipeline tracki
 icon: "📊"
 weight: 10
 draft: false
+hero_subtitle: "Automated Follow-Up. Nothing Falls Through."
 ---
-
-# CRM & Pipeline Automation
-
-## Leads In. Follow-Up Automatic. Nothing Falls Through.
-
 You got the lead. Then what? It sits in your email. You forget to call back. Three days later you remember, but they already hired someone else.
 
 This is fixable.

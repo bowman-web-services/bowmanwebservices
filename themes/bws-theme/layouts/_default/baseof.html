@@ -266,42 +266,7 @@
             border-radius: 6px;
         }
 
-        /* ===== HERO ===== */
-        .hero {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
-            color: #fff;
-            padding: 5rem 0;
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: 2.75rem;
-            font-weight: 800;
-            margin-bottom: 1.25rem;
-            line-height: 1.15;
-            letter-spacing: -0.02em;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .hero .subtitle {
-            font-size: 1.2rem;
-            opacity: 0.9;
-            margin-bottom: 2.5rem;
-            max-width: 580px;
-            margin-left: auto;
-            margin-right: auto;
-            line-height: 1.7;
-            font-weight: 400;
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
+        /* (old .hero class removed — replaced by .page-hero) */
 
         /* ===== BUTTONS ===== */
         .btn {
@@ -622,6 +587,161 @@
 
         .cta-section .section-subtitle {
             color: rgba(255,255,255,0.85);
+        }
+
+        /* ===== PAGE HERO BANNERS ===== */
+        .page-hero {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary-dark) 50%, var(--primary) 100%);
+            color: #fff;
+            text-align: center;
+            padding: 3.5rem 0 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Subtle geometric pattern overlay */
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                radial-gradient(circle at 20% 50%, rgba(59,130,246,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(245,158,11,0.08) 0%, transparent 40%),
+                radial-gradient(circle at 60% 80%, rgba(59,130,246,0.1) 0%, transparent 45%);
+            pointer-events: none;
+        }
+
+        /* Grid dot pattern */
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(rgba(255,255,255,0.04) 1px, transparent 1px);
+            background-size: 24px 24px;
+            pointer-events: none;
+        }
+
+        .page-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .page-hero-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.15;
+            margin-bottom: 0.75rem;
+        }
+
+        .page-hero-subtitle {
+            font-size: 1.15rem;
+            font-weight: 400;
+            opacity: 0.88;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .page-hero-cta {
+            margin-top: 1.75rem;
+        }
+
+        /* Homepage hero — bigger */
+        .page-hero.hero-home {
+            padding: 5rem 0 4.5rem;
+        }
+
+        .page-hero.hero-home .page-hero-title {
+            font-size: 3rem;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .page-hero.hero-home .page-hero-subtitle {
+            font-size: 1.25rem;
+            max-width: 650px;
+        }
+
+        /* Accent text in hero */
+        .page-hero .accent {
+            color: var(--accent);
+        }
+
+        /* Legal pages — smaller hero */
+        .page-hero.hero-minimal {
+            padding: 2rem 0 1.75rem;
+        }
+
+        .page-hero.hero-minimal .page-hero-title {
+            font-size: 1.75rem;
+        }
+
+        /* Abstract decorative SVG shape */
+        .hero-decoration {
+            position: absolute;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero-decoration-right {
+            right: -80px;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0.06;
+        }
+
+        .hero-decoration-left {
+            left: -60px;
+            bottom: -30px;
+            opacity: 0.04;
+        }
+
+        @media (max-width: 768px) {
+            .page-hero {
+                padding: 2.5rem 0 2rem;
+            }
+
+            .page-hero-title {
+                font-size: 1.85rem;
+            }
+
+            .page-hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .page-hero.hero-home {
+                padding: 3.5rem 0 3rem;
+            }
+
+            .page-hero.hero-home .page-hero-title {
+                font-size: 2.25rem;
+            }
+
+            .page-hero.hero-home .page-hero-subtitle {
+                font-size: 1.05rem;
+            }
+
+            .hero-decoration {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-hero-title {
+                font-size: 1.5rem;
+            }
+
+            .page-hero.hero-home .page-hero-title {
+                font-size: 1.85rem;
+            }
         }
 
         /* ===== SINGLE PAGE CONTENT ===== */
@@ -974,18 +1094,6 @@
         }
 
         @media (max-width: 768px) {
-            .hero {
-                padding: 3.5rem 0;
-            }
-
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .hero .subtitle {
-                font-size: 1.05rem;
-            }
-
             .stats-grid {
                 grid-template-columns: repeat(2, 1fr);
                 gap: 1.5rem;

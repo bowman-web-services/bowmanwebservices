@@ -4,12 +4,8 @@ description: "Get found in Google Maps. Optimize your GBP listing. Dominate the 
 icon: "📋"
 weight: 8
 draft: false
+hero_subtitle: "Get Found in Google Maps. Dominate the Map Pack."
 ---
-
-# Google Business Profile
-
-## The Map Pack Is Where Customers Look First.
-
 When someone searches "plumber near me" or "handyman daytona beach," Google shows a map with three businesses. That's the map pack.
 
 If you're not in those three spots, you're invisible.

@@ -2,12 +2,8 @@
 title: "Case Study: VacationClubPromo.com"
 description: "A new vacation club promotional property currently in development. Building the foundation for multi-resort coverage."
 draft: false
+hero_subtitle: "Coming Soon: The Next Promotional Property"
 ---
-
-# VacationClubPromo.com
-
-## Coming Soon: The Next Promotional Property
-
 Not every site in the portfolio is fully built yet. This one is just getting started.
 
 ---

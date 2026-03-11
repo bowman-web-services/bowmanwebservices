@@ -2,12 +2,8 @@
 title: "Case Study: SandosPromo.com"
 description: "A bilingual vacation club promotional site with AI phone systems. 124,157 impressions ranking for timeshare and resort keywords."
 draft: false
+hero_subtitle: "124,157 Impressions. Bilingual. AI-Powered."
 ---
-
-# SandosPromo.com
-
-## 124,157 Impressions. Bilingual. AI-Powered. Fully Automated.
-
 This is what enterprise-level vacation club marketing looks like when one person builds it instead of a 50-person agency.
 
 ---

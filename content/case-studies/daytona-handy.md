@@ -2,12 +2,8 @@
 title: "Case Study: DaytonaHandy.com"
 description: "How a local handyman business generated 351,563 impressions and 1,615 clicks with zero ad spend."
 draft: false
+hero_subtitle: "351,563 Impressions. 1,615 Clicks. $0 Ad Spend."
 ---
-
-# DaytonaHandy.com
-
-## 351,563 Impressions. 1,615 Clicks. $0 Ad Spend.
-
 A local handyman business in Volusia County, Florida. No marketing budget. No agency. Just a website built to rank.
 
 ---

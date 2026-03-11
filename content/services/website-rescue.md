@@ -4,12 +4,8 @@ description: "Escape overpriced WordPress maintenance. Migrate to fast, secure, 
 icon: "🛟"
 weight: 13
 draft: false
+hero_subtitle: "Escape Overpriced WordPress. Own Your Website Again."
 ---
-
-# Website Rescue
-
-## Your Website Shouldn't Cost $300/Month and Still Not Work
-
 You're paying a "web guy" or agency hundreds per month. Your site is slow. It's on WordPress with 47 plugins. You can't make simple changes without paying extra. And it still doesn't rank.
 
 Sound familiar?

@@ -4,12 +4,8 @@ description: "Owned marketing assets for vacation clubs and resorts. SEO, AI pho
 icon: "🏖️"
 weight: 14
 draft: false
+hero_subtitle: "Full Marketing Systems for Resorts and Vacation Clubs"
 ---
-
-# Vacation Club Marketing
-
-## A Message to Resort Directors: Your Marketing Team Is Failing You
-
 You're spending hundreds of thousands on digital marketing. Agencies send you reports. Your team posts on social media. You're buying leads from vendors who sell the same leads to your competitors.
 
 And your cost per acquisition keeps climbing.

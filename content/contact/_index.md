@@ -1,13 +1,9 @@
 ---
-title: "Contact"
+title: "Let's Talk"
 description: "Get in touch with Bowman Web Services. Call, email, or fill out the form. No pressure, no pitch - just a straight conversation."
 draft: false
+hero_subtitle: "No pressure. No pitch. Just a conversation."
 ---
-
-# Contact
-
-## Let's Talk
-
 No contact forms that go into a black hole. No "someone will get back to you in 3-5 business days." You're reaching out to one person - me.
 
 ---

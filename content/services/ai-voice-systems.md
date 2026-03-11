@@ -4,12 +4,8 @@ description: "24/7 AI phone answering for small business. Qualifies leads, books
 icon: "📞"
 weight: 1
 draft: false
+hero_subtitle: "Your Phone Answered 24/7"
 ---
-
-# AI Voice Systems
-
-## Your Phone Answered 24/7. By AI That Actually Works.
-
 You're losing leads right now. Every call that goes to voicemail, every call after hours, every call while you're on a job - that's money walking away.
 
 AI voice systems fix that.

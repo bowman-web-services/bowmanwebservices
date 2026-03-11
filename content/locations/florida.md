@@ -2,12 +2,8 @@
 title: "Florida SEO & Marketing"
 description: "AI-powered marketing, SEO, and lead generation for Florida businesses. Statewide reach, local execution."
 draft: false
+hero_subtitle: "Local SEO & Marketing"
 ---
-
-# Florida SEO & Marketing
-
-## Based in Florida. Working Across Florida.
-
 I'm based in Volusia County, but I work with businesses across the state. Most of what I do - websites, SEO, AI systems - doesn't require in-person meetings.
 
 If you're a Florida business looking for marketing that actually works, let's talk.

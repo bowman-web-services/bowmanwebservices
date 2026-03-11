@@ -2,12 +2,8 @@
 title: "New Smyrna Beach SEO & Marketing"
 description: "AI-powered marketing, SEO, and lead generation for New Smyrna Beach businesses. Local expertise, proven results."
 draft: false
+hero_subtitle: "Local SEO & Marketing"
 ---
-
-# New Smyrna Beach SEO & Marketing
-
-## NSB Is Its Own Market. Your Marketing Should Reflect That.
-
 New Smyrna Beach isn't Daytona. It's got its own vibe, its own residents, its own businesses. People who live in NSB search for "new smyrna beach" services - not Daytona.
 
 If you're a New Smyrna Beach business, you need marketing that targets New Smyrna Beach specifically.

@@ -2,12 +2,8 @@
 title: "Daytona Beach SEO & Marketing"
 description: "AI-powered marketing, SEO, and lead generation for Daytona Beach businesses. Local expertise, proven results."
 draft: false
+hero_subtitle: "Local SEO & Marketing"
 ---
-
-# Daytona Beach SEO & Marketing
-
-## Local Marketing That Actually Works
-
 I've been doing business in Daytona Beach for over 25 years. Started in the trades, built a handyman business here, and now I help other local businesses dominate search.
 
 This isn't some agency in Miami or New York pretending to understand your market. I live here. I know the competition. I know what works.

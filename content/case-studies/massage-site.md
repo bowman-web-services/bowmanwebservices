@@ -2,12 +2,8 @@
 title: "Case Study: DaytonaBeachMassages.com"
 description: "A 5-page website ranking in the top 3 for competitive massage keywords. 64,802 impressions. $12 domain."
 draft: false
+hero_subtitle: "5 Pages. $12 Domain. Position #3."
 ---
-
-# DaytonaBeachMassages.com
-
-## 5 Pages. $12 Domain. Position #3.
-
 This is what's possible when you build a site right from the start.
 
 ---

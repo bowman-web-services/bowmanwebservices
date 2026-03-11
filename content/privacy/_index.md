@@ -3,9 +3,6 @@ title: "Privacy Policy"
 description: "Privacy Policy for Bowman Web Services LLC. How we collect, use, and protect your information."
 draft: false
 ---
-
-# Privacy Policy
-
 **Effective Date:** March 10, 2026
 
 **Last Updated:** March 10, 2026

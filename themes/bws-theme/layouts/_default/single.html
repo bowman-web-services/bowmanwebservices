@@ -1,13 +1,23 @@
 {{ define "main" }}
+{{/* Determine hero style based on section */}}
+{{ $heroClass := "page-hero" }}
+{{ if or (eq .RelPermalink "/privacy/") (eq .RelPermalink "/terms/") }}
+    {{ $heroClass = "page-hero hero-minimal" }}
+{{ end }}
+
+<div class="{{ $heroClass }}">
+    <div class="container">
+        <h1 class="page-hero-title">{{ .Title }}</h1>
+        {{ with .Params.hero_subtitle }}
+        <p class="page-hero-subtitle">{{ . }}</p>
+        {{ end }}
+    </div>
+</div>
+
 <section>
     <div class="container">
-        <div style="max-width: 960px; margin: 0 auto;">
-            <h1 class="section-title" style="margin-bottom: 0.5rem; text-align: center;">{{ .Title }}</h1>
-            {{ with .Params.subtitle }}<p class="section-subtitle" style="text-align: center; margin: 0 auto 0.5rem;">{{ . }}</p>{{ end }}
-
-            <div class="page-content" style="margin-top: 2.5rem;">
-                {{ .Content }}
-            </div>
+        <div class="page-content">
+            {{ .Content }}
         </div>
     </div>
 </section>

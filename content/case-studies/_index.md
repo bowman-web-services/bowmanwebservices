@@ -4,10 +4,6 @@ description: "Real results from real websites. Over 2 million impressions, zero 
 draft: false
 ---
 
-# Case Studies
-
-## 2,103,432 Impressions. 10,496 Clicks. $0 Ad Spend.
-
 These aren't hypotheticals. These are real websites I built and ranked. Real data from Google Search Console. Real results you can verify.
 
 ---

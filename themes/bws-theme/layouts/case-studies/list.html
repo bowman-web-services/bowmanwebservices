@@ -1,28 +1,22 @@
 {{ define "main" }}
+<div class="page-hero">
+    <div class="container">
+        <!-- Growth chart decoration -->
+        <svg class="hero-decoration hero-decoration-right" width="250" height="250" viewBox="0 0 250 250" fill="none">
+            <polyline points="20,200 60,180 100,160 140,120 180,80 220,30" stroke="white" stroke-width="2" fill="none"/>
+            <circle cx="60" cy="180" r="4" fill="white"/>
+            <circle cx="100" cy="160" r="4" fill="white"/>
+            <circle cx="140" cy="120" r="4" fill="white"/>
+            <circle cx="180" cy="80" r="4" fill="white"/>
+            <circle cx="220" cy="30" r="6" fill="white"/>
+        </svg>
+        <h1 class="page-hero-title">Case Studies</h1>
+        <p class="page-hero-subtitle">2,103,432 Impressions. 10,496 Clicks. <span class="accent">$0 Ad Spend.</span></p>
+    </div>
+</div>
+
 <section>
     <div class="container">
-        <div class="section-header">
-            <h1 class="section-title">{{ .Title }}</h1>
-        </div>
-
-        <!-- Portfolio Totals Banner -->
-        <div class="cs-banner">
-            <h2>Portfolio Results — All Organic, $0 Ad Spend</h2>
-            <div class="cs-banner-stats">
-                <div class="cs-stat">
-                    <span class="cs-stat-number">2,103,432</span>
-                    <span class="cs-stat-label">Total Impressions</span>
-                </div>
-                <div class="cs-stat">
-                    <span class="cs-stat-number">10,496</span>
-                    <span class="cs-stat-label">Total Clicks</span>
-                </div>
-                <div class="cs-stat">
-                    <span class="cs-stat-number">$0</span>
-                    <span class="cs-stat-label">Ad Spend</span>
-                </div>
-            </div>
-        </div>
 
         <!-- Case Study Cards -->
         <div class="cs-card-grid">

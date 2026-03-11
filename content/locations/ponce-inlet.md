@@ -2,12 +2,8 @@
 title: "Ponce Inlet SEO & Marketing"
 description: "AI-powered marketing, SEO, and lead generation for Ponce Inlet businesses. Local expertise, proven results."
 draft: false
+hero_subtitle: "Local SEO & Marketing"
 ---
-
-# Ponce Inlet SEO & Marketing
-
-## Small Town, Big Opportunity
-
 Ponce Inlet is small, but the residents have money and they need services. Less competition means easier rankings - if you know what you're doing.
 
 I already rank for Ponce Inlet keywords. Position 7.78 for "local seo ponce inlet" according to Search Console.

@@ -3,6 +3,7 @@ title: "Website Development"
 description: "Fast, secure websites built on modern technology. No WordPress bloat."
 icon: "💻"
 weight: 7
+hero_subtitle: "Fast, Secure Sites That Google Loves"
 ---
 
 ## Not Another WordPress Site

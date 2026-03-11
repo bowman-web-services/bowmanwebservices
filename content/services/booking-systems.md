@@ -4,12 +4,8 @@ description: "Let customers book directly. Calendar integration, confirmations, 
 icon: "📅"
 weight: 11
 draft: false
+hero_subtitle: "Let Customers Book. Stop Playing Phone Tag."
 ---
-
-# Booking & Scheduling
-
-## Let Customers Book. Stop Playing Phone Tag.
-
 Customer calls. You're busy. You call back. They're busy. You play phone tag for three days. Maybe you connect. Maybe they give up.
 
 Online booking fixes this.

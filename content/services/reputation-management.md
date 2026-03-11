@@ -4,12 +4,8 @@ description: "Get more reviews. Respond to feedback. Monitor your online reputat
 icon: "⭐"
 weight: 12
 draft: false
+hero_subtitle: "Reviews Are The New Word of Mouth."
 ---
-
-# Reputation Management
-
-## Reviews Are The New Word of Mouth.
-
 Before someone calls you, they check your reviews. Google, Yelp, Facebook - whatever shows up when they search.
 
 4.8 stars with 50 reviews? They call.

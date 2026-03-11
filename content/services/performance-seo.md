@@ -4,12 +4,8 @@ description: "Stop paying for promises. Pay for results. 25 years experience, 74
 icon: "🎯"
 weight: 5
 draft: false
+hero_subtitle: "Stop Paying for Promises. Start Paying for Results."
 ---
-
-# Performance-Based SEO
-
-## Stop Paying for Promises. Start Paying for Results.
-
 Most SEO agencies charge $1,500 to $5,000 per month. They send you reports full of jargon. They promise "it takes time." Six months later, your phone still isn't ringing and you're out $15,000.
 
 I do it differently.

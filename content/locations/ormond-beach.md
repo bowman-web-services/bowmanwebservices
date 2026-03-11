@@ -2,12 +2,8 @@
 title: "Ormond Beach SEO & Marketing"
 description: "AI-powered marketing, SEO, and lead generation for Ormond Beach businesses. Local expertise, proven results."
 draft: false
+hero_subtitle: "Local SEO & Marketing"
 ---
-
-# Ormond Beach SEO & Marketing
-
-## Your Ormond Beach Customers Are Searching. Are They Finding You?
-
 Ormond Beach has its own identity - it's not just "north Daytona." Your customers search for "plumber ormond beach" and "contractor ormond beach," not just Daytona keywords.
 
 If you're not optimized for Ormond Beach specifically, you're losing business to competitors who are.

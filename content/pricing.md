@@ -2,12 +2,8 @@
 title: "Pricing"
 description: "Transparent pricing for website rescue, local business marketing, and enterprise systems. No hidden fees. You own everything."
 draft: false
+hero_subtitle: "Straight Talk. No Hidden Fees."
 ---
-
-# Pricing
-
-## Straight Talk. No Hidden Fees.
-
 Every project is different, so these are starting points. We'll talk about your specific situation and I'll give you a real quote - not a "it depends" runaround.
 
 ---

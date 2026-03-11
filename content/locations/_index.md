@@ -1,13 +1,9 @@
 ---
-title: "Locations"
+title: "Locations We Serve"
 description: "AI-powered marketing and SEO services for businesses in Volusia County, Florida and beyond."
 draft: false
+hero_subtitle: "Volusia County & Beyond"
 ---
-
-# Locations We Serve
-
-## Volusia County & Beyond
-
 I'm based in the Daytona Beach area, but I work with clients across Florida and nationwide. Most of what I do doesn't require in-person meetings - websites, SEO, and AI systems work the same whether you're down the street or across the country.
 
 That said, there's something to be said for local. I know Volusia County. I've been doing business here for 25+ years. I understand the market, the competition, and what it takes to rank locally.

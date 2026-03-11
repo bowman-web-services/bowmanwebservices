@@ -4,12 +4,8 @@ description: "Complete lead generation systems. Website, phone, forms, CRM - all
 icon: "🧲"
 weight: 4
 draft: false
+hero_subtitle: "Stop Buying Leads. Start Generating Them."
 ---
-
-# Lead Generation Systems
-
-## Stop Buying Leads. Start Generating Them.
-
 You're paying lead vendors for garbage. Shared leads. Fake numbers. People who never requested a quote. You call them, they say "I never asked for this."
 
 Sound familiar?

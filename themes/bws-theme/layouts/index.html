@@ -1,11 +1,22 @@
 {{ define "main" }}
-<div class="hero">
+<div class="page-hero hero-home">
     <div class="container">
-        <h1>I Build Systems That Rank.<br>You Only Pay When They Work.</h1>
-        <p class="subtitle">Not an agency. Not a team. One guy with 25 years of experience, AI-powered tools, and a track record you can verify.</p>
-        <div class="hero-buttons">
-            <a href="/case-studies/" class="btn btn-primary">See The Proof</a>
-            <a href="/contact/" class="btn btn-secondary">Let's Talk</a>
+        <!-- Decorative abstract shapes -->
+        <svg class="hero-decoration hero-decoration-right" width="300" height="300" viewBox="0 0 300 300" fill="none">
+            <circle cx="150" cy="150" r="140" stroke="white" stroke-width="1"/>
+            <circle cx="150" cy="150" r="100" stroke="white" stroke-width="1"/>
+            <circle cx="150" cy="150" r="60" stroke="white" stroke-width="1"/>
+            <path d="M150 10 L150 290" stroke="white" stroke-width="0.5"/>
+            <path d="M10 150 L290 150" stroke="white" stroke-width="0.5"/>
+        </svg>
+        <svg class="hero-decoration hero-decoration-left" width="200" height="200" viewBox="0 0 200 200" fill="none">
+            <polygon points="100,10 190,60 190,140 100,190 10,140 10,60" stroke="white" stroke-width="1" fill="none"/>
+            <polygon points="100,40 160,70 160,130 100,160 40,130 40,70" stroke="white" stroke-width="0.5" fill="none"/>
+        </svg>
+        <h1 class="page-hero-title">2.1 Million Impressions.<br><span class="accent">$0 Ad Spend.</span></h1>
+        <p class="page-hero-subtitle">AI-Powered Marketing for Local Businesses and Resorts</p>
+        <div class="page-hero-cta">
+            <a href="/contact/" class="btn btn-primary" style="font-size: 1.05rem; padding: 1rem 2.5rem;">Let's Talk</a>
         </div>
     </div>
 </div>

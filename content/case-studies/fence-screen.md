@@ -2,12 +2,8 @@
 title: "Case Study: FLFenceAndScreen.com"
 description: "What happens when a client doesn't participate. A cautionary tale about SEO partnerships."
 draft: false
+hero_subtitle: "What Happens When a Client Doesn't Participate"
 ---
-
-# FLFenceAndScreen.com
-
-## What Happens When a Client Doesn't Participate
-
 Not every case study is a success story. This one is a lesson.
 
 ---

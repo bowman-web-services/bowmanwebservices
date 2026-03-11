@@ -2,12 +2,8 @@
 title: "Case Study: IWantToTravelTo.com"
 description: "1.5 million impressions from travel content. YouTube integration. Ranking for destinations across the Western Hemisphere."
 draft: false
+hero_subtitle: "1,511,731 Impressions. Hemisphere-Wide Rankings."
 ---
-
-# IWantToTravelTo.com
-
-## 1,511,731 Impressions. 7,227 Clicks. Hemisphere-Wide Rankings.
-
 A travel content site that proves what's possible with SEO-driven content strategy at scale.
 
 ---

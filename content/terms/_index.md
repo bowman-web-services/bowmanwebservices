@@ -3,9 +3,6 @@ title: "Terms of Service"
 description: "Terms of Service for Bowman Web Services LLC. Please read before using our website or services."
 draft: false
 ---
-
-# Terms of Service
-
 **Effective Date:** March 10, 2026
 
 **Last Updated:** March 10, 2026
