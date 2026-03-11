@@ -1,44 +1,84 @@
 ---
 title: "Contact"
-description: "No sales pitch. Just a conversation about what you need."
+description: "Get in touch with Bowman Web Services. Call, email, or fill out the form. No pressure, no pitch - just a straight conversation."
+draft: false
 ---
 
-## Get In Touch
+# Contact
 
-**Email**: [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
+## Let's Talk
 
-**Location**: Volusia County, Florida
+No contact forms that go into a black hole. No "someone will get back to you in 3-5 business days." You're reaching out to one person - me.
+
+---
+
+## Call Me
+
+**[386-384-8445](tel:386-384-8445)**
+
+If I don't answer, AI might. It'll take your info and I'll call you back - usually the same day.
+
+---
+
+## Email Me
+
+**[contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)**
+
+I check email daily. You'll get a real response, not an autoresponder.
 
 ---
 
 ## What Happens Next
 
-1. You reach out
-2. We schedule a call (15-30 minutes)
-3. You tell me what you're trying to accomplish
-4. I tell you if I can help — and if I can't, I'll tell you that too
-5. If it makes sense, we discuss terms
+1. **You reach out** - call, email, whatever works for you
+2. **We talk** - 15-20 minutes about your business and what you need
+3. **I tell you straight** - whether I can help, what it would cost, and if it's worth it for your situation
+4. **You decide** - no pressure, no hard close, no "limited time offer" bullshit
 
-No pitch deck. No "discovery call" designed to pressure you into signing. Just a conversation.
+If it's not a fit, I'll tell you. I'd rather say no upfront than waste both our time.
 
 ---
 
 ## Before You Reach Out
 
-I work best with:
-- **Local service businesses** — contractors, home services, professional services
-- **Hospitality and tourism** — hotels, resorts, vacation rentals
-- **Business owners who are involved** — not looking for someone to "handle everything"
-- **People who value results over activity reports**
+**Good fit if you:**
+- Run a local service business or resort/vacation club
+- Are tired of paying agencies that don't deliver
+- Want to own your marketing assets, not rent them
+- Are ready to commit to a real strategy, not a quick fix
+- Can participate in the process (I need your input to do my best work)
 
-I'm probably not the right fit if:
-- You need someone to manage a team or attend meetings
-- You want overnight results
-- You're not willing to provide input and feedback
-- You just want to be sold something
+**Not a fit if you:**
+- Want page one rankings in 30 days
+- Are looking for the cheapest option
+- Just want to "try it for a month"
+- Won't answer your phone when leads come in
+
+I'm selective about who I work with. The clients who commit get massive results. The ones who don't waste both our time.
 
 ---
 
-## Response Time
+## Where I'm Located
 
-I typically respond within 24 hours on business days. If it's urgent, say so in the subject line.
+**Volusia County, Florida**
+
+Daytona Beach area. I work with clients locally and nationwide - most of what I do doesn't require in-person meetings.
+
+---
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/company/bowman-web-services)
+- [YouTube](https://www.youtube.com/@bowmanwebservices)
+- [Facebook](https://www.facebook.com/HotelMarketingStrategies)
+- [X / Twitter](https://x.com/WebBowman)
+
+---
+
+## Ready?
+
+Stop thinking about it. Pick up the phone or send an email.
+
+**[386-384-8445](tel:386-384-8445)**
+
+**[contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)**
