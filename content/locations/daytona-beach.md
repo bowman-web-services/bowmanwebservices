@@ -1,40 +1,67 @@
 ---
-title: "Daytona Beach SEO & Digital Marketing"
-description: "Performance-based SEO for Daytona Beach businesses. You only pay when you rank."
+title: "Daytona Beach SEO & Marketing"
+description: "AI-powered marketing, SEO, and lead generation for Daytona Beach businesses. Local expertise, proven results."
+draft: false
 ---
 
-## SEO Services in Daytona Beach, FL
+# Daytona Beach SEO & Marketing
 
-Looking for an SEO company in Daytona Beach that actually delivers results? You've found one.
+## Local Marketing That Actually Works
 
-I'm not a marketing agency with fancy offices and account managers. I'm a Daytona Beach business owner who's been ranking websites in this market for over a decade.
+I've been doing business in Daytona Beach for over 25 years. Started in the trades, built a handyman business here, and now I help other local businesses dominate search.
 
-## Local Businesses I've Ranked
+This isn't some agency in Miami or New York pretending to understand your market. I live here. I know the competition. I know what works.
 
-**DaytonaHandy.com** — My own handyman business, ranking Page 1 for "handyman daytona beach" with 189,977 impressions and zero ad spend.
+---
 
-**DaytonaBeachMassages.com** — A local massage spa I built a 5-page site for. Now ranking position #3 for "foot massage daytona beach."
+## Proof It Works
 
-These aren't client testimonials I can cherry-pick. These are my own sites. You can verify the rankings yourself.
+**DaytonaHandy.com** - my own handyman business:
 
-## What I Offer Daytona Beach Businesses
+- 351,563 impressions
+- 1,615 clicks
+- Ranking #3-5 for "handyman daytona beach"
+- $0 ad spend
 
-- **Performance-Based SEO** — You pay when you rank, not before
-- **AI Phone Systems** — 24/7 call answering and lead capture
-- **Website Development** — Fast, secure sites that Google loves
-- **Local SEO** — Google Business Profile optimization, citations, reviews
+**DaytonaBeachMassages.com** - local massage therapy site:
+
+- 64,802 impressions
+- 911 clicks
+- Ranking #2.9 for "foot massage daytona beach"
+- 5 pages, $12 domain
+
+I don't just talk about local SEO. I do it. For my own businesses and for clients.
+
+---
+
+## Services for Daytona Beach Businesses
+
+**AI Phone Systems** - Your phone answered 24/7. Qualify leads, book appointments, never miss a call.
+
+**Local SEO** - Rank for "[your service] daytona beach" and every variation. Google Business Profile optimization. Citations. Content.
+
+**Website Development** - Fast, modern sites that actually rank. No WordPress bloat.
+
+**Lead Generation** - Complete systems that capture and qualify leads automatically.
+
+---
 
 ## Industries I Work With
 
-- Home services (handymen, plumbers, electricians, HVAC)
-- Professional services (attorneys, accountants, medical practices)
-- Hospitality (hotels, restaurants, tours)
-- Retail and local businesses
+- Handymen & contractors
+- HVAC & plumbing
+- Massage & spa
+- Medical practices
+- Attorneys & accountants
+- Restaurants & hospitality
+- Any local service business
 
-## Why Choose a Local SEO Expert
+---
 
-I live and work in Volusia County. I understand this market because I compete in it every day.
+## Ready to Dominate Daytona Beach Search?
 
-When I tell you I can rank for "handyman daytona beach," I can prove it — because I already do.
+**Call me:** [386-384-8445](tel:386-384-8445)
 
-[Contact me to discuss your project →](/contact/)
+**Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
+
+Let's talk about what it would take to own your market.

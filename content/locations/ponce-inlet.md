@@ -1,35 +1,54 @@
 ---
-title: "Ponce Inlet SEO & Digital Marketing"
-description: "Local SEO for Ponce Inlet businesses. Almost Page 1 already — let's get there."
+title: "Ponce Inlet SEO & Marketing"
+description: "AI-powered marketing, SEO, and lead generation for Ponce Inlet businesses. Local expertise, proven results."
+draft: false
 ---
 
-## SEO Services in Ponce Inlet, FL
+# Ponce Inlet SEO & Marketing
 
-Here's something interesting: I'm already ranking **position 7.78** for "local seo services ponce inlet florida" — and I haven't even tried yet.
+## Small Town, Big Opportunity
 
-Imagine what happens when I actually optimize for it.
+Ponce Inlet is small, but the residents have money and they need services. Less competition means easier rankings - if you know what you're doing.
 
-## The Opportunity
+I already rank for Ponce Inlet keywords. Position 7.78 for "local seo ponce inlet" according to Search Console.
 
-Ponce Inlet is a smaller market than Daytona Beach, which means:
-- Less competition
-- Faster results
-- Easier to dominate
+---
 
-If you're a Ponce Inlet business, this is your chance to own local search before your competitors figure it out.
+## Why Ponce Inlet Matters
 
-## What I Offer
+Smaller markets are easier to dominate. While everyone fights over "Daytona Beach," you can own "Ponce Inlet" with less effort and less competition.
 
-- **Local SEO** — Rank for Ponce Inlet + your service
-- **Google Business Profile optimization**
-- **Website development** — Fast, mobile-friendly sites
-- **Lead capture systems** — Don't lose customers to voicemail
+The residents are affluent. They hire quality services. They pay their bills. That's the kind of customer you want.
 
-## Industries
+---
 
-- Fishing charters and marine services
-- Restaurants and hospitality
-- Home services
-- Professional services
+## Services for Ponce Inlet Businesses
 
-[Let's talk about your Ponce Inlet business →](/contact/)
+**AI Phone Systems** - Professional call handling for your Ponce Inlet business.
+
+**Local SEO** - Dominate Ponce Inlet search results.
+
+**Website Development** - Clean, fast sites optimized for local keywords.
+
+**Lead Generation** - Capture every Ponce Inlet lead.
+
+---
+
+## The Strategy
+
+For small markets like Ponce Inlet:
+
+1. Optimize Google Business Profile for Ponce Inlet
+2. Create location-specific content
+3. Build citations in local directories
+4. Get reviews mentioning Ponce Inlet
+
+It's not complicated. It just takes someone who knows what they're doing.
+
+---
+
+## Ready to Own Ponce Inlet?
+
+**Call me:** [386-384-8445](tel:386-384-8445)
+
+**Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
