@@ -1,11 +1,13 @@
 {{ define "main" }}
 <section>
-    <div class="container-narrow">
-        <h1 class="section-title" style="margin-bottom: 0.5rem;">{{ .Title }}</h1>
-        {{ with .Params.subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    <div class="container">
+        <div style="max-width: 960px; margin: 0 auto;">
+            <h1 class="section-title" style="margin-bottom: 0.5rem; text-align: center;">{{ .Title }}</h1>
+            {{ with .Params.subtitle }}<p class="section-subtitle" style="text-align: center; margin: 0 auto 0.5rem;">{{ . }}</p>{{ end }}
 
-        <div class="page-content" style="margin-top: 2.5rem;">
-            {{ .Content }}
+            <div class="page-content" style="margin-top: 2.5rem;">
+                {{ .Content }}
+            </div>
         </div>
     </div>
 </section>
