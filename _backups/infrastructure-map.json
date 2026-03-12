@@ -1,0 +1,51 @@
+{
+  "owner": "Bowman Web Services LLC",
+  "last_updated": "2026-03-12",
+  "platforms": {
+    "github": {
+      "org": "bowman-web-services",
+      "repos": [
+        "sandospromo",
+        "bws-site",
+        "playa-escapes"
+      ]
+    },
+    "netlify": {
+      "sites": {
+        "sandos-promo": {
+          "url": "sandos-promo.netlify.app",
+          "repo": "sandospromo"
+        },
+        "tourmaline-mandazi-d6fb40": {
+          "url": "tourmaline-mandazi-d6fb40.netlify.app",
+          "repo": "bws-site",
+          "note": "Rename to bws when ready"
+        },
+        "playa-escapes": {
+          "url": "playa-escapes.netlify.app",
+          "repo": "playa-escapes"
+        }
+      }
+    },
+    "n8n": {
+      "server": "https://n8n.srv1232181.hstgr.cloud",
+      "mcp_url": "https://n8n.srv1232181.hstgr.cloud/mcp-server/http",
+      "workflows": [
+        "SandosPromo AI Connect",
+        "Daytona Handy"
+      ]
+    },
+    "airtable": {
+      "bases": {
+        "SandosPromo": "apptkzuEBKCWOclYn",
+        "DaytonaHandy": "appqEwHXp5kez3TbC"
+      }
+    },
+    "telnyx": {
+      "en_agent": "assistant-5dd6deba-c641-40f9-8e50-3ec04f41dbab",
+      "es_agent": "assistant-507e352e-a490-4f4c-ba61-a6f0822f20f3",
+      "sandospromo_phone": "(855) 804-8381",
+      "daytonahandy_phone": "386-384-8445"
+    }
+  }
+}
