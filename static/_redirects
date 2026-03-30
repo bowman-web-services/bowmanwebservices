@@ -1,0 +1,60 @@
+# ============================================================
+# BWS Ghost Page Cleanup — Netlify _redirects
+# Generated: March 29, 2026
+# ============================================================
+# 301 = permanent redirect (tells Google to update index)
+# 410 = gone (tells Google to remove from index entirely)
+# ============================================================
+
+# ---- GoHighLevel Pages → KILL ----
+/go-high-level-services/                                         /services/  301
+/gohighlevel-service-for-daytona-beach-fl/                       /services/  301
+/gohighlevel-service-for-daytona-beach-fl/2/                     /services/  301
+/what-can-gohighlevel-offer-daytona-beach-businesses/            /services/  301
+/gohighlevel-helps-businesses-nurture-leads-customers/           /services/lead-generation/  301
+/common-pricing-for-seo-website-and-gohighlevel-services/        /pricing/  301
+
+# ---- AI Bot Pages → AI Voice Systems ----
+/ai-assistants-bots/                                             /services/ai-voice-systems/  301
+/ai-artificial-intelligence-agents/                              /services/ai-voice-systems/  301
+/ai-assistants-for-daytona-beach-businesses/                     /services/ai-voice-systems/  301
+/ai-appointment-setting-bots-for-service-businesses/             /services/ai-voice-systems/  301
+
+# ---- Hotel/Resort Marketing → Vacation Club Marketing ----
+/hotel-resort-marketing/                                         /services/vacation-club-marketing/  301
+/content-marketing-for-hotels-resorts/                           /services/vacation-club-marketing/  301
+/250-ish-marketing-tips-for-hotels-resorts/                      /services/vacation-club-marketing/  301
+
+# ---- SEO/Marketing Posts → Performance SEO ----
+/keyword-research-the-tools-i-use/                               /services/performance-seo/  301
+/localized-seo-by-targeted-area/                                 /services/local-seo/  301
+/local-handyman-content-marketing-strategies/                    /case-studies/daytona-handy/  301
+/using-pinterest-for-local-business-phone/                       /services/local-seo/  301
+
+# ---- Old Hub/Category Pages ----
+/how-to-advice/                                                  /services/  301
+/va-articles-resources/                                          /about/  301
+/denied-va-vehicle-assistance-programs-for-veterans-with-disabilities/  /about/  301
+
+# ---- WordPress Category Archives ----
+/category/digital-marketing/digital-marketing-services/          /services/  301
+/category/digital-marketing/seo-strategy-tips/                   /services/performance-seo/  301
+/category/how-to-strategy/how-to-advice/                         /services/  301
+/category/digital-marketing/                                     /services/  301
+/category/how-to-strategy/                                       /services/  301
+/category/*                                                      /services/  301
+
+# ---- Catch-All Pagination & Feeds ----
+/*/page/*                                                        /services/  301
+/*/feed/                                                         /  301
+
+# ---- WordPress Infrastructure (kill) ----
+/wp-admin                                                        /  301
+/wp-admin/*                                                      /  301
+/wp-login.php                                                    /  301
+/wp-content/*                                                    /  301
+/wp-includes/*                                                   /  301
+/xmlrpc.php                                                      /  410
+/wp-json/*                                                       /  410
+/feed/                                                           /  410
+/comments/feed/                                                  /  410
