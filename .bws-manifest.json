@@ -1,0 +1,30 @@
+{
+  "property": "bowmanwebservices",
+  "domain": "bowmanwebservices.com",
+  "netlify_site_id": "",
+  "github_repo": "bowman-web-services/bws-site",
+  "version": "1.0.0",
+  "last_verified": "2026-03-30",
+  "hugo_version": "0.145.0",
+  "fingerprints": {
+    "ga4_id": "",
+    "phone": "3863848445",
+    "brand_color": "#0F172A",
+    "theme": "bws-theme",
+    "font_strategy": "google-fonts",
+    "fonts": "DM Sans, DM Serif Display"
+  },
+  "expected_pages_min": 30,
+  "expected_redirects_min": 0,
+  "illegal_paths": [],
+  "required_paths": [
+    "/",
+    "/services/",
+    "/case-studies/",
+    "/locations/",
+    "/pricing/",
+    "/about/",
+    "/contact/"
+  ],
+  "notes": "BWS agency site. Custom Hugo theme (bws-theme). Google Fonts (DM Sans + DM Serif Display). No GA4 configured. GitHub repo is bws-site (not bowmanwebservices). Netlify auto-deploy."
+}
