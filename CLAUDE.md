@@ -74,6 +74,28 @@ No test suite, linter, or package manager -- pure Hugo static site.
 
 ---
 
+## YouTube Playlists
+
+Auto-curated video playlists feature installed 2026-03-30.
+
+**Location**: scripts/youtube_playlist.py, layouts/shortcodes/youtube-playlist.html, data/playlists/
+
+**Run playlists**: `export YOUTUBE_API_KEY=... && python3 scripts/youtube_playlist.py --config playlists.json`
+
+**Usage in content**: `{{< youtube-playlist data="playlists/seo-tips" layout="player" heading="SEO Best Practices" >}}`
+
+**Generated files**:
+- data/playlists/seo-tips.json
+- data/playlists/local-marketing.json
+- data/playlists/hugo-tutorial.json
+
+**Shortcode params**:
+- data (required): path to playlists JSON file (without .json)
+- layout: "player" (embedded playlist) or "grid" (thumbnail grid)
+- heading: optional h2 title above playlist
+
+---
+
 ## Quick Reference
 
 - **Owner:** Tom Bowman, Bowman Web Services LLC, Port Orange FL

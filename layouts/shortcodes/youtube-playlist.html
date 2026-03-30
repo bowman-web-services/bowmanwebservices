@@ -1,0 +1,38 @@
+{{/*
+  YouTube Playlist Shortcode for BWS Properties
+*/}}
+{{ $dataPath := .Get "data" }}
+{{ $layout := .Get "layout" | default "player" }}
+{{ $heading := .Get "heading" | default "" }}
+{{ $data := index .Site.Data (split $dataPath "/") }}
+{{ if not $data }}
+  <p style="color:red;">YouTube playlist data not found: {{ $dataPath }}</p>
+{{ else }}
+{{ $uniqueID := printf "ytpl-%s" (substr (md5 $dataPath) 0 8) }}
+{{ if $heading }}<h2 class="youtube-playlist-heading">{{ $heading }}</h2>{{ end }}
+{{ if eq $layout "player" }}
+<div class="youtube-playlist-player" id="{{ $uniqueID }}">
+  <div class="youtube-playlist-wrapper" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;border-radius:8px;">
+    <iframe src="{{ $data.embed_url }}&rel=0&modestbranding=1" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:8px;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" title="{{ $data.topic }} - Video Playlist"></iframe>
+  </div>
+  <p class="youtube-playlist-meta" style="font-size:0.85em;color:#666;margin-top:0.5em;">{{ $data.video_count }} videos about {{ $data.topic }}</p>
+</div>
+{{ else if eq $layout "grid" }}
+<div class="youtube-playlist-grid" id="{{ $uniqueID }}">
+  <div class="youtube-playlist-wrapper" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;border-radius:8px;margin-bottom:1em;">
+    <iframe id="{{ $uniqueID }}-player" src="https://www.youtube.com/embed/{{ (index $data.videos 0).video_id }}?rel=0&modestbranding=1&enablejsapi=1" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:8px;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" title="{{ $data.topic }} - Video Playlist"></iframe>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0.75em;">
+    {{ range $i, $v := $data.videos }}
+    <div class="youtube-playlist-thumb" style="cursor:pointer;border-radius:6px;overflow:hidden;background:#f5f5f5;" onclick="document.getElementById('{{ $uniqueID }}-player').src='https://www.youtube.com/embed/{{ $v.video_id }}?rel=0&modestbranding=1&autoplay=1'">
+      <img src="{{ $v.thumbnail }}" alt="{{ $v.title }}" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;" loading="lazy">
+      <div style="padding:0.4em 0.5em;">
+        <div style="font-size:0.8em;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">{{ $v.title }}</div>
+        <div style="font-size:0.7em;color:#666;margin-top:0.2em;">{{ $v.channel }} · {{ lang.FormatNumber 0 $v.views }} views</div>
+      </div>
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}
+{{ end }}
