@@ -156,6 +156,44 @@ This is the future of consumer advocacy. And it's just getting started.
 
 ---
 
+## The Real Cost
+
+This isn't just about credit scores and tradelines. This has affected every part of my life for years.
+
+I waited five years to buy a work van for my handyman business. Five years of trying to build income while caring for a disabled veteran and his 91-year-old partner, five years of being told no by lenders because my credit report was destroyed by duplicate tradelines and inflated balances that weren't even accurate.
+
+When I finally got the van in December 2025, I couldn't do it alone — I had to use my 84-year-old disabled father as a cosigner because no one would approve me by myself. Think about that. A grown man with 25 years of self-employment history, forced to ask his elderly disabled father to co-sign a vehicle just so he could work.
+
+And then, four months later, my father fell seriously ill. He's been hospitalized six times since. The van I waited five years for has barely been used.
+
+That's what damaged credit really costs. It's not an abstract number. It's years of lost income. It's opportunities that never happen. It's watching your life stay frozen while the companies that wrecked your credit face zero consequences.
+
+---
+
+## Timeline: 18+ Months of Fighting
+
+This is what it takes to fight back against the debt collection industry as one person. Every action documented. Every letter tracked.
+
+| Date | Action |
+|------|--------|
+| **~2019** | Left Colorado on two hours notice to care for dying mother. Lost tools, vehicle, livelihood. |
+| **~2020** | Mother passed after 9 months of full-time caregiving. |
+| **2020** | COVID hit. Zero income. Full-time caregiver for father (100% VA disabled, Agent Orange cancer) and his 91-year-old partner. |
+| **2020-2024** | Debt accumulated on small credit cards — survival spending. Credit destroyed by duplicate tradelines and inflated balances. |
+| **June 2025** | Round 1 — Filed credit bureau disputes with Equifax, TransUnion, and Experian via certified mail. |
+| **July 2025** | Round 2 — Additional disputes filed with TransUnion. Sent Method of Verification demands under FCRA § 611(a)(7) for four LVNV accounts. Inadequate responses received. |
+| **July 2025** | Sent 8 certified debt validation requests to LVNV Funding / Resurgent Capital Services. Zero response. |
+| **July-Oct 2025** | Continued filing disputes across all three bureaus. 40+ total certified letters sent. Result: approximately two items removed from reports. Total. |
+| **Oct 2025** | Pulled fresh credit reports from all three bureaus — duplicate tradelines still reporting everywhere. |
+| **Dec 2025** | LVNV Funding LLC files lawsuit through Tromberg Miller Morris & Partners — 168 days after ignoring certified validation requests. |
+| **Dec 2025** | Finally purchased a work van for handyman business — required 84-year-old disabled father as cosigner because credit too damaged. |
+| **Mar 2026** | Filed Answer with 8 Affirmative Defenses via e-filing portal. Served 10 Interrogatories and 10 Requests for Production on opposing counsel via certified mail. |
+| **Mar 2026** | Attended pretrial conference. Judge set 60-day review period. Refused to settle. |
+| **Apr 2026** | Discovery response deadline approaching. Building cases against all entities involved. |
+| **Ongoing** | Planning 14-15 separate lawsuits against every entity that violated federal consumer protection law. Using Claude AI to research, draft, and organize the entire effort. |
+
+---
+
 ## Why This Is Here
 
 This page is on my business website for a reason.
