@@ -160,13 +160,17 @@ This is the future of consumer advocacy. And it's just getting started.
 
 This isn't just about credit scores and tradelines. This has affected every part of my life for years.
 
-I waited five years to buy a work van for my handyman business. Five years of trying to build income while caring for a disabled veteran and his 91-year-old partner, five years of being told no by lenders because my credit report was destroyed by duplicate tradelines and inflated balances that weren't even accurate.
+I run a web services and marketing company. I also promote resort vacation packages. But the travel industry has been in turmoil — it collapsed during COVID, bounced back for about a year, and then cratered again with everything happening in the world right now. Deportations, economic uncertainty, fear of travel — bookings are down across the board. That revenue stream has been unreliable for years.
+
+So I built a handyman company on the side. I'm pretty handy — 28 years of self-employment started in plumbing and HVAC back in Pennsylvania. But building a service business requires a vehicle, tools, and the ability to get basic financing. All of which require credit that isn't destroyed.
+
+I waited five years to buy a work van. Five years of trying to build income while caring for a disabled veteran and his 91-year-old partner, five years of being told no by lenders because my credit report was destroyed by duplicate tradelines and inflated balances that weren't even accurate.
 
 When I finally got the van in December 2025, I couldn't do it alone — I had to use my 84-year-old disabled father as a cosigner because no one would approve me by myself. Think about that. A grown man with 25 years of self-employment history, forced to ask his elderly disabled father to co-sign a vehicle just so he could work.
 
-And then, four months later, my father fell seriously ill. He's been hospitalized six times since. The van I waited five years for has barely been used.
+And then, four months later, my father fell seriously ill. He's been hospitalized six times since. The van I waited five years for has barely been used. I'm right back to full-time caregiving instead of building income.
 
-That's what damaged credit really costs. It's not an abstract number. It's years of lost income. It's opportunities that never happen. It's watching your life stay frozen while the companies that wrecked your credit face zero consequences.
+That's what damaged credit really costs. It's not an abstract number. It's years of lost income. It's businesses that can't grow. It's opportunities that never happen. It's watching your life stay frozen while the companies that wrecked your credit face zero consequences.
 
 ---
 
