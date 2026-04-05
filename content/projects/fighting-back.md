@@ -86,6 +86,28 @@ What I can say now:
 
 ---
 
+## How I'm Doing It: AI as My Legal Team
+
+Here's the part that makes this different from every other pro se debt collection story.
+
+I don't have a lawyer. I don't have a paralegal. What I have is Claude AI by Anthropic and an entire ecosystem of tools built around it.
+
+Every legal document in this fight — the Answer and Affirmative Defenses, the discovery requests, the interrogatories, the certified mail tracking logs, the violation database — was researched, drafted, and organized using Claude as my AI co-counsel. Not generated blindly by a chatbot. Built collaboratively, with me providing the facts and strategy while Claude helps me navigate the statutes, draft the language, and keep the paperwork organized.
+
+I use Claude's desktop application to manage file operations, draft documents, and maintain case files. I use Notion as my operations hub to track deadlines, log every certified mailing, and catalog every violation across all 12 companies. N8N automation handles alerts and workflow triggers. Airtable tracks the data. Everything connects.
+
+This is what one person with AI can do. The same tools I use to build and rank websites for clients — the same AI systems, the same automation pipelines, the same relentless attention to detail — are now pointed at an industry that assumed I'd just roll over.
+
+I'm not a lawyer. But I can read. I can research. And I have an AI that never gets tired, never forgets a deadline, and never loses a document.
+
+The debt collection industry relies on people being overwhelmed. They count on you not knowing the law, not having the time to fight, not being able to afford an attorney. What they didn't count on was a guy with 25 years of self-employment stubbornness and an AI that's available around the clock.
+
+I'm planning to file claims against every entity that violated my rights. If the evidence supports it, that could mean fourteen or fifteen separate lawsuits. Every one of them planned, researched, and documented with AI assistance.
+
+This is the future of consumer advocacy. And it's just getting started.
+
+---
+
 ## Why This Is Here
 
 This page is on my business website for a reason.
