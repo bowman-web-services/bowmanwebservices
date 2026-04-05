@@ -1,0 +1,121 @@
+---
+title: "Fighting Back: One Man vs. the Debt Collection Industry"
+description: "How a caregiver who lost everything during COVID is using consumer protection law to hold debt collectors and credit bureaus accountable."
+draft: false
+hero_subtitle: "6 Original Accounts. 22+ Tradelines. Zero Accountability — Until Now."
+---
+
+This isn't a client project. This is my life.
+
+---
+
+## The Short Version
+
+I'm a small business owner suing debt collectors and credit bureaus who turned a handful of legitimate debts into a sprawling mess of duplicate tradelines, phantom accounts, and FDCPA violations. I'm doing it pro se — no attorney, no legal team. Just me, the law, and a pile of certified mail receipts.
+
+This page documents the fight as it unfolds.
+
+---
+
+## How I Got Here
+
+I was a contractor in Colorado. Business was booming. I was working constantly and life was good.
+
+Then my father called and told me my mother would be dead within 24 hours.
+
+I dropped everything. Literally everything. With less than two hours notice I was on a plane to Florida. I left behind my tools, my ladders, my vehicle, my paperwork, my entire livelihood. I didn't have time to pack properly, close out jobs, or make arrangements. I just left.
+
+I spent the next nine months at my mother's side as her full-time caregiver until she passed.
+
+---
+
+## Then It Got Worse
+
+About five months after my mother died, COVID hit.
+
+I was now the full-time caregiver for my father — an 84-year-old Navy veteran who served as a radioman during the Vietnam era. He'd spent decades fighting the VA for recognition of service-connected disabilities. They finally rated him 100% disabled after finding cancer linked to Agent Orange exposure. That rating came through just before the pandemic, and it was the only thing that kept us alive.
+
+I had no W-2 income. As a self-employed contractor, I didn't fit neatly into any of the assistance programs. I couldn't work — I was caring for my father full-time. My father's partner, who is 91 years old, also needed support. Anyone who has dealt with the VA system knows exactly how difficult it is to navigate, especially during a pandemic when everything shut down.
+
+With zero income and no real safety net, debt accumulated. Cost of living. Medical expenses, including a legal prescription. Basic necessities. Credit cards became the only way to survive.
+
+That went on for years. Not months. Years.
+
+---
+
+## What the Debt Collectors Did
+
+Here's where it gets ugly.
+
+I had roughly six or seven original accounts that went delinquent during this period. That's real. I don't dispute that debts existed.
+
+What I dispute is what happened next.
+
+Those accounts got sold. Then resold. Then resold again. One debt has a chain of buyers four deep. And here's the problem: each buyer in the chain reported their own tradeline to the credit bureaus. But none of them removed the previous ones.
+
+Six or seven real accounts spiraled into 22 or more tradelines on my credit reports. The same debt appearing multiple times under different company names, all dragging my credit further into the ground.
+
+When I sent debt validation requests — via certified mail, with tracking — they went unanswered. When I disputed with the bureaus, the responses were inadequate. When I demanded verification of the methods used to investigate my disputes, I got form letters.
+
+---
+
+## The Decision to Fight
+
+At some point you have two choices. You can accept it and let these companies control your financial future. Or you can read the law and fight back.
+
+I chose to fight.
+
+The Fair Debt Collection Practices Act (FDCPA) and the Fair Credit Reporting Act (FCRA) exist specifically to protect consumers from this kind of behavior. Debt collectors have legal obligations. Credit bureaus have legal obligations. When they ignore those obligations, there are consequences.
+
+I started filing disputes. Sending validation requests. Documenting everything with certified mail. Building a paper trail that would hold up in court.
+
+When they sued me, I answered. I filed affirmative defenses. I served discovery requests. I'm demanding they produce the documents that prove they actually own these debts — because in many cases, they can't.
+
+---
+
+## Where It Stands Now
+
+I am currently in active litigation and pursuing claims against multiple companies. As cases resolve and judgments are entered, this page will be updated with the specifics.
+
+What I can say now:
+
+- **22+ violations documented** across 12 companies
+- **Multiple certified mail packages** sent with zero response from debt buyers
+- **Active discovery** demanding proof of debt ownership and chain of title
+- **Pro se** — every filing, every motion, every letter written by me
+
+---
+
+## Why This Is Here
+
+This page is on my business website for a reason.
+
+I build websites. I rank them. I create AI systems and automation pipelines. That's what Bowman Web Services does. But underneath all of that is a person who has spent the last seven years surviving — caring for dying and elderly family members, losing a business, losing tools and income, weathering a pandemic with nothing, and then getting kicked while down by an industry that profits from human suffering.
+
+The same stubbornness that makes me build websites that outrank companies with 100x my budget is the same stubbornness that makes me fight debt collectors in court instead of rolling over.
+
+If you're in a similar situation — drowning in collection accounts, seeing the same debt reported multiple times, getting sued by companies that can't prove they own your debt — know that the law is on your side. You just have to be willing to use it.
+
+---
+
+## Case Updates
+
+*Updates will be posted here as cases are resolved.*
+
+| Case | Status | Details |
+|------|--------|---------|
+| *Coming soon* | Active | Details will be published as judgments are entered |
+
+---
+
+## Resources
+
+If you're dealing with similar issues, these federal laws protect you:
+
+- **FDCPA** (Fair Debt Collection Practices Act) — 15 U.S.C. § 1692. Governs what debt collectors can and cannot do.
+- **FCRA** (Fair Credit Reporting Act) — 15 U.S.C. § 1681. Governs how credit bureaus must handle your information and disputes.
+- **CFPB** (Consumer Financial Protection Bureau) — File complaints at [consumerfinance.gov](https://www.consumerfinance.gov/)
+
+---
+
+*This page documents a personal legal matter. Nothing here constitutes legal advice. I'm not a lawyer. I'm a guy who got tired of being pushed around.*
