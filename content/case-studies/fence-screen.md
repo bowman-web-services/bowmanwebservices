@@ -62,6 +62,12 @@ This is why I'm selective about who I work with. The clients who participate get
 
 ---
 
+## See It Live
+
+Visit the site: **[FLFenceAndScreen.com](https://flfenceandscreen.com)** *(currently being migrated to new hosting)*
+
+---
+
 ## Are You Ready to Participate?
 
 If you're serious about growing your business and willing to be an active partner, let's talk.

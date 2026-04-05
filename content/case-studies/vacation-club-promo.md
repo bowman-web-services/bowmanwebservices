@@ -47,6 +47,10 @@ This shows how we approach new properties:
 
 SandosPromo.com started the same way. Now it has 124,157 impressions. VacationClubPromo.com is next.
 
+## See It Live
+
+Visit the site: **[VacationClubPromo.com](https://vacationclubpromo.com)**
+
 ---
 
 ## Interested in Getting In Early?

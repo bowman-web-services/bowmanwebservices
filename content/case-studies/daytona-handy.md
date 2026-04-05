@@ -58,6 +58,12 @@ A content-driven website targeting every handyman-related search in the Daytona 
 
 ---
 
+## See It Live
+
+Visit the site: **[DaytonaHandy.com](https://daytonahandy.com)**
+
+---
+
 ## The Takeaway
 
 This business now turns away work. The phone rings. The leads come in. No ad spend required.
