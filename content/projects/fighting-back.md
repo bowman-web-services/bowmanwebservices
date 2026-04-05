@@ -37,7 +37,7 @@ I was now the full-time caregiver for my father — an 84-year-old Navy veteran 
 
 I had no W-2 income. As a self-employed contractor, I didn't fit neatly into any of the assistance programs. I couldn't work — I was caring for my father full-time. My father's partner, who is 91 years old, also needed support. Anyone who has dealt with the VA system knows exactly how difficult it is to navigate, especially during a pandemic when everything shut down.
 
-With zero income and no real safety net, debt accumulated. Cost of living. Medical expenses, including a legal prescription. Basic necessities. Credit cards became the only way to survive.
+With zero income and no real safety net, debt accumulated. Cost of living. Medical expenses. Basic necessities. Credit cards became the only way to survive.
 
 That went on for years. Not months. Years.
 
@@ -47,7 +47,7 @@ That went on for years. Not months. Years.
 
 Here's where it gets ugly.
 
-I had about eight original accounts that went delinquent during this period. That's real. I don't dispute that debts existed. Most of them were small credit cards — $400, $500, $700 limits — that got maxed out buying groceries, masks, medical supplies, and basic necessities during a crisis. Not luxury spending. Survival.
+I had about eight original accounts that went delinquent during this period. That's real. I don't dispute that debts existed. Most of them were little $300 to $500 credit cards — the kind they hand out to people rebuilding credit — that got maxed out buying groceries, masks, medical supplies, and basic necessities during a crisis. Not luxury spending. Survival. The only larger accounts were Bank of America and Chase. Chase had given me a $3,000 credit limit, and somehow by the time the collectors got involved the balance had ballooned to over $7,000. That's what happens when fees, interest, and penalties compound while you have zero income — the debt doubles itself.
 
 What I dispute is what happened next.
 
