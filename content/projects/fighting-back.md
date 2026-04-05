@@ -2,7 +2,7 @@
 title: "Fighting Back: One Man vs. the Debt Collection Industry"
 description: "How a caregiver who lost everything during COVID is using consumer protection law to hold debt collectors and credit bureaus accountable."
 draft: false
-hero_subtitle: "6 Original Accounts. 22+ Tradelines. Zero Accountability — Until Now."
+hero_subtitle: "They sold my debt four times deep, left every mark on my credit, ignored 40+ certified letters, and broke the law doing it. Now I'm suing every one of them."
 ---
 
 This isn't a client project. This is my life.
@@ -53,9 +53,23 @@ What I dispute is what happened next.
 
 Those accounts got sold. Then resold. Then resold again. One debt has a chain of buyers four deep. And here's the problem: each buyer in the chain reported their own tradeline to the credit bureaus. But none of them removed the previous ones.
 
-Six or seven real accounts spiraled into 22 or more tradelines on my credit reports. The same debt appearing multiple times under different company names, all dragging my credit further into the ground.
+Six or seven real accounts spiraled into 22 or more tradelines on my credit reports. The same debt showing up three or four times under different company names, making it look like I owed three or four times what I actually did. Every duplicate mark dragging my score further into the ground. My credit report looked like I owed a fortune. The reality was a fraction of what they were reporting.
 
-When I sent debt validation requests — via certified mail, with tracking — they went unanswered. When I disputed with the bureaus, the responses were inadequate. When I demanded verification of the methods used to investigate my disputes, I got form letters.
+They know this is wrong. Every company in that chain knows the law requires accurate reporting. They know that when a debt is sold, the previous holder is supposed to update or remove their tradeline. They didn't. None of them did.
+
+### 40+ Certified Letters. Almost Nothing Removed.
+
+I didn't sit here and take it. I fought through the system exactly the way you're supposed to.
+
+I sent over 40 certified letters — with tracking, with return receipts, to debt collectors and credit bureaus alike. Dispute letters. Debt validation requests. Method of verification demands under the FCRA. I sent them to TransUnion. I sent them to Experian. I sent them to LVNV Funding, Resurgent Capital, and every other company that had put a mark on my credit.
+
+The result? Almost nothing. Out of 40+ certified mailings, I got maybe two items removed from my reports. Total.
+
+TransUnion never even responded to my knowledge. Debt buyers who received validation requests — sent certified, with tracking confirmation proving delivery — ignored them completely. The credit bureaus that did respond sent form letters with no meaningful investigation. When I demanded to know the method they used to verify the information, the responses were inadequate or nonexistent.
+
+This isn't a gray area. The FDCPA requires debt collectors to validate debts when asked. The FCRA requires credit bureaus to conduct reasonable investigations of disputes. These aren't suggestions — they're federal law, with statutory damages for violations. And they violated them openly, repeatedly, and without consequence.
+
+Until now.
 
 ---
 
