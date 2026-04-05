@@ -71,6 +71,20 @@ This isn't a gray area. The FDCPA requires debt collectors to validate debts whe
 
 Until now.
 
+### Thousands of Calls. Spoofed Numbers. No Identification.
+
+And that's just the mail. The phone harassment was relentless.
+
+I was receiving calls from debt collectors constantly — not from identifiable numbers, but from spoofed numbers that changed every time. They never identified themselves. They never left legitimate messages. Just call after call after call, day after day, to the point where I was blocking two to four numbers a day. Every day. For months.
+
+I could probably pull the records from MetroPCS, my carrier at the time, showing the sheer volume of blocked and incoming calls from numbers that trace back to debt collection operations. That's a paper trail of its own — and it points to potential TCPA (Telephone Consumer Protection Act) violations on top of everything else.
+
+The irony? I always intended to pay these debts off. They were real debts from a real crisis. I wasn't hiding. I wasn't dodging. I was drowning. They even sent me settlement offers — but when you have zero income and you're choosing between keeping the lights on for your disabled father or paying a credit card company, the credit card loses every time.
+
+But here's where the math changed. After what they've done — the duplicate tradelines, the inflated balances, the thousands of harassing calls, the spoofed numbers, the ignored certified mail, the failure to validate, the failure to investigate, the lawsuit filed 168 days after ignoring a validation request — I don't think I should be paying them anymore.
+
+I think they should be paying me.
+
 ---
 
 ## The Decision to Fight
@@ -79,7 +93,22 @@ At some point you have two choices. You can accept it and let these companies co
 
 I chose to fight.
 
-The Fair Debt Collection Practices Act (FDCPA) and the Fair Credit Reporting Act (FCRA) exist specifically to protect consumers from this kind of behavior. Debt collectors have legal obligations. Credit bureaus have legal obligations. When they ignore those obligations, there are consequences.
+The Fair Debt Collection Practices Act (FDCPA) and the Fair Credit Reporting Act (FCRA) exist specifically to protect consumers from this kind of behavior. These aren't obscure regulations — they're federal laws with real teeth. And between all the companies involved, the violations stack up:
+
+### How They Broke the Law
+
+- **FDCPA § 1692g — Failure to Validate Debt.** Debt collectors are legally required to respond to validation requests within 30 days. LVNV Funding and Resurgent Capital ignored 8 certified validation requests for 168 days — then sued me anyway.
+- **FDCPA § 1692e — False or Misleading Representations.** Reporting inflated balances and duplicate tradelines that make debts appear to be three or four times their actual amount is misleading. Every company in the chain that reported inaccurate information violated this provision.
+- **FDCPA § 1692d — Harassment or Abuse.** Thousands of calls from spoofed numbers with no identification. Daily. For months. That's textbook harassment under federal law.
+- **FDCPA § 1692f — Unfair Practices.** Collecting or attempting to collect amounts not authorized by the agreement — including inflated fees and interest snowballed by successive debt buyers.
+- **FCRA § 1681e(b) — Accuracy of Reports.** Credit bureaus are required to follow reasonable procedures to ensure maximum possible accuracy. Allowing the same debt to appear multiple times under different company names is not accurate.
+- **FCRA § 1681i — Duty to Investigate Disputes.** When a consumer disputes information, the bureau must conduct a reasonable investigation. Form letters with no evidence of investigation don't meet that standard.
+- **FCRA § 1681i(a)(7) — Method of Verification.** Upon request, credit bureaus must disclose the method used to verify disputed information. TransUnion never responded at all. Others provided inadequate responses.
+- **TCPA § 227 — Telephone Consumer Protection Act.** Automated calls and calls from spoofed numbers without proper identification may violate the TCPA, carrying statutory damages of $500 to $1,500 per call.
+- **FDCPA § 1692g(b) — Continued Collection During Validation Period.** Filing a lawsuit while a validation request is pending and unanswered is a violation. LVNV did exactly this.
+- **NY AG Enforcement — Deceptive Practices.** The law firm representing LVNV, Tromberg Miller Morris & Partners, was hit with a $655,600 enforcement action by the New York Attorney General in 2024 for deceptive debt collection practices. These are the people suing me.
+
+Every one of these violations carries statutory damages. Some carry damages per occurrence. When you multiply violations across 12+ companies, three credit bureaus, and potentially thousands of phone calls — the numbers add up fast.
 
 I started filing disputes. Sending validation requests. Documenting everything with certified mail. Building a paper trail that would hold up in court.
 
