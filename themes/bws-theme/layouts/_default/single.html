@@ -19,10 +19,11 @@
         <div class="page-content">
             {{ .Content }}
         </div>
-        {{/* AI Chat Widget — enabled via chat_enabled: true in frontmatter */}}
-        {{ if .Params.chat_enabled }}
-            {{ partial "project-chat.html" . }}
-        {{ end }}
     </div>
 </section>
+
+{{/* Floating AI Chat Widget — enabled via chat_enabled: true in frontmatter */}}
+{{ if .Params.chat_enabled }}
+    {{ partial "project-chat.html" . }}
+{{ end }}
 {{ end }}
