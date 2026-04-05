@@ -11,7 +11,7 @@ This isn't a client project. This is my life.
 
 ## The Short Version
 
-I'm a small business owner suing debt collectors and credit bureaus who turned a handful of legitimate debts into a sprawling mess of duplicate tradelines, phantom accounts, and FDCPA violations. I'm doing it pro se — no attorney, no legal team. Just me, the law, and a pile of certified mail receipts.
+I'm a small business owner suing debt collectors and credit bureaus who turned eight small credit card accounts into a sprawling mess of 22+ duplicate tradelines, inflated balances, and FDCPA violations. I'm doing it pro se — no attorney, no legal team. Just me, the law, and a pile of certified mail receipts.
 
 This page documents the fight as it unfolds.
 
@@ -47,13 +47,13 @@ That went on for years. Not months. Years.
 
 Here's where it gets ugly.
 
-I had roughly six or seven original accounts that went delinquent during this period. That's real. I don't dispute that debts existed.
+I had about eight original accounts that went delinquent during this period. That's real. I don't dispute that debts existed. Most of them were small credit cards — $400, $500, $700 limits — that got maxed out buying groceries, masks, medical supplies, and basic necessities during a crisis. Not luxury spending. Survival.
 
 What I dispute is what happened next.
 
-Those accounts got sold. Then resold. Then resold again. One debt has a chain of buyers four deep. And here's the problem: each buyer in the chain reported their own tradeline to the credit bureaus. But none of them removed the previous ones.
+Those accounts got sold. Then resold. Then resold again. One debt has a chain of buyers four deep. And here's the problem: each buyer in the chain reported their own tradeline to the credit bureaus. But none of them removed the previous ones. And every one of them inflated the balances — tacking on fees, interest, and penalties until the numbers on my credit report were nearly double what the original debts actually were.
 
-Six or seven real accounts spiraled into 22 or more tradelines on my credit reports. The same debt showing up three or four times under different company names, making it look like I owed three or four times what I actually did. Every duplicate mark dragging my score further into the ground. My credit report looked like I owed a fortune. The reality was a fraction of what they were reporting.
+Eight real accounts with small balances spiraled into 22 or more tradelines on my credit reports. The same debt showing up three or four times under different company names, with inflated numbers, making it look like I owed a fortune. The reality was a fraction of what they were reporting.
 
 They know this is wrong. Every company in that chain knows the law requires accurate reporting. They know that when a debt is sold, the previous holder is supposed to update or remove their tradeline. They didn't. None of them did.
 
@@ -97,6 +97,40 @@ What I can say now:
 - **Multiple certified mail packages** sent with zero response from debt buyers
 - **Active discovery** demanding proof of debt ownership and chain of title
 - **Pro se** — every filing, every motion, every letter written by me
+
+---
+
+## The Companies Involved
+
+These are the entities that have marks on my credit reports, failed to respond to certified dispute letters, ignored debt validation requests, or are otherwise involved in this fight. Each one is being evaluated for potential FDCPA and FCRA violations.
+
+### Debt Buyers and Collectors
+
+- **LVNV Funding LLC** — Purchased multiple accounts, reported duplicate tradelines across all three bureaus, ignored certified debt validation requests for 168 days, then sued me through their law firm. Currently in active litigation.
+- **Resurgent Capital Services** — Servicer for LVNV Funding. Same certified mail, same silence.
+- **Portfolio Recovery Associates (PRA)** — Purchased a Synchrony Bank account. Reporting on my credit while the original creditor tradeline also remains.
+- **Jefferson Capital** — Appears on Experian connected to an additional account in the chain.
+- **I.C. System** — Collection agency reporting on an account I don't even recognize.
+
+### Original Creditors Still Reporting After Selling
+
+- **Credit One Bank** — Two separate accounts sold to LVNV Funding. Both Credit One AND LVNV tradelines appear simultaneously on my reports. Same debt, counted twice.
+- **Celtic Bank / Continental Finance (Surge Mastercard)** — The account at the center of the active lawsuit. Sold to LVNV, but the original creditor tradeline remains on the report alongside LVNV's. This is the debt with a buyer chain four levels deep.
+- **Comenity Bank (Overstock.com)** — Account sold to LVNV. Both tradelines still reporting.
+- **Synchrony Bank** — Account sold to Portfolio Recovery Associates.
+- **American Express (AMEX)** — Reporting a delinquent account.
+- **Bank of America** — Reporting a delinquent account with an inflated balance.
+- **Capital One** — Reporting a delinquent account.
+
+### Credit Bureaus
+
+- **TransUnion** — Received multiple certified dispute letters and method of verification demands under FCRA § 611(a)(7). Never responded to my knowledge. Four LVNV tradelines reporting simultaneously on their report.
+- **Experian** — Received certified disputes. Responses were form letters with no evidence of a meaningful investigation.
+- **Equifax** — Denied my identity verification and stalled my dispute entirely. That's its own FCRA violation.
+
+### Law Firm
+
+- **Tromberg, Miller, Morris & Partners PLLC** — Filed the lawsuit on behalf of LVNV Funding. This firm was hit with a **$655,600 enforcement action by the New York Attorney General** in 2024 for deceptive debt collection practices. They are currently the opposing counsel in my active case.
 
 ---
 
