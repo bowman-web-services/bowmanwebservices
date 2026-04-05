@@ -19,9 +19,9 @@
         <div class="page-content">
             {{ .Content }}
         </div>
-        {{/* AI Chat Widget — only on fighting-back page */}}
-        {{ if eq .RelPermalink "/projects/fighting-back/" }}
-            {{ partial "fighting-back-chat.html" . }}
+        {{/* AI Chat Widget — enabled via chat_enabled: true in frontmatter */}}
+        {{ if .Params.chat_enabled }}
+            {{ partial "project-chat.html" . }}
         {{ end }}
     </div>
 </section>

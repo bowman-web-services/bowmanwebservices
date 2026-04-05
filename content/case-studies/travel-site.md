@@ -3,6 +3,16 @@ title: "Case Study: IWantToTravelTo.com"
 description: "1.5 million impressions from travel content. YouTube integration. Ranking for destinations across the Western Hemisphere."
 draft: false
 hero_subtitle: "1,511,731 Impressions. Hemisphere-Wide Rankings."
+chat_enabled: true
+chat_title: "Ask About This Case Study"
+chat_subtitle: "Questions about how this travel site was built and ranked? Ask below."
+chat_placeholder: "Ask about IWantToTravelTo.com..."
+chat_suggestions:
+  - "How did it get 1.5 million impressions?"
+  - "What SEO strategy was used?"
+  - "How does YouTube integration work?"
+  - "Can you build something like this for me?"
+chat_context: "You are an AI assistant on a case study page for IWantToTravelTo.com (IWTTT), built by Bowman Web Services. Key facts:\n- 1,511,731 total impressions, 7,227 clicks, $0 ad spend\n- 258 Hugo pages covering travel destinations across the Western Hemisphere\n- YouTube video integration with curated playlists for each destination\n- Built on Hugo static site generator, deployed on Netlify\n- Covers US destinations, Caribbean, Mexico, and more\n- Content strategy targets destination-specific long-tail keywords\n- One person built and manages the entire site\n- Rankings for competitive travel keywords achieved through organic SEO with 25+ years of methodology\n- Built by Tom Bowman of Bowman Web Services LLC in Port Orange, Florida\n- Part of a portfolio of 13+ websites all built by one person using AI tools\n\nAnswer questions about the site, SEO strategy, and web development. Keep answers concise. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
 A travel content site that proves what's possible with SEO-driven content strategy at scale.
 

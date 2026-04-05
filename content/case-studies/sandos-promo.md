@@ -3,6 +3,16 @@ title: "Case Study: SandosPromo.com"
 description: "A bilingual vacation club promotional site with AI phone systems. 124,157 impressions ranking for timeshare and resort keywords."
 draft: false
 hero_subtitle: "124,157 Impressions. Bilingual. AI-Powered."
+chat_enabled: true
+chat_title: "Ask About This Case Study"
+chat_subtitle: "Questions about bilingual AI-powered resort marketing? Ask below."
+chat_placeholder: "Ask about SandosPromo.com..."
+chat_suggestions:
+  - "How do the AI phone agents work?"
+  - "What makes this bilingual approach different?"
+  - "How does the booking flow work?"
+  - "Can you build this for my resort?"
+chat_context: "You are an AI assistant on a case study page for SandosPromo.com, built by Bowman Web Services. Key facts:\n- 124,157 impressions, 633 clicks, $0 ad spend\n- Bilingual site (English and Spanish) targeting US/Canada and Mexican markets\n- Promotes 4 Sandos resort properties across Mexico\n- AI phone systems powered by Telnyx handle calls 24/7 in both languages\n- Automated booking flow: website to qualification to booking to confirmation\n- 62 English + 39 Spanish blog posts, wildlife content silo, 300-topic masterplan\n- Hugo static site, Netlify hosting, N8N automation, Airtable lead pipeline\n- Competing with OTAs like Expedia and Booking.com using zero ad spend\n- All assets (website, phone numbers, AI agents, booking systems) are owned, not rented\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n\nAnswer questions about the site, AI phone systems, bilingual SEO, and resort marketing. Keep answers concise. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
 This is what enterprise-level vacation club marketing looks like when one person builds it instead of a 50-person agency.
 

@@ -3,6 +3,16 @@ title: "Case Study: FLFenceAndScreen.com"
 description: "What happens when a client doesn't participate. A cautionary tale about SEO partnerships."
 draft: false
 hero_subtitle: "What Happens When a Client Doesn't Participate"
+chat_enabled: true
+chat_title: "Ask About This Case Study"
+chat_subtitle: "Questions about why client participation matters in SEO? Ask below."
+chat_placeholder: "Ask about FLFenceAndScreen.com..."
+chat_suggestions:
+  - "Why did this site underperform?"
+  - "What does client participation mean?"
+  - "How does this compare to DaytonaHandy?"
+  - "What would fix this site?"
+chat_context: "You are an AI assistant on a case study page for FLFenceAndScreen.com, built by Bowman Web Services. Key facts:\n- Only 3,237 impressions, 27 clicks — a cautionary tale\n- Same SEO approach as DaytonaHandy (351K impressions) but wildly different results\n- The difference: client participation. No photos provided, no reviews generated, no engagement\n- 50-page Hugo site built with proper SEO fundamentals\n- Demonstrates that SEO is a partnership — the builder can create the infrastructure but the client needs to contribute content, photos, and reviews\n- Client: Jeff Ashburn, fence and screen contractor in Volusia County, Florida\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- The lesson: SEO works, but only when both sides participate\n\nAnswer questions about SEO partnerships and client participation honestly. Keep answers concise. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
 Not every case study is a success story. This one is a lesson.
 

@@ -3,6 +3,16 @@ title: "Case Study: VacationClubPromo.com"
 description: "A new vacation club promotional property currently in development. Building the foundation for multi-resort coverage."
 draft: false
 hero_subtitle: "Coming Soon: The Next Promotional Property"
+chat_enabled: true
+chat_title: "Ask About This Project"
+chat_subtitle: "Questions about vacation club marketing or this new property? Ask below."
+chat_placeholder: "Ask about VacationClubPromo.com..."
+chat_suggestions:
+  - "What will this site do?"
+  - "How does vacation club marketing work?"
+  - "How is this different from SandosPromo?"
+  - "Can I get involved early?"
+chat_context: "You are an AI assistant on a case study page for VacationClubPromo.com, built by Bowman Web Services. Key facts:\n- New property currently in development, 87 impressions so far\n- Building infrastructure for multi-resort vacation club promotional coverage\n- Sister site to SandosPromo.com (124K impressions)\n- Will cover multiple resort brands and vacation club programs\n- Hugo static site, Netlify hosting, same tech stack as other BWS properties\n- Part of a broader travel/resort marketing portfolio including SandosPromo, MexicanTravelVIP, VillaPromo, and IWTTT\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- Early stage — getting in now means early access to a growing platform\n\nAnswer questions about the project and vacation club marketing. Keep answers concise. If asked about hiring BWS or partnership, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
 Not every site in the portfolio is fully built yet. This one is just getting started.
 
