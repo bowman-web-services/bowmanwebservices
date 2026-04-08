@@ -23,3 +23,4 @@ Thumbs.db
 # Temp files
 *.tmp
 *.bak
+.hugo_build.lock
