@@ -1,0 +1,80 @@
+<div class="contact-cta-block" style="background:var(--blue-light);border:2px solid var(--blue);border-radius:var(--radius);padding:2rem 2rem 1.75rem;margin:2rem 0;">
+  <p style="font-family:var(--font-body);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);margin:0 0 1rem;">Get In Touch</p>
+  <form id="cta-form-{{ .Ordinal }}" onsubmit="submitCTA(event, '{{ .Ordinal }}')" novalidate style="display:grid;gap:.75rem;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;">
+      <input type="text" name="name" required placeholder="Your Name *"
+        style="padding:.6rem .85rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.9rem;width:100%;box-sizing:border-box;"
+        onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
+      <input type="tel" name="phone" required placeholder="Phone *"
+        style="padding:.6rem .85rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.9rem;width:100%;box-sizing:border-box;"
+        onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
+    </div>
+    <input type="email" name="email" required placeholder="Email *"
+      style="padding:.6rem .85rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.9rem;width:100%;box-sizing:border-box;"
+      onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
+    <textarea name="message" rows="3" placeholder="Tell me about your business..."
+      style="padding:.6rem .85rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.9rem;resize:vertical;width:100%;box-sizing:border-box;"
+      onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'"></textarea>
+    <button type="submit" id="cta-btn-{{ .Ordinal }}"
+      style="background:var(--amber);color:var(--slate);font-family:var(--font-body);font-weight:700;font-size:.95rem;padding:.75rem 1.5rem;border:none;border-radius:6px;cursor:pointer;transition:all .2s;width:100%;">
+      Send Message — Same Day Response
+    </button>
+    <div id="cta-msg-{{ .Ordinal }}" style="display:none;padding:.85rem 1rem;border-radius:6px;font-family:var(--font-body);font-size:.9rem;font-weight:600;text-align:center;"></div>
+  </form>
+</div>
+
+<script>
+function submitCTA(e, id) {
+  e.preventDefault();
+  const form = document.getElementById('cta-form-' + id);
+  const btn  = document.getElementById('cta-btn-' + id);
+  const msg  = document.getElementById('cta-msg-' + id);
+  const name  = form.querySelector('[name="name"]').value.trim();
+  const phone = form.querySelector('[name="phone"]').value.trim();
+  const email = form.querySelector('[name="email"]').value.trim();
+  const notes = form.querySelector('[name="message"]').value.trim();
+  if (!name || !phone || !email) {
+    msg.style.display = 'block';
+    msg.style.background = '#fef2f2';
+    msg.style.color = '#991b1b';
+    msg.textContent = 'Please fill in name, phone, and email.';
+    return;
+  }
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  btn.style.opacity = '0.7';
+  fetch('https://n8n.srv1232181.hstgr.cloud/webhook/b8c14d2e-7a39-4f01-9e6c-d5a8b3c27f91', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      caller_name: name,
+      phone: phone,
+      email: email,
+      business_name: 'N/A',
+      location: 'N/A',
+      service_requested: 'Blog CTA — ' + window.location.pathname,
+      urgency: 'Web Form',
+      notes: notes || 'No message',
+      lead_source: window.location.href
+    })
+  })
+  .then(r => {
+    if (r.ok) {
+      form.style.display = 'none';
+      msg.style.display = 'block';
+      msg.style.background = '#f0fdf4';
+      msg.style.color = '#166534';
+      msg.innerHTML = '✅ <strong>Got it!</strong> I\'ll follow up at ' + email + ' — usually same day. Urgent? Call <a href="tel:386-384-8445" style="color:#166534;">386-384-8445</a>';
+    } else { throw new Error(); }
+  })
+  .catch(() => {
+    btn.disabled = false;
+    btn.textContent = 'Send Message — Same Day Response';
+    btn.style.opacity = '1';
+    msg.style.display = 'block';
+    msg.style.background = '#fef2f2';
+    msg.style.color = '#991b1b';
+    msg.textContent = 'Something went wrong — call directly: 386-384-8445';
+  });
+}
+</script>
