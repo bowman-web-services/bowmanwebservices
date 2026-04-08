@@ -64,6 +64,12 @@ If that's you, let's talk.
 
 ---
 
+## Want to See How It All Fits Together?
+
+Read the full breakdown on AI appointment setting for service businesses — how the stack works, what the DaytonaHandy deployment looks like in the real world, and what it actually costs: **[AI Appointment Setting Bots for Service Businesses: What Works in 2026](/blog/ai-appointment-setting-bots-for-service-businesses/)**
+
+---
+
 ## Ready to Stop Missing Calls?
 
 Call me: **[386-384-8445](tel:3863848445)**
