@@ -1,34 +1,21 @@
 ---
-title: "Let's Talk"
-description: "Get in touch with Bowman Web Services. Call, email, or fill out the form. No pressure, no pitch - just a straight conversation."
-draft: false
-hero_subtitle: "No pressure. No pitch. Just a conversation."
----
-You're reaching out to one person — me. No black holes, no autoresponders, no 3-5 business days.
-
+title: "Contact"
+description: "Get in touch with Bowman Web Services. Free 30-minute strategy calls for hotels, resorts, regional brands, and local service businesses."
 ---
 
-## Call Me
+## What Happens Next
 
-**[386-384-8445](tel:386-384-8445)**
+Once you hit Send, the message routes straight to my phone via Telegram alert and lands in my Airtable lead pipeline. I usually reply within 2-4 hours during business hours, and within 24 hours on weekends.
 
-If I don't answer, AI might. It'll take your info and I'll call you back — usually same day.
+If your situation is urgent — site down, hacked, or you need a real conversation today — **call 386-384-8445 directly**. The same AI phone agent that runs DaytonaHandy answers my line, qualifies the call, and pages me immediately if it's something time-sensitive.
 
----
+## Who I Work With
 
-## Email Me
+- **Hotels &amp; resorts** — independent properties, all-inclusives, and small chains looking to escape OTA dependency. [See the Resort Revenue Engine →](/services/hotels-resorts/)
+- **Regional service brands** — multi-location businesses competing across cities, counties, or states with the [Performance SEO pay-when-you-rank model](/services/performance-seo/)
+- **Local service businesses** — handymen, contractors, salons, professionals who want to dominate their city on Google
+- **Anyone stuck on WordPress** — if your site is slow, hacked, or eating your monthly hosting budget, the migration path is the same one that powers every property in [the portfolio](/portfolio/)
 
-**[contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)**
+## What I Don't Do
 
----
-
-## Good Fit If You
-
-- Run a local service business or resort/vacation club
-- Are tired of paying agencies that don't deliver
-- Want to own your marketing assets, not rent them
-- Are ready to commit to a real strategy
-
-**Not a fit:** page one in 30 days, cheapest option, month-to-month experiments.
-
----
+I'm not the right person for big-agency retainer engagements, generic "social media management" packages, or anything that doesn't move a measurable number on your business. If that's what you need, I'll tell you on the strategy call and point you somewhere better.
