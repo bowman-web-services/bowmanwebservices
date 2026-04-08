@@ -1,0 +1,164 @@
+{{ define "main" }}
+<div class="page-hero">
+    <div class="container">
+        <h1 class="page-hero-title">Let's Talk</h1>
+        <p class="page-hero-subtitle">No pressure. No pitch. Just a conversation.</p>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <div class="page-content">
+
+            {{ .Content }}
+
+            <hr>
+
+            <h2 id="contact-form">Send a Message</h2>
+            <p>Fill out the form below and you'll get a Telegram alert on my end within seconds. I'll follow up same day.</p>
+
+            <div id="bws-contact-form" style="max-width:620px;margin:0 auto;">
+                <form id="lead-form" onsubmit="submitLead(event)" novalidate>
+
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+                        <div>
+                            <label for="name" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:.35rem;color:var(--slate);">Your Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Jane Smith"
+                                style="width:100%;padding:.65rem .9rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.95rem;transition:border-color .2s;box-sizing:border-box;"
+                                onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
+                        </div>
+                        <div>
+                            <label for="business" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:.35rem;color:var(--slate);">Business Name</label>
+                            <input type="text" id="business" name="business" placeholder="Acme Plumbing LLC"
+                                style="width:100%;padding:.65rem .9rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.95rem;transition:border-color .2s;box-sizing:border-box;"
+                                onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
+                        </div>
+                    </div>
+
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+                        <div>
+                            <label for="phone" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:.35rem;color:var(--slate);">Phone *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="386-555-0100"
+                                style="width:100%;padding:.65rem .9rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.95rem;transition:border-color .2s;box-sizing:border-box;"
+                                onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
+                        </div>
+                        <div>
+                            <label for="email" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:.35rem;color:var(--slate);">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="jane@example.com"
+                                style="width:100%;padding:.65rem .9rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.95rem;transition:border-color .2s;box-sizing:border-box;"
+                                onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom:1rem;">
+                        <label for="location" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:.35rem;color:var(--slate);">City / State</label>
+                        <input type="text" id="location" name="location" placeholder="Daytona Beach, FL"
+                            style="width:100%;padding:.65rem .9rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.95rem;transition:border-color .2s;box-sizing:border-box;"
+                            onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
+                    </div>
+
+                    <div style="margin-bottom:1rem;">
+                        <label for="service" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:.35rem;color:var(--slate);">What do you need help with? *</label>
+                        <select id="service" name="service" required
+                            style="width:100%;padding:.65rem .9rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.95rem;background:#fff;transition:border-color .2s;box-sizing:border-box;"
+                            onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
+                            <option value="">— Select a service —</option>
+                            <option value="Performance SEO">Performance SEO</option>
+                            <option value="Local SEO">Local SEO</option>
+                            <option value="AI Voice System / Appointment Bot">AI Voice System / Appointment Bot</option>
+                            <option value="Website Development">Website Development</option>
+                            <option value="Lead Generation">Lead Generation</option>
+                            <option value="Vacation Club / Resort Marketing">Vacation Club / Resort Marketing</option>
+                            <option value="AI Automation">AI Automation</option>
+                            <option value="Something Else">Something Else</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom:1.5rem;">
+                        <label for="message" style="display:block;font-weight:600;font-size:.9rem;margin-bottom:.35rem;color:var(--slate);">Tell me about your business</label>
+                        <textarea id="message" name="message" rows="4" placeholder="What's going on with your business? What have you tried? What results are you looking for?"
+                            style="width:100%;padding:.65rem .9rem;border:2px solid var(--border);border-radius:6px;font-family:var(--font-body);font-size:.95rem;resize:vertical;transition:border-color .2s;box-sizing:border-box;"
+                            onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'"></textarea>
+                    </div>
+
+                    <button type="submit" id="submit-btn"
+                        style="width:100%;background:var(--amber);color:var(--slate);font-family:var(--font-body);font-weight:700;font-size:1.05rem;padding:.85rem 2rem;border:none;border-radius:6px;cursor:pointer;transition:all .2s;">
+                        Send Message — I'll Respond Same Day
+                    </button>
+
+                    <div id="form-msg" style="display:none;margin-top:1rem;padding:1rem 1.25rem;border-radius:6px;font-family:var(--font-body);font-size:.95rem;font-weight:600;text-align:center;"></div>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+async function submitLead(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submit-btn');
+    const msg = document.getElementById('form-msg');
+
+    // Basic validation
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const service = document.getElementById('service').value;
+
+    if (!name || !phone || !email || !service) {
+        msg.style.display = 'block';
+        msg.style.background = '#fef2f2';
+        msg.style.color = '#991b1b';
+        msg.textContent = 'Please fill in all required fields.';
+        return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    btn.style.opacity = '0.7';
+
+    const payload = {
+        caller_name: name,
+        business_name: document.getElementById('business').value.trim() || 'N/A',
+        phone: phone,
+        email: email,
+        location: document.getElementById('location').value.trim() || 'N/A',
+        service_requested: service,
+        urgency: 'Web Form',
+        notes: document.getElementById('message').value.trim() || 'No message provided',
+        lead_source: 'bowmanwebservices.com/contact/'
+    };
+
+    try {
+        const res = await fetch('https://n8n.srv1232181.hstgr.cloud/webhook/b8c14d2e-7a39-4f01-9e6c-d5a8b3c27f91', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+
+        if (res.ok) {
+            document.getElementById('lead-form').style.display = 'none';
+            msg.style.display = 'block';
+            msg.style.background = '#f0fdf4';
+            msg.style.color = '#166534';
+            msg.style.fontSize = '1rem';
+            msg.style.padding = '1.5rem';
+            msg.innerHTML = '✅ <strong>Message received!</strong><br><br>I\'ll follow up at <strong>' + email + '</strong> or call <strong>' + phone + '</strong> — usually same day.<br><br>If it\'s urgent, call me directly: <a href="tel:386-384-8445" style="color:#166534;">386-384-8445</a>';
+        } else {
+            throw new Error('Server error');
+        }
+    } catch (err) {
+        btn.disabled = false;
+        btn.textContent = 'Send Message — I\'ll Respond Same Day';
+        btn.style.opacity = '1';
+        msg.style.display = 'block';
+        msg.style.background = '#fef2f2';
+        msg.style.color = '#991b1b';
+        msg.textContent = 'Something went wrong. Please call directly: 386-384-8445';
+    }
+}
+</script>
+
+{{ end }}
