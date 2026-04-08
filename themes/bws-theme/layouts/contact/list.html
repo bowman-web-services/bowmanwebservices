@@ -227,53 +227,124 @@
                 <h2>Send Me a Message</h2>
                 <p class="form-sub">Fields marked <span style="color:#dc2626;">*</span> are required. Everything else helps me give you a more useful response.</p>
 
-                <form name="bws-contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form" action="/contact/contact-thanks/">
-                    <input type="hidden" name="form-name" value="bws-contact">
-                    <input type="hidden" name="source" value="bws-main-contact">
-                    <p class="hp-field">
-                        <label>Don't fill this out if you're human: <input name="bot-field"></label>
+                <div id="bws-contact-form-wrap">
+                <div class="contact-form" id="bws-contact-fields">
+                    <p class="hp-field" aria-hidden="true">
+                        <label>Don't fill this out if you're human: <input id="bws-bot-field" autocomplete="off" tabindex="-1"></label>
                     </p>
 
                     <div class="field">
-                        <label for="name">Name <span class="req">*</span></label>
-                        <input type="text" id="name" name="name" required autocomplete="name">
+                        <label for="bws-name">Name <span class="req">*</span></label>
+                        <input type="text" id="bws-name" name="name" required autocomplete="name">
                     </div>
 
                     <div class="field-row">
                         <div class="field">
-                            <label for="phone">Phone <span class="req">*</span></label>
-                            <input type="tel" id="phone" name="phone" required autocomplete="tel">
+                            <label for="bws-phone">Phone <span class="req">*</span></label>
+                            <input type="tel" id="bws-phone" name="phone" required autocomplete="tel">
                         </div>
                         <div class="field">
-                            <label for="email">Email <span class="req">*</span></label>
-                            <input type="email" id="email" name="email" required autocomplete="email">
+                            <label for="bws-email">Email <span class="req">*</span></label>
+                            <input type="email" id="bws-email" name="email" required autocomplete="email">
                         </div>
                     </div>
 
                     <div class="field">
-                        <label for="website">Website <span class="opt">(if you have one)</span></label>
-                        <input type="url" id="website" name="website" placeholder="https://yourbusiness.com" autocomplete="url">
+                        <label for="bws-website">Website <span class="opt">(if you have one)</span></label>
+                        <input type="url" id="bws-website" name="website" placeholder="https://yourbusiness.com" autocomplete="url">
                     </div>
 
                     <div class="field">
-                        <label for="message">What are you looking to accomplish? <span class="req">*</span></label>
-                        <textarea id="message" name="message" required placeholder="Tell me about your business and what you're trying to do — more leads, a new website, AI phone agent, escape from WordPress, all of the above…"></textarea>
+                        <label for="bws-message">What are you looking to accomplish? <span class="req">*</span></label>
+                        <textarea id="bws-message" name="message" required placeholder="Tell me about your business and what you're trying to do — more leads, a new website, AI phone agent, escape from WordPress, all of the above…"></textarea>
                     </div>
 
                     <div class="field">
-                        <label for="social">Social profiles <span class="opt">(optional — paste any handles or links)</span></label>
-                        <input type="text" id="social" name="social" placeholder="Facebook, Instagram, X, LinkedIn, TikTok, YouTube — whatever you've got">
+                        <label for="bws-social">Social profiles <span class="opt">(optional — paste any handles or links)</span></label>
+                        <input type="text" id="bws-social" name="social" placeholder="Facebook, Instagram, X, LinkedIn, TikTok, YouTube — whatever you've got">
                     </div>
 
                     <div class="field">
-                        <label for="current-marketing">Current marketing <span class="opt">(optional)</span></label>
-                        <input type="text" id="current-marketing" name="current_marketing" placeholder="Doing it yourself? Working with another agency? Nobody yet? Just tell me what's running.">
+                        <label for="bws-current-marketing">Current marketing <span class="opt">(optional)</span></label>
+                        <input type="text" id="bws-current-marketing" name="current_marketing" placeholder="Doing it yourself? Working with another agency? Nobody yet? Just tell me what's running.">
                     </div>
 
-                    <button type="submit">Send Message →</button>
+                    <p id="bws-contact-error" style="display:none; color:#dc2626; background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:0.75rem 1rem; margin:0 0 1rem; font-size:0.9rem;"></p>
+
+                    <button type="button" id="bws-contact-submit" onclick="submitBwsContact()">Send Message →</button>
 
                     <p class="privacy-note">Your info goes straight to Tom. No newsletter signup, no third-party sharing, no spam. Ever.</p>
-                </form>
+                </div>
+                </div>
+
+                <div id="bws-contact-success" style="display:none; text-align:center; padding:2rem 1rem;">
+                    <div style="font-size:3rem; line-height:1; margin-bottom:0.5rem;">✅</div>
+                    <h3 style="margin:0 0 0.5rem; color:#0f172a;">Message received.</h3>
+                    <p style="margin:0; color:#475569;">Thanks — your message went straight to Tom's phone. Expect a personal reply within a few hours, usually faster.</p>
+                </div>
+
+                <script>
+                function submitBwsContact() {
+                  var name = document.getElementById('bws-name').value.trim();
+                  var phone = document.getElementById('bws-phone').value.trim();
+                  var email = document.getElementById('bws-email').value.trim();
+                  var website = document.getElementById('bws-website').value.trim();
+                  var message = document.getElementById('bws-message').value.trim();
+                  var social = document.getElementById('bws-social').value.trim();
+                  var marketing = document.getElementById('bws-current-marketing').value.trim();
+                  var hp = document.getElementById('bws-bot-field').value;
+                  var errEl = document.getElementById('bws-contact-error');
+
+                  if (hp) { return; }
+
+                  if (!name || !phone || !email || !message) {
+                    errEl.textContent = 'Please fill in name, phone, email, and message.';
+                    errEl.style.display = 'block';
+                    return;
+                  }
+                  errEl.style.display = 'none';
+
+                  var btn = document.getElementById('bws-contact-submit');
+                  btn.textContent = 'Sending…';
+                  btn.disabled = true;
+
+                  var notesParts = [message];
+                  if (website) { notesParts.push('Website: ' + website); }
+                  if (social) { notesParts.push('Social: ' + social); }
+                  if (marketing) { notesParts.push('Current marketing: ' + marketing); }
+                  var notes = notesParts.join('\n\n');
+
+                  fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-contact', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                      caller_name: name,
+                      phone: phone,
+                      email: email,
+                      business_name: website || '',
+                      location: '',
+                      service_requested: 'Web / AI services inquiry',
+                      urgency: 'bws-main-contact',
+                      lead_source: 'bws-main-contact',
+                      notes: notes,
+                      timestamp: new Date().toISOString()
+                    })
+                  })
+                  .then(function(r) {
+                    if (r.ok) {
+                      document.getElementById('bws-contact-form-wrap').style.display = 'none';
+                      document.getElementById('bws-contact-success').style.display = 'block';
+                      document.getElementById('bws-contact-success').scrollIntoView({behavior:'smooth', block:'center'});
+                    } else { throw new Error('non-2xx'); }
+                  })
+                  .catch(function() {
+                    btn.textContent = 'Send Message →';
+                    btn.disabled = false;
+                    errEl.textContent = 'Something went wrong. Please call 386-227-7855 or email contact@bowmanwebservices.com.';
+                    errEl.style.display = 'block';
+                  });
+                }
+                </script>
             </div>
         </div>
     </div>
