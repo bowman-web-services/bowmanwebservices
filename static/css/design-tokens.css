@@ -307,3 +307,96 @@ section:nth-of-type(odd) {
         font-size: 1.5rem;
     }
 }
+
+/* ============================================================
+   NUCLEAR CENTERING — BWS STANDARD (added 2026-04-08)
+   Forces every text element to center alignment.
+   Excludes header nav, mega menus, dropdowns, and form fields
+   which need their own internal alignment.
+   ============================================================ */
+
+body { text-align: center; }
+
+main, section, footer,
+main h1, main h2, main h3, main h4, main h5, main h6,
+main p, main li, main blockquote, main td, main th, main dl, main dt, main dd,
+section h1, section h2, section h3, section h4, section h5, section h6,
+section p, section li, section blockquote, section td, section th,
+footer h1, footer h2, footer h3, footer h4, footer h5, footer h6,
+footer p, footer li, footer span, footer div {
+    text-align: center;
+}
+
+/* Override .page-content text-align: left from earlier rule */
+.page-content,
+.page-content p,
+.page-content h1, .page-content h2, .page-content h3,
+.page-content h4, .page-content h5, .page-content h6,
+.page-content ul, .page-content ol, .page-content li,
+.page-content blockquote, .page-content table,
+.page-content td, .page-content th {
+    text-align: center !important;
+}
+
+/* Center list bullets — remove indent so centered lists look right */
+.page-content ul,
+.page-content ol,
+footer ul,
+footer ol {
+    list-style-position: inside;
+    padding-left: 0 !important;
+}
+
+/* Footer columns: center their content */
+.footer-col,
+.footer-col h4,
+.footer-col p,
+.footer-col ul,
+.footer-col li,
+.footer-col span,
+.footer-col .footer-logo,
+.footer-col .footer-tagline {
+    text-align: center !important;
+}
+
+.footer-col .social-icons {
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Restore left/flex alignment ONLY for the header nav */
+.site-header,
+.site-header *,
+.mega-menu,
+.mega-menu *,
+.dropdown-menu,
+.dropdown-menu *,
+.mobile-menu,
+.mobile-menu * {
+    text-align: left;
+}
+
+/* Mega menu column titles need their original alignment */
+.mega-col-title { text-align: left !important; }
+.mega-menu a { text-align: left !important; }
+.dropdown-menu a { text-align: left !important; }
+
+/* Form inputs/textareas keep left text */
+input, textarea, select { text-align: left; }
+
+/* Card headings and body text centered */
+.card, .card *,
+.svc-card, .svc-card *,
+.cs-card, .cs-card * {
+    text-align: center !important;
+}
+
+/* Service card icon block needs flex centering */
+.svc-card { align-items: center; }
+.svc-card-icon { margin-left: auto; margin-right: auto; }
+
+/* Tables in content: center headers and cells */
+.page-content thead th { text-align: center !important; }
+.page-content tbody td { text-align: center !important; }
+
