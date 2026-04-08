@@ -20,9 +20,13 @@ theme = 'bws-theme'
     url = "/services/"
     weight = 1
   [[menu.main]]
+    name = "Blog"
+    url = "/blog/"
+    weight = 2
+  [[menu.main]]
     name = "Case Studies"
     url = "/case-studies/"
-    weight = 2
+    weight = 3
   [[menu.main]]
     name = "Portfolio"
     url = "/portfolio/"
