@@ -80,7 +80,7 @@
         }
         .header-top-bar .header-tagline {
             font-size: 0.72rem;
-            color: #64748b;
+            color: #94a3b8;
             font-family: var(--font-body);
             margin-right: auto;
             letter-spacing: 0.04em;
@@ -180,11 +180,12 @@
 
         /* ── MEGA MENU ── */
         .mega-menu {
-            display: none;
+            opacity: 0;
+            visibility: hidden;
             position: absolute;
             top: calc(100% + 4px);
             left: 50%;
-            transform: translateX(-50%);
+            transform: translateX(-50%) translateY(6px);
             background: #1e293b;
             border: 1px solid rgba(255,255,255,0.1);
             border-radius: 10px;
@@ -192,8 +193,25 @@
             padding: 1.25rem;
             min-width: 640px;
             z-index: 300;
+            transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0.18s;
+            pointer-events: none;
         }
-        nav > ul > li:hover .mega-menu { display: block; }
+        /* Invisible bridge so mouse can travel from nav item to menu */
+        .mega-menu::before {
+            content: '';
+            position: absolute;
+            top: -12px;
+            left: 0;
+            right: 0;
+            height: 12px;
+        }
+        nav > ul > li:hover .mega-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+            transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0s;
+            pointer-events: auto;
+        }
 
         .mega-menu-grid {
             display: grid;
@@ -229,9 +247,9 @@
         }
         .mega-menu a .icon { font-size: 0.85rem; flex-shrink: 0; margin-top: 1px; }
 
-        /* Simple dropdown (non-mega) */
         .dropdown-menu {
-            display: none;
+            opacity: 0;
+            visibility: hidden;
             position: absolute;
             top: calc(100% + 4px);
             left: 0;
@@ -242,8 +260,25 @@
             padding: 0.5rem;
             min-width: 200px;
             z-index: 300;
+            transform: translateY(6px);
+            transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0.18s;
+            pointer-events: none;
         }
-        nav > ul > li:hover .dropdown-menu { display: block; }
+        .dropdown-menu::before {
+            content: '';
+            position: absolute;
+            top: -12px;
+            left: 0;
+            right: 0;
+            height: 12px;
+        }
+        nav > ul > li:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+            transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0s;
+            pointer-events: auto;
+        }
         .dropdown-menu a {
             padding: 0.45rem 0.75rem;
             border-radius: 5px;
@@ -727,12 +762,24 @@
         }
 
         /* ===== SINGLE PAGE CONTENT ===== */
+        section {
+            padding: 3rem 0;
+        }
+
         .page-content {
             font-size: 1.05rem;
             line-height: 1.8;
             max-width: 960px;
             margin-left: auto;
             margin-right: auto;
+            text-align: left;
+        }
+
+        /* Force section wrappers to center properly */
+        section > .container > .page-content,
+        .page-content-wrap {
+            max-width: 960px;
+            margin: 0 auto;
         }
 
         /* --- Content H2 headers with left accent border --- */
