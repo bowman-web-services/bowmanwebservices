@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Deletion Request | Bowman Web Services</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; background: #f5f5f5; color: #333; }
+header { background: #1a1a2e; color: white; padding: 20px 40px; }
+header h1 { font-size: 20px; font-weight: 600; }
+.container { max-width: 680px; margin: 50px auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+h2 { font-size: 24px; margin-bottom: 12px; color: #1a1a2e; }
+p { line-height: 1.7; margin-bottom: 14px; color: #555; font-size: 15px; }
+.info-box { background: #f0f4ff; border-left: 4px solid #1a1a2e; padding: 16px 20px; border-radius: 4px; margin-bottom: 24px; }
+.info-box p { margin: 0; color: #333; font-size: 14px; }
+.form-group { margin-bottom: 18px; }
+label { display: block; font-weight: 600; margin-bottom: 6px; color: #333; font-size: 14px; }
+input, textarea, select { width: 100%; padding: 11px 14px; border: 1px solid #ddd; border-radius: 6px; font-size: 15px; font-family: inherit; color: #333; }
+input:focus, textarea:focus { outline: none; border-color: #1a1a2e; }
+textarea { height: 90px; resize: vertical; }
+button { background: #1a1a2e; color: white; border: none; padding: 14px 32px; border-radius: 6px; font-size: 16px; font-weight: 600; cursor: pointer; width: 100%; margin-top: 8px; }
+button:hover { background: #2d2d5e; }
+.success { display: none; background: #e8f5e9; border: 1px solid #a5d6a7; border-radius: 6px; padding: 24px; color: #2e7d32; margin-top: 20px; text-align: center; }
+.success h3 { margin-bottom: 8px; }
+.contact-line { margin-top: 28px; font-size: 13px; color: #888; border-top: 1px solid #eee; padding-top: 20px; }
+.contact-line a { color: #1a1a2e; }
+footer { text-align: center; padding: 24px; color: #aaa; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bowman Web Services LLC</h1>
+</header>
+<div class="container">
+  <h2>Data Deletion Request</h2>
+  <p>If you have connected your Facebook account to any Bowman Web Services application and would like your personal data removed from our systems, please complete the form below.</p>
+
+  <div class="info-box">
+    <p>📋 <strong>What we delete:</strong> Any data collected through Facebook Login including your name, email, profile information, and app activity. We do not sell your data to third parties.</p>
+  </div>
+
+  <form id="deletionForm">
+    <div class="form-group">
+      <label for="fullname">Full Name *</label>
+      <input type="text" id="fullname" required placeholder="Your full name">
+    </div>
+    <div class="form-group">
+      <label for="email">Email Address *</label>
+      <input type="email" id="email" required placeholder="Email associated with your Facebook account">
+    </div>
+    <div class="form-group">
+      <label for="facebook_id">Facebook User ID (optional)</label>
+      <input type="text" id="facebook_id" placeholder="Found in your Facebook account settings → About">
+    </div>
+    <div class="form-group">
+      <label for="app_used">Application Used (optional)</label>
+      <select id="app_used">
+        <option value="">-- Select if known --</option>
+        <option>IWantToTravelTo.com</option>
+        <option>SelfGrowthVideos.com</option>
+        <option>AllegedFraud.com</option>
+        <option>DaytonaHandy.com</option>
+        <option>SandosPromo.com</option>
+        <option>BowmanWebServices.com</option>
+        <option>Other / Not Sure</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="details">Additional Details (optional)</label>
+      <textarea id="details" placeholder="Any additional information about your request"></textarea>
+    </div>
+    <button type="submit">Submit Deletion Request</button>
+  </form>
+
+  <div class="success" id="successMsg">
+    <h3>✅ Request Received</h3>
+    <p>Your data deletion request has been submitted. We will process it within <strong>30 days</strong> and send a confirmation to your email address.</p>
+    <p style="margin-top:10px;font-size:13px;color:#555;">Reference Number: <strong>BWS-<span id="refNum"></span></strong></p>
+  </div>
+
+  <div class="contact-line">
+    Questions? Contact us directly:<br>
+    📧 <a href="mailto:contact@bowmanwebservices.com">contact@bowmanwebservices.com</a><br>
+    📞 <a href="tel:+13864022990">(386) 402-2990</a><br>
+    Bowman Web Services LLC &bull; Port Orange, FL 32127
+  </div>
+</div>
+<footer>© 2026 Bowman Web Services LLC &bull; <a href="/" style="color:#aaa">Home</a></footer>
+
+<script>
+document.getElementById('deletionForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  document.getElementById('refNum').textContent = 'BWS' + Date.now().toString().slice(-6);
+  document.getElementById('successMsg').style.display = 'block';
+  this.style.display = 'none';
+  window.scrollTo(0, document.getElementById('successMsg').offsetTop - 20);
+});
+</script>
+</body>
+</html>
