@@ -196,6 +196,9 @@
             transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0.18s;
             pointer-events: none;
         }
+        .mega-menu.mega-menu-wide {
+            min-width: 820px;
+        }
         /* Invisible bridge so mouse can travel from nav item to menu */
         .mega-menu::before {
             content: '';
@@ -1388,37 +1391,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!-- SERVICES MEGA MENU -->
                             <li>
                                 <a href="/services/">Services <span class="caret">▾</span></a>
-                                <div class="mega-menu">
+                                <div class="mega-menu mega-menu-wide">
                                     <div class="mega-menu-grid">
-                                        <!-- Col 1: AI Systems -->
+                                        <!-- Col 1: Business — Local -->
                                         <div>
-                                            <div class="mega-col-title">AI Systems</div>
+                                            <div class="mega-col-title">Business · Local</div>
+                                            <a href="/services/local-seo/"><span class="icon">📍</span>Local SEO</a>
+                                            <a href="/services/google-business-profile/"><span class="icon">🗺️</span>Google Business</a>
                                             <a href="/services/ai-voice-systems/"><span class="icon">🤖</span>AI Voice Agents</a>
+                                            <a href="/services/booking-systems/"><span class="icon">📅</span>Booking Systems</a>
+                                            <a href="/services/reputation-management/"><span class="icon">⭐</span>Reputation Mgmt</a>
+                                        </div>
+                                        <!-- Col 2: Business — Regional / Multi-Location -->
+                                        <div>
+                                            <div class="mega-col-title">Business · Regional</div>
+                                            <a href="/services/performance-seo/"><span class="icon">📈</span>Performance SEO</a>
+                                            <a href="/services/lead-generation/"><span class="icon">🎯</span>Lead Generation</a>
                                             <a href="/services/ai-chat/"><span class="icon">💬</span>AI Chat</a>
                                             <a href="/services/ai-automation/"><span class="icon">⚡</span>AI Automation</a>
                                             <a href="/services/crm-automation/"><span class="icon">🔄</span>CRM Automation</a>
-                                        </div>
-                                        <!-- Col 2: Lead Generation -->
-                                        <div>
-                                            <div class="mega-col-title">Lead Generation</div>
-                                            <a href="/services/lead-generation/"><span class="icon">🎯</span>Lead Generation</a>
-                                            <a href="/services/booking-systems/"><span class="icon">📅</span>Booking Systems</a>
-                                            <a href="/services/reputation-management/"><span class="icon">⭐</span>Reputation Mgmt</a>
                                             <a href="/services/social-media-setup/"><span class="icon">📱</span>Social Media Setup</a>
                                         </div>
-                                        <!-- Col 3: SEO -->
+                                        <!-- Col 3: Hotels & Resorts (NEW TIER) -->
                                         <div>
-                                            <div class="mega-col-title">SEO</div>
-                                            <a href="/services/performance-seo/"><span class="icon">📈</span>Performance SEO</a>
-                                            <a href="/services/local-seo/"><span class="icon">📍</span>Local SEO</a>
-                                            <a href="/services/google-business-profile/"><span class="icon">🗺️</span>Google Business</a>
+                                            <div class="mega-col-title" style="color:#10B981;">Hotels &amp; Resorts</div>
+                                            <a href="/services/hotels-resorts/"><span class="icon">🏨</span><strong>Resort Revenue Engine</strong></a>
+                                            <a href="/services/hotels-resorts/#direct-booking"><span class="icon">🛏️</span>Direct Booking Recovery</a>
+                                            <a href="/services/hotels-resorts/#promo-offers"><span class="icon">🎁</span>Promo Offer Systems</a>
+                                            <a href="/services/hotels-resorts/#bilingual"><span class="icon">🌎</span>Bilingual EN/ES Marketing</a>
+                                            <a href="/services/hotels-resorts/#concierge-ai"><span class="icon">🤖</span>Concierge AI Agents</a>
+                                            <a href="/services/vacation-club-marketing/"><span class="icon">🏖️</span>Vacation Club Marketing</a>
                                         </div>
-                                        <!-- Col 4: Web & Specialty -->
+                                        <!-- Col 4: Web & Tech -->
                                         <div>
-                                            <div class="mega-col-title">Web & Specialty</div>
+                                            <div class="mega-col-title">Web &amp; Tech</div>
                                             <a href="/services/website-development/"><span class="icon">🌐</span>Web Development</a>
                                             <a href="/services/website-rescue/"><span class="icon">🚑</span>Website Rescue</a>
-                                            <a href="/services/vacation-club-marketing/"><span class="icon">🏖️</span>Vacation Club Mktg</a>
+                                            <a href="/services/"><span class="icon">📋</span><strong>View All Services →</strong></a>
                                         </div>
                                     </div>
                                 </div>
@@ -1500,10 +1509,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <ul>
                 <li><a href="/">Home</a></li>
                 <li><a href="/services/">Services</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#64748b;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Business · Local</li>
+                <li><a href="/services/local-seo/">↳ Local SEO</a></li>
+                <li><a href="/services/google-business-profile/">↳ Google Business Profile</a></li>
                 <li><a href="/services/ai-voice-systems/">↳ AI Voice Agents</a></li>
-                <li><a href="/services/lead-generation/">↳ Lead Generation</a></li>
+                <li><a href="/services/booking-systems/">↳ Booking Systems</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#64748b;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Business · Regional</li>
                 <li><a href="/services/performance-seo/">↳ Performance SEO</a></li>
+                <li><a href="/services/lead-generation/">↳ Lead Generation</a></li>
+                <li><a href="/services/ai-automation/">↳ AI Automation</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#10b981;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Hotels &amp; Resorts</li>
+                <li><a href="/services/hotels-resorts/">↳ Resort Revenue Engine</a></li>
+                <li><a href="/services/vacation-club-marketing/">↳ Vacation Club Marketing</a></li>
                 <li><a href="/services/website-development/">↳ Web Development</a></li>
+                <li><a href="/services/website-rescue/">↳ Website Rescue</a></li>
                 <li><a href="/specials/">🔥 Specials</a></li>
                 <li><a href="/specials/#freebies">↳ Free Audits & Calls</a></li>
                 <li><a href="/specials/#ai">↳ AI Voice Agent $497</a></li>
