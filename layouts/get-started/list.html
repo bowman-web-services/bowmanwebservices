@@ -1,0 +1,607 @@
+{{ define "main" }}
+<style>
+.gs-hero {
+    background: linear-gradient(135deg, var(--slate) 0%, #1E3A5F 50%, var(--blue) 100%);
+    color: var(--white);
+    padding: 3.5rem 0 4rem;
+    position: relative;
+    overflow: hidden;
+}
+.gs-hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+        radial-gradient(circle at 15% 30%, rgba(245,158,11,0.10) 0%, transparent 45%),
+        radial-gradient(circle at 85% 70%, rgba(37,99,235,0.18) 0%, transparent 50%);
+    pointer-events: none;
+}
+.gs-hero::after {
+    content: '';
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 24px 24px;
+    pointer-events: none;
+}
+.gs-hero .container { position: relative; z-index: 1; }
+
+.gs-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.gs-left h1 {
+    font-family: var(--font-heading);
+    font-size: 2.6rem;
+    font-weight: 400;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: 0.75rem;
+}
+.gs-left h1 .accent { color: var(--amber); }
+.gs-left .lede {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.gs-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+.gs-step {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+.gs-step-num {
+    background: var(--amber);
+    color: var(--slate);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+}
+.gs-step-text {
+    color: rgba(255,255,255,0.92);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    padding-top: 0.25rem;
+}
+.gs-step-text strong { color: var(--white); }
+
+.gs-trust {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.75);
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+.gs-trust strong { color: var(--amber); }
+
+.gs-form-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 2.25rem 2rem;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.gs-form-card h2 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--slate);
+    margin: 0 0 0.35rem;
+    font-weight: 400;
+    text-align: left;
+}
+.gs-form-card .form-sub {
+    color: var(--text-mid);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    text-align: left;
+    line-height: 1.55;
+}
+
+.gs-form .field { margin-bottom: 1.1rem; text-align: left; }
+.gs-form label {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--slate);
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.01em;
+    text-align: left;
+}
+.gs-form label .req { color: #dc2626; margin-left: 0.15rem; }
+.gs-form label .opt { color: var(--text-light); font-weight: 400; font-size: 0.75rem; margin-left: 0.35rem; }
+
+.gs-form input[type="text"],
+.gs-form input[type="email"],
+.gs-form input[type="tel"],
+.gs-form input[type="url"],
+.gs-form input[type="number"],
+.gs-form select,
+.gs-form textarea {
+    width: 100%;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--text);
+    background: var(--off-white);
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 0.75rem 0.9rem;
+    transition: all 0.18s;
+    box-sizing: border-box;
+    text-align: left;
+}
+.gs-form select { appearance: none; background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'/%3e%3c/svg%3e"); background-repeat: no-repeat; background-position: right 0.75rem center; background-size: 1.1rem; padding-right: 2.5rem; }
+.gs-form input:focus,
+.gs-form select:focus,
+.gs-form textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+.gs-form textarea {
+    min-height: 90px;
+    resize: vertical;
+    line-height: 1.55;
+}
+.gs-form .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.gs-form .field-row-3 {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.gs-required-block {
+    background: #fffbeb;
+    border: 1.5px solid #fde68a;
+    border-radius: 10px;
+    padding: 1.25rem 1.25rem 0.15rem;
+    margin-bottom: 1.25rem;
+}
+.gs-required-block .block-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #92400e;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 0 0 0.85rem;
+}
+
+.gs-optional-section {
+    border-top: 1px solid var(--border);
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+}
+.gs-optional-toggle {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0 0 1rem;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--blue);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-align: left;
+    width: 100%;
+}
+.gs-optional-toggle:hover { color: var(--slate); }
+.gs-optional-toggle .chevron {
+    transition: transform 0.2s;
+    font-size: 0.7rem;
+    color: var(--text-light);
+}
+.gs-optional-toggle.open .chevron { transform: rotate(90deg); }
+.gs-optional-toggle .count {
+    background: var(--off-white);
+    border: 1px solid var(--border);
+    color: var(--text-mid);
+    padding: 0.15rem 0.55rem;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    margin-left: auto;
+}
+.gs-optional-body {
+    display: none;
+    padding-top: 0.25rem;
+}
+.gs-optional-body.open { display: block; }
+
+.gs-form button[type="submit"],
+.gs-form #gs-submit {
+    width: 100%;
+    background: var(--amber);
+    color: var(--slate);
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 1.05rem 1.5rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 0.75rem;
+    letter-spacing: 0.01em;
+}
+.gs-form #gs-submit:hover {
+    background: var(--amber-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(245,158,11,0.35);
+}
+.gs-form #gs-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+.gs-form .privacy-note {
+    font-size: 0.78rem;
+    color: var(--text-light);
+    text-align: center;
+    margin: 1rem 0 0;
+    line-height: 1.5;
+}
+
+.gs-form .hp-field { position: absolute; left: -5000px; width: 1px; height: 1px; overflow: hidden; }
+
+.gs-error {
+    display: none;
+    color: #dc2626;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    margin: 0 0 1rem;
+    font-size: 0.9rem;
+}
+
+.gs-success {
+    display: none;
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+}
+.gs-success .check {
+    font-size: 3.5rem;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+.gs-success h3 {
+    margin: 0 0 0.75rem;
+    color: var(--slate);
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 400;
+}
+.gs-success p {
+    margin: 0 auto 1rem;
+    color: var(--text-mid);
+    max-width: 420px;
+    line-height: 1.6;
+}
+.gs-success .magic-note {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin: 1.5rem auto 0;
+    max-width: 440px;
+    font-size: 0.9rem;
+    color: #1e40af;
+    text-align: left;
+    line-height: 1.55;
+}
+.gs-success .magic-note strong { color: #1e3a8a; }
+
+@media (max-width: 950px) {
+    .gs-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .gs-left h1 { font-size: 2rem; text-align: center; }
+    .gs-left .lede { text-align: center; }
+    .gs-form .field-row,
+    .gs-form .field-row-3 { grid-template-columns: 1fr; gap: 0; }
+    .gs-form-card { padding: 1.75rem 1.5rem; }
+}
+</style>
+
+<div class="gs-hero">
+    <div class="container">
+        <div class="gs-grid">
+            <div class="gs-left">
+                <h1>Let's Get Your Business <span class="accent">Online & Working</span></h1>
+                <p class="lede">Three required fields. The rest is optional and helps me hit the ground running. You'll get a link to edit your info anytime — no login, no password.</p>
+
+                <div class="gs-steps">
+                    <div class="gs-step">
+                        <div class="gs-step-num">1</div>
+                        <div class="gs-step-text"><strong>Fill out the form.</strong> Spend 2 minutes or 10 — more info means a better proposal.</div>
+                    </div>
+                    <div class="gs-step">
+                        <div class="gs-step-num">2</div>
+                        <div class="gs-step-text"><strong>Get your magic link.</strong> I email you a private link to update your info anytime. Bookmark it.</div>
+                    </div>
+                    <div class="gs-step">
+                        <div class="gs-step-num">3</div>
+                        <div class="gs-step-text"><strong>I reach out personally.</strong> Usually within a few hours. No sales team, no bot — just me.</div>
+                    </div>
+                </div>
+
+                <div class="gs-trust">
+                    <strong>One person. One phone.</strong> Every submission comes straight to me via Telegram alert. I read everything personally and I don't sell, share, or spam your info.
+                </div>
+            </div>
+
+            <div class="gs-form-card">
+                <h2>Start Your Intake</h2>
+                <p class="form-sub">Required fields are marked <span style="color:#dc2626;">*</span>. Everything else is optional — skip anything you don't have handy.</p>
+
+                <div id="gs-form-wrap">
+                <div class="gs-form" id="gs-fields">
+                    <p class="hp-field" aria-hidden="true">
+                        <label>Don't fill this out if you're human: <input id="gs-bot-field" autocomplete="off" tabindex="-1"></label>
+                    </p>
+
+                    <div class="gs-required-block">
+                        <p class="block-title">✦ Required — Just the basics</p>
+                        <div class="field">
+                            <label for="gs-business-name">Business Name <span class="req">*</span></label>
+                            <input type="text" id="gs-business-name" name="business_name" required autocomplete="organization">
+                        </div>
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="gs-email">Email <span class="req">*</span></label>
+                                <input type="email" id="gs-email" name="email" required autocomplete="email">
+                            </div>
+                            <div class="field">
+                                <label for="gs-phone">Phone <span class="req">*</span></label>
+                                <input type="tel" id="gs-phone" name="phone" required autocomplete="tel">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="gs-tier">Which tier sounds right? <span class="opt">(optional — I'll help you decide)</span></label>
+                        <select id="gs-tier" name="tier">
+                            <option value="">Not sure yet — help me decide</option>
+                            <option value="Starter">Starter — $300 setup + $99/mo</option>
+                            <option value="Growth">Growth — $500 setup + $199/mo</option>
+                            <option value="Pro">Pro — $1,000 setup + $399/mo</option>
+                            <option value="Performance Partnership">Performance Partnership (custom)</option>
+                        </select>
+                    </div>
+
+                    <!-- ==================== OPTIONAL: ABOUT YOUR BUSINESS ==================== -->
+                    <div class="gs-optional-section">
+                        <button type="button" class="gs-optional-toggle" onclick="gsToggle(this)">
+                            <span class="chevron">▶</span>
+                            <span>About Your Business</span>
+                            <span class="count">6 fields</span>
+                        </button>
+                        <div class="gs-optional-body">
+                            <div class="field">
+                                <label for="gs-contact-name">Your name <span class="opt">(if different from business)</span></label>
+                                <input type="text" id="gs-contact-name" name="contact_name" autocomplete="name">
+                            </div>
+                            <div class="field">
+                                <label for="gs-address">Street address <span class="opt">(optional)</span></label>
+                                <input type="text" id="gs-address" name="address" autocomplete="street-address">
+                            </div>
+                            <div class="field-row-3">
+                                <div class="field">
+                                    <label for="gs-city">City</label>
+                                    <input type="text" id="gs-city" name="city" autocomplete="address-level2">
+                                </div>
+                                <div class="field">
+                                    <label for="gs-state">State</label>
+                                    <input type="text" id="gs-state" name="state" autocomplete="address-level1" maxlength="2" placeholder="FL">
+                                </div>
+                                <div class="field">
+                                    <label for="gs-zip">ZIP</label>
+                                    <input type="text" id="gs-zip" name="zip" autocomplete="postal-code">
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="gs-existing-website">Existing website <span class="opt">(if you have one)</span></label>
+                                <input type="url" id="gs-existing-website" name="existing_website" placeholder="https://yourbusiness.com" autocomplete="url">
+                            </div>
+                            <div class="field">
+                                <label for="gs-licensing">Licensing info <span class="opt">(state license #, insurance, certifications)</span></label>
+                                <input type="text" id="gs-licensing" name="licensing_info" placeholder="FL State Lic CRC1234567, insured & bonded…">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ==================== OPTIONAL: SERVICE DETAILS ==================== -->
+                    <div class="gs-optional-section">
+                        <button type="button" class="gs-optional-toggle" onclick="gsToggle(this)">
+                            <span class="chevron">▶</span>
+                            <span>What You Do</span>
+                            <span class="count">5 fields</span>
+                        </button>
+                        <div class="gs-optional-body">
+                            <div class="field">
+                                <label for="gs-services">Services you offer <span class="opt">(one per line or comma-separated)</span></label>
+                                <textarea id="gs-services" name="services_offered" placeholder="Handyman repairs, fence installation, pressure washing, drywall, painting…"></textarea>
+                            </div>
+                            <div class="field">
+                                <label for="gs-cities">Cities you serve <span class="opt">(where do you actually take jobs?)</span></label>
+                                <textarea id="gs-cities" name="cities_served" placeholder="Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach…"></textarea>
+                            </div>
+                            <div class="field-row">
+                                <div class="field">
+                                    <label for="gs-typical-price">Typical job price <span class="opt">($)</span></label>
+                                    <input type="number" id="gs-typical-price" name="typical_job_price" placeholder="350" min="0" step="1">
+                                </div>
+                                <div class="field">
+                                    <label for="gs-capacity">Crew size / capacity</label>
+                                    <input type="text" id="gs-capacity" name="capacity" placeholder="Just me, or 3 techs + 1 apprentice…">
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="gs-goals">What do you want to get out of this? <span class="opt">(your goals, honestly)</span></label>
+                                <textarea id="gs-goals" name="goals" placeholder="More consistent leads, stop overpaying my current web guy, rank in the next town over, answer calls while I'm on jobs…"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ==================== OPTIONAL: ONLINE PRESENCE ==================== -->
+                    <div class="gs-optional-section">
+                        <button type="button" class="gs-optional-toggle" onclick="gsToggle(this)">
+                            <span class="chevron">▶</span>
+                            <span>Online Presence</span>
+                            <span class="count">5 fields</span>
+                        </button>
+                        <div class="gs-optional-body">
+                            <div class="field">
+                                <label for="gs-gbp">Google Business Profile URL</label>
+                                <input type="url" id="gs-gbp" name="gbp_url" placeholder="https://maps.google.com/…">
+                            </div>
+                            <div class="field">
+                                <label for="gs-facebook">Facebook page</label>
+                                <input type="url" id="gs-facebook" name="facebook" placeholder="https://facebook.com/yourbusiness">
+                            </div>
+                            <div class="field">
+                                <label for="gs-instagram">Instagram</label>
+                                <input type="url" id="gs-instagram" name="instagram" placeholder="https://instagram.com/yourbusiness">
+                            </div>
+                            <div class="field">
+                                <label for="gs-linkedin">LinkedIn</label>
+                                <input type="url" id="gs-linkedin" name="linkedin" placeholder="https://linkedin.com/company/…">
+                            </div>
+                            <div class="field">
+                                <label for="gs-youtube">YouTube channel</label>
+                                <input type="url" id="gs-youtube" name="youtube" placeholder="https://youtube.com/@yourbusiness">
+                            </div>
+                        </div>
+                    </div>
+
+                    <p id="gs-error" class="gs-error"></p>
+
+                    <button type="button" id="gs-submit" onclick="submitGsForm()">Submit Intake →</button>
+
+                    <p class="privacy-note">Your info goes straight to Tom. You'll get a magic edit link emailed to you. No newsletter, no sharing, no spam.</p>
+                </div>
+                </div>
+
+                <div id="gs-success" class="gs-success">
+                    <div class="check">✅</div>
+                    <h3>Got it — you're in the queue.</h3>
+                    <p>Your intake is saved and I've been alerted. I'll reach out personally within a few hours during business hours (usually faster).</p>
+                    <div class="magic-note">
+                        <strong>📧 Check your email in the next few minutes.</strong><br>
+                        You'll get a private magic link to update your intake anytime — add info, fix typos, attach more details. No login, no password. <strong>Bookmark it.</strong>
+                    </div>
+                </div>
+
+                <script>
+                function gsToggle(btn) {
+                    btn.classList.toggle('open');
+                    var body = btn.nextElementSibling;
+                    body.classList.toggle('open');
+                }
+
+                function gsVal(id) {
+                    var el = document.getElementById(id);
+                    return el ? el.value.trim() : '';
+                }
+
+                function submitGsForm() {
+                    var businessName = gsVal('gs-business-name');
+                    var email = gsVal('gs-email');
+                    var phone = gsVal('gs-phone');
+                    var hp = document.getElementById('gs-bot-field').value;
+                    var errEl = document.getElementById('gs-error');
+
+                    if (hp) { return; }
+
+                    if (!businessName || !email || !phone) {
+                        errEl.textContent = 'Please fill in business name, email, and phone.';
+                        errEl.style.display = 'block';
+                        errEl.scrollIntoView({behavior:'smooth', block:'center'});
+                        return;
+                    }
+                    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                        errEl.textContent = 'Please enter a valid email address.';
+                        errEl.style.display = 'block';
+                        return;
+                    }
+                    errEl.style.display = 'none';
+
+                    var btn = document.getElementById('gs-submit');
+                    btn.textContent = 'Submitting…';
+                    btn.disabled = true;
+
+                    var payload = {
+                        business_name: businessName,
+                        email: email,
+                        phone: phone,
+                        contact_name: gsVal('gs-contact-name'),
+                        address: gsVal('gs-address'),
+                        city: gsVal('gs-city'),
+                        state: gsVal('gs-state'),
+                        zip: gsVal('gs-zip'),
+                        existing_website: gsVal('gs-existing-website'),
+                        licensing_info: gsVal('gs-licensing'),
+                        services_offered: gsVal('gs-services'),
+                        cities_served: gsVal('gs-cities'),
+                        typical_job_price: gsVal('gs-typical-price'),
+                        capacity: gsVal('gs-capacity'),
+                        goals: gsVal('gs-goals'),
+                        gbp_url: gsVal('gs-gbp'),
+                        facebook: gsVal('gs-facebook'),
+                        instagram: gsVal('gs-instagram'),
+                        linkedin: gsVal('gs-linkedin'),
+                        youtube: gsVal('gs-youtube'),
+                        tier: gsVal('gs-tier'),
+                        lead_source: 'bws-get-started',
+                        timestamp: new Date().toISOString()
+                    };
+
+                    fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-client-intake', {
+                        method: 'POST',
+                        headers: {'Content-Type': 'application/json'},
+                        body: JSON.stringify(payload)
+                    })
+                    .then(function(r) {
+                        if (r.ok) {
+                            document.getElementById('gs-form-wrap').style.display = 'none';
+                            document.getElementById('gs-success').style.display = 'block';
+                            document.getElementById('gs-success').scrollIntoView({behavior:'smooth', block:'center'});
+                        } else {
+                            throw new Error('non-2xx');
+                        }
+                    })
+                    .catch(function() {
+                        btn.textContent = 'Submit Intake →';
+                        btn.disabled = false;
+                        errEl.textContent = 'Something went wrong. Please call 386-384-8445 or email contact@bowmanwebservices.com.';
+                        errEl.style.display = 'block';
+                    });
+                }
+                </script>
+            </div>
+        </div>
+    </div>
+</div>
+{{ end }}
