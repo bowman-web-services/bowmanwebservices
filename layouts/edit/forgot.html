@@ -1,0 +1,170 @@
+{{ define "main" }}
+<style>
+.forgot-hero {
+    background: linear-gradient(135deg, var(--slate) 0%, #1E3A5F 50%, var(--blue) 100%);
+    color: var(--white);
+    padding: 3rem 0 3.5rem;
+    position: relative;
+    overflow: hidden;
+    min-height: 60vh;
+}
+.forgot-hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+        radial-gradient(circle at 15% 30%, rgba(245,158,11,0.10) 0%, transparent 45%),
+        radial-gradient(circle at 85% 70%, rgba(37,99,235,0.18) 0%, transparent 50%);
+    pointer-events: none;
+}
+.forgot-hero .container { position: relative; z-index: 1; max-width: 520px; margin: 0 auto; padding: 0 1.5rem; }
+
+.forgot-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 2.25rem 2rem;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+    margin-top: 1.5rem;
+    text-align: center;
+}
+.forgot-card h1 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    color: var(--slate);
+    margin: 0 0 0.5rem;
+    font-weight: 400;
+}
+.forgot-card .sub {
+    color: var(--text-mid);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.55;
+}
+
+.forgot-card .field { margin-bottom: 1.1rem; text-align: left; }
+.forgot-card label {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--slate);
+    margin-bottom: 0.4rem;
+    text-align: left;
+}
+.forgot-card input[type="email"] {
+    width: 100%;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--text);
+    background: var(--off-white);
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 0.75rem 0.9rem;
+    box-sizing: border-box;
+}
+.forgot-card input:focus {
+    outline: none;
+    border-color: var(--blue);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+
+.forgot-card button {
+    width: 100%;
+    background: var(--amber);
+    color: var(--slate);
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 1.05rem 1.5rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 0.5rem;
+}
+.forgot-card button:hover {
+    background: var(--amber-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(245,158,11,0.35);
+}
+.forgot-card button:disabled { opacity: 0.6; cursor: not-allowed; transform: none; box-shadow: none; }
+
+.forgot-msg {
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    margin: 0 0 1rem;
+    font-size: 0.9rem;
+    display: none;
+}
+.forgot-msg.error { color: #dc2626; background: #fef2f2; border: 1px solid #fecaca; }
+.forgot-msg.ok { color: #166534; background: #f0fdf4; border: 1px solid #bbf7d0; }
+
+.forgot-footer {
+    font-size: 0.78rem;
+    color: var(--text-light);
+    margin: 1.25rem 0 0;
+    line-height: 1.5;
+}
+</style>
+
+<div class="forgot-hero">
+    <div class="container">
+        <div class="forgot-card">
+            <h1>Lost Your Edit Link?</h1>
+            <p class="sub">Enter the email you used on your intake and we'll send your magic edit link again.</p>
+
+            <div id="forgot-msg" class="forgot-msg"></div>
+
+            <div id="forgot-form">
+                <div class="field">
+                    <label for="forgot-email">Email address on your intake</label>
+                    <input type="email" id="forgot-email" autocomplete="email" placeholder="you@yourbusiness.com">
+                </div>
+                <button type="button" id="forgot-btn" onclick="forgotSend()">Resend My Edit Link →</button>
+            </div>
+
+            <div id="forgot-done" style="display:none;">
+                <p style="color:var(--slate); font-size:1.05rem; line-height:1.6; margin:1rem 0;">If that email matches an intake on file, your edit link has been re-sent. Check your inbox (and spam folder).</p>
+            </div>
+
+            <p class="forgot-footer">Still stuck? Call <a href="tel:3863848445" style="color:var(--blue);">386-384-8445</a> or email <a href="mailto:contact@bowmanwebservices.com" style="color:var(--blue);">contact@bowmanwebservices.com</a></p>
+        </div>
+    </div>
+</div>
+
+<script>
+function forgotSend() {
+    var email = document.getElementById('forgot-email').value.trim();
+    var msgEl = document.getElementById('forgot-msg');
+
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        msgEl.textContent = 'Please enter a valid email address.';
+        msgEl.className = 'forgot-msg error';
+        msgEl.style.display = 'block';
+        return;
+    }
+
+    var btn = document.getElementById('forgot-btn');
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+    msgEl.style.display = 'none';
+
+    fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-client-forgot', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ email: email })
+    })
+    .then(function() {
+        document.getElementById('forgot-form').style.display = 'none';
+        document.getElementById('forgot-done').style.display = 'block';
+    })
+    .catch(function() {
+        btn.textContent = 'Resend My Edit Link →';
+        btn.disabled = false;
+        msgEl.textContent = 'Something went wrong. Please call 386-384-8445.';
+        msgEl.className = 'forgot-msg error';
+        msgEl.style.display = 'block';
+    });
+}
+</script>
+{{ end }}
