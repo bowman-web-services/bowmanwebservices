@@ -1,9 +1,9 @@
 ---
-title: "LinkedIn Recruiter Spam Epidemic — How AI Outreach Tools Are Destroying Professional Trust"
-date: 2026-04-15T12:00:00-04:00
-lastmod: 2026-04-15T12:00:00-04:00
+title: "LinkedIn Recruiter Spam Epidemic: How AI Outreach Tools Are Destroying Professional Trust"
+date: 2026-04-15T00:01:00-04:00
+lastmod: 2026-04-15T00:01:00-04:00
 draft: false
-description: "20 fake recruiter emails in 7 days after posting #OpenToWork. Here's the documented evidence of how AI outreach tools are flooding LinkedIn with spam, impersonation, and resume harvesting scams."
+description: "20 fake recruiter emails in 7 days. Documented evidence of how AI outreach tools flood LinkedIn with spam, impersonation, and resume harvesting targeting job seekers."
 keywords:
   - LinkedIn recruiter spam
   - fake recruiter emails LinkedIn
@@ -23,7 +23,7 @@ images:
   - /images/linkedin-recruiter-spam-epidemic.jpg
 schema:
   type: "Article"
-  author: "Tom Bowman — Bowman Web Services"
+  author: "Bowman Web Services"
 slug: "linkedin-recruiter-spam-epidemic"
 ---
 
