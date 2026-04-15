@@ -1,8 +1,8 @@
 ---
 title: "About"
-description: "Tom Bowman - 28 years in business. 15+ years building websites that rank. One guy with AI doing the work of a full agency."
+description: "Tom Bowman - 25+ years in business. 15+ years building websites that rank. One guy with AI doing the work of a full agency."
 draft: false
-hero_subtitle: "One Guy. 28 Years in Business. AI-Powered."
+hero_subtitle: "One Guy. 25+ Years in Business. AI-Powered."
 ---
 I'm Tom Bowman. I run Bowman Web Services out of the Daytona Beach area.
 
@@ -154,7 +154,7 @@ I don't do that.
 
 You talk to me. I do the work. If something's wrong, I fix it. No layers. No bullshit.
 
-The tradeoff: I can only take so many clients. I'm selective. But the clients I take get my full attention and 28 years of business experience on their project.
+The tradeoff: I can only take so many clients. I'm selective. But the clients I take get my full attention and 25+ years of business experience on their project.
 
 ---
 
