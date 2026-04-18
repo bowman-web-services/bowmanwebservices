@@ -1,6 +1,6 @@
 ---
 title: "Bowman Web Services LLC"
-description: "AI Lead Generation Specialist. 2.1 million impressions. $0 ad spend. Performance-based marketing for local businesses and resorts."
+description: "AI-powered websites + 24/7 phone agents + lead automation for local businesses and resorts. Your phone rings, my AI answers, you close the deal. Built and run by one operator with 25+ years of experience."
 draft: false
 ---
 
