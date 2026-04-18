@@ -1,5 +1,152 @@
+{{ define "head" }}
+<style>
+/* ===== NEW HOMEPAGE HERO V2 — salesy + animated workflow ===== */
+
+/* Tighter hero headline for the 3-line story */
+.hero-home-v2 .page-hero-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.08;
+    margin-bottom: 1rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.hero-home-v2 .page-hero-title .line { display: block; }
+
+.hero-home-v2 .page-hero-subtitle {
+    max-width: 780px;
+    font-size: 1.2rem;
+    margin-bottom: 1.25rem;
+}
+
+.hero-home-v2 .hero-pitch {
+    max-width: 720px;
+    margin: 0 auto 2rem;
+    color: rgba(255,255,255,0.8);
+    font-size: 1rem;
+    line-height: 1.65;
+    font-family: var(--font-body);
+}
+.hero-home-v2 .hero-pitch strong { color: var(--white); font-weight: 600; }
+
+/* Trust badge — live pulse dot */
+.hero-live-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    padding: 0.4rem 1rem;
+    border-radius: 100px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #34d399;
+    margin-bottom: 1.25rem;
+    letter-spacing: 0.03em;
+    font-family: var(--font-body);
+}
+.hero-live-badge::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background: #10b981;
+    border-radius: 50%;
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+    animation: bws-pulse-dot 2s infinite;
+}
+@keyframes bws-pulse-dot {
+    0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+/* CTA row — button + phone fallback */
+.hero-cta-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 3rem;
+}
+@media (min-width: 640px) {
+    .hero-cta-row { flex-direction: row; justify-content: center; gap: 1.5rem; }
+}
+.hero-cta-phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(255,255,255,0.9);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 0.95rem 1.6rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.98rem;
+    transition: all 0.2s;
+    font-family: var(--font-body);
+}
+.hero-cta-phone:hover {
+    border-color: var(--amber);
+    color: var(--amber);
+}
+
+/* ===== WORKFLOW VISUAL ===== */
+.bws-flow-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-top: 1rem;
+}
+.bws-flow-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    color: rgba(255,255,255,0.45);
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+    font-weight: 600;
+    font-family: var(--font-body);
+}
+.bws-flow-svg {
+    width: 100%;
+    height: auto;
+    max-height: 280px;
+    display: block;
+}
+
+@keyframes bws-flow-dash { to { stroke-dashoffset: -20; } }
+@keyframes bws-flow-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.85; transform: scale(1.03); }
+}
+@keyframes bws-ring-pulse {
+    0% { transform: scale(0.85); opacity: 0.9; }
+    100% { transform: scale(1.5); opacity: 0; }
+}
+
+.bws-flow-line {
+    stroke-dasharray: 6 6;
+    animation: bws-flow-dash 1.5s linear infinite;
+}
+.bws-flow-node-pulse {
+    animation: bws-flow-pulse 2.8s ease-in-out infinite;
+    transform-origin: center;
+    transform-box: fill-box;
+}
+.bws-flow-ring {
+    animation: bws-ring-pulse 2s ease-out infinite;
+    transform-origin: center;
+    transform-box: fill-box;
+}
+
+@media (max-width: 768px) {
+    .bws-flow-svg { max-height: 220px; }
+    .bws-flow-label { font-size: 0.62rem; letter-spacing: 0.2em; }
+    .hero-home-v2 .hero-pitch { font-size: 0.95rem; }
+}
+</style>
+{{ end }}
+
 {{ define "main" }}
-<div class="page-hero hero-home">
+<div class="page-hero hero-home hero-home-v2">
     <div class="container">
         <!-- Decorative abstract shapes -->
         <svg class="hero-decoration hero-decoration-right" width="300" height="300" viewBox="0 0 300 300" fill="none">
@@ -13,10 +160,136 @@
             <polygon points="100,10 190,60 190,140 100,190 10,140 10,60" stroke="white" stroke-width="1" fill="none"/>
             <polygon points="100,40 160,70 160,130 100,160 40,130 40,70" stroke="white" stroke-width="0.5" fill="none"/>
         </svg>
-        <h1 class="page-hero-title">2.1 Million Impressions.<br><span class="accent">$0 Ad Spend.</span></h1>
-        <p class="page-hero-subtitle">AI-Powered Marketing for Local Businesses and Resorts</p>
-        <div class="page-hero-cta">
-            <a href="/contact/" class="btn btn-primary" style="font-size: 1.05rem; padding: 1rem 2.5rem;">Let's Talk</a>
+
+        <div class="hero-live-badge">AI AGENTS LIVE · ANSWERING CALLS 24/7</div>
+
+        <h1 class="page-hero-title">
+            <span class="line">Your Phone Rings.</span>
+            <span class="line"><span class="accent">My AI Answers.</span></span>
+            <span class="line">You Close the Deal.</span>
+        </h1>
+
+        <p class="page-hero-subtitle">AI-Powered Websites + 24/7 Phone Agents + Lead Automation for Local Businesses and Resorts</p>
+
+        <p class="hero-pitch">
+            I don't sell ad spend. I build <strong>the machine that makes ads obsolete</strong>.
+            Your website ranks on Google. Your AI agent answers every call day or night,
+            qualifies the lead, and drops it in your phone before you finish your coffee.
+        </p>
+
+        <div class="hero-cta-row">
+            <a href="/contact/" class="btn btn-primary" style="font-size: 1.05rem; padding: 1rem 2.5rem;">Build My Lead Machine →</a>
+            <a href="tel:386-384-8445" class="hero-cta-phone">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                Or call 386-384-8445
+            </a>
+        </div>
+
+        <!-- Animated workflow visual -->
+        <div class="bws-flow-wrap">
+            <div class="bws-flow-label">⚡ HOW IT RUNS · 24/7 · NO HUMAN REQUIRED</div>
+            <svg class="bws-flow-svg" viewBox="0 0 1100 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                    <linearGradient id="bwsNodeBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#1e3a5f"/>
+                        <stop offset="100%" stop-color="#0f2341"/>
+                    </linearGradient>
+                    <linearGradient id="bwsNodeGold" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#f5bd1f"/>
+                        <stop offset="100%" stop-color="#d19a0a"/>
+                    </linearGradient>
+                    <linearGradient id="bwsNodeGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#34d399"/>
+                        <stop offset="100%" stop-color="#10b981"/>
+                    </linearGradient>
+                    <filter id="bwsGlow">
+                        <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+
+                <!-- Connector lines -->
+                <line class="bws-flow-line" x1="155" y1="130" x2="295" y2="130" stroke="#f5bd1f" stroke-width="2" opacity="0.7"/>
+                <line class="bws-flow-line" x1="405" y1="130" x2="545" y2="130" stroke="#f5bd1f" stroke-width="2" opacity="0.7"/>
+                <line class="bws-flow-line" x1="655" y1="130" x2="795" y2="130" stroke="#f5bd1f" stroke-width="2" opacity="0.7"/>
+                <line class="bws-flow-line" x1="905" y1="130" x2="1045" y2="130" stroke="#f5bd1f" stroke-width="2" opacity="0.7"/>
+
+                <!-- Flowing particles -->
+                <circle r="4" fill="#f5bd1f" filter="url(#bwsGlow)">
+                    <animateMotion dur="3s" repeatCount="indefinite" path="M 155 130 L 1045 130"/>
+                    <animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite"/>
+                </circle>
+                <circle r="3" fill="#34d399" filter="url(#bwsGlow)">
+                    <animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M 155 130 L 1045 130"/>
+                    <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="1s" repeatCount="indefinite"/>
+                </circle>
+                <circle r="4" fill="#f5bd1f" filter="url(#bwsGlow)">
+                    <animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M 155 130 L 1045 130"/>
+                    <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="2s" repeatCount="indefinite"/>
+                </circle>
+
+                <!-- Node 1: Customer Call -->
+                <g transform="translate(50, 80)">
+                    <rect class="bws-flow-node-pulse" width="105" height="100" rx="12" fill="url(#bwsNodeBlue)" stroke="#f5bd1f" stroke-width="1.5" opacity="0.95"/>
+                    <text x="52" y="35" text-anchor="middle" font-size="26">📞</text>
+                    <text x="52" y="62" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">CUSTOMER</text>
+                    <text x="52" y="78" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">CALLS</text>
+                    <text x="52" y="92" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.55)">any hour</text>
+                </g>
+
+                <!-- Node 2: AI Agent (center, pulsing) -->
+                <g transform="translate(295, 80)">
+                    <circle cx="55" cy="50" r="58" fill="url(#bwsNodeGold)" opacity="0.25" class="bws-flow-ring"/>
+                    <rect class="bws-flow-node-pulse" width="110" height="100" rx="12" fill="url(#bwsNodeGold)" stroke="#fff" stroke-width="2"/>
+                    <text x="55" y="35" text-anchor="middle" font-size="26">🤖</text>
+                    <text x="55" y="62" text-anchor="middle" font-size="11" fill="#0f2341" font-weight="800">AI AGENT</text>
+                    <text x="55" y="78" text-anchor="middle" font-size="11" fill="#0f2341" font-weight="800">ANSWERS</text>
+                    <text x="55" y="92" text-anchor="middle" font-size="9" fill="rgba(15,35,65,0.7)">Telnyx + GPT</text>
+                </g>
+
+                <!-- Node 3: Qualify -->
+                <g transform="translate(545, 80)">
+                    <rect class="bws-flow-node-pulse" width="110" height="100" rx="12" fill="url(#bwsNodeBlue)" stroke="#f5bd1f" stroke-width="1.5" opacity="0.95"/>
+                    <text x="55" y="35" text-anchor="middle" font-size="26">✅</text>
+                    <text x="55" y="62" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">QUALIFY</text>
+                    <text x="55" y="78" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">&amp; SCORE</text>
+                    <text x="55" y="92" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.55)">smart routing</text>
+                </g>
+
+                <!-- Node 4: CRM -->
+                <g transform="translate(795, 80)">
+                    <rect class="bws-flow-node-pulse" width="110" height="100" rx="12" fill="url(#bwsNodeBlue)" stroke="#f5bd1f" stroke-width="1.5" opacity="0.95"/>
+                    <text x="55" y="35" text-anchor="middle" font-size="26">📊</text>
+                    <text x="55" y="62" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">CRM +</text>
+                    <text x="55" y="78" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">ALERT</text>
+                    <text x="55" y="92" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.55)">Airtable · SMS</text>
+                </g>
+
+                <!-- Node 5: You (win) -->
+                <g transform="translate(1045, 80)">
+                    <rect class="bws-flow-node-pulse" width="55" height="100" rx="12" fill="url(#bwsNodeGreen)" stroke="#fff" stroke-width="2"/>
+                    <text x="27" y="35" text-anchor="middle" font-size="22">📱</text>
+                    <text x="27" y="60" text-anchor="middle" font-size="10" fill="#0f2341" font-weight="800">YOU</text>
+                    <text x="27" y="75" text-anchor="middle" font-size="9" fill="#0f2341" font-weight="700">CLOSE</text>
+                    <text x="27" y="90" text-anchor="middle" font-size="8" fill="rgba(15,35,65,0.75)">✓ lead</text>
+                </g>
+
+                <!-- Step labels -->
+                <text x="50" y="220" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">STEP 1</text>
+                <text x="295" y="220" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">STEP 2</text>
+                <text x="545" y="220" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">STEP 3</text>
+                <text x="795" y="220" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">STEP 4</text>
+                <text x="1040" y="220" font-size="9" fill="rgba(52,211,153,0.9)" letter-spacing="1.5" font-weight="700">DONE</text>
+
+                <!-- Timing -->
+                <text x="225" y="248" text-anchor="middle" font-size="9" fill="#f5bd1f" opacity="0.7">~0.8s</text>
+                <text x="475" y="248" text-anchor="middle" font-size="9" fill="#f5bd1f" opacity="0.7">~1.2s</text>
+                <text x="725" y="248" text-anchor="middle" font-size="9" fill="#f5bd1f" opacity="0.7">instant</text>
+                <text x="975" y="248" text-anchor="middle" font-size="9" fill="#34d399" font-weight="700">LEAD IN &lt; 3s</text>
+            </svg>
         </div>
     </div>
 </div>
@@ -26,19 +299,19 @@
         <div class="stats-grid">
             <div>
                 <div class="stat-number">749K+</div>
-                <div class="stat-label">Search Impressions (My Sites)</div>
+                <div class="stat-label">Organic Impressions Earned</div>
             </div>
             <div>
                 <div class="stat-number">$0</div>
-                <div class="stat-label">Spent on Ads</div>
+                <div class="stat-label">Ad Budget Required</div>
             </div>
             <div>
                 <div class="stat-number">Page 1</div>
-                <div class="stat-label">Rankings Across Multiple Niches</div>
+                <div class="stat-label">Google Rankings Across 15+ Niches</div>
             </div>
             <div>
                 <div class="stat-number">25+</div>
-                <div class="stat-label">Years in Business</div>
+                <div class="stat-label">Years Building Businesses</div>
             </div>
         </div>
     </div>
