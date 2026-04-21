@@ -1,18 +1,18 @@
 ---
-title: "AI Chat & Messaging"
-description: "AI-powered website chat, SMS, and social messaging. Instant responses. Lead capture. Works while you sleep."
+title: "AI Chat & Messaging for Daytona Beach, FL Businesses"
+description: "AI-powered website chat, SMS, and social messaging for Daytona Beach and Volusia County business. Instant responses. Lead capture. Works while you sleep."
 icon: "💬"
 weight: 2
 draft: false
-hero_subtitle: "Instant Responses. Every Platform. All Hours."
+hero_subtitle: "Instant Responses. Every Platform. All Hours. Across Volusia County."
 ---
-Someone lands on your website at 11pm. They have a question. No chat widget? They leave. Slow response? They leave. They go to your competitor who answered faster.
+Someone lands on your Daytona Beach website at 11pm. They have a question. No chat widget? They leave. Slow response? They leave. They go to your Florida competitor who answered faster.
 
 AI chat fixes that.
 
 ---
 
-## How It Works
+## How AI Chat Works for a Daytona Beach Business
 
 AI handles conversations across all your channels:
 
@@ -22,11 +22,11 @@ AI handles conversations across all your channels:
 - **Instagram** - Same thing
 - **WhatsApp** - For international or bilingual customers
 
-One AI. Every channel. Consistent answers. Instant response.
+One AI. Every channel. Consistent answers. Instant response across Volusia County.
 
 ---
 
-## What The AI Does
+## What The AI Does for Your Florida Business
 
 **Answers questions** - About your services, hours, pricing, process. Whatever customers ask.
 
@@ -38,7 +38,7 @@ One AI. Every channel. Consistent answers. Instant response.
 
 ---
 
-## Why This Matters
+## Why This Matters in Daytona Beach
 
 Speed wins. Studies show leads contacted within 5 minutes are 10x more likely to convert. After 30 minutes, the lead is basically dead.
 
@@ -46,7 +46,7 @@ You can't respond in 5 minutes if you're working. AI can respond in 5 seconds.
 
 ---
 
-## What It Costs
+## What It Costs for a Volusia County Small Business
 
 **Setup fee** for building the AI, training it on your business, connecting your channels.
 
@@ -56,7 +56,7 @@ Less than a part-time employee. More reliable. Works 24/7.
 
 ---
 
-## Ready For Instant Response?
+## Ready For Instant Response in Daytona Beach?
 
 Call me: **[386-384-8445](tel:3863848445)**
 

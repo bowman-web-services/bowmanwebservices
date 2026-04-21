@@ -1,20 +1,20 @@
 ---
-title: "AI Voice Systems"
-description: "24/7 AI phone answering for small business. Qualifies leads, books appointments, never misses a call."
+title: "AI Voice Systems for Daytona Beach, FL Businesses"
+description: "24/7 AI phone answering for Daytona Beach and Volusia County small business. Qualifies leads, books appointments, never misses a call."
 icon: "📞"
 weight: 1
 draft: false
-hero_subtitle: "Your Phone Answered 24/7"
+hero_subtitle: "Your Daytona Beach Phone Answered 24/7"
 ---
-You're losing leads right now. Every call that goes to voicemail, every call after hours, every call while you're on a job - that's money walking away.
+You're losing leads right now in Daytona Beach. Every call that goes to voicemail, every call after hours, every call while you're on a job across Volusia County - that's money walking away.
 
 AI voice systems fix that.
 
 ---
 
-## How It Works
+## How It Works for a Daytona Beach Business
 
-When someone calls your business number, AI answers. Not a robotic menu. Not "press 1 for sales." A conversational AI that sounds human and handles the call.
+When someone calls your business number, AI answers. Not a robotic menu. Not "press 1 for sales." A conversational AI that sounds human and handles the call - whether the caller is in Daytona, Port Orange, Ormond Beach, New Smyrna Beach, or Ponce Inlet.
 
 **The AI can:**
 
@@ -34,9 +34,9 @@ When someone calls your business number, AI answers. Not a robotic menu. Not "pr
 
 ---
 
-## Real Example: Daytona Handy
+## Real Volusia Example: Daytona Handy
 
-My handyman business gets about 80 calls a month. Before AI, I missed roughly 70 of them - I was on a ladder, under a sink, or driving.
+My handyman business gets about 80 calls a month. Before AI, I missed roughly 70 of them - I was on a ladder, under a sink, or driving between Daytona Beach and Ormond Beach jobs.
 
 Now? AI answers every call. Qualifies the lead. Books the estimate. Sends me a Telegram notification with all the details.
 
@@ -44,7 +44,7 @@ I call back qualified leads when I'm ready. No more phone tag. No more lost jobs
 
 ---
 
-## What It Costs
+## What It Costs for a Florida Small Business
 
 **Setup fee** for building your custom AI agent - script, voice, knowledge base, integrations.
 
@@ -58,7 +58,7 @@ Way less than hiring a receptionist. Way more reliable than voicemail.
 
 This isn't for businesses that need live human support for complex issues. It's not a replacement for a full call center.
 
-It's for service businesses, contractors, and local shops that miss calls and lose leads because they're busy working.
+It's for Daytona Beach service businesses, contractors, and local Volusia shops that miss calls and lose leads because they're busy working.
 
 If that's you, let's talk.
 
@@ -70,7 +70,7 @@ Read the full breakdown on AI appointment setting for service businesses — how
 
 ---
 
-## Ready to Stop Missing Calls?
+## Ready to Stop Missing Calls in Daytona Beach?
 
 Call me: **[386-384-8445](tel:3863848445)**
 
