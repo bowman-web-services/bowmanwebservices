@@ -122,51 +122,404 @@ url: "/ai-daytona-beach/"
 }
 </script>
 
+<style>
+/* AI Daytona Beach — page-scoped magazine layout
+   Uses bws-site design tokens: --blue, --blue-light, --amber, --slate, --border, --radius */
+
+.aid-body { text-align: center; }
+.aid-body > p { max-width: 760px; margin-left: auto; margin-right: auto; line-height: 1.65; }
+
+/* 1. FLOATING VIDEO BLOCK */
+.aid-video-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 2.25rem;
+  align-items: center;
+  max-width: 1080px;
+  margin: 2rem auto 2.5rem;
+  text-align: left;
+}
+.aid-video-feature.reverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+.aid-video-feature.reverse .aid-video-embed { order: 2; }
+.aid-video-embed {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0,0,0,.18);
+  background: #000;
+}
+.aid-video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.aid-video-copy { text-align: left; }
+.aid-video-copy p { margin: 0 0 .9rem; line-height: 1.6; }
+.aid-video-copy p:last-child { margin-bottom: 0; }
+.aid-video-copy .lede { font-size: 1.1rem; font-weight: 600; color: var(--blue, #1a365d); }
+
+/* 2. STAT BAR */
+.aid-stat-bar {
+  background: var(--blue, #1a365d);
+  color: #fff;
+  padding: 2.25rem 1rem;
+  border-radius: 12px;
+  max-width: 1080px;
+  margin: 2.5rem auto;
+}
+.aid-stat-bar-inner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.aid-stat-item .num {
+  display: block;
+  font-size: clamp(2.25rem, 5.5vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--amber, #f59e0b);
+}
+.aid-stat-item .label {
+  display: block;
+  margin-top: .6rem;
+  font-size: .92rem;
+  opacity: .92;
+  letter-spacing: .02em;
+}
+
+/* 3. CARD GRID (features, proof) */
+.aid-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+  max-width: 1080px;
+  margin: 2rem auto;
+}
+.aid-card {
+  background: #fff;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: var(--radius, 10px);
+  padding: 1.75rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+  text-align: left;
+  transition: transform .2s, box-shadow .2s;
+}
+.aid-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,.08); }
+.aid-card .num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--blue, #1a365d);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+}
+.aid-card h3 { margin: 0 0 .55rem; font-size: 1.15rem; line-height: 1.3; color: var(--slate, #1f2937); }
+.aid-card p { margin: 0; font-size: .95rem; line-height: 1.6; }
+
+/* 4. PULL QUOTE */
+.aid-pull-quote {
+  max-width: 820px;
+  margin: 3rem auto;
+  padding: 1.75rem 1.5rem;
+  border-top: 3px solid var(--amber, #f59e0b);
+  border-bottom: 3px solid var(--amber, #f59e0b);
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--slate, #1f2937);
+}
+
+/* 5. PROOF CARD (portfolio) */
+.aid-proof-card {
+  background: #fff;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: var(--radius, 10px);
+  padding: 1.5rem;
+  text-align: left;
+  transition: transform .2s, box-shadow .2s;
+}
+.aid-proof-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,.08); }
+.aid-proof-card .tag {
+  display: inline-block;
+  font-size: .7rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  background: var(--blue-light, #dbeafe);
+  color: var(--blue, #1a365d);
+  padding: .28rem .65rem;
+  border-radius: 4px;
+  margin-bottom: .85rem;
+  font-weight: 700;
+}
+.aid-proof-card .site {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--blue, #1a365d);
+  margin: 0 0 .6rem;
+}
+.aid-proof-card p { margin: 0; font-size: .93rem; line-height: 1.55; }
+
+/* 6. TRY-IT-LIVE CALLOUT */
+.aid-callout {
+  background: var(--blue-light, #dbeafe);
+  border-left: 5px solid var(--blue, #1a365d);
+  padding: 1.25rem 1.5rem;
+  border-radius: 8px;
+  max-width: 760px;
+  margin: 1.75rem auto;
+  text-align: left;
+}
+.aid-callout strong { color: var(--blue, #1a365d); }
+.aid-callout .big-phone {
+  display: inline-block;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--blue, #1a365d);
+  text-decoration: none;
+  margin-top: .35rem;
+}
+
+/* 7. COST TABLE */
+.aid-cost-wrap {
+  max-width: 880px;
+  margin: 2rem auto;
+  overflow-x: auto;
+  border-radius: var(--radius, 10px);
+  border: 1px solid var(--border, #e5e7eb);
+  box-shadow: 0 2px 6px rgba(0,0,0,.04);
+}
+.aid-cost-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  margin: 0;
+  font-size: .95rem;
+}
+.aid-cost-wrap th {
+  background: var(--blue, #1a365d);
+  color: #fff;
+  padding: .85rem 1rem;
+  font-weight: 600;
+}
+.aid-cost-wrap td {
+  padding: .72rem 1rem;
+  border-top: 1px solid var(--border, #e5e7eb);
+}
+.aid-cost-wrap tr:nth-child(even) td { background: #fafafa; }
+.aid-cost-wrap tr.aid-total td {
+  background: var(--blue-light, #dbeafe);
+  font-weight: 700;
+}
+
+/* 8. CITY PILLS */
+.aid-city-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: .8rem;
+  max-width: 920px;
+  margin: 1.5rem auto;
+}
+.aid-city-grid a {
+  display: block;
+  padding: .95rem 1.1rem;
+  background: #fff;
+  border: 2px solid var(--blue, #1a365d);
+  border-radius: var(--radius, 10px);
+  color: var(--blue, #1a365d);
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  transition: all .18s;
+}
+.aid-city-grid a:hover {
+  background: var(--blue, #1a365d);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* 9. FAQ ACCORDION */
+.aid-faq {
+  max-width: 860px;
+  margin: 2rem auto;
+  text-align: left;
+}
+.aid-faq details {
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: var(--radius, 10px);
+  padding: 1rem 1.25rem;
+  margin-bottom: .75rem;
+  background: #fff;
+  transition: background .18s, border-color .18s;
+}
+.aid-faq details[open] { background: #fafbff; border-color: var(--blue, #1a365d); }
+.aid-faq summary {
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 1.02rem;
+  list-style: none;
+  color: var(--blue, #1a365d);
+  position: relative;
+  padding-right: 2rem;
+}
+.aid-faq summary::-webkit-details-marker { display: none; }
+.aid-faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: -0.1rem;
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: var(--blue, #1a365d);
+}
+.aid-faq details[open] summary::after { content: "−"; }
+.aid-faq details p { margin: .85rem 0 0; line-height: 1.6; font-size: .95rem; }
+
+/* 10. FINAL CTA */
+.aid-final-cta { text-align: center; padding: 1rem 0 .5rem; }
+.aid-final-cta .big-phone {
+  display: inline-block;
+  font-size: clamp(1.6rem, 4.5vw, 2.1rem);
+  font-weight: 800;
+  color: var(--amber, #f59e0b);
+  text-decoration: none;
+  margin: .6rem 0;
+  letter-spacing: -.01em;
+}
+.aid-final-cta .big-phone:hover { text-decoration: underline; }
+.aid-final-cta .email-row { margin-top: .5rem; font-size: 1rem; }
+
+/* Related reading cards */
+.aid-related {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  max-width: 1080px;
+  margin: 1.5rem auto;
+}
+.aid-related a {
+  display: block;
+  padding: 1.1rem 1.25rem;
+  background: #fff;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: var(--radius, 10px);
+  text-decoration: none;
+  color: var(--slate, #1f2937);
+  text-align: left;
+  transition: transform .18s, box-shadow .18s, border-color .18s;
+}
+.aid-related a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.06);
+  border-color: var(--blue, #1a365d);
+}
+.aid-related a .label {
+  display: block;
+  font-size: .7rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--amber, #f59e0b);
+  font-weight: 700;
+  margin-bottom: .4rem;
+}
+
+/* Section heading rhythm */
+.aid-body h2 {
+  max-width: 900px;
+  margin: 3rem auto 1rem;
+  line-height: 1.2;
+}
+.aid-body hr { max-width: 200px; border: 0; border-top: 2px solid var(--amber, #f59e0b); opacity: .7; margin: 2.5rem auto; }
+
+/* MOBILE */
+@media (max-width: 820px) {
+  .aid-video-feature,
+  .aid-video-feature.reverse { grid-template-columns: 1fr; gap: 1.5rem; }
+  .aid-video-feature.reverse .aid-video-embed { order: 1; }
+  .aid-stat-bar-inner { grid-template-columns: 1fr; gap: 1.5rem; }
+  .aid-stat-item { padding: .25rem 0; }
+}
+</style>
+
+<div class="aid-body">
+
 If you own a business in Daytona Beach, Port Orange, Ormond Beach, or anywhere in Volusia County, and you have heard the word **AI** a hundred times but still don't know what it actually does for you — this page explains it plainly. No jargon, no hype, no $10,000 "AI transformation consulting." Just what works, what it costs, and what the real returns look like.
 
 Bowman Web Services LLC builds AI voice agents, chatbots, and automation systems for local Daytona Beach businesses. Same stack runs on our own properties — DaytonaHandy.com (the handyman business), SandosPromo.com (bilingual resort booking), and a full client portfolio of service businesses across Volusia County. This is not theory. This is production software answering real calls right now.
 
----
-
 ## Watch the AI Answer a Call — Live, Start to Finish
 
-Skip the sales pitch. Watch the system work on a real phone call to one of our own production sites. In this walkthrough I dial **DaytonaHandy.com** and let **Erica**, our AI voice receptionist, handle it start to finish. She picks up on the first ring, holds a natural two-way conversation, collects the caller's name, phone, email, and service address, logs every detail to the Airtable CRM, and fires a text alert to my phone the moment the call ends. No humans touched. No scripts read. No dropped leads.
-
-<div style="position:relative;max-width:900px;margin:2rem auto;aspect-ratio:16/9;border-radius:12px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.25);background:#000;">
-  <iframe
-    src="https://www.youtube.com/embed/GBFTutz75WE"
-    title="AI Voice Agent Live Demo — Bowman Web Services LLC, Daytona Beach"
-    style="position:absolute;inset:0;width:100%;height:100%;border:0;"
-    loading="lazy"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen>
-  </iframe>
+<div class="aid-video-feature">
+  <div class="aid-video-embed">
+    <iframe
+      src="https://www.youtube.com/embed/GBFTutz75WE"
+      title="AI Voice Agent Live Demo — Bowman Web Services LLC, Daytona Beach"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen></iframe>
+  </div>
+  <div class="aid-video-copy">
+    <p class="lede">Skip the sales pitch. Watch the system work.</p>
+    <p>I dial DaytonaHandy.com. <strong>Erica</strong>, our AI voice receptionist, picks up on the first ring, holds a natural two-way conversation, collects the caller's name, phone, email, and service address, logs every field to the Airtable CRM, and fires a text alert to my phone the moment the call ends.</p>
+    <p>No humans touched. No scripts read. No dropped leads. <strong>The exact stack we deploy for every BWS client.</strong></p>
+  </div>
 </div>
 
-What you just watched is running **24/7 on our own handyman site right now** — the same architecture (Telnyx voice agent + N8N automation + Airtable CRM + instant Telegram alerts) we deploy for every BWS client across Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, and Volusia County. Our **$497 setup** covers an agent like Erica, wired to your own phone number, your CRM, and your pocket — live inside a week. Read on for what she does in detail, what each piece costs, and how fast yours can be answering.
+<div class="aid-stat-bar">
+  <div class="aid-stat-bar-inner">
+    <div class="aid-stat-item">
+      <span class="num">24/7</span>
+      <span class="label">Coverage — nights, weekends, holidays</span>
+    </div>
+    <div class="aid-stat-item">
+      <span class="num">&lt; 3 sec</span>
+      <span class="label">From hangup to text alert on your phone</span>
+    </div>
+    <div class="aid-stat-item">
+      <span class="num">0</span>
+      <span class="label">Missed calls since deployment</span>
+    </div>
+  </div>
+</div>
 
----
+<hr>
 
 ## What AI Actually Does for a Daytona Beach Business
 
 Strip the buzzwords away and there are four things AI does that matter for a local business:
 
-### 1. Answers your phone when you can't
-You are on a roof, under a sink, in a meeting, on a date, asleep. The phone rings. AI picks up, speaks naturally, handles the call, and sends you the lead details by text and email before the call ends. Missed calls become captured leads.
-
-### 2. Replies to website visitors at 2 a.m.
-Someone lands on your site at midnight with a question about a dishwasher repair. If nobody answers within about 30 seconds, they close the tab and call the next result on Google. An AI chatbot engages them immediately, answers common questions, collects their info, and books the appointment.
-
-### 3. Follows up automatically
-Lead comes in. SMS goes out in 60 seconds. Email sequence fires over the next week. Reviews get requested after the job. Quiet leads get nurtured instead of forgotten in a CRM.
-
-### 4. Does the small repetitive tasks that drain your time
-Data entry between systems. Appointment reminders. Invoice follow-ups. Review requests. Report generation. All the stuff you keep meaning to systematize but never get around to.
+<div class="aid-card-grid">
+  <div class="aid-card">
+    <span class="num-badge">1</span>
+    <h3>Answers your phone when you can't</h3>
+    <p>You are on a roof, under a sink, in a meeting, on a date, asleep. The phone rings. AI picks up, speaks naturally, handles the call, and sends you the lead details by text and email before the call ends. Missed calls become captured leads.</p>
+  </div>
+  <div class="aid-card">
+    <span class="num-badge">2</span>
+    <h3>Replies to website visitors at 2 a.m.</h3>
+    <p>Someone lands on your site at midnight with a question about a dishwasher repair. If nobody answers within 30 seconds, they close the tab and call the next result on Google. An AI chatbot engages them immediately, answers common questions, collects their info, and books the appointment.</p>
+  </div>
+  <div class="aid-card">
+    <span class="num-badge">3</span>
+    <h3>Follows up automatically</h3>
+    <p>Lead comes in. SMS goes out in 60 seconds. Email sequence fires over the next week. Reviews get requested after the job. Quiet leads get nurtured instead of forgotten in a CRM.</p>
+  </div>
+  <div class="aid-card">
+    <span class="num-badge">4</span>
+    <h3>Handles the repetitive work</h3>
+    <p>Data entry between systems. Appointment reminders. Invoice follow-ups. Review requests. Report generation. All the stuff you keep meaning to systematize but never get around to.</p>
+  </div>
+</div>
 
 If you run a small or mid-size business in Daytona Beach, items 1 and 2 alone typically pay for the whole AI stack in the first month. The rest is upside.
 
----
+<div class="aid-pull-quote">
+"AI does not replace your team. It replaces the leads that were walking away because nobody was there to catch them."
+</div>
 
 ## AI Voice Agents for Daytona Beach — What We Build
 
@@ -174,144 +527,245 @@ Our AI voice agents run on [Telnyx](/services/ai-voice-systems/), a purpose-buil
 
 **What your AI voice agent can do out of the box:**
 
-- Answer 24/7 — no off-hours, no weekends, no missed calls
-- Greet callers with your custom greeting (English, Spanish, or bilingual)
-- Ask your qualifying questions (name, service needed, location, timeline, budget)
-- Book appointments directly to your Google Calendar
-- Transfer high-priority calls to your cell phone
-- Send you the lead summary by SMS, email, and Telegram within seconds of hangup
-- Log every call to Airtable or your CRM with full transcript
-- Learn from each call and get better at handling edge cases
+<div class="aid-card-grid">
+  <div class="aid-card">
+    <h3>📞 Always on</h3>
+    <p>Answer 24/7 — no off-hours, no weekends, no missed calls. Custom greeting in English, Spanish, or bilingual.</p>
+  </div>
+  <div class="aid-card">
+    <h3>🎯 Qualifies on the call</h3>
+    <p>Asks your qualifying questions — name, service, location, timeline, budget — and books appointments directly to your Google Calendar.</p>
+  </div>
+  <div class="aid-card">
+    <h3>📲 Instant handoff</h3>
+    <p>Transfers high-priority calls to your cell. Sends lead summary by SMS, email, and Telegram within seconds of hangup.</p>
+  </div>
+  <div class="aid-card">
+    <h3>🧠 Every call logged</h3>
+    <p>Full transcript stored in Airtable or your CRM. Learns from each call and gets better at handling edge cases over time.</p>
+  </div>
+</div>
 
-**What we are NOT:** We do not sell robotic press-1-for-sales menus. We do not do "chatbots that read from a script." The agent holds real conversations, handles questions it was not explicitly programmed for, and sounds human enough that most callers do not realize they are talking to AI until after the call.
+<div class="aid-callout">
+  <strong>Want to hear one right now?</strong> Call our DaytonaHandy agent live — no form, no appointment, just dial it.<br>
+  <a href="tel:386-384-8444" class="big-phone">📞 386-384-8444</a>
+</div>
+
+**What we are NOT:** we do not sell robotic press-1-for-sales menus or "chatbots that read from a script." The agent holds real conversations, handles questions it was not explicitly programmed for, and sounds human enough that most callers do not realize they are talking to AI until after the call.
 
 [Learn more about AI Voice Systems →](/services/ai-voice-systems/)
 
----
+<hr>
 
 ## AI Chatbots for Daytona Beach Websites
 
 Your website is open 24/7 whether you like it or not. When nobody is around to answer, AI chatbots fill the gap.
 
-**What an AI chatbot does for your Daytona Beach business:**
+<div class="aid-card-grid">
+  <div class="aid-card">
+    <h3>⏱ Proactive engagement</h3>
+    <p>Pops up a relevant greeting when a visitor has been on a page for 20+ seconds, instead of waiting for them to find your contact form.</p>
+  </div>
+  <div class="aid-card">
+    <h3>❓ Answers FAQs instantly</h3>
+    <p>Hours, service area, pricing, availability — handled immediately. No bouncing back to Google to find a competitor.</p>
+  </div>
+  <div class="aid-card">
+    <h3>📋 Captures the lead</h3>
+    <p>Qualifies the visitor's need (what service, when, where), collects name/phone/email, and sends the lead to your inbox or CRM.</p>
+  </div>
+  <div class="aid-card">
+    <h3>👋 Human handoff</h3>
+    <p>Seamlessly hands off to a human when you happen to be online — so the chatbot never gets in the way of a real conversation.</p>
+  </div>
+</div>
 
-- Pops up a relevant greeting when a visitor has been on a page for 20+ seconds
-- Answers FAQs instantly (hours, service area, pricing, availability)
-- Qualifies the visitor's need (what service, when, where)
-- Captures contact info (name, phone, email)
-- Sends the lead to your inbox, phone, or CRM immediately
-- Hands off to a human seamlessly if you happen to be online
-
-Best-case math: your existing website converts 2% of visitors to leads. A good AI chatbot pushes that to 4-6%. For a site getting 500 visitors a month, that is 10-20 additional leads per month — at no additional ad spend.
+**The math:** your existing website likely converts 2% of visitors to leads. A well-tuned AI chatbot pushes that to 4–6%. For a site getting 500 visitors a month, that is **10–20 additional leads per month — at no additional ad spend**.
 
 [Learn more about AI Chat & Messaging →](/services/ai-chat/)
 
----
+<hr>
 
 ## AI Automation for Daytona Beach — Beyond the Phone
 
 Voice and chat are the visible layer. Underneath, AI handles the plumbing:
 
-- **CRM automation** — Lead comes in, gets scored, assigned, sequenced, followed up. No manual triage. [More on CRM Automation](/services/crm-automation/)
-- **Lead routing** — Qualified leads go to you, unqualified ones go to a nurture sequence
-- **Review generation** — Automatic review requests sent to customers after the job, via the channel they prefer
-- **Booking management** — AI handles reschedules, reminders, and no-show recovery
-- **Content workflows** — For content-heavy sites, AI helps with drafts, SEO audits, and batch updates
+<div class="aid-card-grid">
+  <div class="aid-card">
+    <h3>🔄 CRM automation</h3>
+    <p>Lead comes in, gets scored, assigned, sequenced, followed up. No manual triage. <a href="/services/crm-automation/">More on CRM Automation →</a></p>
+  </div>
+  <div class="aid-card">
+    <h3>🎯 Lead routing</h3>
+    <p>Qualified leads go to you, unqualified ones go to a nurture sequence. Every lead is touched; only the good ones hit your inbox.</p>
+  </div>
+  <div class="aid-card">
+    <h3>⭐ Review generation</h3>
+    <p>Automatic review requests sent to customers after the job, via the channel they prefer — email, SMS, or both.</p>
+  </div>
+  <div class="aid-card">
+    <h3>📅 Booking management</h3>
+    <p>AI handles reschedules, reminders, and no-show recovery — so your calendar stays full without a coordinator.</p>
+  </div>
+</div>
 
 [Learn more about Marketing Automation →](/services/ai-automation/)
 
----
+<hr>
 
 ## Real Proof From Daytona Beach — Not Case Studies, Live Deployments
 
 AI is easy to demo. What matters is what it does in production. Here is what our AI stack actually runs on right now:
 
-**DaytonaHandy.com** — Erica the AI receptionist answers every call at 386-384-8444. Built on Telnyx Kimi-K2.5 + Flux transcription. Post-call async pipeline writes the lead to Airtable and fires a Telegram alert within 3 seconds of hangup. Zero missed calls since deployment.
+<div class="aid-card-grid">
+  <div class="aid-proof-card">
+    <span class="tag">Handyman · Daytona Beach</span>
+    <p class="site">DaytonaHandy.com</p>
+    <p><strong>Erica</strong> answers every call at 386-384-8444. Built on Telnyx Kimi-K2.5 + Flux transcription. Post-call async writes the lead to Airtable and fires a Telegram alert within 3 seconds of hangup. Zero missed calls since deployment.</p>
+  </div>
+  <div class="aid-proof-card">
+    <span class="tag">Bilingual · Travel</span>
+    <p class="site">SandosPromo.com</p>
+    <p><strong>Erica EN and Erica ES</strong> (separate bilingual agents) handle vacation club inquiries at 855-804-8381. Bookings are qualified and routed automatically. Seamless English and Spanish handling.</p>
+  </div>
+  <div class="aid-proof-card">
+    <span class="tag">Local service</span>
+    <p class="site">DaytonaBeachMassages.com</p>
+    <p>Lead capture automation on a 5-page site built for $12 that ranks position 3 for "foot massage daytona beach." Simple system, real results.</p>
+  </div>
+  <div class="aid-proof-card">
+    <span class="tag">Contractor · Client Build</span>
+    <p class="site">FLFenceAndScreen.com</p>
+    <p>Client build for Jeff at FL Fence & Screen. Lead capture, qualification, and routing to (386) 286-3262. Same production stack, delivered to a local contractor.</p>
+  </div>
+</div>
 
-**SandosPromo.com** — Erica EN and Erica ES (separate bilingual agents) handle vacation club inquiries at 855-804-8381. Books are qualified and routed automatically. AI handles English and Spanish callers seamlessly.
+<div class="aid-callout">
+If you want to actually hear the AI work, call <strong>386-384-8444</strong> right now. It will answer, even if I am asleep. That is not a sales demo. That is the production system.<br>
+<a href="/case-studies/" style="color:var(--blue,#1a365d);font-weight:700;">See all case studies →</a>
+</div>
 
-**DaytonaBeachMassages.com** — Lead capture automation running on a 5-page site built for $12 that ranks position 3 for "foot massage daytona beach." Simple system, real results.
-
-**FLFenceAndScreen.com** — Client build for a local fence and screen contractor. Lead capture, qualification, routing to Jeff at (386) 286-3262.
-
-If you want to actually hear the AI work, call **386-384-8444** right now. It will answer, even if I am asleep. That is not a sales demo. That is the production system.
-
-[See all case studies →](/case-studies/)
-
----
+<hr>
 
 ## How Much Does AI Cost for a Daytona Beach Business?
 
 The short answer: less than a part-time receptionist, more than doing nothing.
 
+<div class="aid-cost-wrap">
+
 | Item | One-time | Monthly |
 |---|---|---|
 | AI Voice Agent setup (complete) | $497 | — |
-| Telnyx usage (typical local business) | — | $30-150 |
+| Telnyx usage (typical local business) | — | $30–150 |
 | AI Chatbot setup | $297 | — |
-| Chatbot usage | — | $0-50 |
-| Lead automation (N8N workflows, CRM wiring) | $497-1,497 | — |
-| **Typical total first-month cost** | **$1,000-2,500** | **$30-200** |
+| Chatbot usage | — | $0–50 |
+| Lead automation (N8N workflows, CRM wiring) | $497–1,497 | — |
+| **Typical total first-month cost** | **$1,000–2,500** | **$30–200** |
 
-Compare that to the alternatives:
+</div>
 
-- **Missed-call cost**: 2 missed calls per week × $200 average job value × 52 weeks = **$20,800/year in lost revenue**
-- **Part-time receptionist**: $15/hour × 40 hours × 4.3 weeks = **$2,580/month**
-- **Answering service**: **$200-500/month** with human limitations and no after-hours coverage
+<div class="aid-card-grid">
+  <div class="aid-card">
+    <h3>🚫 Missed calls</h3>
+    <p>2 missed calls/week × $200 average job × 52 weeks = <strong>$20,800/yr in lost revenue</strong></p>
+  </div>
+  <div class="aid-card">
+    <h3>👤 Part-time receptionist</h3>
+    <p>$15/hr × 40 hrs × 4.3 weeks = <strong>$2,580/month</strong> — no nights or weekends</p>
+  </div>
+  <div class="aid-card">
+    <h3>📞 Answering service</h3>
+    <p><strong>$200–500/month</strong> with human limits and no after-hours coverage</p>
+  </div>
+  <div class="aid-card">
+    <h3>🤖 BWS AI stack</h3>
+    <p><strong>$497 setup</strong> + ~$50/month typical usage. On 24/7. Never calls in sick.</p>
+  </div>
+</div>
 
-AI does not replace your team. It replaces the leads that were walking away because nobody was there to catch them.
-
----
+<hr>
 
 ## AI Services by City — Volusia County Coverage
 
-The same AI stack deploys across every Volusia County market. Each city has its own dedicated landing page with local SEO alongside the AI offer:
+The same AI stack deploys across every Volusia County market. Each city has its own landing page with local SEO alongside the AI offer:
 
-- [Daytona Beach AI services and local SEO](/locations/daytona-beach/)
-- [Port Orange AI services and local SEO](/locations/port-orange/)
-- [Ormond Beach AI services and local SEO](/locations/ormond-beach/)
-- [New Smyrna Beach AI services and local SEO](/locations/new-smyrna-beach/)
-- [Ponce Inlet AI services and local SEO](/locations/ponce-inlet/)
+<div class="aid-city-grid">
+  <a href="/locations/daytona-beach/">Daytona Beach</a>
+  <a href="/locations/port-orange/">Port Orange</a>
+  <a href="/locations/ormond-beach/">Ormond Beach</a>
+  <a href="/locations/new-smyrna-beach/">New Smyrna Beach</a>
+  <a href="/locations/ponce-inlet/">Ponce Inlet</a>
+</div>
 
----
+<hr>
 
 ## Common Questions About AI for Daytona Beach Businesses
 
-### Will my customers know they are talking to AI?
-Some will, some won't. The better-built agents are good enough that casual callers rarely notice. We do not recommend pretending to be human — it is better practice to have the agent identify itself as a digital assistant when asked. Most customers are fine with it as long as the call is fast, accurate, and gets them what they need.
+<div class="aid-faq">
+  <details>
+    <summary>Will my customers know they are talking to AI?</summary>
+    <p>Some will, some won't. Well-built agents are good enough that casual callers rarely notice. We do not recommend pretending to be human — it is better practice to have the agent identify itself as a digital assistant when asked. Most customers are fine with it as long as the call is fast, accurate, and gets them what they need.</p>
+  </details>
+  <details>
+    <summary>What happens if AI can't handle a call?</summary>
+    <p>We build explicit transfer paths. When the AI hits a question outside its scope, it transfers to your cell phone or takes a detailed message and escalates by text immediately. No lost leads.</p>
+  </details>
+  <details>
+    <summary>Can I listen to my AI calls?</summary>
+    <p>Yes. Every call is recorded and transcribed. You can review the full audio, read the transcript, and tune the agent based on what you hear. Most businesses review the first 20–30 calls in the first week to dial the agent in, then check in weekly after that.</p>
+  </details>
+  <details>
+    <summary>Is my customer data safe?</summary>
+    <p>Yes. Calls run through Telnyx (SOC 2, HIPAA-eligible). Data is stored in systems you own — your Airtable, your CRM, your email — not in a third-party marketing database. You control the data, you can delete it at any time, and nothing gets sold or shared.</p>
+  </details>
+  <details>
+    <summary>What if I already have a receptionist or answering service?</summary>
+    <p>AI complements. Your receptionist handles in-person and high-complexity calls. AI handles overflow, after-hours, and web capture. You do not have to replace anyone — you fill the gaps where you are currently losing leads.</p>
+  </details>
+  <details>
+    <summary>Can AI handle Spanish-speaking callers?</summary>
+    <p>Yes. Our bilingual Spanish AI agents run in production on SandosPromo for vacation club inquiries. Same tech applies to any Volusia County business serving Spanish-speaking customers.</p>
+  </details>
+</div>
 
-### What happens if AI can't handle a call?
-We build explicit transfer paths. When the AI hits a question it cannot answer or a request outside its scope, it transfers to your cell phone or takes a detailed message and escalates to you by text immediately. No lost leads.
-
-### Can I listen to my AI calls?
-Yes. Every call is recorded and transcribed. You can review the full audio, read the transcript, and tune the agent based on what you hear. Most businesses review the first 20-30 calls in the first week to dial the agent in, then check in weekly after that.
-
-### Is my customer data safe?
-Yes. Calls run through Telnyx (SOC 2, HIPAA-eligible). Data is stored in systems you own — your Airtable, your CRM, your email — not in a third-party marketing database. You control the data, you can delete it at any time, and nothing gets sold or shared.
-
-### What if I already have a receptionist or answering service?
-AI complements. Your receptionist handles in-person and high-complexity calls. AI handles overflow, after-hours, and web capture. You do not have to replace anyone — you fill the gaps where you are currently losing leads.
-
-### Can AI handle Spanish-speaking callers?
-Yes. Our bilingual Spanish AI agents run in production on SandosPromo for vacation club inquiries. Same tech applies to any Volusia County business serving Spanish-speaking customers.
-
----
+<hr>
 
 ## Ready to Get AI Running in Your Daytona Beach Business?
 
 No pitch deck. No multi-month "AI readiness assessment." No $50,000 "transformation package." Just a straight conversation about what you need and whether AI actually helps.
 
-**Call:** [386-384-8445](tel:386-384-8445)  
-**Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)  
-**Or:** [Send me a message →](/contact/)
+<div class="aid-final-cta">
+  <a href="tel:386-384-8445" class="big-phone">📞 386-384-8445</a>
+  <div class="email-row">
+    or email <a href="mailto:contact@bowmanwebservices.com">contact@bowmanwebservices.com</a>
+  </div>
+</div>
+
+{{< contact-cta >}}
 
 Based in Port Orange. Serving Daytona Beach, Ormond Beach, New Smyrna Beach, Ponce Inlet, and the rest of Volusia County, Florida.
 
----
+<hr>
 
 ## Related Reading
 
-- [AI Phone Agents for Daytona Beach Small Businesses: A 2026 Guide](/blog/ai-phone-agents-daytona-beach-small-business/)
-- [How Volusia County Service Businesses Use AI to Answer Calls 24/7](/blog/volusia-county-ai-24-7-call-answering/)
-- [AI Appointment Setting Bots for Service Businesses](/blog/ai-appointment-setting-bots-for-service-businesses/)
-- [Case Study: DaytonaHandy.com — AI answering a live handyman business](/case-studies/daytona-handy/)
+<div class="aid-related">
+  <a href="/blog/ai-phone-agents-daytona-beach-small-business/">
+    <span class="label">Guide</span>
+    AI Phone Agents for Daytona Beach Small Businesses: A 2026 Guide
+  </a>
+  <a href="/blog/volusia-county-ai-24-7-call-answering/">
+    <span class="label">How-to</span>
+    How Volusia County Service Businesses Use AI to Answer Calls 24/7
+  </a>
+  <a href="/blog/ai-appointment-setting-bots-for-service-businesses/">
+    <span class="label">Article</span>
+    AI Appointment Setting Bots for Service Businesses
+  </a>
+  <a href="/case-studies/daytona-handy/">
+    <span class="label">Case Study</span>
+    DaytonaHandy.com — AI answering a live handyman business
+  </a>
+</div>
+
+</div>
