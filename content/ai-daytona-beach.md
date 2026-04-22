@@ -63,6 +63,14 @@ url: "/ai-daytona-beach/"
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "Do I need to change my phone number to use AI for my Daytona Beach business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not on day one. Most clients start with just an AI chat widget on their existing website, which never touches the phone system. The same AI can also be reached from links on Facebook, Instagram, LinkedIn, and Google Business Profile for additional testing before any call routing. When ready to route phone calls, there are two paths: port your existing number to Telnyx (preserves citations like Yelp, Google, and directory listings), or add a fresh Telnyx number that runs in parallel with your existing line so your brand number stays untouched while the AI proves itself. Bowman Web Services recommends the right path based on citation history and downtime tolerance."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "What is an AI voice agent and how does it help a Daytona Beach business?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -442,6 +450,154 @@ url: "/ai-daytona-beach/"
   .aid-stat-bar-inner { grid-template-columns: 1fr; gap: 1.5rem; }
   .aid-stat-item { padding: .25rem 0; }
 }
+
+/* 11. AI ROLLOUT LADDER (vertical stepper) */
+.aid-ladder {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  text-align: left;
+  position: relative;
+}
+.aid-ladder-step {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+  position: relative;
+}
+.aid-ladder-step:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 39px;
+  top: 80px;
+  bottom: -.25rem;
+  width: 2px;
+  background: var(--amber, #f59e0b);
+  opacity: .45;
+}
+.aid-ladder-num {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--blue, #1a365d);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 800;
+  flex-shrink: 0;
+  box-shadow: 0 6px 16px rgba(26,54,93,.28);
+  position: relative;
+  z-index: 1;
+  align-self: flex-start;
+}
+.aid-ladder-card {
+  background: #fff;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: var(--radius, 10px);
+  padding: 1.5rem 1.6rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+.aid-ladder-card .step-eyebrow {
+  display: block;
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--amber, #f59e0b);
+  margin-bottom: .4rem;
+}
+.aid-ladder-card h3 {
+  margin: 0 0 .65rem;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: var(--slate, #1f2937);
+}
+.aid-ladder-card p {
+  margin: 0 0 .55rem;
+  font-size: .95rem;
+  line-height: 1.6;
+}
+.aid-ladder-card p:last-child { margin-bottom: 0; }
+.aid-ladder-card ul {
+  margin: .5rem 0 0;
+  padding-inline-start: 1.25rem;
+  list-style-position: outside;
+  text-align: left;
+}
+.aid-ladder-card ul li {
+  font-size: .94rem;
+  line-height: 1.55;
+  margin-bottom: .3rem;
+}
+.aid-ladder-card .honest-note {
+  background: #fff7ed;
+  border-left: 4px solid var(--amber, #f59e0b);
+  padding: .7rem .9rem;
+  border-radius: 4px;
+  margin-top: .9rem;
+  font-size: .88rem;
+  line-height: 1.5;
+  color: #78350f;
+}
+
+@media (max-width: 620px) {
+  .aid-ladder-step { grid-template-columns: 60px 1fr; gap: 1rem; }
+  .aid-ladder-num { width: 60px; height: 60px; font-size: 1.5rem; }
+  .aid-ladder-step:not(:last-child)::before { left: 29px; top: 60px; }
+}
+
+/* 12. WEBSITE FLIP BONUS BAND */
+.aid-bonus-band {
+  background: linear-gradient(135deg, var(--blue, #1a365d) 0%, #2a4a7a 100%);
+  color: #fff;
+  border-radius: 14px;
+  padding: 2.5rem 2rem;
+  max-width: 1080px;
+  margin: 2.5rem auto;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(26,54,93,.2);
+}
+.aid-bonus-band h2 {
+  color: #fff;
+  margin: 0 0 .4rem;
+  font-size: clamp(1.45rem, 3.2vw, 1.85rem);
+  line-height: 1.25;
+}
+.aid-bonus-band .aid-bonus-eyebrow {
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  color: var(--amber, #f59e0b);
+  margin-bottom: .5rem;
+}
+.aid-bonus-band > p {
+  max-width: 720px;
+  margin: .5rem auto 1.5rem;
+  line-height: 1.6;
+  color: #e7edf7;
+}
+.aid-bonus-band > p strong { color: #fff; }
+.aid-bonus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  max-width: 940px;
+  margin: 1.25rem auto 0;
+}
+.aid-bonus-item {
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 10px;
+  padding: 1rem .9rem;
+  text-align: left;
+}
+.aid-bonus-item .icon { font-size: 1.4rem; display: block; margin-bottom: .3rem; }
+.aid-bonus-item strong { color: var(--amber, #f59e0b); font-size: .95rem; display: block; margin-bottom: .2rem; }
+.aid-bonus-item span { font-size: .88rem; line-height: 1.5; color: #e7edf7; }
 </style>
 
 <div class="aid-body">
@@ -613,6 +769,88 @@ Voice and chat are the visible layer. Underneath, AI handles the plumbing:
 
 <hr>
 
+## Your AI Rollout Path — Start Low-Risk, Climb to Full Coverage
+
+You don't have to flip your phone system on day one. Every BWS client starts somewhere simple, proves the AI on low-risk channels first, then climbs the ladder as they see what it can do.
+
+<div class="aid-ladder">
+  <div class="aid-ladder-step">
+    <div class="aid-ladder-num">1</div>
+    <div class="aid-ladder-card">
+      <span class="step-eyebrow">The safest start</span>
+      <h3>AI Chat Widget on Your Website</h3>
+      <p>The AI lives on your current site as a chat widget. Answers product and service questions, engages visitors who've been on the page for 20+ seconds, captures leads, and hands off to you in real time if you're online.</p>
+      <ul>
+        <li>Zero changes to your phone, number, or citations</li>
+        <li>Same-week go-live on your existing site</li>
+        <li>You get to listen to every conversation and tune the AI before it touches anything else</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="aid-ladder-step">
+    <div class="aid-ladder-num">2</div>
+    <div class="aid-ladder-card">
+      <span class="step-eyebrow">Let your audience test it</span>
+      <h3>AI Links Across Your Social Networks</h3>
+      <p>Same AI brain, now reachable from Facebook, Instagram bio, LinkedIn, Google Business Profile, and anywhere else your customers already find you. A single shareable link lets people chat with your AI from any platform.</p>
+      <ul>
+        <li>Customers interact wherever they already are — no app, no form, no hurdle</li>
+        <li>You get weeks of real-world testing in public before committing to a phone takeover</li>
+        <li>Every social conversation logs to the same CRM as chat and, eventually, calls</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="aid-ladder-step">
+    <div class="aid-ladder-num">3</div>
+    <div class="aid-ladder-card">
+      <span class="step-eyebrow">The goal</span>
+      <h3>AI Answering Your Phone 24/7</h3>
+      <p>Once the AI has proven itself on chat and social, we wire it to a phone line. How we do this depends on how your current number is set up:</p>
+      <ul>
+        <li><strong>You keep your existing number</strong> — we port it to Telnyx. Preserves every Google, Yelp, and directory citation if done right. Best for established businesses with heavy citation history.</li>
+        <li><strong>You get a fresh Telnyx number</strong> — faster to launch, runs in parallel to your existing line, and lets you route AI traffic separately from your brand number while you build trust with it.</li>
+      </ul>
+      <div class="honest-note"><strong>Straight talk:</strong> we can't promise phone takeover on day one for every business. If your existing number is deeply embedded in your SEO citations, the port takes planning. We'll walk you through the exact right path for your situation before anything moves.</div>
+    </div>
+  </div>
+
+  <div class="aid-ladder-step">
+    <div class="aid-ladder-num">4</div>
+    <div class="aid-ladder-card">
+      <span class="step-eyebrow">The backbone</span>
+      <h3>AI Becomes the Operating System of Your Business</h3>
+      <p>By this step, AI is answering every call, chat, and social DM — and that's only the front end. The same stack powers everything that runs behind the scenes:</p>
+      <ul>
+        <li>Monthly email sequences to past customers (reactivation, promotions, seasonal)</li>
+        <li>Automated review generation after every job completion</li>
+        <li>Booking reminders, reschedule handling, no-show recovery</li>
+        <li>Bilingual EN/ES support — same AI, separate voice agents per language</li>
+        <li>Cross-channel reporting: every touchpoint in one CRM, every month</li>
+      </ul>
+      <p>This is where the business transforms — not just "I don't miss calls," but "my whole operation runs tighter."</p>
+    </div>
+  </div>
+</div>
+
+<div class="aid-bonus-band">
+  <span class="aid-bonus-eyebrow">Bonus — included with every engagement</span>
+
+## Your Website Gets Flipped to Hugo at the Same Time
+
+<p style="text-align:center;">Most local businesses run a <strong>5- to 15-page WordPress site</strong> on shared hosting — slow, plugin-bloated, hacked in a year, and expensive to maintain. While we're building your AI stack, we flip the whole site over to the same lightning-fast Hugo + Netlify stack we run on every BWS property. <strong>Free with any 12-month engagement.</strong> $497 flat as a one-time stand-alone.</p>
+
+<div class="aid-bonus-grid">
+  <div class="aid-bonus-item"><span class="icon">⚡</span><strong>10–100× faster</strong><span>Static pages served from a global CDN. Lighthouse 95+.</span></div>
+  <div class="aid-bonus-item"><span class="icon">🎥</span><strong>Video + image heavy</strong><span>Run a video hero, galleries, case study reels — no plugin slowdown.</span></div>
+  <div class="aid-bonus-item"><span class="icon">🔐</span><strong>Zero maintenance</strong><span>No WordPress updates, no plugin conflicts, no hacked installs to clean up.</span></div>
+  <div class="aid-bonus-item"><span class="icon">📈</span><strong>SEO preserved</strong><span>Same domain, 301s where needed, every ranking kept or improved.</span></div>
+  <div class="aid-bonus-item"><span class="icon">🤖</span><strong>AI widget baked in</strong><span>Chat widget lives in the same codebase as the site — one system, not bolted-on.</span></div>
+  <div class="aid-bonus-item"><span class="icon">💰</span><strong>No hosting fees</strong><span>Netlify's free tier covers most local businesses. SiteGround bill — gone.</span></div>
+</div>
+</div>
+
 ## Real Proof From Daytona Beach — Not Case Studies, Live Deployments
 
 AI is easy to demo. What matters is what it does in production. Here is what our AI stack actually runs on right now:
@@ -742,6 +980,11 @@ The same AI stack deploys across every Volusia County market. Each city has its 
 ## Common Questions About AI for Daytona Beach Businesses
 
 <div class="aid-faq">
+  <details>
+    <summary>Do I need to change my phone number to use AI?</summary>
+    <p>Not on day one — and in many cases, not at all. Most clients start with just an <strong>AI chat widget on their website</strong>, which never touches the phone system. You can also make the same AI reachable from <strong>links on your social networks</strong> (Facebook, Instagram, LinkedIn, Google Business Profile) for more real-world testing before a single call is routed.</p>
+    <p>When you're ready to have AI answer the phone, there are two paths depending on your setup. If your existing number already carries citations (Yelp, Google, directories), we <strong>port it to Telnyx</strong> — preserving every citation if done right. Or you can <strong>get a fresh Telnyx number</strong> that runs in parallel with your existing line, which lets you launch faster and keep your brand number untouched while the AI proves itself. We'll recommend the right path based on your citation history and downtime tolerance.</p>
+  </details>
   <details>
     <summary>Will my customers know they are talking to AI?</summary>
     <p>Some will, some won't. Well-built agents are good enough that casual callers rarely notice. We do not recommend pretending to be human — it is better practice to have the agent identify itself as a digital assistant when asked. Most customers are fine with it as long as the call is fast, accurate, and gets them what they need.</p>
