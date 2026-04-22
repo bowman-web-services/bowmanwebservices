@@ -128,6 +128,26 @@ Bowman Web Services LLC builds AI voice agents, chatbots, and automation systems
 
 ---
 
+## Watch the AI Answer a Call — Live, Start to Finish
+
+Skip the sales pitch. Watch the system work on a real phone call to one of our own production sites. In this walkthrough I dial **DaytonaHandy.com** and let **Erica**, our AI voice receptionist, handle it start to finish. She picks up on the first ring, holds a natural two-way conversation, collects the caller's name, phone, email, and service address, logs every detail to the Airtable CRM, and fires a text alert to my phone the moment the call ends. No humans touched. No scripts read. No dropped leads.
+
+<div style="position:relative;max-width:900px;margin:2rem auto;aspect-ratio:16/9;border-radius:12px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.25);background:#000;">
+  <iframe
+    src="https://www.youtube.com/embed/GBFTutz75WE"
+    title="AI Voice Agent Live Demo — Bowman Web Services LLC, Daytona Beach"
+    style="position:absolute;inset:0;width:100%;height:100%;border:0;"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
+
+What you just watched is running **24/7 on our own handyman site right now** — the same architecture (Telnyx voice agent + N8N automation + Airtable CRM + instant Telegram alerts) we deploy for every BWS client across Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, and Volusia County. Our **$497 setup** covers an agent like Erica, wired to your own phone number, your CRM, and your pocket — live inside a week. Read on for what she does in detail, what each piece costs, and how fast yours can be answering.
+
+---
+
 ## What AI Actually Does for a Daytona Beach Business
 
 Strip the buzzwords away and there are four things AI does that matter for a local business:
