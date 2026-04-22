@@ -74,7 +74,7 @@ url: "/ai-daytona-beach/"
           "name": "How much does an AI voice agent cost for a small Daytona Beach business?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bowman Web Services offers a $497 setup package for a production-ready AI voice agent, plus usage fees based on call minutes through Telnyx. Typical monthly operating costs for a local service business range from $30 to $150 depending on call volume. Compare that to a part-time receptionist at $2,500-4,000 per month, or a 24/7 answering service at $200-500 per month with human limits."
+            "text": "Bowman Web Services pricing is deposit down plus a small monthly. AI Voice Agent setup is $497 deposit. The AI Chat + Voice combo bundle is $697 (saves 25%). On the monthly side, clients typically add Reputation Management at $197 per month and Google Business Profile posting at $97 per month, both cancel anytime. Telnyx voice usage is roughly $0.10 per minute, typically $30 to $150 per month for a local service business. A 30-day AI trial is available at no cost if the agent does not book at least 3 qualified leads in the first 30 days, and site migration is included free with any 12-month engagement. Compare the total to a part-time receptionist at $2,500-4,000 per month or a 24/7 answering service at $200-500 per month with human limits."
           }
         },
         {
@@ -649,20 +649,60 @@ If you want to actually hear the AI work, call <strong>386-384-8444</strong> rig
 
 ## How Much Does AI Cost for a Daytona Beach Business?
 
-The short answer: less than a part-time receptionist, more than doing nothing.
+**A deposit down gets you live. A small monthly keeps the system working for you.** No retainers, no hidden fees, no multi-year contracts. Every monthly service cancels anytime.
 
 <div class="aid-cost-wrap">
 
-| Item | One-time | Monthly |
-|---|---|---|
-| AI Voice Agent setup (complete) | $497 | — |
-| Telnyx usage (typical local business) | — | $30–150 |
-| AI Chatbot setup | $297 | — |
-| Chatbot usage | — | $0–50 |
-| Lead automation (N8N workflows, CRM wiring) | $497–1,497 | — |
-| **Typical total first-month cost** | **$1,000–2,500** | **$30–200** |
+| 💰 The Deposit — one-time, gets you live | Price |
+|---|---|
+| AI Voice Agent Setup (complete, owned by you) | **$497** |
+| **AI Chat + Voice Combo** — one AI brain on phone + site | **$697** *(saves 25%)* |
+| AI Chatbot only | $297 |
+| Lead Capture Automation (Airtable + N8N + Telegram) | $397 |
+| Hugo Website Build (up to 10 pages, no monthly fees) | $497 |
+| Domain + Site Combo (turnkey — site + email + GBP + Search Console) | $697 |
+| Local SEO Starter (3 installments, 90-day rank target) | $897 |
+| GBP Boost Bundle (Google Business Profile build-out) | $397 |
 
 </div>
+
+<div class="aid-cost-wrap">
+
+| 🔁 The Monthly — ongoing, cancel anytime | Price |
+|---|---|
+| **Reputation Management** — auto review requests, dispute filing, public review widget, monthly reports | **$197/mo** |
+| **GBP Posting** — monthly Google Business Profile content posts | **$97/mo** |
+| Telnyx voice usage (metered) — ~$0.10/min | ~$30–150/mo |
+| Chatbot usage (metered) | $0–50/mo |
+| **Performance SEO** — pay only when we rank you | $0 upfront |
+
+</div>
+
+<div class="aid-callout" style="background:#fff7ed;border-left-color:#f59e0b;">
+  <strong style="color:#92400e;">🎁 Risk reversal — so you can say yes today:</strong>
+  <ul style="margin:.5rem 0 0;padding-inline-start:1.25rem;line-height:1.75;">
+    <li><strong>30-Day AI Trial</strong> — if the agent doesn't book 3 qualified leads in the first 30 days, <strong>we eat the setup</strong>. You owe nothing.</li>
+    <li><strong>Free site migration</strong> — included with any 12-month engagement. WordPress, Wix, Squarespace, GoDaddy → lightning-fast Hugo, zero SEO loss.</li>
+  </ul>
+</div>
+
+### A typical Daytona Beach local-service engagement
+
+<div class="aid-cost-wrap">
+
+| What you get | One-time | Every month |
+|---|---|---|
+| AI Voice Agent + Chatbot (combo) | $697 | — |
+| Reputation Management | — | $197 |
+| GBP Posting | — | $97 |
+| Telnyx usage (typical) | — | ~$50 |
+| **Total** | **$697 deposit** | **~$344/month** |
+
+</div>
+
+Over a year that's **~$4,800 in a working AI + reputation + GBP system** — answering every call 24/7, filling your Google Business Profile, and building review velocity while you do the work that actually pays.
+
+### What you'd pay for the alternative
 
 <div class="aid-card-grid">
   <div class="aid-card">
@@ -671,15 +711,15 @@ The short answer: less than a part-time receptionist, more than doing nothing.
   </div>
   <div class="aid-card">
     <h3>👤 Part-time receptionist</h3>
-    <p>$15/hr × 40 hrs × 4.3 weeks = <strong>$2,580/month</strong> — no nights or weekends</p>
+    <p>$15/hr × 40 hrs × 4.3 weeks = <strong>$2,580/month</strong> — no nights, no weekends, sick days happen</p>
   </div>
   <div class="aid-card">
     <h3>📞 Answering service</h3>
-    <p><strong>$200–500/month</strong> with human limits and no after-hours coverage</p>
+    <p><strong>$200–500/month</strong> with human limits, no CRM integration, no after-hours Spanish coverage</p>
   </div>
   <div class="aid-card">
-    <h3>🤖 BWS AI stack</h3>
-    <p><strong>$497 setup</strong> + ~$50/month typical usage. On 24/7. Never calls in sick.</p>
+    <h3>🤖 BWS combo stack</h3>
+    <p><strong>$697 deposit + ~$344/mo.</strong> On 24/7. Never calls in sick. Every lead logged. Reviews auto-requested. GBP always fresh.</p>
   </div>
 </div>
 
