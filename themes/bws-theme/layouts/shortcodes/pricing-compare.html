@@ -1,0 +1,192 @@
+{{/*
+  Pricing Headline — the big comparison chart at the top of /pricing/
+  Renders Clean Slate + Lead Machine + Resort as a three-column family view,
+  each family with its tier breakdown.
+  Data source: site.Data.pricing.packages
+*/}}
+
+{{ $p := site.Data.pricing }}
+
+<style>
+.price-hero {
+  background: linear-gradient(180deg, var(--slate) 0%, #1e293b 100%);
+  color: var(--white);
+  padding: 3rem 0 2rem;
+  margin: 0 -1rem 0;
+  border-radius: 12px;
+}
+.price-hero-inner { max-width: 1000px; margin: 0 auto; padding: 0 1.5rem; }
+.price-hero h2 { color: var(--white); font-size: 2.1rem; margin-bottom: 0.4rem; }
+.price-hero p { color: rgba(255,255,255,0.8); font-size: 1.05rem; margin: 0; }
+
+.pkg-families { display: grid; grid-template-columns: 1fr; gap: 2.5rem; margin-top: 2rem; }
+@media (min-width: 900px) {
+  .pkg-families { grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem; }
+}
+
+.pkg-family {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+.pkg-family-head { border-bottom: 2px solid var(--border-light); padding-bottom: 1rem; margin-bottom: 1.25rem; }
+.pkg-family-head h3 { font-size: 1.5rem; margin: 0 0 0.35rem; color: var(--slate); }
+.pkg-family-head .tagline { color: var(--text-mid); font-size: 0.95rem; font-style: italic; margin: 0; }
+
+.pkg-tier-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--border-light);
+  align-items: center;
+}
+.pkg-tier-row:last-child { border-bottom: 0; }
+.pkg-tier-name {
+  font-weight: 700;
+  color: var(--slate);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+}
+.pkg-tier-name .pop-badge {
+  display: inline-block;
+  background: var(--amber);
+  color: var(--slate);
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-left: 0.4rem;
+  vertical-align: middle;
+  letter-spacing: 0.02em;
+}
+.pkg-tier-price { text-align: right; font-size: 0.92rem; color: var(--text-mid); line-height: 1.3; }
+.pkg-tier-price strong { color: var(--slate); font-weight: 700; }
+.pkg-tier-term { display: block; font-size: 0.78rem; color: var(--text-light); margin-top: 2px; }
+
+.pkg-family-cta {
+  margin-top: auto;
+  padding-top: 1.5rem;
+}
+.pkg-family-cta a {
+  display: block;
+  text-align: center;
+  background: var(--amber);
+  color: var(--slate);
+  font-weight: 700;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: all var(--transition);
+}
+.pkg-family-cta a:hover { background: var(--amber-hover); transform: translateY(-1px); }
+.pkg-family-cta a.outline { background: transparent; color: var(--slate); border: 2px solid var(--slate); }
+.pkg-family-cta a.outline:hover { background: var(--slate); color: var(--white); }
+
+.pkg-family-note {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-top: 0.75rem;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.price-footnote {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--blue-light);
+  border-left: 4px solid var(--blue);
+  border-radius: 6px;
+  font-size: 0.92rem;
+  color: var(--text);
+}
+</style>
+
+<div class="price-hero">
+  <div class="price-hero-inner">
+    <h2>The Packages</h2>
+    <p>Pick the family that fits where your business is right now. Upgrade anytime.</p>
+  </div>
+</div>
+
+<div class="pkg-families">
+
+  {{/* ---------- CLEAN SLATE ---------- */}}
+  {{ with $p.packages.clean_slate }}
+  <div class="pkg-family">
+    <div class="pkg-family-head">
+      <h3>{{ .name }}</h3>
+      <p class="tagline">{{ .tagline }}</p>
+    </div>
+    {{ range .tiers }}
+    <div class="pkg-tier-row">
+      <div class="pkg-tier-name">{{ .name }}{{ if .most_popular }}<span class="pop-badge">POPULAR</span>{{ end }}</div>
+      <div class="pkg-tier-price">
+        <strong>${{ lang.FormatNumber 0 .setup }}</strong> setup<br>
+        <strong>${{ lang.FormatNumber 0 .monthly }}/mo</strong>
+        <span class="pkg-tier-term">{{ .term_months }}-mo min</span>
+      </div>
+    </div>
+    {{ end }}
+    <div class="pkg-family-cta">
+      <a href="{{ .hub_url }}">See Clean Slate Details →</a>
+    </div>
+  </div>
+  {{ end }}
+
+  {{/* ---------- LEAD MACHINE ---------- */}}
+  {{ with $p.packages.lead_machine }}
+  <div class="pkg-family">
+    <div class="pkg-family-head">
+      <h3>{{ .name }}</h3>
+      <p class="tagline">{{ .tagline }}</p>
+    </div>
+    {{ range .tiers }}
+    <div class="pkg-tier-row">
+      <div class="pkg-tier-name">{{ .name }}{{ if .most_popular }}<span class="pop-badge">POPULAR</span>{{ end }}</div>
+      <div class="pkg-tier-price">
+        <strong>${{ lang.FormatNumber 0 .setup }}</strong> setup<br>
+        {{ if .monthly_label }}<strong>{{ .monthly_label }}</strong>{{ else }}<strong>${{ lang.FormatNumber 0 .monthly }}/mo</strong>{{ end }}
+        <span class="pkg-tier-term">{{ .term_months }}-mo min{{ if .ad_spend_cap }} · ${{ lang.FormatNumber 0 .ad_spend_cap }} ad cap{{ end }}</span>
+      </div>
+    </div>
+    {{ end }}
+    <div class="pkg-family-cta">
+      <a href="{{ .hub_url }}">See Lead Machine Details →</a>
+    </div>
+  </div>
+  {{ end }}
+
+  {{/* ---------- RESORT ---------- */}}
+  {{ with $p.packages.resort }}
+  <div class="pkg-family">
+    <div class="pkg-family-head">
+      <h3>{{ .name }}</h3>
+      <p class="tagline">{{ .tagline }}</p>
+    </div>
+    {{ range .tiers }}
+    <div class="pkg-tier-row">
+      <div class="pkg-tier-name">{{ .name }}</div>
+      <div class="pkg-tier-price">
+        <strong>${{ lang.FormatNumber 0 .setup }}{{ if .setup_plus }}+{{ end }}</strong> setup<br>
+        <strong>${{ lang.FormatNumber 0 .monthly }}{{ if .monthly_plus }}+{{ end }}/mo</strong>
+        <span class="pkg-tier-term">{{ .term_months }}-mo min</span>
+      </div>
+    </div>
+    {{ end }}
+    <div class="pkg-family-cta">
+      <a href="{{ .hub_url }}" class="outline"{{ if .external }} target="_blank" rel="noopener"{{ end }}>Visit Resort Site →</a>
+    </div>
+    <p class="pkg-family-note">Resort Revenue Engine is its own brand on a dedicated site.</p>
+  </div>
+  {{ end }}
+
+</div>
+
+<div class="price-footnote">
+  <strong>Upgrade path:</strong> {{ $p.meta.upgrade_rule }}<br>
+  <strong>About ad spend:</strong> {{ $p.meta.ad_spend_note }}
+</div>
