@@ -1,0 +1,136 @@
+{{/*
+  Premium Engagements — the "call me, don't shop me" section
+  Renders Onsite and Growth Partner as call-to-action cards.
+  Data source: site.Data.pricing.premium
+*/}}
+
+{{ $p := site.Data.pricing }}
+
+<style>
+.prem-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin: 1rem 0 0;
+}
+@media (min-width: 800px) {
+  .prem-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.prem-card {
+  background: linear-gradient(160deg, var(--slate) 0%, #1a2540 100%);
+  color: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius);
+  position: relative;
+  overflow: hidden;
+}
+.prem-card::before {
+  content: "";
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 160px;
+  height: 160px;
+  background: radial-gradient(circle, rgba(245,189,31,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.prem-card h3 {
+  color: var(--white);
+  font-size: 1.6rem;
+  margin: 0 0 0.35rem;
+  position: relative;
+  z-index: 1;
+}
+.prem-card .prem-tagline {
+  color: #f5bd1f;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+  position: relative;
+  z-index: 1;
+}
+
+.prem-card .prem-best {
+  color: rgba(255,255,255,0.85);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.prem-card ul.prem-scales {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 1.25rem;
+  position: relative;
+  z-index: 1;
+}
+.prem-card ul.prem-scales li {
+  padding: 0.7rem 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+.prem-card ul.prem-scales li:first-child { border-top: 1px solid rgba(255,255,255,0.15); }
+.prem-card ul.prem-scales strong { color: #f5bd1f; }
+
+.prem-card .prem-note {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.65);
+  font-style: italic;
+  margin: 0 0 1.25rem;
+  line-height: 1.5;
+  position: relative;
+  z-index: 1;
+}
+
+.prem-card .prem-cta {
+  display: inline-block;
+  background: var(--amber);
+  color: var(--slate);
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-decoration: none;
+  transition: all var(--transition);
+  position: relative;
+  z-index: 1;
+}
+.prem-card .prem-cta:hover {
+  background: var(--amber-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(245,189,31,0.3);
+}
+</style>
+
+<div class="prem-grid">
+
+  {{ with $p.premium.onsite }}
+  <div class="prem-card">
+    <h3>{{ .name }}</h3>
+    <p class="prem-tagline">{{ .tagline }}</p>
+    <p class="prem-best">{{ .best_for }}</p>
+    <ul class="prem-scales">
+      {{ range .scales }}
+      <li><strong>{{ .name }}:</strong> {{ .blurb }}</li>
+      {{ end }}
+    </ul>
+    <p class="prem-note">{{ .note }}</p>
+    <a href="{{ .page_url }}" class="prem-cta">{{ .cta }} →</a>
+  </div>
+  {{ end }}
+
+  {{ with $p.premium.growth_partner }}
+  <div class="prem-card">
+    <h3>{{ .name }}</h3>
+    <p class="prem-tagline">{{ .tagline }}</p>
+    <p class="prem-best">{{ .best_for }}</p>
+    <p class="prem-note" style="margin-top: 1rem;">{{ .note }}</p>
+    <a href="{{ .page_url }}" class="prem-cta">{{ .cta }} →</a>
+  </div>
+  {{ end }}
+
+</div>
