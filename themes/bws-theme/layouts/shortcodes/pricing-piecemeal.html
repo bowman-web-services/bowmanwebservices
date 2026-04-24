@@ -1,0 +1,226 @@
+{{/*
+  Piecemeal Pricing — the à la carte bottom section
+  Renders each service category as a titled block with tier pricing table.
+  Data source: site.Data.pricing.piecemeal
+*/}}
+
+{{ $p := site.Data.pricing }}
+
+<style>
+.pm-section { margin-top: 2.25rem; }
+
+.pm-block {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.5rem 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.pm-block-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.5rem;
+}
+.pm-block-head h3 {
+  font-size: 1.4rem;
+  margin: 0;
+  color: var(--slate);
+}
+.pm-block-head .pm-learn {
+  font-size: 0.88rem;
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+.pm-block-head .pm-learn:hover { text-decoration: underline; }
+
+.pm-blurb {
+  color: var(--text-mid);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin: 0 0 1rem;
+}
+
+.pm-tiers {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+@media (min-width: 700px) {
+  .pm-tiers { grid-template-columns: 1fr 1fr; }
+}
+
+.pm-tier {
+  background: var(--off-white);
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem 1rem;
+  align-items: start;
+}
+.pm-tier-name {
+  font-weight: 700;
+  color: var(--slate);
+  font-size: 0.98rem;
+  grid-column: 1;
+}
+.pm-tier-price {
+  font-weight: 700;
+  color: var(--green);
+  font-size: 0.98rem;
+  white-space: nowrap;
+  grid-column: 2;
+  text-align: right;
+}
+.pm-tier-detail {
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  line-height: 1.5;
+  grid-column: 1 / -1;
+  margin-top: 0.15rem;
+}
+
+.pm-eval-note {
+  background: var(--green-light);
+  border-left: 4px solid var(--green);
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  margin: 1rem 0 2rem;
+  color: var(--text);
+}
+</style>
+
+<div class="pm-section">
+
+<div class="pm-eval-note">
+<strong>Not sure what you need?</strong> Before buying à la carte, book a free strategy call. What moves the needle depends on where your site is right now. Sometimes you need citations. Sometimes you need links. Sometimes you need nothing but better content. I'll tell you straight.
+</div>
+
+{{/* ---------- CITATIONS ---------- */}}
+{{ with $p.piecemeal.citations }}
+<div class="pm-block">
+  <div class="pm-block-head">
+    <h3>{{ .name }}</h3>
+    <a href="{{ .page_url }}" class="pm-learn">Learn more →</a>
+  </div>
+  <p class="pm-blurb">{{ .blurb }}</p>
+  <div class="pm-tiers">
+    {{ range .tiers }}
+    <div class="pm-tier">
+      <div class="pm-tier-name">{{ .name }}</div>
+      <div class="pm-tier-price">{{ .price }}</div>
+      <div class="pm-tier-detail">{{ .detail }}</div>
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}
+
+{{/* ---------- LINK BUILDING ---------- */}}
+{{ with $p.piecemeal.link_building }}
+<div class="pm-block">
+  <div class="pm-block-head">
+    <h3>{{ .name }}</h3>
+    <a href="{{ .page_url }}" class="pm-learn">Learn more →</a>
+  </div>
+  <p class="pm-blurb">{{ .blurb }}</p>
+  <div class="pm-tiers">
+    {{ range .tiers }}
+    <div class="pm-tier">
+      <div class="pm-tier-name">{{ .name }}</div>
+      <div class="pm-tier-price">{{ .price }}</div>
+      <div class="pm-tier-detail">{{ .detail }}</div>
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}
+
+{{/* ---------- CONTENT ---------- */}}
+{{ with $p.piecemeal.content }}
+<div class="pm-block">
+  <div class="pm-block-head">
+    <h3>{{ .name }}</h3>
+    <a href="{{ .page_url }}" class="pm-learn">Learn more →</a>
+  </div>
+  <p class="pm-blurb">{{ .blurb }}</p>
+  <div class="pm-tiers">
+    {{ range .tiers }}
+    <div class="pm-tier">
+      <div class="pm-tier-name">{{ .name }}</div>
+      <div class="pm-tier-price">{{ .price }}</div>
+      <div class="pm-tier-detail">{{ .detail }}</div>
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}
+
+{{/* ---------- TECHNICAL SEO ---------- */}}
+{{ with $p.piecemeal.technical_seo }}
+<div class="pm-block">
+  <div class="pm-block-head">
+    <h3>{{ .name }}</h3>
+    <a href="{{ .page_url }}" class="pm-learn">Learn more →</a>
+  </div>
+  <p class="pm-blurb">{{ .blurb }}</p>
+  <div class="pm-tiers">
+    {{ range .tiers }}
+    <div class="pm-tier">
+      <div class="pm-tier-name">{{ .name }}</div>
+      <div class="pm-tier-price">{{ .price }}</div>
+      <div class="pm-tier-detail">{{ .detail }}</div>
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}
+
+{{/* ---------- GBP ---------- */}}
+{{ with $p.piecemeal.gbp }}
+<div class="pm-block">
+  <div class="pm-block-head">
+    <h3>{{ .name }}</h3>
+    <a href="{{ .page_url }}" class="pm-learn">Learn more →</a>
+  </div>
+  <p class="pm-blurb">{{ .blurb }}</p>
+  <div class="pm-tiers">
+    {{ range .tiers }}
+    <div class="pm-tier">
+      <div class="pm-tier-name">{{ .name }}</div>
+      <div class="pm-tier-price">{{ .price }}</div>
+      <div class="pm-tier-detail">{{ .detail }}</div>
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}
+
+{{/* ---------- AI ADD-ONS ---------- */}}
+{{ with $p.piecemeal.ai_addons }}
+<div class="pm-block">
+  <div class="pm-block-head">
+    <h3>{{ .name }}</h3>
+    <a href="{{ .page_url }}" class="pm-learn">Learn more →</a>
+  </div>
+  <p class="pm-blurb">{{ .blurb }}</p>
+  <div class="pm-tiers">
+    {{ range .tiers }}
+    <div class="pm-tier">
+      <div class="pm-tier-name">{{ .name }}</div>
+      <div class="pm-tier-price">{{ .price }}</div>
+      <div class="pm-tier-detail">{{ .detail }}</div>
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}
+
+</div>
