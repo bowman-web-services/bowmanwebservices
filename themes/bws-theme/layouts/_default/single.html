@@ -26,4 +26,9 @@
 {{ if .Params.chat_enabled }}
     {{ partial "project-chat.html" . }}
 {{ end }}
+
+{{/* Service schema — auto-fires on any /services/* leaf page */}}
+{{ if eq .Section "services" }}
+    {{ partial "schema-service.html" . }}
+{{ end }}
 {{ end }}
