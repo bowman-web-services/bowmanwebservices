@@ -1,6 +1,6 @@
 ---
 title: "Local SEO Services in New Smyrna Beach, Florida"
-description: "Local SEO services in New Smyrna Beach, FL from Bowman Web Services LLC. AI voice agents, lead generation, performance-based pricing. 15+ years SEO experience. Call 386-384-8445."
+description: "Local SEO services in New Smyrna Beach, FL from Bowman Web Services. AI voice agents, lead gen, performance-based pricing. 15+ years experience. 386-384-8445."
 draft: false
 hero_subtitle: "Local SEO, AI Voice Agents & Lead Generation for New Smyrna Beach Businesses"
 keywords: ["local seo services new smyrna beach florida", "new smyrna beach seo", "seo company new smyrna beach", "local seo new smyrna beach", "ai agent new smyrna beach", "seo agency new smyrna beach"]

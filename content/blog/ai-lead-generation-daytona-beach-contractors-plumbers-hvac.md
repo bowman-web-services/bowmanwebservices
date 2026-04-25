@@ -3,7 +3,7 @@ title: "AI Lead Generation for Daytona Beach Contractors, Plumbers, and HVAC"
 date: 2026-04-21T12:10:00-04:00
 lastmod: 2026-04-21T12:10:00-04:00
 draft: false
-description: "How Daytona Beach contractors, plumbers, and HVAC companies are using AI to capture leads around the clock. The stack, the cost, and what works in Volusia County's competitive trades market."
+description: "How Daytona Beach contractors, plumbers, and HVAC companies are using AI to capture leads 24/7. The stack, the cost, and what works in Volusia County."
 keywords:
   - ai lead generation daytona beach
   - ai leads contractors florida

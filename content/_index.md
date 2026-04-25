@@ -1,6 +1,6 @@
 ---
 title: "Bowman Web Services LLC"
-description: "AI-powered websites + 24/7 phone agents + lead automation for local businesses and resorts. Your phone rings, my AI answers, you close the deal. Built and run by one operator with 25+ years of experience."
+description: "AI-powered websites, 24/7 AI phone agents, and lead automation for local businesses and resorts. Built and run by one operator with 25+ years experience."
 draft: false
 ---
 

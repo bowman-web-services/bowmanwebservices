@@ -3,7 +3,7 @@ title: "LinkedIn Recruiter Spam Epidemic: How AI Outreach Tools Are Destroying P
 date: 2026-04-15T00:01:00-04:00
 lastmod: 2026-04-15T00:01:00-04:00
 draft: false
-description: "20 fake recruiter emails in 7 days. Documented evidence of how AI outreach tools flood LinkedIn with spam, impersonation, and resume harvesting targeting job seekers."
+description: "20 fake recruiter emails in 7 days. Documented evidence of how AI outreach tools flood LinkedIn with spam, impersonation, and resume harvesting."
 keywords:
   - LinkedIn recruiter spam
   - fake recruiter emails LinkedIn

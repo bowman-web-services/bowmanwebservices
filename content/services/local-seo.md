@@ -1,6 +1,6 @@
 ---
 title: "Local SEO"
-description: "Rank in your city for the services you offer. Map pack and organic."
+description: "Rank in your city for the services you offer. Google Map pack and organic search optimization for local Daytona Beach and Volusia County service businesses."
 icon: "📍"
 weight: 6
 hero_subtitle: "Dominate Your City on Google"

@@ -3,7 +3,7 @@ title: "AI Appointment Setting Bots for Service Businesses: What Works in 2026"
 date: 2026-04-07T10:00:00-04:00
 lastmod: 2026-04-07T10:00:00-04:00
 draft: false
-description: "AI appointment setting bots handle inbound calls 24/7, qualify leads, and book jobs automatically. Here's what actually works for home service businesses in 2026 — and how to deploy one."
+description: "AI appointment setting bots handle inbound calls 24/7, qualify leads, and book jobs automatically. What works for home service businesses in 2026."
 keywords:
   - ai appointment setting bot
   - ai appointment setting for service businesses

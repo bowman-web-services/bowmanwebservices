@@ -3,7 +3,7 @@ title: "AI Phone Agents for Daytona Beach Small Businesses: A 2026 Guide"
 date: 2026-04-20T12:00:00-04:00
 lastmod: 2026-04-20T12:00:00-04:00
 draft: false
-description: "Complete 2026 guide to AI phone agents for Daytona Beach small businesses: what they cost, how they work, what they replace, and why Volusia County service businesses are adopting them."
+description: "Complete 2026 guide to AI phone agents for Daytona Beach small businesses — cost, how they work, what they replace, and why Volusia operators are adopting them."
 keywords:
   - ai phone agent daytona beach
   - ai receptionist daytona beach

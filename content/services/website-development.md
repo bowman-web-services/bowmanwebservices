@@ -1,6 +1,6 @@
 ---
 title: "Website Development"
-description: "Fast, secure websites built on modern technology. No WordPress bloat."
+description: "Fast, secure websites built on modern Hugo and Netlify technology. No WordPress bloat, no plugins to break, no monthly hosting hostage situations."
 icon: "💻"
 weight: 7
 hero_subtitle: "Fast, Secure Sites That Google Loves"

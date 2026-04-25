@@ -1,6 +1,6 @@
 ---
 title: "Services"
-description: "AI-powered marketing services for local businesses, regional brands, and hotel/resort operators. SEO, automation, lead generation, AI voice agents, and direct booking recovery."
+description: "AI marketing services for local businesses, regional brands, and hotel/resort operators — SEO, automation, lead gen, AI voice agents, direct booking recovery."
 hero_subtitle: "Three Tiers. One Operator. AI-Powered Results."
 draft: false
 ---

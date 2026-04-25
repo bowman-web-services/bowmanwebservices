@@ -1,6 +1,6 @@
 ---
 title: "The Clean Slate"
-description: "BWS Clean Slate pricing — Escape, Escape+, and Escape Pro. Get off WordPress, stop overpaying SiteGround, and land on a modern site starting at $497 setup / $97 per month."
+description: "BWS Clean Slate pricing — Escape, Escape+, and Escape Pro. Get off WordPress and onto a fast modern site, starting at $497 setup / $97 per month."
 draft: false
 hero_subtitle: "Get off WordPress. Keep your site live. Stop overpaying for something that barely works."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "BWS Onsite"
-description: "Hands-on, on-location installation of the full BWS stack. Tom travels to your business to install, configure, and train on your website, AI agents, and automation — all in person. Quote-only engagement."
+description: "On-location installation of the full BWS stack. Tom travels to your business to install, configure, and train on your website, AI agents, and automation."
 draft: false
 hero_subtitle: "Fly me out. I install the whole stack in person."
 ---

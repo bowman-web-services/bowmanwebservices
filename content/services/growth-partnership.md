@@ -1,6 +1,6 @@
 ---
 title: "BWS Growth Partner"
-description: "Fractional CMO engagement from Bowman Web Services. Long-term marketing partnership for founders and operators — blended monthly fee plus performance equity. Application-only."
+description: "Fractional CMO engagement from Bowman Web Services. Long-term marketing partnership for founders and operators — blended monthly fee plus performance equity."
 draft: false
 hero_subtitle: "Fractional CMO. Blended fee. Performance equity."
 ---

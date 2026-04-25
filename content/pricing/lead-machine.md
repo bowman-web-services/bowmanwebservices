@@ -1,6 +1,6 @@
 ---
 title: "The Lead Machine"
-description: "BWS Lead Machine pricing — Core, Plus, Max, and Rush tiers. AI voice agents, SEO, lead generation, and paid ad management. Starting at $999 setup / $999 per month."
+description: "BWS Lead Machine pricing — Core, Plus, Max, and Rush tiers. AI voice agents, SEO, and lead gen. Starts at $999 setup / $999 per month."
 draft: false
 hero_subtitle: "The flagship. AI + SEO + Lead Gen. Makes the phone ring."
 ---

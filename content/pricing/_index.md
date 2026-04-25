@@ -1,6 +1,6 @@
 ---
 title: "Pricing"
-description: "Transparent pricing for Bowman Web Services. Clean Slate WordPress escapes, Lead Machine AI + SEO packages, Resort Revenue Engine, premium on-site engagements, and à la carte services."
+description: "Transparent pricing for Bowman Web Services — Clean Slate WordPress escapes, Lead Machine AI + SEO, Resort Revenue Engine, and on-site engagements."
 draft: false
 hero_subtitle: "Straight Talk. Real Numbers. No Hidden Fees."
 ---

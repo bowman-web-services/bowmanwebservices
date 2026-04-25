@@ -1,6 +1,6 @@
 ---
 title: "Portfolio — Every BWS Property"
-description: "20+ websites. 4,000+ pages. Zero ad spend. Built and managed by one person with AI. Browse the full Bowman Web Services portfolio across local business, regional brands, and hotel/resort verticals."
+description: "20+ websites. 4,000+ pages. Zero ad spend. Built and managed by one person with AI — across local business, regional brands, and hotel/resort verticals."
 hero_subtitle: "20+ Websites. 4,000+ Pages. One Person. Zero Ad Spend."
 ---
 

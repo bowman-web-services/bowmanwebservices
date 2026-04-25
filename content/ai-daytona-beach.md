@@ -1,6 +1,6 @@
 ---
 title: "AI for Daytona Beach Businesses: Voice Agents, Chatbots & Automation"
-description: "AI phone agents, chatbots, and business automation for Daytona Beach, Port Orange, and Volusia County. 24/7 call answering, lead capture, CRM automation — built by Bowman Web Services."
+description: "AI phone agents, chatbots, and business automation for Daytona Beach, Port Orange, and Volusia County. 24/7 call answering and lead capture by BWS."
 draft: false
 hero_subtitle: "AI Voice Agents, Chatbots & Business Automation — Built Locally, Running 24/7"
 keywords:

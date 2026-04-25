@@ -3,7 +3,7 @@ title: "How Volusia County Service Businesses Use AI to Answer Calls 24/7"
 date: 2026-04-20T13:00:00-04:00
 lastmod: 2026-04-20T13:00:00-04:00
 draft: false
-description: "Volusia County service businesses are deploying AI voice agents to capture every call — including the ones coming in at 2 a.m. Real numbers, real deployments, and what it takes to set up in 2026."
+description: "Volusia County service businesses are deploying AI voice agents to capture every call — including 2 a.m. ones. Real numbers, deployments, and setup in 2026."
 keywords:
   - ai volusia county
   - 24 7 ai answering service

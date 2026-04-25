@@ -3,7 +3,7 @@ title: "AI-Powered Websites for Daytona Beach Businesses: What It Costs and What
 date: 2026-04-21T12:20:00-04:00
 lastmod: 2026-04-21T12:20:00-04:00
 draft: false
-description: "What an AI-powered website actually is for a Daytona Beach business in 2026: chat widgets, voice agents, smart forms, auto-follow-up. Real costs, real features, real examples from Volusia County deployments."
+description: "What an AI-powered website actually is for a Daytona Beach business in 2026 — chat widgets, voice agents, smart forms, auto follow-up, real costs."
 keywords:
   - ai powered website daytona beach
   - ai website florida small business

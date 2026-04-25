@@ -3,7 +3,7 @@ title: "AI Chatbots vs AI Voice Agents: Which One Does Your Florida Business Nee
 date: 2026-04-21T12:00:00-04:00
 lastmod: 2026-04-21T12:00:00-04:00
 draft: false
-description: "AI chatbot or AI voice agent? A plain-English comparison for Daytona Beach and Volusia County small businesses: what each one does, what they cost, and which one fits your lead flow."
+description: "AI chatbot or AI voice agent? A plain-English comparison for Daytona Beach and Volusia County businesses — what each does, what they cost, which one fits."
 keywords:
   - ai chatbot vs ai voice agent
   - ai chat daytona beach

@@ -1,6 +1,6 @@
 ---
 title: "Local SEO Services in Ormond Beach, Florida"
-description: "Local SEO services in Ormond Beach, FL from Bowman Web Services LLC. AI voice agents, lead generation, performance-based pricing. 15+ years SEO experience. Call 386-384-8445."
+description: "Local SEO services in Ormond Beach, FL from Bowman Web Services. AI voice agents, lead gen, performance-based pricing. 15+ years experience. 386-384-8445."
 draft: false
 hero_subtitle: "Local SEO, AI Voice Agents & Lead Generation for Ormond Beach Businesses"
 keywords: ["local seo services ormond beach florida", "ormond beach seo", "seo company ormond beach", "local seo ormond beach", "ai agent ormond beach", "seo agency ormond beach"]

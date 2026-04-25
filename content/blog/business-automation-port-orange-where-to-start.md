@@ -3,7 +3,7 @@ title: "Business Automation in Port Orange, FL: Where to Start"
 date: 2026-04-21T12:05:00-04:00
 lastmod: 2026-04-21T12:05:00-04:00
 draft: false
-description: "A practical roadmap for Port Orange, FL small businesses ready to automate: which workflows to tackle first, what the Volusia County stack looks like, and what it actually costs to get started."
+description: "A practical roadmap for Port Orange, FL small businesses ready to automate — which workflows to tackle first, the Volusia stack, and what it costs to start."
 keywords:
   - business automation port orange
   - business automation daytona beach

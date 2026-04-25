@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Beyond client work — the personal builds, content networks, and principle-driven projects from Bowman Web Services. AllegedFraud, RFK Team Report, SelfGrowthVideos, IWantToTravelTo, and Fighting Back."
+description: "Personal builds, content networks, and principle-driven projects from Bowman Web Services — AllegedFraud, RFK Team Report, SelfGrowthVideos, and IWTTT."
 hero_subtitle: "Not everything worth building is for a client. Some projects are personal. Some are about principle. All of them are real."
 draft: false
 ---
