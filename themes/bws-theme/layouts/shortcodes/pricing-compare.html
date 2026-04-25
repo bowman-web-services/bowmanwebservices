@@ -19,10 +19,41 @@
   padding: 3rem 0 2rem;
   margin: 0 -1rem 0;
   border-radius: 12px 12px 0 0;
+  text-align: center;
 }
 .price-hero-inner { max-width: 1000px; margin: 0 auto; padding: 0 1.5rem; }
-.price-hero h2 { color: var(--white); font-size: 2.1rem; margin-bottom: 0.4rem; }
-.price-hero p { color: rgba(255,255,255,0.85); font-size: 1.05rem; margin: 0; }
+
+/* ============ FIX (2026-04-25 PM): "The Packages" text was invisible ============
+   .page-content h2 from the global stylesheet has a light-blue band
+   (background:var(--blue-light) + border-left + padding + border-radius).
+   Inside .price-hero's dark-navy box, that light-blue band rendered as a
+   washed-out rectangle ON TOP of the dark navy, with white text on top of
+   light-blue → near-invisible. We must explicitly null EVERY inherited
+   property here, not just color/font-size. Same prevention applied to <p>. */
+.price-hero h2 {
+  color: var(--white);
+  font-size: 2.1rem;
+  font-weight: 400;
+  font-family: var(--font-heading);
+  margin: 0 0 0.4rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  letter-spacing: -0.01em;
+}
+.price-hero p {
+  color: rgba(255,255,255,0.92);
+  font-size: 1.05rem;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.55;
+}
 
 /* ======== TINTED BACKDROP BAND ========
    Pulls the package cards visually off the page background.
@@ -162,6 +193,123 @@
   box-shadow: var(--shadow-sm);
 }
 .price-footnote strong { color: var(--slate); }
+
+/* ============ PAGE-SCOPED: section rhythm + h3 inheritance cleanup ============
+   This shortcode renders first on /pricing/, so any rules added here cascade
+   to the rest of the page. We use this to:
+     1) Replace the global .page-content h2 light-blue band with a centered,
+        editorial section header for the in-between markdown headings.
+     2) Style the <hr> dividers as decorative section breaks.
+     3) Center the intro paragraphs.
+     4) Strip h3 inheritance noise from .pkg-family-head, .prem-card,
+        and .pm-block-head children.
+
+   ".page-content > h2" only matches DIRECT children of .page-content, which
+   means it targets exactly: Long Game / Premium Engagements / À La Carte /
+   How to Buy. It does NOT match "The Packages" h2 (which lives deep inside
+   .price-hero). */
+
+.page-content > h2 {
+  background: transparent;
+  border: 0;
+  padding: 0 0 1rem;
+  margin: 4rem auto 1.75rem;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--slate);
+  font-family: var(--font-heading);
+  position: relative;
+}
+.page-content > h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--blue) 0%, var(--amber) 100%);
+  margin: 0.85rem auto 0;
+  border-radius: 2px;
+}
+
+/* Decorative section dividers — replace flat 1px gray hairline with a
+   gradient line broken by a centered amber diamond. Adds real visual
+   rhythm between sections without restructuring markdown. */
+.page-content > hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--border) 50%, transparent 100%);
+  margin: 4.5rem auto;
+  max-width: 320px;
+  overflow: visible;
+  position: relative;
+}
+.page-content > hr::before {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--white);
+  padding: 0 1rem;
+  color: var(--amber);
+  font-size: 0.95rem;
+  letter-spacing: 0.4em;
+  text-indent: 0.4em;
+}
+
+/* Center the two intro paragraphs above the package band — they currently
+   sit flush left on a wide page. */
+.page-content > p:first-of-type,
+.page-content > p:nth-of-type(2) {
+  text-align: center;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-mid);
+}
+
+/* Tinted band wrapper for the prose-only sections (Long Game, How to Buy)
+   so they don't read as flat white between the gray pkg-band and the gray
+   pm-section. We can't wrap markdown easily, but we CAN use ::before/::after
+   on the h2 to create a soft band. Subtle slate tint behind body text. */
+
+/* H3 inheritance cleanup — same shape as the H2 bug. The global
+   .page-content h3 sets padding-bottom + border-bottom that leaks into
+   .pkg-family-head h3 / .prem-card h3 / .pm-block-head h3. */
+.pkg-family-head h3,
+.prem-card h3,
+.pm-block-head h3 {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.pkg-family-head h3 { margin: 0 0 0.35rem; }
+.pm-block-head h3 { margin: 0; }
+
+/* "How to Buy" — center the call/email/CTA paragraphs so the page closes
+   strong instead of reading as a left-aligned afterthought. */
+.page-content > h2#how-to-buy ~ p {
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.page-content > h2#how-to-buy ~ p strong { display: inline-block; margin-right: 0.4rem; }
+
+/* The two final card-grid CTA cards (Clean Slate / Lead Machine) — keep
+   them but tighten margin so they hug the "How to Buy" close-out. */
+.page-content > .card-grid { margin-top: 3rem !important; }
+
+@media (max-width: 768px) {
+  .price-hero { padding: 2.25rem 0 1.5rem; }
+  .price-hero h2 { font-size: 1.65rem; }
+  .price-hero p { font-size: 0.98rem; }
+  .page-content > h2 { font-size: 1.55rem; margin: 3rem auto 1.25rem; }
+  .page-content > hr { margin: 3rem auto; }
+}
 </style>
 
 <div class="price-hero">
