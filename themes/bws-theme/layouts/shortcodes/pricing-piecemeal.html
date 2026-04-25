@@ -2,19 +2,27 @@
   Piecemeal Pricing — the à la carte bottom section
   Renders each service category as a titled block with tier pricing table.
   Data source: site.Data.pricing.piecemeal
+
+  v2 (2026-04-25): Tinted band wraps the whole section. Inner tier cards
+  switched from --off-white (invisible — equals body bg) to --white with
+  shadow. Tier-detail bumped from 0.85rem text-mid to 0.92rem text for
+  legibility. Forced left/right text-align on tier-name/tier-price to
+  override nuclear centering. Each .pm-block gets soft shadow + accent rule.
 */}}
 
 {{ $p := site.Data.pricing }}
 
 <style>
-.pm-section { margin-top: 2.25rem; }
+.pm-section { margin: 2rem -1rem 2rem; padding: 2rem 1.25rem 0.5rem; background: var(--light-gray); border: 1px solid var(--border); border-radius: 12px; }
 
 .pm-block {
   background: var(--white);
   border: 1px solid var(--border);
+  border-left: 4px solid var(--blue);
   border-radius: var(--radius);
-  padding: 1.5rem 1.5rem 0.5rem;
+  padding: 1.5rem 1.5rem 0.75rem;
   margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-sm);
 }
 .pm-block-head {
   display: flex;
@@ -28,73 +36,90 @@
   font-size: 1.4rem;
   margin: 0;
   color: var(--slate);
+  text-align: left !important;
 }
 .pm-block-head .pm-learn {
   font-size: 0.88rem;
   color: var(--blue);
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
+  white-space: nowrap;
 }
 .pm-block-head .pm-learn:hover { text-decoration: underline; }
 
 .pm-blurb {
-  color: var(--text-mid);
+  color: var(--text);
   font-size: 0.95rem;
-  line-height: 1.55;
-  margin: 0 0 1rem;
+  line-height: 1.6;
+  margin: 0 0 1.1rem;
+  text-align: left !important;
 }
 
 .pm-tiers {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.5rem;
+  gap: 0.75rem;
   margin-bottom: 1rem;
 }
 @media (min-width: 700px) {
   .pm-tiers { grid-template-columns: 1fr 1fr; }
 }
 
+/* Inner tier card — was --off-white (invisible against body), now white with
+   soft shadow so it pops against the tinted block backdrop */
 .pm-tier {
-  background: var(--off-white);
-  border: 1px solid var(--border-light);
-  border-radius: 6px;
-  padding: 0.85rem 1rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.95rem 1.1rem;
   display: grid;
   grid-template-columns: 1fr auto;
-  gap: 0.5rem 1rem;
+  gap: 0.4rem 1rem;
   align-items: start;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition), border-color var(--transition);
 }
+.pm-tier:hover { box-shadow: var(--shadow-md); border-color: var(--blue); }
+
 .pm-tier-name {
   font-weight: 700;
   color: var(--slate);
-  font-size: 0.98rem;
+  font-size: 1rem;
   grid-column: 1;
+  text-align: left !important;  /* override nuclear centering */
 }
 .pm-tier-price {
   font-weight: 700;
   color: var(--green);
-  font-size: 0.98rem;
+  font-size: 1rem;
   white-space: nowrap;
   grid-column: 2;
-  text-align: right;
+  text-align: right !important;  /* override nuclear centering */
+  font-family: var(--font-body);
 }
 .pm-tier-detail {
-  font-size: 0.85rem;
-  color: var(--text-mid);
-  line-height: 1.5;
+  font-size: 0.9rem;
+  color: var(--text);
+  line-height: 1.55;
   grid-column: 1 / -1;
-  margin-top: 0.15rem;
+  margin-top: 0.25rem;
+  text-align: left !important;
 }
 
 .pm-eval-note {
   background: var(--green-light);
+  border: 1px solid rgba(16,185,129,0.25);
   border-left: 4px solid var(--green);
-  padding: 1rem 1.25rem;
-  border-radius: 6px;
-  font-size: 0.92rem;
-  margin: 1rem 0 2rem;
+  padding: 1.1rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  margin: 0 0 1.5rem;
   color: var(--text);
+  line-height: 1.6;
+  text-align: left;
+  box-shadow: var(--shadow-sm);
 }
+.pm-eval-note strong { color: var(--slate); }
 </style>
 
 <div class="pm-section">
