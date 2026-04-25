@@ -189,3 +189,75 @@ I've traveled through Mexico extensively - the Riviera Maya, Cancun, Los Cabos. 
 **Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
 
 No pitch. Just a conversation about whether I can help.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://bowmanwebservices.com/#tom-bowman",
+      "name": "Tom Bowman",
+      "givenName": "Tom",
+      "familyName": "Bowman",
+      "jobTitle": "AI Lead Generation Specialist",
+      "description": "Solo operator running Bowman Web Services LLC. 25+ years in business across the trades, handyman work, and digital marketing. 15+ years building websites that rank organically. Now AI-first across SEO, voice agents, and automation.",
+      "url": "https://bowmanwebservices.com/about/",
+      "image": "https://bowmanwebservices.com/images/bws-logo.png",
+      "worksFor": { "@id": "https://bowmanwebservices.com/#organization" },
+      "founder": { "@id": "https://bowmanwebservices.com/#organization" },
+      "knowsAbout": [
+        "Search Engine Optimization",
+        "Local SEO",
+        "Performance-Based SEO",
+        "AI Voice Agents",
+        "Telnyx AI Assistants",
+        "Lead Generation Automation",
+        "Hugo Static Site Generator",
+        "Netlify Deployment",
+        "n8n Workflow Automation",
+        "Airtable Database Design",
+        "Google Business Profile Optimization",
+        "WordPress to Hugo Migration",
+        "Vacation Club Marketing",
+        "Bilingual EN/ES Marketing",
+        "Travel Industry SEO",
+        "Reputation Management",
+        "Marketing Funnel Design"
+      ],
+      "knowsLanguage": "English",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Port Orange",
+        "addressRegion": "FL",
+        "addressCountry": "US"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Port Orange",
+          "addressRegion": "FL",
+          "addressCountry": "US"
+        }
+      },
+      "alumniOf": "Trade apprenticeship — Pennsylvania (plumbing and HVAC)",
+      "sameAs": [
+        "https://www.linkedin.com/company/bowman-web-services/",
+        "https://www.youtube.com/@bowmanwebservices"
+      ]
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://bowmanwebservices.com/about/#webpage",
+      "url": "https://bowmanwebservices.com/about/",
+      "name": "About Tom Bowman | Bowman Web Services LLC",
+      "isPartOf": { "@id": "https://bowmanwebservices.com/#website" },
+      "about": { "@id": "https://bowmanwebservices.com/#tom-bowman" },
+      "mainEntity": { "@id": "https://bowmanwebservices.com/#tom-bowman" },
+      "description": "Tom Bowman - 25+ years in business. 15+ years building websites that rank. One guy with AI doing the work of a full agency.",
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>

@@ -1,0 +1,99 @@
+{{/*
+  schema-sitewide.html
+  Renders Organization + WebSite JSON-LD on every page.
+  Page-specific schemas (ProfessionalService, Person, Article, FAQPage, etc.)
+  are added inline in their respective markdown files via @graph cross-references
+  using the @id values defined here as canonical entity anchors.
+
+  Reference @ids:
+    https://bowmanwebservices.com/#organization
+    https://bowmanwebservices.com/#website
+    https://bowmanwebservices.com/#tom-bowman
+*/}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bowmanwebservices.com/#organization",
+      "name": "Bowman Web Services LLC",
+      "alternateName": "BWS",
+      "url": "https://bowmanwebservices.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://bowmanwebservices.com/images/bws-logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://bowmanwebservices.com/images/bws-logo.png",
+      "description": "AI-powered websites, 24/7 AI phone agents, and lead automation for local businesses and resorts. Built and run by one operator with 25+ years experience.",
+      "slogan": "Your Phone Rings. My AI Answers. You Close the Deal.",
+      "foundingDate": "2009",
+      "founder": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "email": "contact@bowmanwebservices.com",
+      "telephone": "+1-386-384-8445",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Port Orange",
+        "addressRegion": "FL",
+        "postalCode": "32127",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Volusia County, Florida"
+        },
+        {
+          "@type": "State",
+          "name": "Florida"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-386-384-8445",
+        "email": "contact@bowmanwebservices.com",
+        "contactType": "customer service",
+        "areaServed": "US",
+        "availableLanguage": ["English"]
+      },
+      "knowsAbout": [
+        "Search Engine Optimization",
+        "Local SEO",
+        "AI Voice Agents",
+        "Lead Generation",
+        "Website Development",
+        "Hugo Static Sites",
+        "Google Business Profile",
+        "Marketing Automation",
+        "Performance-Based SEO",
+        "Vacation Club Marketing"
+      ],
+      "sameAs": [
+        "https://www.facebook.com/HotelMarketingStrategies",
+        "https://www.instagram.com/bowmanwebservices",
+        "https://www.linkedin.com/company/bowman-web-services/",
+        "https://www.youtube.com/@bowmanwebservices"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://bowmanwebservices.com/#website",
+      "url": "https://bowmanwebservices.com/",
+      "name": "Bowman Web Services LLC",
+      "description": "{{ .Site.Params.description }}",
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
