@@ -1,0 +1,60 @@
+{{/*
+  schema-breadcrumb.html
+  Auto-generates BreadcrumbList JSON-LD from .Ancestors walk.
+  Fires on every non-home page via baseof.html.
+
+  Behavior:
+  - Homepage: skipped entirely (BreadcrumbList at root is meaningless).
+  - Position 1: always "Home" → root URL (regardless of site title).
+  - Subsequent positions: derived from .Ancestors walk + current page.
+  - Each crumb label resolves in priority order:
+      1. frontmatter `breadcrumb_label`  (page-specific override)
+      2. .LinkTitle                       (Hugo's clean-link alternative title)
+      3. .Title                           (SEO H1, full)
+  - @id uses #breadcrumbs (plural) to avoid collision with any existing
+    inline BreadcrumbList using #breadcrumb (singular) on locations,
+    blog posts, and ai-daytona-beach.
+*/}}
+{{ if not .IsHome }}
+  {{/* Position 1 is always Home → root URL */}}
+  {{ $items := slice (dict
+    "@type" "ListItem"
+    "position" 1
+    "name" "Home"
+    "item" .Site.BaseURL
+  ) }}
+
+  {{/* Walk ancestors (deepest → home), reverse, drop the home one (we hardcoded it) */}}
+  {{ $position := 2 }}
+  {{ range .Ancestors.Reverse }}
+    {{ if not .IsHome }}
+      {{ $label := .Params.breadcrumb_label | default .LinkTitle | default .Title }}
+      {{ $items = $items | append (dict
+        "@type" "ListItem"
+        "position" $position
+        "name" $label
+        "item" .Permalink
+      ) }}
+      {{ $position = add $position 1 }}
+    {{ end }}
+  {{ end }}
+
+  {{/* Append the current page as the final crumb */}}
+  {{ $selfLabel := .Params.breadcrumb_label | default .LinkTitle | default .Title }}
+  {{ $items = $items | append (dict
+    "@type" "ListItem"
+    "position" $position
+    "name" $selfLabel
+    "item" .Permalink
+  ) }}
+
+  {{ $bc := dict
+    "@context" "https://schema.org"
+    "@type" "BreadcrumbList"
+    "@id" (printf "%s#breadcrumbs" .Permalink)
+    "itemListElement" $items
+  }}
+<script type="application/ld+json">
+{{ $bc | jsonify (dict "indent" "  ") | safeJS }}
+</script>
+{{ end }}

@@ -1,5 +1,6 @@
 ---
 title: "Local SEO Services in Ponce Inlet, Florida"
+breadcrumb_label: "Ponce Inlet"
 description: "Local SEO services in Ponce Inlet, FL from Bowman Web Services. AI voice agents, lead gen, performance-based pricing. 15+ years experience. 386-384-8445."
 draft: false
 hero_subtitle: "Local SEO, AI Voice Agents & Lead Generation for Ponce Inlet Businesses"

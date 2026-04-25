@@ -1,5 +1,6 @@
 ---
 title: "Hotels & Resorts — The Resort Revenue Engine"
+breadcrumb_label: "Hotels & Resorts"
 description: "AI direct booking, promotional offer systems, bilingual marketing, and concierge AI for hotels and all-inclusive resorts. Lower OTA dependency, higher margins."
 hero_subtitle: "Stop Paying 25% to Expedia. Own Your Bookings. Own Your Guests."
 date: 2026-04-08

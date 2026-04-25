@@ -1,5 +1,6 @@
 ---
 title: "Locations We Serve"
+breadcrumb_label: "Locations"
 description: "AI-powered marketing and SEO services for businesses in Volusia County, Florida and beyond."
 draft: false
 hero_subtitle: "Volusia County & Beyond"
