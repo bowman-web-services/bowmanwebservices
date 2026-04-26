@@ -13,6 +13,31 @@
     <title>{{ if .IsHome }}{{ .Site.Title }} | {{ .Site.Params.tagline }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
     <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
 
+    {{/* ───────── Social share cards (Open Graph + Twitter) ───────── */}}
+    {{ $title := cond .IsHome .Site.Title (printf "%s | %s" .Title .Site.Title) }}
+    {{ $desc  := cond (ne .Description "") .Description .Site.Params.description }}
+    {{ $ogtype := cond (or (eq .Section "blog") (eq .Type "blog")) "article" "website" }}
+    {{ $img := "" }}
+    {{ with .Params.images }}{{ $img = index . 0 }}{{ end }}
+    {{ if not $img }}{{ $img = "/images/og-default.jpg" }}{{ end }}
+    {{ $imgAbs := printf "%s%s" (.Site.BaseURL | strings.TrimRight "/") $img }}
+    <!-- Open Graph -->
+    <meta property="og:type"        content="{{ $ogtype }}">
+    <meta property="og:url"         content="{{ .Permalink }}">
+    <meta property="og:title"       content="{{ $title }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:site_name"   content="{{ .Site.Title }}">
+    <meta property="og:image"       content="{{ $imgAbs }}">
+    <meta property="og:image:width"  content="1200">
+    <meta property="og:image:height" content="630">
+    <!-- Twitter -->
+    <meta name="twitter:card"        content="summary_large_image">
+    <meta name="twitter:url"         content="{{ .Permalink }}">
+    <meta name="twitter:title"       content="{{ $title }}">
+    <meta name="twitter:description" content="{{ $desc }}">
+    <meta name="twitter:image"       content="{{ $imgAbs }}">
+    {{/* ──────────────────────────────────────────────────────────── */}}
+
     <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
