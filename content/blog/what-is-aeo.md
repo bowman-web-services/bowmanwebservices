@@ -1,7 +1,7 @@
 ---
 title: "What Is AEO? Answer Engine Optimization Explained for 2026"
-date: 2026-04-26T14:00:00-04:00
-lastmod: 2026-04-26T14:00:00-04:00
+date: 2026-04-26T11:00:00-04:00
+lastmod: 2026-04-26T11:00:00-04:00
 draft: false
 description: "AEO (Answer Engine Optimization) is how your content gets pulled into featured snippets, voice answers, and AI Overviews. Plain-English 2026 guide for business owners."
 keywords:
