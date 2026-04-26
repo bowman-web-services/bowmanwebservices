@@ -243,6 +243,7 @@ No pitch. Just a conversation about whether I can help.
       },
       "alumniOf": "Trade apprenticeship — Pennsylvania (plumbing and HVAC)",
       "sameAs": [
+        "https://www.linkedin.com/in/bowman-web-services-and-ai-automations",
         "https://www.linkedin.com/company/bowman-web-services/",
         "https://www.youtube.com/@bowmanwebservices"
       ]
