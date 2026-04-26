@@ -1,0 +1,33 @@
+{{- /*
+  floating-video shortcode — small, neat YouTube player that floats with text
+  wrapping around it. Self-contained: inline CSS + lazy iframe + nocookie embed.
+
+  Usage:
+    {{< floating-video id="VIDEO_ID" side="right" caption="Watch the pitch" >}}
+
+  Params:
+    id       — YouTube video ID (required)
+    side     — "right" (default) or "left"
+    caption  — optional caption rendered in the dark band under the player
+    title    — optional iframe title for a11y (defaults to "Bowman Web Services")
+*/ -}}
+{{- $id := .Get "id" -}}
+{{- $side := .Get "side" | default "right" -}}
+{{- $title := .Get "title" | default "Bowman Web Services" -}}
+{{- $caption := .Get "caption" -}}
+<style>
+.bws-fv{float:right;width:min(380px,46%);margin:.25rem 0 1.25rem 1.5rem;border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(11,30,58,.18);background:#000;line-height:0}
+.bws-fv[data-side="left"]{float:left;margin:.25rem 1.5rem 1.25rem 0}
+.bws-fv__embed{position:relative;padding-bottom:56.25%;height:0}
+.bws-fv__embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.bws-fv__cap{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.82rem;line-height:1.35;font-weight:600;color:#fff;background:linear-gradient(135deg,#0b1e3a,#1a3658);padding:.55rem .8rem;text-align:left}
+.bws-fv__cap small{display:block;font-weight:500;font-size:.72rem;opacity:.8;margin-top:.18rem}
+@media (max-width:640px){.bws-fv,.bws-fv[data-side="left"]{float:none;width:100%;margin:1.25rem 0}}
+.bws-fv-clear{clear:both}
+</style>
+<div class="bws-fv" data-side="{{ $side }}">
+  <div class="bws-fv__embed">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}?rel=0" title="{{ $title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
+  {{- with $caption }}<span class="bws-fv__cap">▶ {{ . | safeHTML }}</span>{{ end -}}
+</div>
