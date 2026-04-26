@@ -317,6 +317,52 @@
     </div>
 </div>
 
+<!-- For-hire video pitch — floating player with wrapping text -->
+<section class="bws-fhv-section">
+    <div class="container">
+        <style>
+        .bws-fhv-section { padding: 4rem 0 3rem; background: #fff; }
+        .bws-fhv-wrap { max-width: 1100px; margin: 0 auto; }
+        .bws-fhv-wrap::after { content: ""; display: block; clear: both; }
+        .bws-fhv-card { float: right; width: min(420px, 48%); margin: .25rem 0 1.25rem 1.75rem; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 36px rgba(15,35,65,.18); background: #000; line-height: 0; }
+        .bws-fhv-embed { position: relative; padding-bottom: 56.25%; height: 0; }
+        .bws-fhv-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+        .bws-fhv-cap { display: block; font-size: .85rem; line-height: 1.35; font-weight: 700; color: #fff; background: linear-gradient(135deg, #0f2341, #1e3a5f); padding: .65rem .9rem; text-align: left; letter-spacing: .01em; }
+        .bws-fhv-cap small { display: block; font-weight: 500; font-size: .75rem; opacity: .82; margin-top: .2rem; letter-spacing: 0; }
+        .bws-fhv-eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .12em; color: #d19a0a; text-transform: uppercase; margin: 0 0 .75rem; }
+        .bws-fhv-h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.15; margin: 0 0 1.25rem; color: #0f2341; }
+        .bws-fhv-h2 .accent { color: #d19a0a; }
+        .bws-fhv-p { font-size: 1.05rem; line-height: 1.65; color: #2a3a52; margin: 0 0 1rem; }
+        .bws-fhv-p strong { color: #0f2341; font-weight: 700; }
+        .bws-fhv-cta-row { margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+        .bws-fhv-cta-row a.btn-primary { background: #d19a0a; color: #fff; padding: .85rem 1.75rem; border-radius: 6px; font-weight: 700; text-decoration: none; transition: background .2s; }
+        .bws-fhv-cta-row a.btn-primary:hover { background: #b8870a; }
+        .bws-fhv-cta-row a.btn-ghost { color: #0f2341; border: 1px solid rgba(15,35,65,.25); padding: .85rem 1.75rem; border-radius: 6px; font-weight: 600; text-decoration: none; transition: all .2s; }
+        .bws-fhv-cta-row a.btn-ghost:hover { border-color: #d19a0a; color: #d19a0a; }
+        @media (max-width: 700px) {
+            .bws-fhv-card { float: none; width: 100%; margin: 0 0 1.5rem; }
+        }
+        </style>
+        <div class="bws-fhv-wrap">
+            <div class="bws-fhv-card">
+                <div class="bws-fhv-embed">
+                    <iframe src="https://www.youtube-nocookie.com/embed/-OnIhsSdDbg?rel=0" title="Bowman Web Services LLC — for hire" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <span class="bws-fhv-cap">▶ Bowman Web Services LLC — for hire<small>24-min walkthrough · Claude AI · Cowork · Code</small></span>
+            </div>
+            <p class="bws-fhv-eyebrow">For hire · The full walkthrough</p>
+            <h2 class="bws-fhv-h2">This is what you're hiring. <span class="accent">An AI-first shop, not an agency.</span></h2>
+            <p class="bws-fhv-p"><strong>Bowman Web Services runs on the Anthropic stack</strong> — <strong>Claude AI</strong> for strategy and content, <strong>Claude Code</strong> for site builds and fixes, and <strong>Claude Cowork</strong> for daily ops across all 17 BWS properties.</p>
+            <p class="bws-fhv-p">That's not a sales pitch — that's the actual workflow you'd be hiring. One operator. 17 live sites. No retainer treadmill. No 2,000-miles-away account manager. AI agents that pick up your phone at 2am while your competitors' calls go to voicemail. Content that gets cited by ChatGPT and Perplexity, not just ranked by Google.</p>
+            <p class="bws-fhv-p">The video on the right is the 24-minute walkthrough — what I use, why, and what it does for clients. Hit play. Then call me.</p>
+            <div class="bws-fhv-cta-row">
+                <a href="/contact/" class="btn-primary">Book a 20-min call →</a>
+                <a href="tel:386-384-8445" class="btn-ghost">Or call 386-384-8445</a>
+            </div>
+        </div>
+    </div>
+</section>
+
 <section>
     <div class="container">
         <div class="section-header">

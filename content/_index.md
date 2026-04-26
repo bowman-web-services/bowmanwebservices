@@ -12,14 +12,6 @@ I build marketing systems that generate leads without paid advertising. Websites
 
 One guy. 25 years of experience. AI-powered.
 
-{{< floating-video id="-OnIhsSdDbg" side="right" caption="Bowman Web Services LLC — for hire. <small>24-min walkthrough · Claude AI · Cowork · Code</small>" >}}
-
-**This is what you're hiring.** Bowman Web Services LLC runs on the Anthropic stack — **Claude AI**, **Claude Code**, and **Claude Cowork** — building websites, AI phone agents, and back-office automations that actually move the needle. One operator. 17 live properties. The same workflow you'd be hiring for yours.
-
-No agency layer. No retainer treadmill. No 2,000-miles-away account manager. The video on the right is a 24-minute walkthrough of the whole shop — what I use, why, and what it does for clients. Hit play. Then call me.
-
-<div class="bws-fv-clear"></div>
-
 ---
 
 ## What I Do
