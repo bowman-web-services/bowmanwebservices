@@ -143,6 +143,58 @@
     .hero-home-v2 .hero-pitch { font-size: 0.95rem; }
 }
 
+/* ===== HERO SPLIT — text + video side-by-side on desktop ≥900px, stacked on mobile ===== */
+.hero-split {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+    margin: 0 auto 2rem;
+    max-width: 1200px;
+}
+.hero-split-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+}
+.hero-split-text .hero-cta-row { margin-top: 0.5rem; margin-bottom: 0; }
+.hero-split-media { width: 100%; }
+
+@media (min-width: 900px) {
+    .hero-split {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+        gap: 3rem;
+        align-items: center;
+    }
+    .hero-split-text {
+        align-items: flex-start;
+        text-align: left;
+    }
+    .hero-split-text .hero-live-badge { align-self: flex-start; }
+    .hero-split-text .page-hero-title {
+        margin-left: 0;
+        margin-right: 0;
+        text-align: left;
+    }
+    .hero-split-text .page-hero-subtitle {
+        margin-left: 0;
+        margin-right: 0;
+        max-width: 540px;
+        text-align: left;
+    }
+    .hero-split-text .hero-pitch {
+        margin-left: 0;
+        margin-right: 0;
+        max-width: 540px;
+        text-align: left;
+    }
+    .hero-split-text .hero-cta-row {
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+    .hero-split-media .hero-video-wrap { margin: 0; padding: 0; max-width: none; }
+}
+
 /* ===== HERO VIDEO — leads above the fold ===== */
 .hero-video-wrap {
     max-width: 760px;
@@ -195,34 +247,40 @@
             <polygon points="100,40 160,70 160,130 100,160 40,130 40,70" stroke="white" stroke-width="0.5" fill="none"/>
         </svg>
 
-        <div class="hero-live-badge">AI AGENTS LIVE · ANSWERING CALLS 24/7</div>
+        <div class="hero-split">
+            <div class="hero-split-text">
+                <div class="hero-live-badge">AI AGENTS LIVE · ANSWERING CALLS 24/7</div>
 
-        <h1 class="page-hero-title">
-            <span class="line">Your Phone Rings.</span>
-            <span class="line"><span class="accent">My AI Answers.</span></span>
-            <span class="line">You Close the Deal.</span>
-        </h1>
+                <h1 class="page-hero-title">
+                    <span class="line">Your Phone Rings.</span>
+                    <span class="line"><span class="accent">My AI Answers.</span></span>
+                    <span class="line">You Close the Deal.</span>
+                </h1>
 
-        <p class="page-hero-subtitle">AI-Powered Websites + 24/7 Phone Agents + Lead Automation for Local Businesses and Resorts</p>
+                <p class="page-hero-subtitle">AI-Powered Websites + 24/7 Phone Agents + Lead Automation for Local Businesses and Resorts</p>
 
-        <p class="hero-pitch">
-            I don't sell ad spend. I build <strong>the machine that makes ads obsolete</strong>. Watch how it runs — then call me.
-        </p>
+                <p class="hero-pitch">
+                    I don't sell ad spend. I build <strong>the machine that makes ads obsolete</strong>. Watch how it runs — then call me.
+                </p>
 
-        <!-- Hero video — Video 3, BWS for-hire walkthrough — leads above the fold -->
-        <div class="hero-video-wrap">
-            <div class="hero-video-frame">
-                <iframe src="https://www.youtube-nocookie.com/embed/-OnIhsSdDbg?rel=0" title="Bowman Web Services LLC — for hire (24-min walkthrough · Claude AI · Cowork · Code)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <div class="hero-cta-row">
+                    <a href="/contact/" class="btn btn-primary" style="font-size: 1.05rem; padding: 1rem 2.5rem;">Build My Lead Machine →</a>
+                    <a href="tel:386-384-8445" class="hero-cta-phone">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        Or call 386-384-8445
+                    </a>
+                </div>
             </div>
-            <p class="hero-video-cap">▶ Bowman Web Services LLC — for hire · 24-min walkthrough · Claude AI · Cowork · Code</p>
-        </div>
 
-        <div class="hero-cta-row">
-            <a href="/contact/" class="btn btn-primary" style="font-size: 1.05rem; padding: 1rem 2.5rem;">Build My Lead Machine →</a>
-            <a href="tel:386-384-8445" class="hero-cta-phone">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                Or call 386-384-8445
-            </a>
+            <div class="hero-split-media">
+                <!-- Hero video — Video 3, BWS for-hire walkthrough -->
+                <div class="hero-video-wrap">
+                    <div class="hero-video-frame">
+                        <iframe src="https://www.youtube-nocookie.com/embed/-OnIhsSdDbg?rel=0" title="Bowman Web Services LLC — for hire (24-min walkthrough · Claude AI · Cowork · Code)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                    <p class="hero-video-cap">▶ Bowman Web Services LLC — for hire · 24-min walkthrough · Claude AI · Cowork · Code</p>
+                </div>
+            </div>
         </div>
 
         <!-- Animated workflow visual -->
