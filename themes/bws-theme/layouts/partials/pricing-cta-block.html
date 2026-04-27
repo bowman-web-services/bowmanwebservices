@@ -1,0 +1,209 @@
+{{/*
+  Pricing CTA Block — canonical "See pricing →" call from any page on
+  the BWS site. Reads exclusively from `data/pricing.yaml` so prices
+  on every page stay in sync with the master /pricing/ chart.
+
+  Why this exists: before this partial, every service page had its own
+  hardcoded prices that drifted from canonical. Now every page renders
+  the same numbers, automatically, no manual sweeps.
+
+  USAGE — pass a `package` arg to choose what to feature, plus `mode`:
+
+  Mode 1 — full block (default, ideal as page closer):
+    {{ partial "pricing-cta-block.html" (dict "page" .Page "package" "lead_machine") }}
+
+  Mode 2 — pair (two packages side-by-side, ideal for either/or pages):
+    {{ partial "pricing-cta-block.html" (dict "page" .Page "package" "clean_slate" "second" "lead_machine") }}
+
+  Mode 3 — compact inline link:
+    {{ partial "pricing-cta-block.html" (dict "page" .Page "package" "clean_slate" "mode" "compact") }}
+
+  Valid `package` keys: clean_slate · lead_machine · resort
+  Added 2026-04-26 by Tom + Claude pricing propagation pass.
+*/}}
+
+{{ $p   := site.Data.pricing }}
+{{ $key := .package | default "lead_machine" }}
+{{ $pkg := index $p.packages $key }}
+{{ $mode := .mode | default "block" }}
+
+{{ if $pkg }}
+
+{{/* ===== COMPACT MODE — single inline link, fits in body prose ===== */}}
+{{ if eq $mode "compact" }}
+<p class="pcta-compact">
+  <a href="{{ $pkg.hub_url }}"{{ if $pkg.external }} target="_blank" rel="noopener"{{ end }}>
+    See {{ $pkg.name }} pricing &rarr;
+  </a>
+</p>
+<style>
+.pcta-compact { margin: 1rem 0; }
+.pcta-compact a {
+  display: inline-block;
+  font-weight: 600;
+  color: var(--blue);
+  text-decoration: none;
+  border-bottom: 2px solid var(--amber);
+  padding-bottom: 2px;
+  transition: color var(--transition);
+}
+.pcta-compact a:hover { color: var(--amber-hover); }
+</style>
+
+{{ else }}
+
+{{/* ===== BLOCK MODE — full callout. Pair if .second is set. ===== */}}
+{{ $second := .second }}
+{{ $pkg2 := and $second (index $p.packages $second) }}
+{{ $isPair := and $pkg2 (ne $second $key) }}
+
+<style>
+.pcta-band {
+  margin: 2rem 0;
+  padding: 1.5rem 1.5rem 1.75rem;
+  background: var(--light-gray);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--amber);
+  border-radius: var(--radius);
+}
+.pcta-band-header {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0 0 1rem;
+}
+.pcta-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+  margin: 0;
+}
+.pcta-band-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--slate);
+  margin: 0;
+  font-family: var(--font-heading);
+}
+.pcta-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.pcta-grid.is-pair {
+  grid-template-columns: 1fr;
+}
+@media (min-width: 700px) {
+  .pcta-grid.is-pair { grid-template-columns: 1fr 1fr; gap: 1rem; }
+}
+.pcta-card {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.15rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+}
+.pcta-card h4 {
+  font-size: 1.05rem;
+  margin: 0 0 0.3rem;
+  color: var(--slate);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  /* h4 inheritance cleanup — global .page-content h3/h4 may add border-bottom */
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.pcta-card .pcta-tag {
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  margin: 0 0 0.65rem;
+  font-style: italic;
+  line-height: 1.45;
+}
+.pcta-from {
+  font-size: 0.92rem;
+  color: var(--text);
+  margin: 0 0 0.85rem;
+  line-height: 1.55;
+}
+.pcta-from strong { color: var(--slate); font-weight: 700; }
+.pcta-card a {
+  align-self: flex-start;
+  background: var(--amber);
+  color: var(--slate);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: all var(--transition);
+}
+.pcta-card a:hover {
+  background: var(--amber-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(245,158,11,0.3);
+}
+.pcta-band-foot {
+  margin: 1rem 0 0;
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  line-height: 1.55;
+}
+.pcta-band-foot a { color: var(--blue); font-weight: 600; }
+</style>
+
+<div class="pcta-band">
+  <div class="pcta-band-header">
+    <p class="pcta-eyebrow">Real Pricing</p>
+    <p class="pcta-band-title">Every price below is on the public chart. No quotes-on-request, no hidden fees.</p>
+  </div>
+
+  <div class="pcta-grid{{ if $isPair }} is-pair{{ end }}">
+
+    {{/* First card */}}
+    <div class="pcta-card">
+      <h4>{{ $pkg.name }}</h4>
+      <p class="pcta-tag">{{ $pkg.tagline }}</p>
+      {{ with index $pkg.tiers 0 }}
+      <p class="pcta-from">
+        <strong>From ${{ lang.FormatNumber 0 .setup }}</strong> setup
+        {{ if .monthly }} + <strong>${{ lang.FormatNumber 0 .monthly }}/mo</strong>{{ end }}
+      </p>
+      {{ end }}
+      <a href="{{ $pkg.hub_url }}"{{ if $pkg.external }} target="_blank" rel="noopener"{{ end }}>
+        See {{ $pkg.name }} &rarr;
+      </a>
+    </div>
+
+    {{/* Second card if pair */}}
+    {{ if $isPair }}
+    <div class="pcta-card">
+      <h4>{{ $pkg2.name }}</h4>
+      <p class="pcta-tag">{{ $pkg2.tagline }}</p>
+      {{ with index $pkg2.tiers 0 }}
+      <p class="pcta-from">
+        <strong>From ${{ lang.FormatNumber 0 .setup }}</strong> setup
+        {{ if .monthly }} + <strong>${{ lang.FormatNumber 0 .monthly }}/mo</strong>{{ end }}
+      </p>
+      {{ end }}
+      <a href="{{ $pkg2.hub_url }}"{{ if $pkg2.external }} target="_blank" rel="noopener"{{ end }}>
+        See {{ $pkg2.name }} &rarr;
+      </a>
+    </div>
+    {{ end }}
+
+  </div>
+
+  <p class="pcta-band-foot">
+    Compare every package side-by-side on the <a href="/pricing/">full pricing page &rarr;</a>
+  </p>
+</div>
+
+{{ end }}{{/* end mode block */}}
+
+{{ end }}{{/* end if $pkg */}}

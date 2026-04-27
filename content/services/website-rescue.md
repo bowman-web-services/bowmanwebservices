@@ -86,23 +86,13 @@ I will.
 
 ## What It Costs
 
-**Option 1: Just Get Me Out of This Mess**
+Two paths off WordPress, both on the public chart:
 
-You just want off WordPress and onto something that doesn't cost $300/month and break constantly. No SEO, no AI, no ongoing marketing work.
+{{< pricing-cta package="clean_slate" second="lead_machine" >}}
 
-- One-time migration fee
-- $50-100/month hosting and basic maintenance
-- You're free from the WordPress trap, done
+**Clean Slate** is the no-frills escape — get off WordPress, onto modern hosting, done. **Lead Machine** is the full rebuild for businesses that want the website actually generating leads, not just existing.
 
-**Option 2: The Full Package**
-
-You want a website that actually works for your business. Rankings, leads, AI phone systems, automations - the whole system.
-
-- Setup fee for the build
-- Monthly retainer for SEO, management, and optimization
-- AI and automation add-ons based on what you need
-
-Most businesses need Option 2. The website isn't the goal - the leads are. But if you just need a clean escape from a bad situation, Option 1 exists.
+Most businesses need Lead Machine. The website isn't the goal — the leads are. But if you just need a clean escape from a bad situation, Clean Slate exists for that exact reason.
 
 ---
 

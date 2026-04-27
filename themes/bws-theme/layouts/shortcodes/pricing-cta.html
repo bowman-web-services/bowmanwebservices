@@ -1,0 +1,16 @@
+{{/*
+  Shortcode wrapper for the canonical pricing-cta-block partial.
+
+  Lets markdown content files call:
+    {{< pricing-cta package="lead_machine" >}}
+    {{< pricing-cta package="clean_slate" second="lead_machine" >}}
+    {{< pricing-cta package="resort" mode="compact" >}}
+
+  Hands all params off to the partial which reads from data/pricing.yaml.
+*/}}
+{{ partial "pricing-cta-block.html" (dict
+  "page"    .Page
+  "package" (.Get "package")
+  "second"  (.Get "second")
+  "mode"    (.Get "mode")
+) }}

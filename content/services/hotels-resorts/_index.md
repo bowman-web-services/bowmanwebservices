@@ -105,7 +105,9 @@ Every inquiry — phone, web form, chat, social DM — flows into one central CR
 
 Every resort engagement starts the same way: a free 60-minute strategy call where I look at your current booking mix, your OTA dependency, your direct-booking infrastructure, and your competition. Then I tell you honestly which of these six divisions would move the needle hardest for your specific property.
 
-There are no retainers. There are no 12-month contracts. There are no setup fees on the strategy call. **You only pay when something measurable improves.**
+The strategy call is free. There are no setup fees on it. Resort engagements run on multi-year terms (24-36 months depending on tier) because real OTA-displacement work compounds over time — and the buyout option means you can take everything in-house whenever you're ready.
+
+{{< pricing-cta package="resort" >}}
 
 ---
 

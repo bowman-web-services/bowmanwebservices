@@ -46,9 +46,9 @@ I call back qualified leads when I'm ready. No more phone tag. No more lost jobs
 
 ## What It Costs for a Florida Small Business
 
-**Setup fee** for building your custom AI agent - script, voice, knowledge base, integrations.
+AI voice agents are built into every Lead Machine tier — included, not an add-on. If you just need an additional agent on top of an existing setup, the AI Add-Ons à la carte tier covers that too.
 
-**Monthly fee** for the phone system, AI usage, and ongoing optimization.
+{{< pricing-cta package="lead_machine" >}}
 
 Way less than hiring a receptionist. Way more reliable than voicemail.
 

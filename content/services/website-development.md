@@ -12,7 +12,7 @@ If you're still on WordPress, you're probably dealing with:
 - Slow loading times
 - Security vulnerabilities
 - Plugin update headaches
-- Expensive hosting ($50-100+/month)
+- Expensive hosting and maintenance fees
 - Sites that break randomly
 
 There's a better way.
@@ -44,12 +44,11 @@ Already have a WordPress site? I can migrate your content to a static architectu
 
 ## What It Costs
 
-- **Basic site (5-10 pages)**: $1,000-2,000
-- **Business site with blog**: $2,000-4,000
-- **Complex sites**: Custom quote
-- **WordPress migration**: Add $500-1,000
+Every package below is on the public pricing chart. Pick a path:
 
-Hosting: Usually $0-20/month instead of $50-100+ for WordPress
+{{< pricing-cta package="clean_slate" second="lead_machine" >}}
+
+Hosting included in every package. No surprise WordPress-style fees ever.
 
 ## The Sites I've Built
 

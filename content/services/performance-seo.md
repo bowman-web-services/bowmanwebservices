@@ -68,7 +68,7 @@ keywords:
           "name": "How does Bowman Web Services structure its performance based SEO program?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "BWS uses a lead-based performance model for service businesses across Volusia County and Central Florida. There is a one-time setup fee to build the website, content, schema, AI agents, and tracking infrastructure. After setup, the monthly fee is tied to qualified leads from organic search. No long-term retainer commitments. Clients own the website, content, phone number, and rankings outright. Three-year terms because SEO compounds over time. A buyout option is available if you want to take everything in-house."
+            "text": "BWS uses a lead-based performance model for service businesses across Volusia County and Central Florida. There is a one-time setup fee to build the website, content, schema, AI agents, and tracking infrastructure. After setup, the monthly fee is tied to qualified leads from organic search. No long-term retainer commitments. Clients own the website, content, phone number, and rankings outright. Term commitments scale to package size — 12 months on Clean Slate Escape, 24 months on Lead Machine Max, up to 36 months on Resort Revenue Engine Enterprise. A buyout option is available if you want to take everything in-house."
           }
         },
         {
@@ -240,11 +240,11 @@ But I do not work for free.
 
 **Monthly fee** for ongoing management, optimization, and lead delivery. You pay as long as you want results. Stop paying, I stop working.
 
-**Three-year terms.** This is not a month-to-month experiment. SEO takes time to compound. If you are not committed, this model is not for you.
+**Term commitment scaled to package size.** Clean Slate runs 12-18 months. Lead Machine runs 12-24 months. Resort Revenue Engine runs 24-36 months. SEO takes time to compound — if you are not committed, this model is not for you.
 
 **Buyout option.** Want to take it all in-house? There is a buyout price. No drama, no hostage situation.
 
-See **[the full pricing page](/pricing/)** for current packages and the **[BWS specials page](/specials/)** for active offers.
+{{< pricing-cta package="lead_machine" >}}
 
 ---
 

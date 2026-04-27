@@ -58,4 +58,10 @@ These are my own sites. I rank them first, then apply what works to client proje
 - Ponce Inlet
 - All of Volusia County
 
+## What It Costs
+
+Local SEO is included in every Lead Machine tier — Google Business Profile, citations, location pages, schema, the works. If you only need standalone citation building, that's on the à la carte menu.
+
+{{< pricing-cta package="lead_machine" >}}
+
 [Let's talk about ranking your business →](/contact/)

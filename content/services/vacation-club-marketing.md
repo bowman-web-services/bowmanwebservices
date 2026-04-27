@@ -66,10 +66,12 @@ I build owned marketing assets that generate qualified leads without ad spend.
 - Bilingual coverage (English/Spanish, Portuguese possible)
 
 **Transparent pricing:**
-- Setup fee for the build
-- Monthly retainer for management and optimization
-- Performance bonuses tied to lead quality and bookings
-- No hidden fees, no long-term lock-in bullshit
+- Resort Revenue Engine tiers — every price on the public chart
+- Multi-year terms (24-36 months) because OTA-displacement work compounds
+- Buyout option if you want to take it all in-house
+- No hidden fees, no marked-up ad spend
+
+{{< pricing-cta package="resort" >}}
 
 ---
 
