@@ -387,7 +387,7 @@
     </div>
     {{ end }}
     <div class="pkg-family-cta">
-      <a href="{{ .hub_url }}" class="outline"{{ if .external }} target="_blank" rel="noopener"{{ end }}>Visit Resort Site →</a>
+      <a href="{{ .hub_url }}"{{ if .external }} target="_blank" rel="noopener"{{ end }}>Visit Resort Site →</a>
     </div>
     <p class="pkg-family-note">Resort Revenue Engine is its own brand on a dedicated site.</p>
   </div>
@@ -397,7 +397,84 @@
 
 <div class="price-footnote">
   <strong>Upgrade path:</strong> {{ $p.meta.upgrade_rule }}<br>
-  <strong>About ad spend:</strong> {{ $p.meta.ad_spend_note }}
+  <strong>About ad spend:</strong> {{ $p.meta.ad_spend_note }}<br>
+  <strong>Need something custom?</strong> See <a href="#premium-engagements">Premium Engagements</a> below for on-location buildouts and Growth Partner roles.
 </div>
 
 </div>
+
+{{/* ============================================================
+     JSON-LD: Service + OfferCatalog
+     Feeds AI search engines (ChatGPT, Perplexity, Claude, Google AI
+     Overviews) clean structured data for citation when someone asks
+     "how much does an AI agency in Daytona Beach charge."
+     One Service per package family with an OfferCatalog of tiers.
+     ============================================================ */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {{ $first := true }}
+    {{ range $key, $pkg := $p.packages }}
+      {{ if not $first }},{{ end }}{{ $first = false }}
+      {
+        "@type": "Service",
+        "@id": "https://bowmanwebservices.com/pricing/#{{ $key }}",
+        "name": "{{ $pkg.name }}",
+        "description": "{{ $pkg.tagline }} {{ $pkg.best_for }}",
+        "provider": {
+          "@type": "LocalBusiness",
+          "name": "Bowman Web Services LLC",
+          "url": "https://bowmanwebservices.com",
+          "telephone": "{{ $p.meta.phone }}",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Port Orange",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          }
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        },
+        "offers": {
+          "@type": "OfferCatalog",
+          "name": "{{ $pkg.name }} Tiers",
+          "itemListElement": [
+            {{ $tFirst := true }}
+            {{ range $pkg.tiers }}
+              {{ if not $tFirst }},{{ end }}{{ $tFirst = false }}
+              {
+                "@type": "Offer",
+                "name": "{{ $pkg.name }} — {{ .name }}",
+                "description": "Setup ${{ .setup }}{{ if .monthly_label }}, {{ .monthly_label }}{{ else }}, ${{ .monthly }}/month{{ end }}. {{ .term_months }}-month minimum.",
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "{{ .setup }}",
+                    "priceCurrency": "USD",
+                    "unitText": "Setup (one-time)"
+                  }{{ if and .monthly (not .monthly_label) }},
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "{{ .monthly }}",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1M",
+                    "unitText": "Monthly"
+                  }{{ end }}
+                ],
+                "eligibleDuration": {
+                  "@type": "QuantitativeValue",
+                  "minValue": {{ .term_months }},
+                  "unitCode": "MON"
+                }
+              }
+            {{ end }}
+          ]
+        }
+      }
+    {{ end }}
+  ]
+}
+</script>

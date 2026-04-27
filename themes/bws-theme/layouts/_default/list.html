@@ -24,7 +24,9 @@
         {{ end }}
 
         {{/* If there are child pages and this isn't a special section, show cards */}}
-        {{ if and .Pages (not (eq .Section "services")) (not (eq .Section "case-studies")) }}
+        {{/* "pricing" excluded 2026-04-26: child pages are wired into the page */}}
+        {{/* via shortcodes; auto-listing produced duplicate orphan cards. */}}
+        {{ if and .Pages (not (eq .Section "services")) (not (eq .Section "case-studies")) (not (eq .Section "pricing")) }}
         <div class="card-grid" style="margin-top: 2rem;">
             {{ range .Pages }}
             <div class="card">

@@ -11,6 +11,10 @@ Not sure where you fit? [Book a free strategy call](/contact/) and I'll tell you
 
 {{< pricing-compare >}}
 
+{{< pricing-guarantee >}}
+
+{{< pricing-decision >}}
+
 ---
 
 ## The Long Game — What You're Actually Buying
@@ -44,6 +48,12 @@ For businesses that want me on-location or in a long-term operator role. Not eve
 Already have most of the pieces and just need to plug a gap? Pick the service, pick the tier. Every line item links to the service page that explains exactly what you get.
 
 {{< pricing-piecemeal >}}
+
+---
+
+## Common Questions
+
+{{< pricing-faq >}}
 
 ---
 
