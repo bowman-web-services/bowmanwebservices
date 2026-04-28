@@ -85,3 +85,24 @@
 /daytona-beach-website-seo-development/                          /locations/daytona-beach/  301
 /south-daytona-website-seo/                                      /locations/daytona-beach/  301
 /holly-hill-website-seo/                                         /locations/daytona-beach/  301
+
+# =============================================================================
+# APPEND THESE LINES to the existing bws-site /_redirects file
+# Do NOT overwrite — append to the bottom under a new dated section.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 2026-04-28: Reclaim authority from old WordPress city-SEO URLs that were
+# dropped during the Hugo migration. Google still has these indexed (verified
+# 2026-04-28 via site: search). Pointing them to the new
+# /services/vacation-club-marketing/ child pages so any residual link equity
+# flows to the rebuild.
+# -----------------------------------------------------------------------------
+
+/cancun-seo-marketing-for-hotels-minivacs/                    /services/vacation-club-marketing/cancun/   301!
+/los-cabos-cabo-san-lucas-seo-resort-marketing/               /services/vacation-club-marketing/           301!
+/playa-del-carmen-seo-vacation-club-marketing/                /services/vacation-club-marketing/           301!
+
+# Note: Cabo and Playa del Carmen redirect to the parent service page until
+# their dedicated child pages ship. Update those rules when the child pages
+# go live (target: ~30 days post-Cancun for Los Cabos).
