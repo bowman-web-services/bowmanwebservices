@@ -203,7 +203,7 @@ Local businesses are not the only ones I rank.
 
 I have built and ranked properties in the vacation promotion industry — an arena dominated by massive hotel chains and OTAs with million-dollar ad budgets. 100% organic SEO. No paid ads.
 
-**[SandosPromo.com](https://sandospromo.com)** — Built from scratch to promote four Sandos resort properties across Mexico. Bilingual English and Spanish, AI-powered phone systems with separate agents for each language, fully automated booking flow. Currently ranking for vacation club promotional keywords across North America.
+**[SandosPromo.com](https://sandospromo.com)** — A 15+ year body of work promoting Sandos resort properties across Mexico. Bilingual English and Spanish, AI-powered phone systems with separate agents for each language, fully automated booking flow, hundreds of original on-property videos. Currently ranking for vacation club promotional keywords across North America. **[Read the full case study →](/case-studies/sandos-promo/)**
 
 **[IWantToTravelTo.com](https://iwanttotravelto.com)** — Travel content site with 379,000+ organic impressions. Built to capture search traffic hemisphere-wide for destination and resort queries.
 

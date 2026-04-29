@@ -1,92 +1,164 @@
 ---
-title: "Case Study: SandosPromo.com"
-description: "A bilingual vacation club promotional site with AI phone systems. 124,157 impressions ranking for timeshare and resort keywords."
+title: "SandosPromo.com Case Study — 15+ Years of Performance Marketing for a Resort Program"
+description: "Bilingual, AI-powered, hundreds of on-property videos, $0 ad spend. A 15+ year body of work in vacation club promotion."
+date: 2026-04-28
+lastmod: 2026-04-28
 draft: false
-hero_subtitle: "124,157 Impressions. Bilingual. AI-Powered."
-chat_enabled: true
-chat_title: "Ask About This Case Study"
-chat_subtitle: "Questions about bilingual AI-powered resort marketing? Ask below."
-chat_placeholder: "Ask about SandosPromo.com..."
-chat_suggestions:
-  - "How do the AI phone agents work?"
-  - "What makes this bilingual approach different?"
-  - "How does the booking flow work?"
-  - "Can you build this for my resort?"
-chat_context: "You are an AI assistant on a case study page for SandosPromo.com, built by Bowman Web Services. Key facts:\n- 124,157 impressions, 633 clicks, $0 ad spend\n- Bilingual site (English and Spanish) targeting US/Canada and Mexican markets\n- Promotes 4 Sandos resort properties across Mexico\n- AI phone systems powered by Telnyx handle calls 24/7 in both languages\n- Automated booking flow: website to qualification to booking to confirmation\n- 62 English + 39 Spanish blog posts, wildlife content silo, 300-topic masterplan\n- Hugo static site, Netlify hosting, N8N automation, Airtable lead pipeline\n- Competing with OTAs like Expedia and Booking.com using zero ad spend\n- All assets (website, phone numbers, AI agents, booking systems) are owned, not rented\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n\nAnswer questions about the site, AI phone systems, bilingual SEO, and resort marketing. Keep answers concise. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
----
-This is what enterprise-level vacation club marketing looks like when one person builds it instead of a 50-person agency.
-
----
-
-## The Challenge
-
-Vacation club promotions are dominated by massive hotel chains and OTAs with million-dollar ad budgets. Getting organic visibility for "timeshare promotions" or "vacation club deals" means competing with Expedia, Booking.com, and every resort marketing team in North America.
-
-The traditional approach: spend hundreds of thousands on paid ads and buy leads from vendors who sell the same leads to your competitors.
-
-Our approach: build owned assets that rank organically.
-
+url: /case-studies/sandos-promo/
+slug: sandos-promo
+type: case-study
+keywords:
+  - performance based seo
+  - vacation club marketing case study
+  - resort SEO
+  - bilingual resort marketing
+  - sandos promotional partner
+  - performance marketing case study
+  - pay for performance seo
+  - vacation promotion website
+  - bilingual vacation marketing
+images:
+  - /images/case-studies/sandos-promo-og.jpg
+sitemap:
+  changefreq: monthly
+  priority: 0.8
 ---
 
-## What We Built
+# Case Study: SandosPromo.com
 
-A complete promotional booking system for four Sandos resort properties across Mexico:
+**15+ Years. Bilingual. AI-Powered. Zero Ads. One Operator.**
 
-- **Bilingual website** - Full English and Spanish content targeting both US/Canada and Mexican markets
-- **AI phone systems** - Telnyx-powered voice agents handling calls 24/7 in both languages
-- **Automated booking flow** - Website to qualification to booking to confirmation, no manual data entry
-- **Content strategy** - Blog posts, resort guides, and destination content built to rank
+This is what 15+ years of working in vacation club promotion looks like when it's done by one operator who actually shows up — at the resort, on camera, in two languages, on the technical side, on the disclosure side, on the long-tail SEO that nobody else bothers with.
+
+[SandosPromo.com](https://sandospromo.com) is the property I've used to promote Sandos Resorts' minivac program — short all-inclusive stays designed to introduce travelers to Sandos properties and the [Royal Elite Vacation Club](https://www.royalelite.com/) membership offering. I'm one of many independent promotional partners in the Sandos network. What makes this case study worth writing isn't that I'm the only one — it's that **after 15+ years of building, evolving, and rebuilding this property, I'd put what I built up against any single-operator promotional site in the resort world.**
+
+This page does double duty. It's a **credential** — proof of what 15 years inside the vacation promotion space actually produces. It's also an **open invitation**: I'm actively looking to bring this kind of build-and-operate work to one or two more resort programs. If you run one, the closing section of this page is for you.
 
 ---
 
-## The Results
+## What I've Built Here
+
+Across 15+ years, the work has gone through several full rebuilds — WordPress to static, English-only to bilingual, manual to fully automated, human-only call handling to AI voice agents. Today the property runs on a modern AI-first stack:
+
+- **Bilingual website (EN/ES)** — Real Spanish content with MXN-relevant context for Mexican travelers, plus US/Canada English content with USD pricing. Both halves of the site rank organically in their respective markets.
+- **Telnyx AI voice agents** — Two separate AI assistants, one English, one Spanish. Different voices, different prompts, different scripts. Calls answered 24/7 in both languages.
+- **N8N automation pipeline** — Lead capture → qualification → Airtable → DocuSign contract → Brevo email sequence. Every step automated.
+- **Cancún sales partner network** — Sub-sites and credentialed user accounts for on-the-ground partners, with their own branded sending identities and lead routing.
+- **Florida Seller of Travel compliance** — Surety-bonded, fully disclosed on every page.
+- **15+ years of organic SEO equity** — A domain history and content depth no new entrant can replicate without the same time horizon.
+
+**Operated by one person.** No agency, no account managers, no junior copywriters billing hours.
+
+---
+
+## Two Things I Did That Most Vendors in This Space Didn't
+
+### Terms and Conditions on the Homepage — From Day One
+
+The vacation promo industry has historically run on a deliberate opacity model. Land on a promo site, see a $299 all-inclusive deal, fill out the form, get a sales call — and *then* find out about the qualifying income requirement, the marital-status rule, the age cap, the credit-card requirement, the mandatory presentation, the blackout dates. The whole funnel was designed to delay disclosure until the prospect was emotionally invested.
+
+I refused to run that play. From early on, **the terms and conditions have been on the homepage of the site** — who qualifies, who doesn't, what the requirements are, what the dates are, all of it, before anyone fills out a form.
+
+The argument was simple: *if a 24-year-old can't travel on this offer, why am I selling it to them and wasting both of our time?* Lead with the truth, qualify in the search, and the leads that arrive are real ones.
+
+It improved lead quality, which improved close rates, which is part of why the property has lasted 15 years. The industry has gradually moved this direction — partly FTC pressure, partly Google's quality guidelines effectively requiring transparent disclosure for any site to rank in competitive verticals. A site without published terms and conditions today simply doesn't perform in organic search. It was the right call early, and it's the right call now.
+
+### Hundreds of Videos Shot On-Property
+
+The other thing most operators in this space don't do: actually go to the resorts. With a camera. Multiple times.
+
+Across multiple trips over the years I've produced **hundreds of original on-property videos** at Sandos properties — room tours, beach footage, restaurant scenes, pool areas, kids' clubs, the eco-waterpark, the buffet lineups, day trips, the spider monkey enclosures, the gym, the markets nearby, the hospitality desk. Real footage, on the ground.
+
+A single trip in June 2021 — seven nights at Sandos Caracol followed by seven nights at Sandos Playacar — produced **180 videos that are still live in one playlist** on the [SandosPromo YouTube channel](https://www.youtube.com/playlist?list=PLYafvNsaL1Nt-njsRJ_zRGSW7bbgRoWXs). That's one trip. The full library is several times deeper across multiple trips.
+
+**On the rankings, honestly:** the resort's official channel owns the brand layer of search — "Sandos Caracol Resort" and similar brand-anchored queries belong to them. They have the corporate budget and the brand authority. What I've ranked for is the **traveler-intent layer** — the questions people search before deciding whether to book. "Sandos Caracol waterpark." "Sandos Playacar lunch buffet." "Royal Elite room tour." "Spider monkeys at Sandos." Real questions from real prospects in the deciding-to-book moment.
+
+Many of these videos pull **hundreds to several thousand views each** on uploads that are years old, with zero paid promotion. That's organic search traffic, recurring, compounding. The resort owns the brand layer; SandosPromo owns the intent layer. Different parts of the same funnel.
+
+You can't shortcut a library this deep. You either have it or you don't.
+
+---
+
+## The Numbers
 
 | Metric | Value |
-|--------|-------|
-| Total Impressions | 124,157 |
-| Total Clicks | 633 |
-| Ad Spend | $0 |
-| Languages | 2 (EN/ES) |
-| Resorts Covered | 4 |
+| --- | --- |
+| Total Organic Impressions (lifetime) | 124,157+ |
+| Ad Spend, Cumulative | **$0** |
+| Languages | 2 (EN / ES) |
+| On-Property Videos | Several hundred across multiple trips |
+| Years In The Program | 15+ |
+| Operator Headcount | 1 |
 
-**Top Ranking Keywords:**
+**Ranking keywords (Google Search Console verified):**
 
 | Keyword | Position | Impressions |
-|---------|----------|-------------|
+| --- | --- | --- |
 | all-inclusive timeshare promotions | #16.9 | 382 |
 | mexico timeshare promotions | #13.9 | 685 |
 | timeshare presentation deals 2025 | #27 | 238 |
 | cancun timeshare promotions | #15.2 | 709 |
 | cancun timeshare presentation | #24.4 | 447 |
 
----
+These are the kinds of keywords where you're competing against Expedia, Booking.com, every resort's own marketing team, and the affiliate networks selling the same packages. **Ranking against that on $0 ad spend is the whole point.**
 
-## What Makes This Different
-
-**Owned assets.** The website, phone numbers, AI agents, booking systems - all owned, not rented from an agency.
-
-**Bilingual from day one.** Not a translation plugin. Real Spanish content targeting Mexican nationals with MXN pricing, plus US/Canada content with USD pricing.
-
-**AI qualification.** Leads get qualified by voice AI before they ever reach a human. No more wasting sales team hours on tire-kickers.
-
-**Zero ad spend.** Every impression, every click, every booking comes from organic search.
+The site is currently in active rebuild mode and climbing back toward where it was at peak. Some queries are already producing strong results. Others are still recovering. The 15-year SEO equity is intact, and it's compounding again.
 
 ---
 
-## See It Live
+## The Working Model
 
-Visit the site: **[SandosPromo.com](https://sandospromo.com)**
+The structure is straightforward: the resort provides room inventory and wholesale rates for the minivac program. I provide the entire digital promotional engine — website, content, SEO, bilingual reach, AI phone agents, automated lead capture, contract execution, email sequencing, partner network infrastructure, on-property video production, and continuous evolution of all of the above.
 
----
-
-## The Takeaway
-
-You don't need a big agency to compete in vacation club marketing. You need someone who knows SEO, understands AI automation, and builds systems that work 24/7.
+When the property produces, both sides eat. When it doesn't, neither does. After 15+ years, the math still works for both sides — which is the only test of a partnership that actually matters.
 
 ---
 
-## Want This For Your Resort?
+## What This Property Is *Not*
 
-Call me: **386-384-8445**
+- **Not exclusive.** Sandos works with many independent promotional partners. SandosPromo is one of them.
+- **Not "the marketing arm of Sandos Resorts."** That's the resort's own marketing department. SandosPromo is an independent promotional property.
+- **Not a referral or affiliate skim site.** It's a real fulfillment-side operation with bonded compliance, contracts, sales partners, and AI-handled call qualification.
+- **Not something I can replicate as a 90-day engagement.** Fifteen years of compounding domain authority, accumulated content, and refined automation can't be shortcut.
 
-Or email: **contact@bowmanwebservices.com**
+Honesty about what this *isn't* is part of the work.
+
+---
+
+## A 15-Year Credential — And an Open Invitation
+
+This case study is a 14- and 15-year credential. The work shown here is the proof that one operator with the right stack can run an entire digital promotional engine for a resort program — across bilingual markets, hundreds of pieces of original content, modern AI infrastructure, and full disclosure compliance.
+
+It's also an open invitation.
+
+### To Resort Directors, Minivac Directors, and Resort Owners
+
+If you run a resort, a minivac program, a vacation club, a wedding and events department, or any other resort revenue line that needs promotional reach — and you've been quietly aware that your in-house team is maxed out, your agency is expensive and slow, or your existing promotional partners are all running the same tired playbook from 2015 — let's talk.
+
+The kind of work shown on this page is portable. The bilingual reach, the AI voice agents, the on-property video production, the long-tail traveler-intent SEO, the automated lead-to-contract pipeline, the disclosure-first ethics — it all moves cleanly to:
+
+- **Vacation club promotion** for resort chains beyond the Sandos network
+- **Wedding and events departments** that need destination-wedding lead generation across multiple languages
+- **Group sales and corporate retreats** with their own search profiles and decision funnels
+- **All-inclusive packages, honeymoon programs, family-targeted promotions** — anything where the prospect is searching long before they're booking
+
+I'm actively looking to partner with one or two more resort programs that fit. Not as a vendor on a per-month invoice. As a **build-and-operate partner** who takes ownership of the digital promotional engine for the long haul.
+
+**Read the model:** [BWS Growth Partner →](/services/growth-partnership/) — fractional CMO, blended fee plus performance equity, 12-24 month minimum, application-only.
+
+**Or call direct:** [386-384-8445](tel:3863848445)
+
+**Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
+
+No pitch deck. No pressure. Just a real conversation about whether the work fits — and whether your program has the kind of foundation a 15-year partnership can be built on.
+
+---
+
+## Related Reading
+
+* **[BWS Growth Partner — Fractional CMO + Performance Equity](/services/growth-partnership/)** — The model behind long-term partnerships like this one
+* **[Performance Based SEO Services](/services/performance-seo/)** — The four pay-for-performance models, when each one fits
+* **[Vacation Club Marketing](/services/vacation-club-marketing/)** — Resort and timeshare promotional marketing
+* **[Resort Revenue Engine](/services/hotels-resorts/)** — The full BWS hospitality stack
+* **[VacationClubPromo.com Case Study](/case-studies/vacation-club-promo/)** — Multi-resort sister property
+* **[IWantToTravelTo.com Case Study](/case-studies/travel-site/)** — 1.5M impressions on the regional travel side

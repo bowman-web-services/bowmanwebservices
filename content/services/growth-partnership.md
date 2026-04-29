@@ -25,6 +25,28 @@ Because of that, I'm deeply selective about who I do this with. Rare slots. High
 
 **Compensation is blended.** Part monthly fee (reduced from what a Lead Machine Max engagement would be). Part performance equity — up to 30% depending on the scope of work, the stage of the business, and how much upside is on the table.
 
+---
+
+## Proof of Model
+
+The Growth Partner model isn't theoretical. The longest-running version of it is
+**[SandosPromo.com](/case-studies/sandos-promo/)** — a 15+ year body of work in vacation
+club promotion: bilingual EN/ES, Telnyx AI voice agents in both languages, full N8N
+automation pipeline, hundreds of original on-property videos, on-the-ground sales partner
+network in Cancún, Florida Seller of Travel bonded compliance, 124,000+ organic
+impressions accumulated, **zero paid ad spend**, operated by one person.
+
+The structure that makes a partnership like that last 15 years: the resort provides room
+inventory and wholesale rates, BWS provides the entire digital promotional engine, and
+both sides eat from the spread when the property produces. No retainer. No agency markup.
+No 50-person team billing hours.
+
+If you're considering this model for your business, **[read the SandosPromo case study →](/case-studies/sandos-promo/)**
+before applying. It's the clearest answer I have to the question of what a real BWS Growth
+Partnership looks like over time.
+
+---
+
 ## Who This Is For
 
 - Founders running a business with real revenue momentum — not a deck, not an idea, a business that's actually making money and now needs a marketing operator to unlock the next stage.
