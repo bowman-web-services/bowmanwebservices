@@ -190,7 +190,7 @@
   }
 </style>
 
-<button type="button" class="bwsv-{{ $uid }}" aria-label="{{ $title }} — opens video in popup" onclick="bwsvOpen{{ $jsuid }}()">
+<button type="button" class="bwsv-{{ $uid }}" aria-label="{{ $title }} — opens video in popup" onclick="bwsvOpen{{ $jsuid | safeJS }}()">
   <div class="bwsv-frame">
     <img src="https://i.ytimg.com/vi/{{ $id }}/hqdefault.jpg" alt="{{ $title }}" loading="lazy" />
     <span class="bwsv-play" aria-hidden="true"></span>
@@ -198,9 +198,9 @@
   {{ with $caption }}<span class="bwsv-cap">{{ . | safeHTML }}</span>{{ end }}
 </button>
 
-<div class="bwsv-modal-{{ $uid }}" id="bwsv-modal-{{ $uid }}" role="dialog" aria-modal="true" aria-label="{{ $title }}" onclick="if(event.target===this){bwsvClose{{ $jsuid }}();}">
+<div class="bwsv-modal-{{ $uid }}" id="bwsv-modal-{{ $uid }}" role="dialog" aria-modal="true" aria-label="{{ $title }}" onclick="if(event.target===this){bwsvClose{{ $jsuid | safeJS }}();}">
   <div class="bwsv-modal-inner">
-    <button type="button" class="bwsv-close" aria-label="Close video" onclick="bwsvClose{{ $jsuid }}();">&times;</button>
+    <button type="button" class="bwsv-close" aria-label="Close video" onclick="bwsvClose{{ $jsuid | safeJS }}();">&times;</button>
     <div id="bwsv-slot-{{ $uid }}" class="bwsv-slot"></div>
   </div>
 </div>
@@ -220,8 +220,8 @@
       modal.classList.remove('bwsv-open');
       document.body.style.overflow = '';
     };
-    window.bwsvOpen{{ $jsuid }} = openFn;
-    window.bwsvClose{{ $jsuid }} = closeFn;
+    window.bwsvOpen{{ $jsuid | safeJS }} = openFn;
+    window.bwsvClose{{ $jsuid | safeJS }} = closeFn;
     document.addEventListener('keydown', function(e){
       if(e.key === 'Escape'){
         var modal = document.getElementById('bwsv-modal-{{ $uid }}');
