@@ -1,4 +1,4 @@
-// rev 1777630194 env-refresh
+// rev2 1777630400 pat-refresh
 /**
  * AI Readiness Audit — Netlify Function
  * Location: /netlify/functions/run-audit.js
