@@ -1,3 +1,4 @@
+// rev 1777630194 env-refresh
 /**
  * AI Readiness Audit — Lead Capture + Report Delivery
  * Location: /netlify/functions/deliver-report.js
