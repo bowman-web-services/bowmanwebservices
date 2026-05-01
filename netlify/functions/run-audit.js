@@ -1,3 +1,4 @@
+// redeploy: env var refresh 2026-05-01
 /**
  * AI Readiness Audit — Netlify Function
  * Location: /netlify/functions/run-audit.js
