@@ -1,8 +1,6 @@
 /* ==========================================================================
-   AI Readiness Audit — BWS styles
-   Deep Slate / Electric Blue / Amber. Centered everything, 1200px max.
-   Designed to inherit the bws-main design tokens where present, and to be
-   self-sufficient where they aren't.
+   AI Readiness Audit — BWS styles (Day 3: hybrid gate)
+   Deep Slate / Electric Blue / Amber. Centered, 1200px max.
    ========================================================================== */
 
 :root {
@@ -108,7 +106,7 @@
 .audit-btn:active { transform: scale(0.98); }
 .audit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
 
-.audit-btn-amber { background: var(--audit-amber); }
+.audit-btn-amber { background: var(--audit-amber); color: var(--audit-white); }
 .audit-btn-amber:hover { background: var(--audit-amber-ink); }
 
 .audit-btn-ghost {
@@ -197,6 +195,31 @@
   word-break: break-all;
 }
 
+/* ----- Preview findings (always visible, not gated) ----- */
+.audit-preview-wrap {
+  width: 100%;
+  background: var(--audit-surface);
+  border: 1px solid var(--audit-line);
+  border-radius: var(--audit-radius);
+  padding: 1.25rem 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.audit-preview-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--audit-muted);
+  margin: 0 0 0.75rem;
+  text-align: center;
+}
+.audit-preview-findings {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
 .audit-cat-header {
   font-size: 0.875rem;
   font-weight: 600;
@@ -232,7 +255,7 @@
   flex-shrink: 0;
 }
 .audit-check-icon.pass { background: var(--audit-success-bg); color: var(--audit-success); }
-.audit-check-icon.warn { background: var(--audit-warn-bg); color: var(--audit-warn-ink, #92400E); }
+.audit-check-icon.warn { background: var(--audit-warn-bg); color: #92400E; }
 .audit-check-icon.fail { background: var(--audit-fail-bg); color: var(--audit-fail); }
 .audit-check-label {
   flex: 1;
@@ -251,6 +274,29 @@
   font-size: 0.8125rem;
   color: var(--audit-muted);
   margin-top: 2px;
+}
+
+/* ----- The LOCKED state — blurs everything below the preview ----- */
+.audit-locked-zone {
+  position: relative;
+  width: 100%;
+}
+.audit-results.is-locked .audit-locked-zone {
+  /* wrapper stays visible so the gate can sit on top */
+}
+.audit-results.is-locked .audit-locked-zone .audit-checks,
+.audit-results.is-locked .audit-locked-zone .audit-narrative,
+.audit-results.is-locked .audit-locked-zone .audit-cat-header {
+  filter: blur(6px);
+  user-select: none;
+  pointer-events: none;
+  opacity: 0.65;
+}
+.audit-results:not(.is-locked) .audit-locked-zone .audit-checks,
+.audit-results:not(.is-locked) .audit-locked-zone .audit-narrative,
+.audit-results:not(.is-locked) .audit-locked-zone .audit-cat-header {
+  filter: none;
+  opacity: 1;
 }
 
 .audit-narrative {
@@ -278,15 +324,21 @@
 .audit-narrative p:last-child { margin-bottom: 0; }
 .audit-narrative strong { color: var(--audit-ink); }
 
+/* ----- The Gate itself — only visible when .is-locked ----- */
 .audit-gate {
   width: 100%;
   background: linear-gradient(135deg, var(--audit-slate) 0%, var(--audit-slate-2) 100%);
   color: var(--audit-white);
   border-radius: var(--audit-radius);
   padding: 2rem 1.75rem;
-  margin-top: 2rem;
+  margin: 1.5rem 0 2rem;
   text-align: center;
 }
+.audit-results:not(.is-locked) .audit-gate {
+  /* post-unlock confirmation also uses this block (content is replaced by JS) */
+  background: linear-gradient(135deg, var(--audit-success) 0%, #059669 100%);
+}
+
 .audit-gate-title {
   font-family: "DM Serif Display", Georgia, serif;
   font-size: 1.5rem;
@@ -299,23 +351,27 @@
   margin: 0 0 1.25rem;
   line-height: 1.6;
 }
+.audit-gate-sub strong { color: var(--audit-white); }
+
 .audit-gate-form {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 0.5rem;
-  justify-content: center;
-  margin: 0 auto;
   max-width: 540px;
+  margin: 0 auto;
+}
+.audit-gate-form .full {
+  grid-column: 1 / -1;
 }
 .audit-gate-form input {
-  flex: 1 1 220px;
-  min-width: 180px;
+  width: 100%;
   padding: 0.85rem 1rem;
   font-size: 0.9375rem;
   border: 2px solid transparent;
   border-radius: var(--audit-radius-sm);
   background: var(--audit-white);
   color: var(--audit-ink);
+  box-sizing: border-box;
 }
 .audit-gate-form input:focus {
   outline: none;
@@ -326,6 +382,10 @@
   font-size: 0.8125rem;
   color: rgba(255,255,255,0.65);
   margin: 0.875rem 0 0;
+}
+
+@media (max-width: 500px) {
+  .audit-gate-form { grid-template-columns: 1fr; }
 }
 
 .audit-share {
@@ -348,6 +408,7 @@
   background: var(--audit-surface);
   color: var(--audit-body);
 }
+.audit-results.is-locked .audit-share { display: none; }
 
 .audit-error {
   width: 100%;
@@ -399,9 +460,6 @@
   border-radius: var(--audit-radius);
   padding: 1.5rem 1.75rem;
   text-align: left;
-}
-.audit-explainer-alt .audit-card {
-  background: var(--audit-white);
 }
 .audit-card-label {
   font-size: 0.8125rem;
@@ -460,9 +518,7 @@
   color: var(--audit-muted);
   transition: transform 0.2s ease;
 }
-.audit-faq-item[open] summary::after {
-  content: "−";
-}
+.audit-faq-item[open] summary::after { content: "−"; }
 .audit-faq-item p {
   margin: 0.75rem 0 0;
   font-size: 0.9375rem;
