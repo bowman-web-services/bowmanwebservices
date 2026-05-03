@@ -143,7 +143,7 @@ async function safeFetch(u, opts = {}) {
 ============================================================ */
 
 function checkSchema(html) {
-  const jsonLdMatches = html.match(/<script[^>]*type=["']application\/ld\+json["'][^>]*>/gi) || [];
+  const jsonLdMatches = html.match(/<script[^>]*type=["']?application\/ld\+json["']?[^>]*>/gi) || [];
   const count = jsonLdMatches.length;
   if (count >= 2) return { status: 'pass', awarded: 10, note: `${count} JSON-LD blocks found` };
   if (count === 1) return { status: 'warn', awarded: 6, note: 'Only one JSON-LD block — add more types (LocalBusiness, FAQ, etc)' };
@@ -189,11 +189,11 @@ function checkSitemap(res, body) {
 }
 
 function checkMeta(html) {
-  const hasDesc = /<meta[^>]+name=["']description["'][^>]+content=["'][^"']{50,}["']/i.test(html);
-  const hasOgTitle = /<meta[^>]+property=["']og:title["']/i.test(html);
-  const hasOgDesc = /<meta[^>]+property=["']og:description["']/i.test(html);
-  const hasOgImage = /<meta[^>]+property=["']og:image["']/i.test(html);
-  const hasTwitter = /<meta[^>]+name=["']twitter:card["']/i.test(html);
+  const hasDesc = /<meta[^>]+name=["']?description["']?[^>]+content=["'][^"']{50,}["']/i.test(html);
+  const hasOgTitle = /<meta[^>]+property=["']?og:title["']?/i.test(html);
+  const hasOgDesc = /<meta[^>]+property=["']?og:description["']?/i.test(html);
+  const hasOgImage = /<meta[^>]+property=["']?og:image["']?/i.test(html);
+  const hasTwitter = /<meta[^>]+name=["']?twitter:card["']?/i.test(html);
   let score = 0;
   if (hasDesc) score += 4;
   if (hasOgTitle) score += 2;
