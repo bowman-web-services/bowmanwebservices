@@ -1,7 +1,7 @@
 ---
 title: "Amazon Renewed Allegedly Shipped Me a Compromised Laptop — The 21-Minute Forensic Smoking Gun"
 date: 2026-05-05T18:00:00-04:00
-lastmod: 2026-05-06T15:00:00-04:00
+lastmod: 2026-05-06T16:30:00-04:00
 draft: false
 description: "Forensic evidence shows an Amazon Renewed seller allegedly installed PC App Store adware and a Bright VPN residential proxy on a Dell Latitude 7420 — 84 days before I powered it on. Independent confirmation by Malwarebytes."
 keywords:
@@ -40,6 +40,8 @@ That popup is what kicked off the forensic work. What I found, layer by layer, i
 Independently confirmed by Malwarebytes: 15 threats across three PUP (potentially unwanted program) families.
 
 Here is everything I found, with the receipts.
+
+{{< video id="6cHE-7SbVX0" title="Amazon sold me a compromised Renewed laptop — Tommy walks through the forensic evidence" caption="5-minute walkthrough: PowerShell prefetch evidence, Bright VPN install date, Malwarebytes results, and the seller storefront. <strong>Watch first if you prefer the short version.</strong>" >}}
 
 ---
 
