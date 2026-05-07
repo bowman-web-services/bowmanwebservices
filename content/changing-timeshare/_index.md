@@ -27,6 +27,7 @@ That's what every episode shows. Cost, build, deployment, result. No hand-waving
 
 - **[About this show →](/changing-timeshare/about/)** — who I am, why Bowman Web Services exists, why the one-operator-plus-AI thesis is defensible
 - **[The systems →](/changing-timeshare/systems/)** — catalog of AI systems featured on the show, with cost bands and deployment paths
+- **[Work with Tom →](/changing-timeshare/work-with-tom/)** — how an engagement works, what to expect, and the fastest way to start a conversation
 
 ## Follow the show
 
@@ -41,4 +42,4 @@ Or connect with me directly: [Tom Bowman on LinkedIn](https://www.linkedin.com/i
 
 You don't have to wait for episodes. If you want to see what an AI-first operations stack would look like on your property, talk to me.
 
-[Browse services →](/services/) &nbsp;·&nbsp; [Email contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com) &nbsp;·&nbsp; [Call 386-384-8445](tel:386-384-8445)
+[Work with me →](/changing-timeshare/work-with-tom/) &nbsp;·&nbsp; [Email contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com) &nbsp;·&nbsp; [Call 386-384-8445](tel:386-384-8445)
