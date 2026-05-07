@@ -32,6 +32,10 @@ theme = 'bws-theme'
     url = "/portfolio/"
     weight = 3
   [[menu.main]]
+    name = "Changing Timeshare"
+    url = "/changing-timeshare/"
+    weight = 4
+  [[menu.main]]
     name = "Locations"
     url = "/locations/"
     weight = 4
