@@ -23,6 +23,11 @@ Because the industry has earned its skepticism — and the operators who lean in
 
 That's what every episode shows. Cost, build, deployment, result. No hand-waving.
 
+## More from Changing Timeshare
+
+- **[About this show →](/changing-timeshare/about/)** — who I am, why Bowman Web Services exists, why the one-operator-plus-AI thesis is defensible
+- **[The systems →](/changing-timeshare/systems/)** — catalog of AI systems featured on the show, with cost bands and deployment paths
+
 ## Follow the show
 
 - **LinkedIn (Page):** [linkedin.com/company/changing-timeshare](https://www.linkedin.com/company/changing-timeshare/)
