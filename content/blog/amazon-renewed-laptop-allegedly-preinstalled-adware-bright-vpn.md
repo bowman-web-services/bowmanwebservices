@@ -39,6 +39,45 @@ schema:
 slug: "amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn"
 ---
 
+<style>
+.post-figure {
+  float: right;
+  width: 380px;
+  max-width: 42%;
+  margin: 0.5rem 0 1.25rem 1.5rem;
+  clear: right;
+}
+.post-figure.left {
+  float: left;
+  margin: 0.5rem 1.5rem 1.25rem 0;
+  clear: left;
+}
+.post-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+.post-figure figcaption {
+  font-size: 0.85rem;
+  color: #555;
+  font-style: italic;
+  margin-top: 0.5rem;
+  text-align: center;
+  line-height: 1.45;
+}
+.post-clear { clear: both; }
+@media (max-width: 720px) {
+  .post-figure, .post-figure.left {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 1.25rem 0;
+  }
+}
+</style>
+
 > **Update — May 6, 2026 (evening):** This matter is now in litigation. *Bowman v. Amazon.com Services LLC*, Volusia County, Florida, Case No. 2026 17782 COCI. Pretrial conference set for August 11, 2026. Summons issued. See update log at the end of this article.
 
 I bought a "Renewed" Dell Latitude 7420 from Amazon. Three days after I powered it on, a popup hit my screen telling me to "Choose a recommended antivirus" — branded **PC App Store**, a documented adware family.
@@ -63,9 +102,14 @@ May 6, 4:30 AM. The laptop had been running overnight. I came back to this on my
 
 > *"Choose a recommended antivirus to secure your data."* Powered by **PC App Store™**.
 
+<figure class="post-figure">
+  <img src="/images/amazon-renewed-laptop/arl-prefetch-full-timeline.png" alt="PowerShell output of C:\Windows\Prefetch listing showing fresh OS install on 2/3/2026, hardware QA on 2/9, and the PCAPPSTORE/REGEDIT/CMD/BRIGHT VPN sequence on 2/10/2026">
+  <figcaption>The Prefetch directory shows the seller's manual install sequence on Feb 10, 2026 — 82 days before I first logged in.</figcaption>
+</figure>
+
 I've been doing web work since 2009. I know what scareware looks like. I know I didn't install PC App Store. So I pulled the Prefetch directory — `C:\Windows\Prefetch` — which logs the first time every executable runs on a Windows install. Prefetch is forensic gold. It can't be easily faked, it's enabled by default, and it survives unless someone wipes it. The seller didn't wipe it.
 
-![PowerShell output of C:\Windows\Prefetch listing showing fresh OS install on 2/3/2026, hardware QA on 2/9, and the PCAPPSTORE/REGEDIT/CMD/BRIGHT VPN sequence on 2/10/2026](/images/amazon-renewed-laptop/arl-prefetch-full-timeline.png)
+<div class="post-clear"></div>
 
 Here's the timeline:
 
@@ -93,27 +137,37 @@ I didn't power it on for the first time until **May 3, 8:01 PM.** That's 82 days
 
 **PC App Store** — a documented adware family with industry signatures from Trend Micro, Malwarebytes (`PUP.Optional.PCAppStore`), and BleepingComputer. Documented behaviors include scareware popups (the one I got), browser-search hijacking, scheduled-task persistence, and telemetry exfiltration.
 
+<figure class="post-figure left">
+  <img src="/images/amazon-renewed-laptop/arl-settings-bright-vpn.png" alt="Windows Settings showing Bright VPN 1.557.755 by Bright Data Ltd., installation date 2/9/2026">
+  <figcaption>Windows Settings: Bright VPN 1.557.755 by Bright Data Ltd. installed Feb 9, 2026 — 84 days before delivery.</figcaption>
+</figure>
+
 **Bright VPN** — this one's worse. Bright VPN is a product of **Bright Data Ltd.**, the parent company of **Hola VPN** — same operator behind the 2015 Hola botnet scandal, under a different brand. The business model is straightforward: your home internet connection becomes a commercial proxy exit node. Bright Data's third-party customers — web scrapers, marketing data firms, anyone willing to pay — route their traffic through your residential IP. Whatever they do online exits *your house,* attached to *your name,* on *your bill.*
 
 If one of those customers is doing something abusive — credential stuffing, scraping copyrighted content, hitting geo-blocked services — the IP that gets logged, complained about, or sued is yours. Not Bright Data's.
 
 This program was fully installed on my laptop **before I had ever touched the machine.**
 
-![Windows Settings showing Bright VPN 1.557.755 by Bright Data Ltd., installation date 2/9/2026](/images/amazon-renewed-laptop/arl-settings-bright-vpn.png)
-
 There's also forensic evidence of a service named **`BVPNPreinstallMonitorService`** in the Windows event logs, with workflow stages internally labeled `exec`, `windows_audit`, `oobe`, and `autostart`. That language is consistent with Bright Data's commercial **OEM preinstall partner program** — meaning the seller may have been running a paid pipeline. I can't prove the contractual relationship from the laptop alone. I can prove the program ran, and I can prove when. The rest is inference.
+
+<div class="post-clear"></div>
 
 ## Independent confirmation: Malwarebytes flagged 15 threats
 
-I'm not asking anyone to take my Prefetch analysis on faith. I ran a full scan with Malwarebytes — the industry-standard commercial scanner. It scanned 197,663 files and flagged **15 threats across three unwanted-program families**, every one matching what the manual forensics had already pinned:
+<figure class="post-figure">
+  <img src="/images/amazon-renewed-laptop/arl-malwarebytes-15-threats.png" alt="Malwarebytes scan complete screen showing 15 threats found, 197,663 files scanned">
+  <figcaption>Malwarebytes flagged 15 threats across 3 PUP families — independent confirmation of the manual forensics.</figcaption>
+</figure>
 
-![Malwarebytes scan complete screen showing 15 threats found, 197,663 files scanned](/images/amazon-renewed-laptop/arl-malwarebytes-15-threats.png)
+I'm not asking anyone to take my Prefetch analysis on faith. I ran a full scan with Malwarebytes — the industry-standard commercial scanner. It scanned 197,663 files and flagged **15 threats across three unwanted-program families**, every one matching what the manual forensics had already pinned:
 
 - `PUP.Optional.PCAppStore`
 - `PUP.Optional.BrightData` — fully installed program with Start Menu shortcut and uninstall registry entry
 - `PUP.Optional.VeryFast` — a third unwanted family I hadn't even spotted manually
 
 Two independent forensic methods. Same conclusion.
+
+<div class="post-clear"></div>
 
 ## The Amazon Renewed problem
 
