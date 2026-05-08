@@ -88,6 +88,36 @@ Independently confirmed by Malwarebytes: 15 threats across three unwanted-progra
 
 Here's everything, with the receipts.
 
+<aside style="
+  background: #fffbf2;
+  border: 1px solid #e8dcc4;
+  border-left: 5px solid #c81e1e;
+  border-radius: 6px;
+  padding: 1.4rem 1.6rem;
+  margin: 1.75rem 0 2rem 0;
+  font-size: 1.03rem;
+  line-height: 1.6;
+">
+  <p style="margin: 0 0 0.6rem 0; font-weight: 700; font-size: 1.12rem; color: #1a1a1a;">
+    👇 Below: how I bought an Amazon Renewed laptop that arrived with adware, scareware, and residential-proxy software preinstalled — 82 days before I ever powered it on.
+  </p>
+  <p style="margin: 0.6rem 0; color: #2a2a2a;">
+    If you just bought a refurbished or used Windows laptop too, run the same forensic test on yours <strong>before</strong> you log in to anything. Five minutes. No software to install. The exact code I used to catch this seller is below — and on its own page so you can copy and paste it on your own machine.
+  </p>
+  <p style="margin: 0.9rem 0 0 0;">
+    <a href="/blog/how-to-check-refurbished-laptop-malware-forensic-test/" style="
+      display: inline-block;
+      background: #c81e1e;
+      color: white;
+      padding: 0.7rem 1.2rem;
+      border-radius: 4px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1.02rem;
+    ">→ Run the 5-minute forensic test on your laptop</a>
+  </p>
+</aside>
+
 ## What I bought
 
 May 1, 2026: Dell Latitude 7420 Business Laptop, Amazon Renewed program. 11th Gen i7-1185G7, 32GB RAM, 512GB SSD, Windows 11 Pro. $489.89 total. Delivered to my front door in Port Orange, Florida on May 3.
