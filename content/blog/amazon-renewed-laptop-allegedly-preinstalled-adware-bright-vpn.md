@@ -83,6 +83,8 @@ slug: "amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn"
 
 > **Update — May 6, 2026 (evening):** This matter is now in litigation. *Bowman v. Amazon.com Services LLC*, Volusia County, Florida, Case No. 2026 17782 COCI. Pretrial conference set for August 11, 2026. Summons issued. See update log at the end of this article.
 
+> **Update — May 8, 2026:** Amazon blocked my one-star review of this listing. The review (Amazon Reference **R9NRAS3H4BZB8**, submitted 5/8/2026 at 9:24 AM ET, titled *"Spyware or Adware Injected In laptop"*) stated that the laptop had spyware/adware preinstalled, that the install sequence was visible in PowerShell, and that I had filed a formal complaint and was consulting an attorney. Amazon's stated reason: the review *"doesn't meet our community guidelines."* Amazon will not let me warn other shoppers about this seller through their own review system. The takedown email is preserved as evidence.
+
 I bought a "Renewed" Dell Latitude 7420 from Amazon. Three days after I powered it on, a popup hit my screen telling me to "Choose a recommended antivirus" — branded **PC App Store**, a documented adware family.
 
 That popup is what kicked off the forensic work. What I found is the kind of thing Amazon's Renewed program standards explicitly forbid. Allegedly preinstalled adware. Allegedly preinstalled residential-proxy software. A 21-minute manual install sequence sitting in the laptop's own Prefetch directory — recorded **82 days before I logged in for the first time.**
@@ -263,6 +265,8 @@ If you have screenshots showing the same `BVPNPreinstallMonitorService` or PC Ap
 **May 6, 2026 (evening) — Lawsuit filed.** *Bowman v. Amazon.com Services LLC*, Volusia County, Florida, Case No. 2026 17782 COCI (UCN 642026SC017782XXXACI), Filing #247643371. Filed and accepted at 7:04 PM ET. Pretrial conference set August 11, 2026. Summons issued. Litigation hold request transmitted to Amazon Executive Customer Relations.
 
 **May 6, 2026 — Amazon Executive Customer Relations response received** confirming an internal ticket and Legal Team referral.
+
+**May 8, 2026 — Amazon blocked one-star review of the same listing.** Review submitted 5/8/2026 9:24 AM ET (Amazon Reference R9NRAS3H4BZB8), titled *"Spyware or Adware Injected In laptop,"* describing the same forensic findings documented above. Takedown email cites *"community guidelines."* Screenshot of takedown email retained as evidence of suppressed consumer warning.
 
 This page will be updated with each material development.
 
