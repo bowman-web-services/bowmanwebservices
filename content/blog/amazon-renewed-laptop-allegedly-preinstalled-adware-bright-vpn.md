@@ -39,6 +39,9 @@ schema:
 slug: "amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn"
 ---
 
+{{< share-rail >}}
+
+
 <style>
 .post-figure {
   float: right;
