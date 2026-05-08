@@ -1,7 +1,9 @@
 {{- /*
-  BWS Share Rail — floating left-side share buttons
-  Usage: {{< share-rail >}} at the top of any blog post
-  Auto-populates from the current page's title and URL.
+  BWS Share Rail v2 — floating left-side share buttons
+  Visible on screens 600px+ (phones in landscape, tablets, desktops).
+  Hidden on small phones to avoid content overlap.
+  Self-relocates to <body> via JS to defeat any parent transform/overflow
+  that could break position:fixed.
 */ -}}
 
 {{ $url := .Page.Permalink }}
@@ -39,26 +41,27 @@
 
 <style>
 .bws-share-rail {
-  position: fixed;
-  left: 1rem;
-  top: 50%;
-  transform: translateY(-50%);
-  display: none;
+  position: fixed !important;
+  left: 1rem !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  display: flex;
   flex-direction: column;
   gap: 0.55rem;
-  z-index: 50;
+  z-index: 9999;
+  pointer-events: auto;
 }
-@media (min-width: 1200px) {
-  .bws-share-rail { display: flex; }
+@media (max-width: 600px) {
+  .bws-share-rail { display: none; }
 }
 .bws-share-btn {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  display: flex;
+  display: flex !important;
   align-items: center;
   justify-content: center;
-  color: #ffffff;
+  color: #ffffff !important;
   text-decoration: none;
   border: none;
   cursor: pointer;
@@ -72,20 +75,27 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
   outline: none;
 }
-.bws-share-fb { background: #1877f2; }
-.bws-share-x  { background: #000000; }
-.bws-share-li { background: #0a66c2; }
-.bws-share-rd { background: #ff4500; }
-.bws-share-em { background: #6b7280; }
-.bws-share-cp { background: #374151; }
+.bws-share-fb { background: #1877f2 !important; }
+.bws-share-x  { background: #000000 !important; }
+.bws-share-li { background: #0a66c2 !important; }
+.bws-share-rd { background: #ff4500 !important; }
+.bws-share-em { background: #6b7280 !important; }
+.bws-share-cp { background: #374151 !important; }
 .bws-share-cp .bws-share-cp-check { display: none; }
-.bws-share-cp.copied { background: #10b981; }
+.bws-share-cp.copied { background: #10b981 !important; }
 .bws-share-cp.copied .bws-share-cp-icon { display: none; }
 .bws-share-cp.copied .bws-share-cp-check { display: block; }
 </style>
 
 <script>
 (function() {
+  // Relocate the rail to <body> directly so any parent CSS transform / overflow / contain
+  // cannot break position:fixed. Common Hugo theme containers can have transforms.
+  var rail = document.querySelector('.bws-share-rail');
+  if (rail && document.body && rail.parentElement !== document.body) {
+    document.body.appendChild(rail);
+  }
+
   var btns = document.querySelectorAll('.bws-share-cp');
   for (var i = 0; i < btns.length; i++) {
     (function(btn) {
