@@ -79,7 +79,61 @@ slug: "amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn"
     margin: 1.25rem 0;
   }
 }
+
+.yt-float-right {
+  float: right;
+  width: 48%;
+  max-width: 520px;
+  margin: 0.25rem 0 1rem 1.5rem;
+  clear: both;
+  text-align: left;
+}
+.yt-float-right .yt-frame {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.35);
+  border: 2px solid #f5bd1f;
+}
+.yt-float-right .yt-frame iframe {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border: 0;
+}
+.yt-float-right .yt-cap {
+  font-size: 0.85rem;
+  color: #555;
+  text-align: center;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+@media (max-width: 720px) {
+  .yt-float-right {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 1.5rem 0;
+  }
+}
 </style>
+
+
+<div class="yt-float-right">
+  <div class="yt-frame">
+    <iframe
+      src="https://www.youtube.com/embed/y3mz0IVm_Ao"
+      title="Amazon Renewed Allegedly Shipped Me a Compromised Laptop — The Forensic Smoking Gun"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen></iframe>
+  </div>
+  <div class="yt-cap">▶ Watch the forensic walkthrough</div>
+</div>
+
 
 > **Update — May 6, 2026 (evening):** This matter is now in litigation. *Bowman v. Amazon.com Services LLC*, Volusia County, Florida, Case No. 2026 17782 COCI. Pretrial conference set for August 11, 2026. Summons issued. See update log at the end of this article.
 
