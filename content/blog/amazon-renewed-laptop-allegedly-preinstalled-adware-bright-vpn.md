@@ -41,6 +41,37 @@ slug: "amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn"
 
 {{< share-rail >}}
 
+<!-- VideoObject schema for the embedded YouTube forensic walkthrough — page-scoped, added 2026-05-09 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://bowmanwebservices.com/blog/amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn/#video",
+  "name": "Allegedly Amazon Reseller Injected Adware - Spyware On My New Laptop",
+  "description": "Forensic walkthrough of an Amazon Renewed Dell Latitude 7420 that allegedly arrived with PC App Store adware and a Bright VPN residential proxy preinstalled — 82 days before first power-on. Independently confirmed by Malwarebytes (15 threats across 3 PUP families). Lawsuit filed in Volusia County, Florida.",
+  "thumbnailUrl": [
+    "https://i.ytimg.com/vi/y3mz0IVm_Ao/maxresdefault.jpg",
+    "https://i.ytimg.com/vi/y3mz0IVm_Ao/hqdefault.jpg"
+  ],
+  "uploadDate": "2026-05-09T00:00:00-04:00",
+  "contentUrl": "https://www.youtube.com/watch?v=y3mz0IVm_Ao",
+  "embedUrl": "https://www.youtube.com/embed/y3mz0IVm_Ao",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Bowman Web Services LLC",
+    "url": "https://bowmanwebservices.com"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Tom Bowman Jr.",
+    "url": "https://bowmanwebservices.com/about/"
+  },
+  "isFamilyFriendly": true,
+  "inLanguage": "en-US",
+  "keywords": "Amazon Renewed, adware, Bright VPN, PC App Store, residential proxy, forensic analysis, consumer protection, Dell Latitude 7420, lawsuit"
+}
+</script>
+
 
 <style>
 .post-figure {
