@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found | Bowman Web Services LLC</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --slate: #0f172a;
+      --blue:  #2563eb;
+      --amber: #f59e0b;
+      --green: #10b981;
+      --white: #ffffff;
+      --light: #f8fafc;
+      --border: #e2e8f0;
+      --text-mid: #475569;
+      --font-heading: "DM Serif Display", Georgia, serif;
+      --font-body: "DM Sans", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-body); background: var(--light); color: var(--slate); }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .page-header {
+      background: var(--slate);
+      padding: 1rem 0;
+      border-bottom: 3px solid var(--amber);
+    }
+    .page-header-inner {
+      max-width: 1100px; margin: 0 auto; padding: 0 1.5rem;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .brand { color: var(--white); font-family: var(--font-heading); font-size: 1.2rem; }
+    .brand a { color: var(--white); }
+    .brand span { color: var(--amber); }
+
+    .hero-404 {
+      background: linear-gradient(135deg, #1e293b 0%, #1e3a5f 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 4rem 1.5rem 3rem;
+    }
+    .hero-404 .err-code {
+      font-family: var(--font-heading);
+      font-size: 5rem;
+      line-height: 1;
+      color: var(--amber);
+      letter-spacing: -0.02em;
+    }
+    .hero-404 h1 {
+      font-family: var(--font-heading);
+      font-size: 1.75rem;
+      font-weight: 400;
+      margin: 0.5rem 0 0.75rem;
+    }
+    .hero-404 p {
+      color: rgba(255,255,255,0.75);
+      max-width: 520px;
+      margin: 0 auto 1.75rem;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: var(--amber); color: var(--slate);
+      font-weight: 700; font-size: 0.95rem;
+      padding: 0.8rem 2rem; border-radius: 6px;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: #d97706; text-decoration: none; color: var(--slate); }
+
+    .main { max-width: 1100px; margin: 3rem auto; padding: 0 1.5rem 4rem; }
+
+    .dir-intro {
+      text-align: center;
+      color: var(--text-mid);
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+    }
+    .dir-intro strong { color: var(--slate); }
+
+    .dir-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .dir-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      transition: box-shadow 0.15s, border-color 0.15s, transform 0.15s;
+    }
+    .dir-card:hover {
+      box-shadow: 0 4px 20px rgba(37,99,235,0.1);
+      border-color: var(--blue);
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+    .dir-card-icon { font-size: 1.6rem; margin-bottom: 0.6rem; display: block; }
+    .dir-card-title {
+      font-family: var(--font-heading);
+      font-size: 1.05rem;
+      color: var(--slate);
+      margin-bottom: 0.35rem;
+      font-weight: 400;
+    }
+    .dir-card-desc { font-size: 0.85rem; color: var(--text-mid); line-height: 1.5; }
+
+    .search-bar {
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 1.25rem;
+      display: flex; align-items: center; gap: 0.75rem;
+      max-width: 600px; margin: 0 auto 2.5rem;
+    }
+    .search-bar input {
+      flex: 1; border: none; outline: none;
+      font-family: var(--font-body); font-size: 0.95rem;
+      color: var(--slate); background: transparent;
+    }
+    .search-bar button {
+      background: var(--blue); color: var(--white);
+      border: none; border-radius: 5px; padding: 0.45rem 1rem;
+      font-family: var(--font-body); font-size: 0.88rem; font-weight: 600;
+      cursor: pointer; transition: background 0.2s;
+    }
+    .search-bar button:hover { background: #1d4ed8; }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: 1.4rem; font-weight: 400;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border);
+      display: flex; align-items: center; gap: 0.5rem;
+    }
+
+    .quick-links {
+      display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2.5rem;
+      justify-content: center;
+    }
+    .quick-link {
+      display: inline-block;
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 0.4rem 1rem;
+      font-size: 0.85rem;
+      color: var(--text-mid);
+      transition: all 0.15s;
+    }
+    .quick-link:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+      background: #eff6ff;
+      text-decoration: none;
+    }
+
+    footer {
+      background: var(--slate); color: #94a3b8;
+      text-align: center; padding: 1.5rem; font-size: 0.82rem;
+    }
+    footer a { color: #cbd5e1; }
+    footer a:hover { color: var(--white); }
+
+    @media (max-width: 640px) {
+      .hero-404 .err-code { font-size: 3.5rem; }
+      .hero-404 h1 { font-size: 1.35rem; }
+      .dir-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 400px) {
+      .dir-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-header">
+  <div class="page-header-inner">
+    <div class="brand"><a href="/">Bowman <span>Web Services</span> LLC</a></div>
+    <a href="/" style="color:#94a3b8;font-size:0.85rem">&#8592; Homepage</a>
+  </div>
+</div>
+
+<div class="hero-404">
+  <div class="err-code">404</div>
+  <h1>Page Not Found</h1>
+  <p>This URL doesn&#8217;t exist or may have moved. Use the directory below to find what you&#8217;re looking for.</p>
+  <a href="/" class="btn-primary">&#8592; Back to Homepage</a>
+</div>
+
+<div class="main">
+
+  <!-- Quick search -->
+  <form class="search-bar" action="https://www.google.com/search" method="get" target="_blank">
+    <input type="hidden" name="q" value="site:bowmanwebservices.com "/>
+    <input type="text" name="q" placeholder="Search bowmanwebservices.com&#8230;" aria-label="Search this site"/>
+    <button type="submit">Search</button>
+  </form>
+
+  <!-- Quick links row -->
+  <div class="quick-links">
+    <a href="/services/" class="quick-link">Services</a>
+    <a href="/ai-audit/" class="quick-link">AI Readiness Audit</a>
+    <a href="/blog/" class="quick-link">Blog</a>
+    <a href="/pricing/" class="quick-link">Pricing</a>
+    <a href="/case-studies/" class="quick-link">Case Studies</a>
+    <a href="/industries/" class="quick-link">Industries</a>
+    <a href="/locations/" class="quick-link">Locations</a>
+    <a href="/about/" class="quick-link">About</a>
+    <a href="/contact/" class="quick-link">Contact</a>
+    <a href="/sitemap.xml" class="quick-link">Sitemap</a>
+  </div>
+
+  <div class="section-title">&#128205; Site Directory</div>
+
+  <div class="dir-grid">
+
+    <a href="/services/" class="dir-card">
+      <span class="dir-card-icon">&#128295;</span>
+      <div class="dir-card-title">Services</div>
+      <div class="dir-card-desc">AI voice systems, SEO, lead generation, website development, local SEO, CRM automation, and more.</div>
+    </a>
+
+    <a href="/ai-audit/" class="dir-card">
+      <span class="dir-card-icon">&#129504;</span>
+      <div class="dir-card-title">Free AI Readiness Audit</div>
+      <div class="dir-card-desc">Get a scored report on how AI-ready your business website is. Takes 60 seconds.</div>
+    </a>
+
+    <a href="/ai/" class="dir-card">
+      <span class="dir-card-icon">&#127970;</span>
+      <div class="dir-card-title">AI for Hotels &amp; Resorts</div>
+      <div class="dir-card-desc">Specialized AI marketing for hotels, resorts, and vacation clubs. Bilingual AI closers and more.</div>
+    </a>
+
+    <a href="/industries/" class="dir-card">
+      <span class="dir-card-icon">&#128295;</span>
+      <div class="dir-card-title">Industries</div>
+      <div class="dir-card-desc">Handymen, HVAC, plumbers, electricians, painters, house cleaners — local service businesses.</div>
+    </a>
+
+    <a href="/blog/" class="dir-card">
+      <span class="dir-card-icon">&#128196;</span>
+      <div class="dir-card-title">Blog &amp; Guides</div>
+      <div class="dir-card-desc">AI marketing strategy, SEO guides, GEO vs SEO vs AEO, Claude AI for business, and more.</div>
+    </a>
+
+    <a href="/case-studies/" class="dir-card">
+      <span class="dir-card-icon">&#128202;</span>
+      <div class="dir-card-title">Case Studies</div>
+      <div class="dir-card-desc">Real results: 2.1M impressions, zero ad spend. See how the sites perform.</div>
+    </a>
+
+    <a href="/changing-timeshare/" class="dir-card">
+      <span class="dir-card-icon">&#127916;</span>
+      <div class="dir-card-title">Changing Timeshare</div>
+      <div class="dir-card-desc">How AI is rewriting the resort playbook. Video series for resort and timeshare operators.</div>
+    </a>
+
+    <a href="/pricing/" class="dir-card">
+      <span class="dir-card-icon">&#128176;</span>
+      <div class="dir-card-title">Pricing</div>
+      <div class="dir-card-desc">Transparent, performance-based pricing. Clean Slate, Lead Machine, BWS Onsite, Growth Partner.</div>
+    </a>
+
+    <a href="/locations/" class="dir-card">
+      <span class="dir-card-icon">&#128205;</span>
+      <div class="dir-card-title">Locations</div>
+      <div class="dir-card-desc">Serving Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, Ponce Inlet, Volusia County.</div>
+    </a>
+
+    <a href="/portfolio/" class="dir-card">
+      <span class="dir-card-icon">&#128218;</span>
+      <div class="dir-card-title">Portfolio</div>
+      <div class="dir-card-desc">15+ Hugo/Netlify sites across travel, local services, content, and citizen journalism.</div>
+    </a>
+
+    <a href="/about/" class="dir-card">
+      <span class="dir-card-icon">&#128100;</span>
+      <div class="dir-card-title">About</div>
+      <div class="dir-card-desc">Tom Bowman Jr. — 25 years business experience, 15+ years SEO. One operator, AI-first stack.</div>
+    </a>
+
+    <a href="/contact/" class="dir-card">
+      <span class="dir-card-icon">&#128222;</span>
+      <div class="dir-card-title">Contact</div>
+      <div class="dir-card-desc">Start a conversation. No pitch deck. Direct line to the person doing the work.</div>
+    </a>
+
+  </div>
+
+</div><!-- /main -->
+
+<footer>
+  <strong>Bowman Web Services LLC</strong> &nbsp;&middot;&nbsp; Port Orange, Florida &nbsp;&middot;&nbsp;
+  <a href="tel:3863848445">(386) 384-8445</a> &nbsp;&middot;&nbsp;
+  <a href="/contact/">contact@bowmanwebservices.com</a>
+</footer>
+
+</body>
+</html>
