@@ -4,6 +4,49 @@ description: "Behind the show: Tom Bowman Jr., Bowman Web Services LLC, and the 
 draft: false
 date: 2026-05-06
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/changing-timeshare/about/#webpage",
+      "name": "About Changing Timeshare",
+      "url": "https://bowmanwebservices.com/changing-timeshare/about/",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bowmanwebservices.com/changing-timeshare/about/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who runs Changing Timeshare?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tom Bowman Jr. of Bowman Web Services LLC \u2014 a solo operator based in Daytona Beach, Florida with 15+ years of web and digital marketing experience and active business history in the vacation club space."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Changing Timeshare show about?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Changing Timeshare documents how one operator uses AI tools to run a portfolio of 15+ web properties solo \u2014 including vacation club marketing sites \u2014 with zero ad spend and no employees."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
 
 ## The story behind the show
 

@@ -26,6 +26,48 @@ schema:
   author: "Bowman Web Services"
 slug: "custom-gpts-for-hotels"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/chatgpt/custom-gpts-for-hotels/#article",
+      "headline": "Custom GPTs for Hotels \u2014 A Done-For-You Guide for 2026",
+      "description": "Custom GPTs for hotels are how independent properties win direct bookings without an in-house dev team. Here's what gets built, what it costs, and what to expect.",
+      "url": "https://bowmanwebservices.com/ai/chatgpt/custom-gpts-for-hotels/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/chatgpt/custom-gpts-for-hotels/#webpage",
+      "url": "https://bowmanwebservices.com/ai/chatgpt/custom-gpts-for-hotels/",
+      "name": "Custom GPTs for Hotels \u2014 A Done-For-You Guide for 2026",
+      "description": "Custom GPTs for hotels are how independent properties win direct bookings without an in-house dev team. Here's what gets built, what it costs, and what to expect.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 Most of what's been written about custom GPTs for hotels is a how-to guide aimed at the hotel owner. "Sign up for ChatGPT Plus, click 'Create a GPT,' upload your FAQ, here's a list of prompts." That's fine if you have a marketing director with extra hours and a tolerance for technical detail. Most properties don't.
 

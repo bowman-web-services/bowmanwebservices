@@ -26,6 +26,48 @@ schema:
   author: "Bowman Web Services"
 slug: "ai-concierge-for-resorts"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/claude/ai-concierge-for-resorts/#article",
+      "headline": "AI Concierge for Resorts \u2014 Building Your Property's Branded GPT",
+      "description": "An AI concierge gives your resort a 24/7 branded assistant that books direct, answers in any language, and never sends guests to OTAs. Here's how it's built.",
+      "url": "https://bowmanwebservices.com/ai/claude/ai-concierge-for-resorts/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/claude/ai-concierge-for-resorts/#webpage",
+      "url": "https://bowmanwebservices.com/ai/claude/ai-concierge-for-resorts/",
+      "name": "AI Concierge for Resorts \u2014 Building Your Property's Branded GPT",
+      "description": "An AI concierge gives your resort a 24/7 branded assistant that books direct, answers in any language, and never sends guests to OTAs. Here's how it's built.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 A resort lives or dies on the experience. Pool service, spa, dining, excursions, kids club, beach access, transportation — the guest's twenty-four hours a day at your property are stitched together by dozens of small decisions. A great concierge makes those decisions invisible. A missing concierge makes them friction.
 

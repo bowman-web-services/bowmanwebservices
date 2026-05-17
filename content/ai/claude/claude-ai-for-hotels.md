@@ -26,6 +26,48 @@ schema:
   author: "Bowman Web Services"
 slug: "claude-ai-for-hotels"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/claude/claude-ai-for-hotels/#article",
+      "headline": "Claude AI for Hotels \u2014 How Independent Properties Are Using It Now",
+      "description": "How independent hotels and resorts are using Claude AI right now to win direct bookings, build branded concierges, and cut OTA dependence. Practical 2026 use cases.",
+      "url": "https://bowmanwebservices.com/ai/claude/claude-ai-for-hotels/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/claude/claude-ai-for-hotels/#webpage",
+      "url": "https://bowmanwebservices.com/ai/claude/claude-ai-for-hotels/",
+      "name": "Claude AI for Hotels \u2014 How Independent Properties Are Using It Now",
+      "description": "How independent hotels and resorts are using Claude AI right now to win direct bookings, build branded concierges, and cut OTA dependence. Practical 2026 use cases.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 Most of the conversation about AI in hotels has centered on ChatGPT. That's understandable — OpenAI got there first. But quietly, over the last twelve months, Claude AI from Anthropic has become the platform doing the heaviest lifting inside hotels and resorts that take their AI work seriously.
 

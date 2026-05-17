@@ -26,6 +26,48 @@ schema:
   author: "Bowman Web Services"
 slug: "cancun-riviera-maya-resorts-ai-direct-booking"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/hotels/cancun-riviera-maya-resorts-ai-direct-booking/#article",
+      "headline": "Canc\u00fan and Riviera Maya Resorts \u2014 AI Direct Booking Strategy",
+      "description": "Canc\u00fan and Riviera Maya resorts face fierce OTA dependence and rising AI search adoption. Here's how AI marketing builds direct bookings \u2014 bilingual, branded, end-to-end.",
+      "url": "https://bowmanwebservices.com/ai/hotels/cancun-riviera-maya-resorts-ai-direct-booking/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/hotels/cancun-riviera-maya-resorts-ai-direct-booking/#webpage",
+      "url": "https://bowmanwebservices.com/ai/hotels/cancun-riviera-maya-resorts-ai-direct-booking/",
+      "name": "Canc\u00fan and Riviera Maya Resorts \u2014 AI Direct Booking Strategy",
+      "description": "Canc\u00fan and Riviera Maya resorts face fierce OTA dependence and rising AI search adoption. Here's how AI marketing builds direct bookings \u2014 bilingual, branded, end-to-end.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 If your resort sits in Cancún, the Riviera Maya, Playa del Carmen, Tulum, or anywhere along Mexico's Caribbean coast, you're operating in the most OTA-dominated leisure market in North America. Direct booking share is structurally low. Booking commissions structurally high. Your guests are increasingly using ChatGPT and Claude to plan trips. And the all-inclusive segment specifically has a guest education problem — travelers comparing properties on rate alone can't see the difference between a great property and a mediocre one until they arrive.
 

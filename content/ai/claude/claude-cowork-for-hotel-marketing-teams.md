@@ -26,6 +26,48 @@ schema:
   author: "Bowman Web Services"
 slug: "claude-cowork-for-hotel-marketing-teams"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/claude/claude-cowork-for-hotel-marketing-teams/#article",
+      "headline": "Claude Cowork for Hotel Marketing Teams \u2014 A Practical Guide",
+      "description": "How hotel marketing teams use Claude Cowork as a shared AI workspace \u2014 content production, reporting, guest communication. Practical 2026 setup guide.",
+      "url": "https://bowmanwebservices.com/ai/claude/claude-cowork-for-hotel-marketing-teams/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/claude/claude-cowork-for-hotel-marketing-teams/#webpage",
+      "url": "https://bowmanwebservices.com/ai/claude/claude-cowork-for-hotel-marketing-teams/",
+      "name": "Claude Cowork for Hotel Marketing Teams \u2014 A Practical Guide",
+      "description": "How hotel marketing teams use Claude Cowork as a shared AI workspace \u2014 content production, reporting, guest communication. Practical 2026 setup guide.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 If you run a hotel or resort marketing team, you have a problem you probably don't think of as an AI problem: your team's institutional knowledge lives in scattered files, half-finished SOPs, the head of marketing's head, and a Google Drive nobody can navigate.
 

@@ -14,6 +14,38 @@ chat_suggestions:
   - "Can you build something like this for me?"
 chat_context: "You are an AI assistant on a case study page for IWantToTravelTo.com (IWTTT), built by Bowman Web Services. Key facts:\n- 1,511,731 total impressions, 7,227 clicks, $0 ad spend\n- 258 Hugo pages covering travel destinations across the Western Hemisphere\n- YouTube video integration with curated playlists for each destination\n- Built on Hugo static site generator, deployed on Netlify\n- Covers US destinations, Caribbean, Mexico, and more\n- Content strategy targets destination-specific long-tail keywords\n- One person built and manages the entire site\n- Rankings for competitive travel keywords achieved through organic SEO with 25+ years of methodology\n- Built by Tom Bowman of Bowman Web Services LLC in Port Orange, Florida\n- Part of a portfolio of 13+ websites all built by one person using AI tools\n\nAnswer questions about the site, SEO strategy, and web development. Keep answers concise. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/case-studies/travel-site/#article",
+      "headline": "Case Study: IWantToTravelTo.com",
+      "description": "1.5 million impressions from travel content. YouTube integration. Ranking for destinations across the Western Hemisphere.",
+      "url": "https://bowmanwebservices.com/case-studies/travel-site/",
+      "datePublished": "2026-04-28",
+      "dateModified": "2026-04-28",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Digital Marketing Case Study"
+      },
+      "genre": "Case Study",
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 A travel content site that proves what's possible with SEO-driven content strategy at scale.
 
 ---

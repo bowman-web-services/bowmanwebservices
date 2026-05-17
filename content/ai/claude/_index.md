@@ -11,6 +11,48 @@ keywords:
   - AI concierge
 slug: "claude"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/claude/#article",
+      "headline": "Claude AI for Hotels, Resorts, and Local Business | Bowman Web Services",
+      "description": "How independent hotels and local service businesses are deploying Claude \u2014 concierge agents, Cowork for marketing teams, content generation, and brand-voice-aware copy at scale.",
+      "url": "https://bowmanwebservices.com/ai/claude/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/claude/#webpage",
+      "url": "https://bowmanwebservices.com/ai/claude/",
+      "name": "Claude AI for Hotels, Resorts, and Local Business | Bowman Web Services",
+      "description": "How independent hotels and local service businesses are deploying Claude \u2014 concierge agents, Cowork for marketing teams, content generation, and brand-voice-aware copy at scale.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 Claude is the core of most BWS hotel and resort deployments. It follows long instructions, holds brand voice across thousands of words, and refuses to make things up the way other models will when pushed off-script. For an independent property where one bad guest answer becomes a one-star review, that matters.
 

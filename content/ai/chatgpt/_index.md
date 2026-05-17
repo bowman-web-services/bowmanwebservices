@@ -11,6 +11,48 @@ keywords:
   - OpenAI for hotels
 slug: "chatgpt"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/chatgpt/#article",
+      "headline": "ChatGPT and Custom GPTs for Hotels | Bowman Web Services",
+      "description": "Custom GPTs built for independent hotels and resorts \u2014 guest-facing assistants, internal staff tools, brand-voice copy generators. Done-for-you, deployed on your property.",
+      "url": "https://bowmanwebservices.com/ai/chatgpt/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/chatgpt/#webpage",
+      "url": "https://bowmanwebservices.com/ai/chatgpt/",
+      "name": "ChatGPT and Custom GPTs for Hotels | Bowman Web Services",
+      "description": "Custom GPTs built for independent hotels and resorts \u2014 guest-facing assistants, internal staff tools, brand-voice copy generators. Done-for-you, deployed on your property.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 ChatGPT and custom GPTs are how most travelers and most hotel staff first interact with AI. The travelers are already using it — they're asking ChatGPT for resort recommendations and pasting your property page into it for a vibe check. The question is whether your property has a custom GPT in the mix that they can land on directly, or whether they're getting a generic OpenAI summary that mentions your competitor.
 

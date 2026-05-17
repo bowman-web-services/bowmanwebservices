@@ -26,6 +26,48 @@ schema:
   author: "Bowman Web Services"
 slug: "ai-marketing-for-hotels-and-resorts"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/ai-marketing-for-hotels-and-resorts/#article",
+      "headline": "AI Marketing for Hotels and Resorts in 2026 | Bowman Web Services",
+      "description": "What AI marketing actually looks like for an independent hotel or resort in 2026 \u2014 direct booking, AI concierge, voice agents, content engines. Real stack, real outcomes.",
+      "url": "https://bowmanwebservices.com/ai/ai-marketing-for-hotels-and-resorts/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/ai-marketing-for-hotels-and-resorts/#webpage",
+      "url": "https://bowmanwebservices.com/ai/ai-marketing-for-hotels-and-resorts/",
+      "name": "AI Marketing for Hotels and Resorts in 2026 | Bowman Web Services",
+      "description": "What AI marketing actually looks like for an independent hotel or resort in 2026 \u2014 direct booking, AI concierge, voice agents, content engines. Real stack, real outcomes.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 AI marketing for hotels and resorts is no longer a future-tense conversation. As of 2026, it's the difference between a property that owns its direct booking channel and one that keeps handing 15 to 25 percent of every reservation to an OTA.
 

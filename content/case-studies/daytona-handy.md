@@ -14,6 +14,38 @@ chat_suggestions:
   - "Can you do this for my business?"
 chat_context: "You are an AI assistant on a case study page for DaytonaHandy.com, built by Bowman Web Services. Key facts:\n- 351,563 impressions, 1,615 clicks, $0 ad spend\n- Local handyman business in Volusia County, Florida\n- Ranking #3-5 for 'handyman daytona beach' and surrounding cities\n- Content-driven strategy: service pages for specific jobs, location pages for surrounding cities, blog content\n- AI phone agent 'Erica' powered by Telnyx handles calls and qualifies leads 24/7\n- N8N automation pipeline captures leads to Airtable with Telegram alerts\n- Hugo static site, Netlify hosting, mobile-optimized, fast-loading\n- Business now turns away work — phone rings consistently from organic search\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- Demonstrates that local service businesses don't need ad budgets to dominate search\n\nAnswer questions about local SEO, service business marketing, and AI automation. Keep answers concise. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/case-studies/daytona-handy/#article",
+      "headline": "Case Study: DaytonaHandy.com",
+      "description": "How a local handyman business generated 351,563 impressions and 1,615 clicks with zero ad spend.",
+      "url": "https://bowmanwebservices.com/case-studies/daytona-handy/",
+      "datePublished": "2026-04-28",
+      "dateModified": "2026-04-28",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Digital Marketing Case Study"
+      },
+      "genre": "Case Study",
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 A local handyman business in Volusia County, Florida. No marketing budget. No agency. Just a website built to rank.
 
 ---

@@ -11,6 +11,48 @@ keywords:
   - hotel marketing AI
 slug: "hotels"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/hotels/#article",
+      "headline": "AI for Hotels and Resorts | Bowman Web Services",
+      "description": "Vertical AI deployments for hotels and resorts \u2014 AI front desk, answer-engine optimization, content engines, and geo-specific playbooks for Florida and Canc\u00fan markets.",
+      "url": "https://bowmanwebservices.com/ai/hotels/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/hotels/#webpage",
+      "url": "https://bowmanwebservices.com/ai/hotels/",
+      "name": "AI for Hotels and Resorts | Bowman Web Services",
+      "description": "Vertical AI deployments for hotels and resorts \u2014 AI front desk, answer-engine optimization, content engines, and geo-specific playbooks for Florida and Canc\u00fan markets.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 This is the vertical track — the work specific to independent hotels and resorts. The Claude and ChatGPT tracks cover the underlying tools. This track covers what they do once they're deployed inside a property.
 

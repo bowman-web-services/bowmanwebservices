@@ -27,6 +27,48 @@ schema:
   author: "Bowman Web Services"
 slug: "answer-engine-optimization-for-hotels"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/hotels/answer-engine-optimization-for-hotels/#article",
+      "headline": "How Hotels Get Cited by Claude and ChatGPT \u2014 Answer Engine Optimization",
+      "description": "Travelers are using Claude, ChatGPT, and Perplexity to find hotels. Answer Engine Optimization is how your property gets cited in those answers. Here's the playbook.",
+      "url": "https://bowmanwebservices.com/ai/hotels/answer-engine-optimization-for-hotels/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/hotels/answer-engine-optimization-for-hotels/#webpage",
+      "url": "https://bowmanwebservices.com/ai/hotels/answer-engine-optimization-for-hotels/",
+      "name": "How Hotels Get Cited by Claude and ChatGPT \u2014 Answer Engine Optimization",
+      "description": "Travelers are using Claude, ChatGPT, and Perplexity to find hotels. Answer Engine Optimization is how your property gets cited in those answers. Here's the playbook.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 In 2024, the search question for a hotel was "how do we rank on Google for 'best hotel in [city]'?" In 2026, the question is different: "When a traveler asks Claude or ChatGPT for a hotel recommendation in our market, do we get cited?"
 

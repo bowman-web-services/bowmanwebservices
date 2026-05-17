@@ -4,6 +4,55 @@ description: "BWS Lead Machine pricing — Core, Plus, Max, and Rush tiers. AI v
 draft: false
 hero_subtitle: "The flagship. AI + SEO + Lead Gen. Makes the phone ring."
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://bowmanwebservices.com/pricing/lead-machine/#service",
+      "name": "The Lead Machine \u2014 AI-First Lead Generation System",
+      "description": "Complete AI-powered lead generation system: Hugo website, AI voice agent, local SEO, and CRM automation. Starting at $999 setup / $999/month.",
+      "url": "https://bowmanwebservices.com/pricing/lead-machine/",
+      "provider": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "999",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://bowmanwebservices.com/#organization"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bowmanwebservices.com/pricing/lead-machine/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does the Lead Machine package include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hugo + Netlify website with local SEO structure, AI phone agent (24/7 lead qualification), Google Business Profile setup and optimization, Airtable CRM pipeline, and automated lead notification. Performance component available: rank-based or lead-based pricing model."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is the Lead Machine built for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Local service businesses \u2014 handymen, HVAC, plumbers, electricians, painters, cleaning services \u2014 and small hospitality operators who need a complete lead generation infrastructure without an in-house marketing team."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
 
 The Lead Machine is the full BWS operating system for a local service business. You don't just get a website — you get the lead pipeline, the AI voice agent that answers when you can't, the content that ranks you in Google, and a real human (me) making sure it all works together.
 

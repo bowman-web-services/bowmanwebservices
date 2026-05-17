@@ -4,6 +4,49 @@ description: "How a Changing Timeshare engagement works. For resort, hotel, and 
 draft: false
 date: 2026-05-06
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/changing-timeshare/work-with-tom/#webpage",
+      "name": "Work With Tom Bowman Jr.",
+      "url": "https://bowmanwebservices.com/changing-timeshare/work-with-tom/",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bowmanwebservices.com/changing-timeshare/work-with-tom/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does working with Tom Bowman Jr. involve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Direct engagement \u2014 no account managers, no junior staff. Tom does the work. Depending on scope: website builds, SEO strategy, AI agent deployment, or full marketing stack setup for your vacation club or resort business."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I start working with Bowman Web Services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Contact via the BWS contact page or call 386-384-8445. First call is a free strategy review \u2014 we look at your current digital footprint and identify the highest-leverage moves."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
 
 ## You watched the show. Now what?
 

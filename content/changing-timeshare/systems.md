@@ -4,6 +4,49 @@ description: "The catalog of AI systems featured on Changing Timeshare. Front de
 draft: false
 date: 2026-05-06
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/changing-timeshare/systems/#webpage",
+      "name": "Changing Timeshare \u2014 AI Systems and Stack",
+      "url": "https://bowmanwebservices.com/changing-timeshare/systems/",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bowmanwebservices.com/changing-timeshare/systems/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What AI tools does the Changing Timeshare stack use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claude (primary AI), n8n (workflow automation), Telnyx (AI voice agents), Airtable (CRM and data), Hugo + Netlify (site infrastructure), Canva (creative), and Fastmail JMAP (email automation). All connected via n8n workflows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this stack replicable for other vacation club operators?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. BWS builds this stack for clients. The AI voice agent, lead pipeline, and content automation components are packaged as services available to vacation club and resort marketing operators."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
 
 ## The systems behind the show
 

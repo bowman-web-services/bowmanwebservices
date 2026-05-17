@@ -26,6 +26,48 @@ schema:
   author: "Bowman Web Services"
 slug: "ai-front-desk-florida-hotels"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/hotels/ai-front-desk-florida-hotels/#article",
+      "headline": "AI Front Desk for Hotels \u2014 How Florida Properties Handle After-Hours Calls",
+      "description": "An AI front desk answers every call your hotel misses \u2014 bookings, FAQs, after-hours requests \u2014 in English and Spanish. Here's how Florida properties are using it.",
+      "url": "https://bowmanwebservices.com/ai/hotels/ai-front-desk-florida-hotels/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/hotels/ai-front-desk-florida-hotels/#webpage",
+      "url": "https://bowmanwebservices.com/ai/hotels/ai-front-desk-florida-hotels/",
+      "name": "AI Front Desk for Hotels \u2014 How Florida Properties Handle After-Hours Calls",
+      "description": "An AI front desk answers every call your hotel misses \u2014 bookings, FAQs, after-hours requests \u2014 in English and Spanish. Here's how Florida properties are using it.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 A study circulated widely in 2025 found that roughly forty percent of calls to hotel front desks go unanswered. For independent properties, the number is often higher. After ten at night, on weekends, during shift change, or when the front desk is checking in three guests at once — the phone rings, nobody picks up, and the caller does one of two things. They book the hotel down the street, or they leave a one-star review.
 

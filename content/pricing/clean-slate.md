@@ -4,6 +4,55 @@ description: "BWS Clean Slate pricing — Escape, Escape+, and Escape Pro. Get o
 draft: false
 hero_subtitle: "Get off WordPress. Keep your site live. Stop overpaying for something that barely works."
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://bowmanwebservices.com/pricing/clean-slate/#service",
+      "name": "The Clean Slate \u2014 WordPress to Hugo Migration",
+      "description": "Three-tier package to escape WordPress and move to a fast Hugo + Netlify static site. Starting at $497 setup / $97/month.",
+      "url": "https://bowmanwebservices.com/pricing/clean-slate/",
+      "provider": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "497",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://bowmanwebservices.com/#organization"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bowmanwebservices.com/pricing/clean-slate/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is included in the Clean Slate package?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Full migration from WordPress to Hugo + Netlify. Content migration, URL preservation, redirect setup, schema markup, and mobile optimization. Three tiers: Escape ($497/$97mo), Escape+ ($797/$147mo), and Escape Pro ($1,197/$197mo). Higher tiers add AI phone agent, SEO program, and content creation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a WordPress to Hugo migration take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard migrations take 7\u201314 days depending on site size and content volume. Clean break migrations (no WP content to preserve) take 3\u20135 days. Complex sites with significant content libraries are quoted per project."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
 
 You have a WordPress site that costs you too much, loads too slow, and breaks every time somebody updates a plugin. You don't need a full marketing program. You just need out.
 

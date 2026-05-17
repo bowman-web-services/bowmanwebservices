@@ -23,6 +23,38 @@ sitemap:
   changefreq: monthly
   priority: 0.8
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/case-studies/sandos-promo/#article",
+      "headline": "SandosPromo.com Case Study \u2014 15+ Years of Performance Marketing for a Resort Program",
+      "description": "Bilingual, AI-powered, hundreds of on-property videos, $0 ad spend. A 15+ year body of work in vacation club promotion.",
+      "url": "https://bowmanwebservices.com/case-studies/sandos-promo/",
+      "datePublished": "2026-04-28",
+      "dateModified": "2026-04-28",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Digital Marketing Case Study"
+      },
+      "genre": "Case Study",
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 # Case Study: SandosPromo.com
 

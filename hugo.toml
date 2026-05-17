@@ -20,6 +20,10 @@ theme = 'bws-theme'
     url = "/services/"
     weight = 1
   [[menu.main]]
+    name = "AI"
+    url = "/ai/"
+    weight = 15
+  [[menu.main]]
     name = "Blog"
     url = "/blog/"
     weight = 2

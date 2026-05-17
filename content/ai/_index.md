@@ -11,6 +11,48 @@ keywords:
   - AI concierge
 slug: "ai"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/ai/#article",
+      "headline": "AI for Local Business and Resorts | Bowman Web Services",
+      "description": "Real AI deployments for independent hotels, resorts, and local service businesses \u2014 Claude, ChatGPT, custom GPTs, AI concierge, voice agents, and answer-engine SEO.",
+      "url": "https://bowmanwebservices.com/ai/",
+      "datePublished": "2026-05-01",
+      "dateModified": "2026-05-01",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "AI Marketing for Hotels and Businesses"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/ai/#webpage",
+      "url": "https://bowmanwebservices.com/ai/",
+      "name": "AI for Local Business and Resorts | Bowman Web Services",
+      "description": "Real AI deployments for independent hotels, resorts, and local service businesses \u2014 Claude, ChatGPT, custom GPTs, AI concierge, voice agents, and answer-engine SEO.",
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 This is the Bowman Web Services AI hub. Everything here is what we actually build and run — not theory, not slide decks. The focus is independent hotels, resorts, and the local service businesses that share the same operational problems: missed calls after hours, content that takes too long to ship, and an OTA channel that takes 15 to 25 percent off the top.
 
@@ -39,3 +81,21 @@ We build the stack as one system. Site, content, search visibility, agents, repo
 ## Talk to Us
 
 If you want to see what this looks like running on a real property, [schedule an audit](/services/ai-hotel-resort-marketing/). It's free, it's yours to keep, and you'll walk away knowing exactly which modules are worth building first for your property.
+
+## AI Tooling by Platform
+
+**Claude AI for Hotels and Business**
+- [Claude AI for Hotels — How Independent Properties Are Using It Now](/ai/claude/claude-ai-for-hotels/)
+- [AI Concierge for Resorts — Building Your Property's Branded GPT](/ai/claude/ai-concierge-for-resorts/)
+- [Claude Cowork for Hotel Marketing Teams](/ai/claude/claude-cowork-for-hotel-marketing-teams/)
+
+**ChatGPT and Custom GPTs**
+- [Custom GPTs for Hotels — A Done-For-You Guide](/ai/chatgpt/custom-gpts-for-hotels/)
+
+**AI for Hotels and Resorts**
+- [AI Marketing for Hotels and Resorts in 2026](/ai/ai-marketing-for-hotels-and-resorts/)
+- [AI Front Desk for Florida Hotels](/ai/hotels/ai-front-desk-florida-hotels/)
+- [Answer Engine Optimization for Hotels](/ai/hotels/answer-engine-optimization-for-hotels/)
+- [AI Content Engines for Resort Websites](/ai/hotels/ai-content-engines-resort-websites/)
+- [Cancún and Riviera Maya AI Direct Booking Strategy](/ai/hotels/cancun-riviera-maya-resorts-ai-direct-booking/)
+- [AI Marketing for Daytona Beach and Florida Hotels](/ai/hotels/daytona-beach-florida-hotels-ai-marketing/)
