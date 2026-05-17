@@ -962,3 +962,63 @@
   to = "https://bowmanwebservices.com/:splat"
   status = 301
   force = true
+
+# ─────────────────────────────────────────────────────────────
+# WP SECURITY / INFRASTRUCTURE (from static/_redirects cleanup)
+# ─────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/wp-admin"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-admin/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-login.php"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-content/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-includes/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/xmlrpc.php"
+  to = "/"
+  status = 410
+
+[[redirects]]
+  from = "/wp-json/*"
+  to = "/"
+  status = 410
+
+[[redirects]]
+  from = "/feed/"
+  to = "/"
+  status = 410
+
+[[redirects]]
+  from = "/comments/feed/"
+  to = "/"
+  status = 410
+
+[[redirects]]
+  from = "/*/page/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/*/feed/"
+  to = "/"
+  status = 301
+
