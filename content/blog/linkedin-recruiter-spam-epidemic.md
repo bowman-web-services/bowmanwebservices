@@ -26,6 +26,33 @@ schema:
   author: "Bowman Web Services"
 slug: "linkedin-recruiter-spam-epidemic"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/blog/linkedin-recruiter-spam-epidemic/#article",
+      "headline": "LinkedIn Recruiter Spam Epidemic: How AI Outreach Tools Are Destroying Professional Trust",
+      "description": "20 fake recruiter emails in 7 days. Documented evidence of how AI outreach tools flood LinkedIn with spam, impersonation, and resume harvesting.",
+      "url": "https://bowmanwebservices.com/blog/linkedin-recruiter-spam-epidemic/",
+      "datePublished": "2026-04-15",
+      "dateModified": "2026-04-15",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 I posted #OpenToWork on LinkedIn on April 8, 2026.
 

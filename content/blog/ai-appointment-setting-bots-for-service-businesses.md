@@ -24,6 +24,33 @@ schema:
   author: "Bowman Web Services"
 slug: "ai-appointment-setting-bots-for-service-businesses"
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bowmanwebservices.com/blog/ai-appointment-setting-bots-for-service-businesses/#article",
+      "headline": "AI Appointment Setting Bots for Service Businesses: What Works in 2026",
+      "description": "AI appointment setting bots handle inbound calls 24/7, qualify leads, and book jobs automatically. What works for home service businesses in 2026.",
+      "url": "https://bowmanwebservices.com/blog/ai-appointment-setting-bots-for-service-businesses/",
+      "datePublished": "2026-04-07",
+      "dateModified": "2026-04-07",
+      "author": {
+        "@id": "https://bowmanwebservices.com/#tom-bowman"
+      },
+      "publisher": {
+        "@id": "https://bowmanwebservices.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://bowmanwebservices.com/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+
 
 Most home service businesses lose leads the same way: the phone rings at 7 PM, nobody answers, the caller moves down the list and books a competitor. That's not a sales problem. That's a coverage problem — and it's exactly what an AI appointment setting bot solves.
 

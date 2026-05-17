@@ -1,5 +1,5 @@
 ---
-title: "Vacation Club Marketing"
+title: "Vacation Club Marketing Services | AI-Powered, Bilingual, No Retainer"
 description: "Owned marketing assets for vacation clubs and resorts. SEO, AI phone systems, automated booking. No ad spend. Real results."
 icon: "🏖️"
 weight: 14
