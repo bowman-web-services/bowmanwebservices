@@ -62,6 +62,8 @@ Guess which plumber gets the job.
 
 This is the overview of what AI 24/7 call answering actually looks like in Volusia County — Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, Ponce Inlet — what it costs, how the adoption is happening, and why the local service market is moving faster than most people realize.
 
+{{< floating-video id="BbMETbm7-9Q" side="right" caption="See the AI phone stack live <small>real demo · Telnyx · Telegram alerts · Claude AI</small>" title="Bowman Web Services LLC — AI Websites + Phone Agents — Real Stack Walkthrough" >}}
+
 ---
 
 ## Why 24/7 Call Answering Matters More Than Most Business Owners Think

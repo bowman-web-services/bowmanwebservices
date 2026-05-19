@@ -125,6 +125,8 @@ So which one do you actually need?
 
 Short answer: it depends on where your leads come from. Longer answer is this article. We'll break down what each does, what each costs, what each catches and what each misses, and which one fits your real-world Florida business first.
 
+{{< floating-video id="BbMETbm7-9Q" side="right" caption="Watch the full AI stack in action <small>voice agents · chat · live demo · Claude AI</small>" title="Bowman Web Services LLC — AI Websites + Phone Agents — Real Stack Walkthrough" >}}
+
 ---
 
 ## The One-Sentence Difference

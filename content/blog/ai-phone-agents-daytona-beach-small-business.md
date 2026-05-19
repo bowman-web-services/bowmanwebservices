@@ -58,6 +58,8 @@ The old fix was a receptionist or an answering service. The 2026 fix is an **AI 
 
 This is the plain-English guide: what it does, what it costs, what it replaces, what it does not, and why Daytona Beach service businesses are adopting AI call answering faster than any other business automation move.
 
+{{< floating-video id="BbMETbm7-9Q" side="right" caption="See the full AI stack in action <small>15 sites · live demo · Telnyx · Claude AI</small>" title="Bowman Web Services LLC — AI Websites + Phone Agents — Real Stack Walkthrough" >}}
+
 ---
 
 ## What Is an AI Phone Agent?

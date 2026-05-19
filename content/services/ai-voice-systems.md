@@ -10,6 +10,8 @@ You're losing leads right now in Daytona Beach. Every call that goes to voicemai
 
 AI voice systems fix that.
 
+{{< floating-video id="BbMETbm7-9Q" side="right" caption="See the full AI phone stack live <small>real demo · Telnyx · Telegram alerts · Claude AI</small>" title="Bowman Web Services LLC — AI Websites + Phone Agents — Real Stack Walkthrough" >}}
+
 ---
 
 ## How It Works for a Daytona Beach Business
