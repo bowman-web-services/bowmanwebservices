@@ -128,6 +128,8 @@ If you have been burned by an SEO agency that charged $1,500 a month and deliver
 
 The promise is simple: you pay when results happen, not before. No rankings, no invoice. But in practice, the space is littered with misleading claims, bad actors, and agreements designed to look performance-based while protecting the agency's revenue no matter what.
 
+{{< floating-video id="LmsXgwtB260" side="right" caption="Performance SEO explained — real numbers, no retainer <small>15+ years SEO · $0 ad spend · verified GSC data</small>" title="Bowman Web Services LLC — Performance Based SEO — Pay When You Rank" >}}
+
 This is the real breakdown — what performance based SEO actually means in 2026, which variants are legitimate, the common bait-and-switch patterns, and what to look for when you evaluate [performance based SEO services](/services/performance-seo/).
 
 By the numbers: roughly **60% of Google searches now end without a click** as AI Overviews and rich snippets answer the query directly. The agencies still selling 2018-era retainer SEO have not adjusted their model — and clients are paying for it. Performance alignment is the response.

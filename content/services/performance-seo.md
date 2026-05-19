@@ -131,6 +131,8 @@ Most SEO agencies charge $1,500 to $5,000 per month and send PDF reports full of
 
 I do it differently. **You pay when you rank. Not before.**
 
+{{< floating-video id="LmsXgwtB260" side="right" caption="How performance SEO actually works — live walkthrough <small>lead-based model · real GSC data · Volusia County</small>" title="Bowman Web Services LLC — Performance Based SEO — Pay When You Rank" >}}
+
 ---
 
 ## Performance Based SEO vs Retainer SEO vs Project SEO
