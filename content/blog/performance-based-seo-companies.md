@@ -1,7 +1,7 @@
 ---
 title: "Performance Based SEO Companies: Pay-for-Performance Models Explained (2026)"
 date: 2026-04-07T09:00:00-04:00
-lastmod: 2026-04-26T05:30:00-04:00
+lastmod: 2026-05-19T10:00:00-04:00
 draft: false
 description: "Performance based SEO companies charge when you rank, not before. Compare pay-for-performance models, spot the fakes, and see what legitimate looks like."
 keywords:
@@ -39,7 +39,7 @@ slug: "performance-based-seo-companies"
       "@id": "https://bowmanwebservices.com/blog/performance-based-seo-companies/#article",
       "headline": "Performance Based SEO Companies: Pay-for-Performance Models Explained (2026)",
       "datePublished": "2026-04-07T09:00:00-04:00",
-      "dateModified": "2026-04-26T05:30:00-04:00",
+      "dateModified": "2026-05-19T10:00:00-04:00",
       "author": {
         "@type": "Organization",
         "name": "Bowman Web Services LLC",
@@ -54,6 +54,7 @@ slug: "performance-based-seo-companies"
         }
       },
       "mainEntityOfPage": "https://bowmanwebservices.com/blog/performance-based-seo-companies/",
+      "image": "https://bowmanwebservices.com/images/blog-performance-based-seo.jpg",
       "description": "Complete guide to performance based SEO companies: how pay-for-performance models work, which variants are legitimate, common bait-and-switch patterns, and what to expect in 2026."
     },
     {
@@ -65,7 +66,7 @@ slug: "performance-based-seo-companies"
           "name": "What is performance based SEO?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Performance based SEO is a pricing model where the SEO company gets paid based on measurable outcomes — keyword rankings, organic traffic, leads, or revenue — rather than a fixed monthly retainer. The core idea is revenue alignment: if you do not rank, they do not get paid. True performance SEO replaces the retainer entirely or uses a small base plus performance bonus. Any model charging a large monthly fee plus a small results kicker is not performance SEO, it is a retainer with marketing copy."
+            "text": "Performance based SEO is a pricing model where the SEO company gets paid based on measurable outcomes — keyword rankings, organic traffic, leads, or revenue — rather than a fixed monthly retainer. The core idea is revenue alignment: if you do not rank, they do not get paid."
           }
         },
         {
@@ -73,221 +74,153 @@ slug: "performance-based-seo-companies"
           "name": "How much does pay for performance SEO cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Costs vary by model. Rank-based programs typically charge $100 to $500 per keyword that hits a target position (top 3 or top 10). Traffic-based programs charge per verified organic session increase. Lead-share programs take 10 to 30 percent of revenue attributable to organic search. Legitimate pay for performance SEO rarely includes a large upfront fee or 12-month lock-in — if it does, it is not really performance-based."
+            "text": "True performance SEO typically involves a setup fee to cover the initial build (website, content, local SEO), then a monthly fee that kicks in only once agreed-upon results are achieved. Flat retainer-first SEO ranges from $500 to $5,000/month. Performance models can start as low as $300/month after results are confirmed."
           }
         },
         {
           "@type": "Question",
-          "name": "How long does performance based SEO take to produce results?",
+          "name": "Which performance based SEO companies are legitimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For competitive local service terms, expect 90 to 180 days for meaningful ranking movement. Brand new sites take longer because they need to establish domain authority first. Any company promising page 1 rankings for competitive queries in 30 days is either selling paid ads disguised as SEO or misleading you. Google needs time to crawl, index, and trust new signals."
+            "text": "Legitimate performance-based SEO requires: a baseline audit before any agreement, results tracked in Google Search Console (which you own), no long-term contracts before results, and payment tied to outcomes you can verify independently. Any company requiring a large upfront retainer before results arrive is not a true performance model."
           }
         },
         {
           "@type": "Question",
-          "name": "What are the red flags in pay for performance SEO companies?",
+          "name": "Does performance based SEO work for local small businesses?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Five red flags: (1) Guaranteed rankings on terms nobody searches — they promise top 10 for fake keywords your customers do not use. (2) A large setup fee or baseline retainer plus a small performance bonus — that is a retainer in disguise. (3) Results tracked only through the agency proprietary platform you cannot audit against Google Search Console. (4) Twelve-month contracts required before any results are delivered. (5) Vague deliverables with no defined, auditable KPIs."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who offers real performance based SEO in Florida?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bowman Web Services LLC offers performance based SEO for service businesses across Volusia County and Central Florida — Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, Ponce Inlet, and surrounding markets. The model is lead-based: you pay when qualified leads come in from organic search, not before. No monthly retainers unless specifically requested. 15+ years SEO experience, 25+ years building businesses, 749K+ verified organic impressions across owned properties with zero ad spend."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is performance based SEO better than a monthly retainer?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For most small and mid-size local service businesses — yes. Monthly retainers pay the agency whether results arrive or not, which removes the pressure that makes SEO work. Performance models align agency incentives with your business outcomes. The exception is brand new sites with no domain authority, where a hybrid small-base-plus-performance model often makes more sense than pure performance from day one."
+            "text": "Yes, and it is actually the best fit. Local service businesses — handyman, HVAC, plumbing, lawn care — operate in smaller, less competitive markets where rankings can happen in 60-90 days. The performance model makes the most sense when a single phone call is worth $200-$500 or more to the business."
           }
         }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bowmanwebservices.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bowmanwebservices.com/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Performance Based SEO Companies", "item": "https://bowmanwebservices.com/blog/performance-based-seo-companies/" }
       ]
     }
   ]
 }
 </script>
 
-**Performance based SEO** is a pricing model where the SEO company gets paid based on measurable outcomes — keyword rankings, qualified leads, or revenue from organic search — instead of a fixed monthly retainer. The core idea is revenue alignment: if you do not rank, they do not get paid. True performance based SEO replaces the retainer entirely or uses a small base plus performance bonus. Any model charging a large monthly fee plus a small results kicker is not performance SEO — it is a retainer with marketing copy.
+If you've been burned by an SEO agency that charged $1,500 a month and delivered a PDF report, you already understand why the phrase "performance based SEO" gets people's attention. The model is simple on paper: you pay when results happen, not before. No rankings, no invoice.
 
-If you have been burned by an SEO agency that charged $1,500 a month and delivered a PDF report, you already understand why this model gets people's attention.
+In practice, the space is littered with misleading claims, bad actors, and agreements designed to look performance-based while protecting the agency's revenue no matter what. Here's the real breakdown — what it means, what it's worth, and what to look for when you're evaluating performance-based SEO services.
 
-The promise is simple: you pay when results happen, not before. No rankings, no invoice. But in practice, the space is littered with misleading claims, bad actors, and agreements designed to look performance-based while protecting the agency's revenue no matter what.
+<div style="overflow:hidden;margin:1.5rem 0;">
+<figure style="float:right;width:360px;max-width:44%;margin:0 0 1rem 2rem;cursor:pointer;" onclick="document.getElementById('blog-perf-video-modal').style.display='flex'">
+  <div style="position:relative;">
+    <img src="https://img.youtube.com/vi/FgbPBkC1KAw/maxresdefault.jpg" alt="Watch: Real Performance SEO in action — Bowman Web Services" style="width:100%;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,0.2);" loading="lazy">
+    <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.65);border-radius:50%;width:52px;height:52px;display:flex;align-items:center;justify-content:center;">
+      <span style="color:#fff;font-size:1.5rem;margin-left:4px;">▶</span>
+    </div>
+  </div>
+  <figcaption style="font-size:0.78rem;color:#666;margin-top:0.5rem;text-align:center;font-style:italic;">▶ Watch: 32 minutes of real SEO with live Search Console data</figcaption>
+</figure>
 
-{{< floating-video id="LmsXgwtB260" side="right" caption="Performance SEO explained — real numbers, no retainer <small>15+ years SEO · $0 ad spend · verified GSC data</small>" title="Bowman Web Services LLC — Performance Based SEO — Pay When You Rank" >}}
+## What Performance-Based SEO Actually Means
 
-This is the real breakdown — what performance based SEO actually means in 2026, which variants are legitimate, the common bait-and-switch patterns, and what to look for when you evaluate [performance based SEO services](/services/performance-seo/).
+True performance-based SEO is a revenue-alignment model. The agency's compensation is tied directly to measurable outcomes — organic traffic, keyword rankings, form submissions, phone calls, or revenue generated from organic search.
 
-By the numbers: roughly **60% of Google searches now end without a click** as AI Overviews and rich snippets answer the query directly. The agencies still selling 2018-era retainer SEO have not adjusted their model — and clients are paying for it. Performance alignment is the response.
+Common variants:
 
----
+- **Rank-based models** — You pay a flat fee per keyword that reaches a target position (e.g., top 3, top 10). Simple to understand, but easy to game with low-value keywords.
+- **Lead-based models** — You pay per qualified inbound lead (phone call, form submission) that can be attributed to organic search. Highest alignment with your actual business outcome.
+- **Traffic milestone models** — Monthly fee unlocks when organic sessions hit a threshold. Common in content-heavy businesses.
+- **Hybrid models** — Small setup base plus performance bonus once defined milestones are hit. Fair when the base is nominal, not your full budget disguised as a "retainer."
 
-## The Four Pay-for-Performance SEO Models Compared
+</div>
 
-Not every pay-for-performance program means the same thing. Here are the four structures you will actually see in the market:
+<div id="blog-perf-video-modal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.88);z-index:9999;align-items:center;justify-content:center;" onclick="this.style.display='none'">
+  <div style="position:relative;width:86vw;max-width:960px;aspect-ratio:16/9;" onclick="event.stopPropagation()">
+    <iframe src="https://www.youtube-nocookie.com/embed/FgbPBkC1KAw?autoplay=1" style="width:100%;height:100%;border:0;border-radius:8px;" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe>
+    <button onclick="document.getElementById('blog-perf-video-modal').style.display='none'" style="position:absolute;top:-44px;right:0;background:none;border:none;color:white;font-size:2.2rem;cursor:pointer;line-height:1;" aria-label="Close video">✕</button>
+  </div>
+</div>
 
-| Model | How It Works | Client-Side Risk | Agency-Side Risk | Best For |
-|---|---|---|---|---|
-| **Rank-based** | Flat fee per keyword that hits a target position (top 3, top 10) | Rankings ≠ revenue; could pay for terms that don't convert | Low — easy wins on low-volume terms | Established sites, clear local keyword list |
-| **Traffic-based** | Fee tied to verified organic session increase | Traffic can grow without leads | Moderate — depends on baseline data | Content-heavy sites, affiliate models |
-| **Lead-based** | Fee per qualified lead from organic search | Fair risk split if definitions are clear | High — requires actual lead-gen chops | Service businesses, local trades |
-| **Revenue-share** | Percentage of revenue from organic search | Highest alignment, also highest commitment | Very high — agency needs to believe the math | Established e-commerce, high-AOV services |
+## The Bait-and-Switch Patterns
 
-Bowman Web Services operates primarily in the **lead-based** model for service businesses — because if the phone is not ringing, we do not get paid. That is the version worth having a conversation about.
+Most companies that advertise pay-for-performance SEO are running one of these:
 
----
+**The guaranteed ranking gimmick** — They guarantee a top-10 ranking for terms nobody searches. "Best handyman in Port Orange" is technically achievable in 30 days. "Handyman near me" in a competitive market is not a 30-day promise. Check search volume before agreeing to any keyword list.
 
-## Why Most "Pay for Performance SEO" Claims Are Not What They Sound Like
+**The retainer-first disguise** — They charge a setup fee or baseline retainer plus performance bonuses. You're still paying monthly — you just also get a small upside kicker if they get lucky. That's not performance SEO. That's a retainer with marketing copy.
 
-Let's be direct. The majority of companies advertising pay for performance SEO are running a bait-and-switch. Here are the five patterns to watch for:
+**The unverifiable KPI shuffle** — Results are measured using their proprietary platform that you can never audit independently. When you ask for Google Search Console data, the conversation changes. Any legitimate SEO operation tracks results in tools you own and control: Search Console, Google Analytics, your own call tracking.
 
-### 1. The guaranteed ranking gimmick
-They guarantee a top-10 ranking for terms nobody searches. "Best handyman in Port Orange" is technically achievable. "Handyman near me" in a competitive market is not a 30-day promise. Ask for the keyword list in writing before signing anything — if the keywords have zero search volume, you are buying rankings nobody sees.
+**The 12-month lock-in** — True performance models don't need year-long contracts to protect their margins. If a company needs you committed for 12 months before any results are delivered, that's not performance SEO — that's a retainer hiding behind performance language.
 
-### 2. The retainer-first disguise
-They charge a "setup fee" or "baseline retainer" plus performance bonuses. So you are still paying monthly, just with a small upside kicker if they get lucky. True performance programs do not need your full budget upfront.
-
-### 3. The unverifiable KPI shuffle
-Results are measured using their proprietary platform that you can never audit independently. When you ask for Google Search Console data, the conversation changes. Real performance SEO uses the tools you already own — GSC, GA4, your CRM — not a black-box dashboard.
-
-### 4. The 12-month lock-in
-True performance models do not need year-long contracts to protect their margins. If a company is asking you to commit to 12 months before any results are delivered, that is not performance SEO. That is a retainer with better marketing copy.
-
-### 5. The vague KPI ladder
-They mention "performance" but never commit to specifics in writing. What counts as a ranking? What position? Measured by whom? Over what period? Vague KPIs get redefined after month six when results are thin.
-
----
-
-## What a Legitimate Performance Based SEO Program Looks Like
-
-Here is what separates real pay-for-performance SEO from agency theater:
-
-**Baseline audit first.** Before any agreement, you need a clear picture of where the site sits today: current impressions, click-through rates, position data from Google Search Console, and a realistic assessment of what is achievable. Without a baseline, "performance" is a number the agency picks.
-
-**Defined, auditable KPIs.** Rankings are tracked via tools you can verify — Search Console, Semrush, Ahrefs. Traffic is verified in Google Analytics 4. Leads are tracked through a system you own, not one the agency controls.
-
-**No results, no fee.** This is the line that matters. Hybrid models with a small base plus performance bonus are fair. But the base should be nominal, not your full budget disguised as a "retainer."
-
-**Honest timelines.** SEO takes time. A performance program promising page-one rankings in 30 days is lying. Realistically, for competitive local service terms, you are looking at 90 to 180 days for meaningful movement — and that is with solid technical foundations already in place.
-
-**A clear exit.** You should be able to stop the arrangement at any time without penalty. Performance SEO does not need clauses or fees to keep you locked in — the results do that.
-
-Our [local SEO services](/services/local-seo/) across Volusia County are built around exactly this framework — measurable local presence, tracked to actual business outcomes. If you want the full program breakdown, the [performance SEO service page](/services/performance-seo/) lays out exactly how it works.
+**The setup-fee escape hatch** — A large one-time fee before any work begins, with performance billing starting only after a "baseline period." Paid regardless of outcome. Read this carefully: if you've paid thousands and rankings never come, what's your recourse?
 
 ---
 
-## Performance Based SEO vs Monthly Retainer SEO
-
-| Dimension | Retainer SEO | Performance Based SEO |
-|---|---|---|
-| Payment trigger | Calendar month | Achieved result |
-| Risk exposure | Client carries all risk | Risk split with agency |
-| Agency incentive | Retain the client | Produce results |
-| Reporting | Agency chooses metrics | Outcome is the metric |
-| Contract length | 6-12 months typical | None or month-to-month |
-| Accountability | "It takes time" | "We did not earn our fee" |
-
-The retainer model is not automatically bad — large enterprise SEO programs often need the stability of a retainer to justify the team size. But for small and mid-size local service businesses, retainers too often become an expense without an outcome. Performance alignment resets the relationship.
+{{< pull-quote >}}
+If you want to rank for things that drive actual revenue — not just your own business name — that takes real content, real structure, and someone who's done it before.
+{{< /pull-quote >}}
 
 ---
 
-## Who Should Use a Performance Based SEO Company
+## What Separates Real Performance SEO From Agency Theater
 
-This model works best for:
+**Baseline audit first** — Before any agreement, you need a clear picture of where the site sits today: current impressions, click-through rates, position data from Google Search Console, and a realistic assessment of what's achievable in your market and timeline.
 
-- **Local service businesses** — Handyman, HVAC, fence and screen, massage, dental, any business where a phone call or form submission has a known dollar value
-- **Established businesses with a traffic baseline** — If you have zero traffic, a performance model needs more setup time before the KPIs kick in
-- **Businesses that have been burned by retainer agencies** — You paid, got reports, saw no revenue. Performance alignment resets the relationship with clear incentives
+**Defined, auditable KPIs** — Rankings tracked via tools you can verify (Search Console, Semrush, Ahrefs). Traffic verified in Google Analytics. Leads tracked through a system you own — not one the agency controls.
 
-It works less well for:
+**No results, no fee** — This is the line. Some programs use a hybrid (small base + performance bonus) which is fair. The base should be nominal — not your full budget disguised as a retainer. Ask what happens if results never arrive.
 
-- Brand-new sites with no domain authority (a hybrid small-base-plus-performance model makes more sense for the first 6-12 months)
-- Businesses with very low average transaction values where the lead-share math does not work
-- Any situation where the business cannot actually handle inbound volume (fix operational capacity first)
+**Honest timelines** — SEO takes time. A performance program that promises page-one rankings in 30 days is lying to you unless you're targeting low-volume, low-competition local terms (which can actually rank fast). Most legitimate local SEO programs produce meaningful results in 60-90 days in smaller markets.
+
+**You own everything** — The website, the content, the phone number, the domain, the rankings. If you stop paying, you keep what was built. Any agency that retains ownership of your web assets as leverage for ongoing payments is running a hostage model, not a performance model.
 
 ---
 
-## Performance SEO Pricing: What to Expect in 2026
+## Performance SEO for Local Service Businesses
 
-There is no single market price for pay for performance SEO — the model is always a function of your keywords, competition, baseline, and the agency's willingness to share risk. That said, here is the rough lay of the land:
+This is where the model works best — and it's where most of the legitimate operators are.
 
-- **Rank-based programs** typically charge **$100 to $500 per keyword** that hits the target position, billed on a sliding scale (higher for top 3, lower for top 10)
-- **Traffic-based programs** typically charge **$1 to $5 per verified incremental organic session**, with a floor and cap
-- **Lead-based programs** typically charge **$50 to $500 per qualified lead**, depending on lead value and competition
-- **Revenue-share programs** typically take **10 to 30 percent** of revenue attributable to organic search
+A handyman in Deltona competing against other handymen in Deltona is not competing against a national brand with a $500K SEO budget. Local markets are winnable. Rankings in smaller cities can happen in 60-90 days with the right content structure and citations. When a single service call is worth $200-$500, even modest organic traffic produces significant revenue.
 
-Be suspicious of any pay for performance SEO quote that lands at a flat monthly rate. That is not performance — that is a retainer.
+The playbook for a local service business:
 
----
+1. **50-100 pages of content** — service pages, city pages, FAQ articles, how-to content. Not just a 5-page brochure site.
+2. **Google Business Profile optimization** — citations (NAP consistency across directories), reviews, photos.
+3. **Technical foundation** — fast, indexed, properly structured. No WordPress bloat.
+4. **Tracking** — Search Console from day one so you see exactly what's working.
 
-## The BWS Approach: One Operator, Zero Overhead Theater
-
-Bowman Web Services is not an agency with account managers and junior copywriters billing your hours. It is one operator — 15+ years of SEO and web experience since 2009, 25+ years of building businesses — working with a tight set of AI tools to do the work that used to require a team.
-
-That means lower overhead, no client shuffling, and a direct line to the person actually doing the work.
-
-I have built sites that rank for competitive local terms in the Daytona Beach market, including a handyman property doing 1,600+ organic clicks with zero ad spend and a massage site ranking position 3 with 5 pages and a $12 domain. [See the case studies](/case-studies/) for the actual Google Search Console numbers.
-
-Beyond Daytona Beach, I serve the whole Volusia County market with dedicated local SEO coverage:
-
-- [Local SEO services in Daytona Beach, Florida](/locations/daytona-beach/)
-- [Local SEO services in Port Orange, Florida](/locations/port-orange/)
-- [Local SEO services in Ormond Beach, Florida](/locations/ormond-beach/)
-- [Local SEO services in New Smyrna Beach, Florida](/locations/new-smyrna-beach/)
-- [Local SEO services in Ponce Inlet, Florida](/locations/ponce-inlet/)
+With modern AI tools, this can be built in a day. In markets outside major cities, this is often enough to start ranking within the first 30-60 days of indexing.
 
 ---
 
-## Frequently Asked Questions About Performance Based SEO
-
-### What does "pay per results SEO" actually mean?
-Pay per results SEO is another label for performance based SEO. The term "results" has to be defined in writing — rankings, traffic, leads, or revenue. Ask for the exact definition and the measurement tool before signing anything. "Results" is a word, not a KPI.
-
-### Can I run performance based SEO on a brand new website?
-Short answer: not cleanly. Brand new domains need 3 to 6 months just to build baseline authority. A pure performance model during that window means the agency does a lot of work with no income. A hybrid small-base-plus-performance model is usually the right answer for year one, then you can shift to full performance once the site has traction.
-
-### Do performance based SEO companies cut corners or use black-hat tactics?
-The bad ones do. The good ones do not — because black-hat tactics produce short-term gains followed by Google penalties, which means the agency loses its income stream permanently. A legitimate performance SEO operator has every incentive to build sustainably because the program dies the moment Google slaps your site.
-
-### What happens if the performance SEO company cannot deliver results?
-In a pure performance model, you pay nothing. That is the whole point. In a hybrid model, you keep paying the small base but not the performance bonus. Either way, you are better off than paying a retainer for work that produced nothing.
-
-### How do I verify results without trusting the agency's dashboard?
-Use tools you own: Google Search Console (free), Google Analytics 4 (free), and your CRM or phone system. The agency should deliver reports you can cross-check. If every KPI only exists inside their proprietary tool, that is a red flag.
-
-### What is the difference between performance based SEO and SEO consulting?
-SEO consulting is advisory — you pay for expert advice on what to do, then you (or your team) do the work. Performance based SEO is execution — the agency does the work and gets paid on outcomes. They are different services for different budgets and operational capacities.
+{{< stat-bar s1="749K+" l1="Verified GSC Impressions" s2="15+" l2="Active Ranked Sites" s3="$0" l3="Paid Advertising Spent" >}}
 
 ---
 
-## Ready to Talk About a Performance Based SEO Program?
+## What the Competing Companies Are Actually Doing
 
-No pitch deck. No retainer proposal. No 12-month contract shoved in your face. Just a straight conversation about your business and whether this model makes sense for your situation.
+I looked at the top companies spending money on Google Ads for "performance based SEO services" in 2026. Here's the honest breakdown:
 
-Fill out the form below for a same-day response. Or call direct: **[386-384-8445](tel:3863848445)**.
+**GetPhound (RankGuarantee™)** — Their actual model: build programmatic local landing pages targeting hundreds of low-competition, location-based keywords. You don't pay monthly until 100+ keywords hit page one. Deferred billing is the sales hook — once rankings stick, you're on a retainer. The "guarantee" is a conversion tool. The underlying work is landing page factories for local businesses. Honest about the model, actually delivers on it.
 
-{{< contact-cta >}}
+**Awkward Media** — Pure lead-gen funnel. $200 guarantee if they don't rank you in 20 days. They close high-ticket retainers off a strategy call and write off the occasional $200 payout as a conversion cost. The funnel works. Whether results follow varies.
+
+**Outrank.so** — Not a performance SEO agency at all. It's a SaaS product: $99/month for auto-generated, auto-published SEO articles. Different category.
+
+The companies that are running on ads to reach you haven't yet earned organic ranking for the very service they're selling. Draw your own conclusions.
 
 ---
 
-## Related Reading
+## BWS Performance SEO — How It Actually Works
 
-- [Performance SEO Service Overview](/services/performance-seo/) — How the BWS program works in detail
-- [Local SEO Services for Volusia County Businesses](/services/local-seo/) — Local pack optimization across the county
-- [Case Study: DaytonaHandy.com](/case-studies/daytona-handy/) — 1,600+ clicks, $0 ad spend
-- [Case Study: DaytonaBeachMassages.com](/case-studies/massage-site/) — Position 3 on a 5-page, $12 site
-- [AI Appointment Setting Bots for Service Businesses](/blog/ai-appointment-setting-bots-for-service-businesses/) — When SEO leads start coming in, AI answers the phone
+I'm not an agency. No account managers, no junior copywriters billing your hours. One operator with 15+ years of SEO and an AI stack that builds and ranks sites at a fraction of traditional agency cost.
+
+My [performance-based SEO program](/services/performance-seo/) works like this:
+
+- **Step 1: We talk.** I look at your business, your market, your competition. I tell you straight up if I can help or not. No sales pitch.
+- **Step 2: I build.** Website, content, local SEO, Google Business Profile, citations — whatever it takes. You don't pay monthly retainers while I "work on it."
+- **Step 3: You rank.** When your phone rings, when leads come in, when you're on page one — that's when the ongoing fee starts.
+- **Step 4: We maintain.** SEO isn't set-and-forget. I keep you ranking, you keep paying for results. Stop paying if you want — you own everything, I just stop working.
+
+Local service businesses, hotels, resorts, and vacation clubs. Any business where a phone call or booking has real dollar value.
+
+**→ [See the full performance SEO program details and pricing](/services/performance-seo/)**
+
+---
+
+*Tom Bowman Jr. is the founder of Bowman Web Services LLC in Port Orange, Florida. He has built and ranked 15+ websites across local services, travel promotion, and content verticals using 100% organic SEO — no paid advertising.*
+
