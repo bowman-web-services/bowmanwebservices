@@ -8,6 +8,14 @@ If you connected your Facebook account to any Bowman Web Services website or app
 
 **What we delete:** Your name, email, profile information, and any activity data collected through Facebook Login. We do not sell your data to third parties.
 
+## Before You Submit
+
+Use this form only for data connected to a Bowman Web Services LLC website, app, automation, or login flow. If you are not sure which property collected the data, choose **Other / Not Sure** and include any details you remember, such as the website name, email address used, or approximate date.
+
+Submitting this request does not remove public comments, reviews, or third-party platform records that Bowman Web Services does not control. If your information also appears on Facebook, Google, YouTube, or another outside service, you may need to contact that platform directly.
+
+After we receive the request, we will review the submitted information, verify that the data belongs to you or your account, remove eligible records from systems we control, and send confirmation to the email address provided.
+
 ---
 
 <form name="data-deletion" method="POST" netlify-honeypot="bot-field" data-netlify="true" style="max-width:600px">
@@ -46,5 +54,5 @@ If you connected your Facebook account to any Bowman Web Services website or app
 **Contact us directly:**
 
 - 📧 [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
-- 📞 [(386) 402-2990](tel:3864022990)
+- 📞 [(386) 384-8445](tel:3863848445)
 - Bowman Web Services LLC — Port Orange, FL 32127

@@ -1,9 +1,9 @@
 ---
-title: "The Anthropic Stack: How One Operator Runs 17 Websites (And Why I Deleted My GoHighLevel Pages)"
+title: "The Anthropic Stack: How One Operator Runs 17 Websites"
 date: 2026-04-26T05:50:00-04:00
 lastmod: 2026-04-26T05:50:00-04:00
 draft: false
-description: "I run 17 websites as a one-person shop on Claude AI, Cowork, and Claude Code. No WordPress, no Elementor, no GoHighLevel. Here's the full Anthropic Stack — and why a real AI receptionist actually answers your phone."
+description: "How one operator runs 17 websites with Claude AI, Cowork, Claude Code, Hugo, Netlify, Telnyx, and automation instead of WordPress bloat."
 keywords:
   - Anthropic Stack
   - GoHighLevel alternative

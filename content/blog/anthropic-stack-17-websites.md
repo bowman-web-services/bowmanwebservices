@@ -1,9 +1,9 @@
 ---
-title: "The Anthropic Stack: How I Run 17 Websites as a One-Person Operation (2026)"
+title: "The Anthropic Stack: How I Run 17 Websites Solo"
 date: 2026-04-26T05:50:00-04:00
 lastmod: 2026-04-26T05:50:00-04:00
 draft: false
-description: "An operator's case study. The three Claude tools, the connective tissue, the real numbers, and the honest tradeoffs of running 17 websites solo on the Anthropic Stack."
+description: "A solo operator's case study on running 17 websites with Claude Chat, Cowork, Claude Code, automation, and a lean AI-first stack."
 keywords:
   - Anthropic Stack
   - Claude for business operations
@@ -367,4 +367,3 @@ This is the work I do. This is the stack that makes it possible. The compounding
   ]
 }
 </script>
-

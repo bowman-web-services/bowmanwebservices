@@ -1,5 +1,5 @@
 ---
-title: "What Is Claude AI? The Plain-English Guide for Small Business Owners (2026)"
+title: "What Is Claude AI? A Small Business Owner's Guide"
 date: 2026-04-26T05:30:00-04:00
 lastmod: 2026-04-26T05:30:00-04:00
 draft: false

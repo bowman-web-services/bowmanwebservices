@@ -28,7 +28,7 @@ hero_subtitle: "15+ Years SEO, Web Development & AI Marketing"
 
 📞 386-384-8445 · 📧 contact@bowmanwebservices.com · [LinkedIn](https://www.linkedin.com/company/bowman-web-services/)
 
-[Download PDF Resume](/wp-content/uploads/2020/11/Revised_2B_Thomas-Bowman-Jr.-Ver-1.pdf)
+[Contact Tom about a project](/contact/)
 
 ---
 

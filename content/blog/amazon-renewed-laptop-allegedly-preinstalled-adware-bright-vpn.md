@@ -1,9 +1,9 @@
 ---
-title: "Amazon Renewed Allegedly Shipped Me a Compromised Laptop — The Forensic Smoking Gun"
+title: "Amazon Renewed Laptop Had Adware: Forensic Evidence"
 date: 2026-05-05T18:00:00-04:00
 lastmod: 2026-05-07T20:00:00-04:00
 draft: false
-description: "Forensic evidence shows an Amazon Renewed seller — ElectronicsBazaar Store, dba Kay Kay Overseas Corporation — allegedly installed PC App Store adware and a Bright VPN residential proxy on a Dell Latitude 7420 — 82 days before I powered it on. Independently confirmed by Malwarebytes. Lawsuit filed against Amazon in Volusia County, FL."
+description: "Forensic evidence shows an Amazon Renewed laptop had PC App Store adware and Bright VPN installed before first use, later confirmed by Malwarebytes."
 keywords:
   - Amazon Renewed adware
   - Amazon Renewed scam

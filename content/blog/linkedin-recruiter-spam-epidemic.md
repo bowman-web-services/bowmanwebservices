@@ -1,5 +1,5 @@
 ---
-title: "LinkedIn Recruiter Spam Epidemic: How AI Outreach Tools Are Destroying Professional Trust"
+title: "LinkedIn Recruiter Spam: AI Outreach Is Killing Trust"
 date: 2026-04-15T00:01:00-04:00
 lastmod: 2026-04-15T00:01:00-04:00
 draft: false
@@ -33,7 +33,7 @@ slug: "linkedin-recruiter-spam-epidemic"
     {
       "@type": "Article",
       "@id": "https://bowmanwebservices.com/blog/linkedin-recruiter-spam-epidemic/#article",
-      "headline": "LinkedIn Recruiter Spam Epidemic: How AI Outreach Tools Are Destroying Professional Trust",
+      "headline": "LinkedIn Recruiter Spam: AI Outreach Is Killing Trust",
       "description": "20 fake recruiter emails in 7 days. Documented evidence of how AI outreach tools flood LinkedIn with spam, impersonation, and resume harvesting.",
       "url": "https://bowmanwebservices.com/blog/linkedin-recruiter-spam-epidemic/",
       "datePublished": "2026-04-15",

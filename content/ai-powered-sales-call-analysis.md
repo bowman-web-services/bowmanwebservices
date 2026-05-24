@@ -1,6 +1,6 @@
 ---
 title: "AI-Powered Sales Call Analysis | Bowman Web Services"
-description: "AI sales call analysis — transcribe, score, and extract insights from sales calls automatically. Built on Claude AI. Deployed for service businesses and resort sales teams."
+description: "AI sales call analysis for transcribing, scoring, and extracting insights from calls automatically for service businesses and resort teams."
 draft: false
 url: "/ai-powered-sales-call-analysis/"
 hero_subtitle: "Transcribe, Score & Learn from Every Sales Call — Automatically"
@@ -85,4 +85,3 @@ The full pipeline runs automatically. You see the insights; you don't manage the
 BWS deploys AI voice agents via Telnyx that answer, qualify, and log leads automatically. Adding call analysis to that pipeline gives you a closed loop: the AI captures the lead, the analysis layer tells you the quality and context, and the CRM holds the full record.
 
 [Contact us to discuss a build](/contact/) · [386-384-8445](tel:386-384-8445) · [AI automation services](/services/ai-automation/)
-

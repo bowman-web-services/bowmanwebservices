@@ -1,6 +1,6 @@
 ---
 title: "Performance Based SEO Services in Florida (2026)"
-description: "Performance based SEO that pays when you rank, not before. 25+ years experience, 749K+ verified organic impressions, $0 ad spend. Lead-based pricing, no monthly retainers."
+description: "Performance based SEO for businesses that want rankings, leads, and accountability. 749K+ verified impressions, $0 ad spend, no retainers."
 icon: "🎯"
 weight: 5
 draft: false
@@ -186,4 +186,3 @@ No sales pressure. I'll tell you straight up whether I can help or whether your 
 **Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
 
 Or use the contact form. I typically respond within a few hours — sometimes the AI picks up first, but I'll follow up personally.
-

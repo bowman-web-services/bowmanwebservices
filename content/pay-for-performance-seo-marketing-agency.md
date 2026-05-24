@@ -1,6 +1,6 @@
 ---
 title: "Pay for Performance SEO Marketing Agency | Bowman Web Services"
-description: "A pay for performance SEO agency where you pay when you rank — not before. 15+ years, 749K+ verified impressions, $0 ad spend. Serving Florida businesses and resorts."
+description: "Pay for performance SEO where you pay when rankings or qualified leads arrive. 749K+ verified impressions, $0 ad spend, Florida-based."
 draft: false
 url: "/pay-for-performance-seo-marketing-agency/"
 hero_subtitle: "You Pay When You Rank. Not Before. Not on a Retainer. On Results."
@@ -116,4 +116,3 @@ It's not the right model if you need enterprise-scale content production, multi-
 [Call 386-384-8445](tel:386-384-8445) or [get in touch here](/contact/). First call is free. We'll look at your current GSC data together and tell you whether performance-based pricing is viable for your situation — and if not, why.
 
 See also: [Performance-Based SEO Services](/services/performance-seo/) · [Full Pricing](/pricing/)
-

@@ -1,6 +1,6 @@
 ---
 title: "Electrician SEO and AI Lead Generation (Florida, 2026)"
-description: "AI-first electrician website + 24/7 AI phone agent + organic SEO for Florida electricians. License-forward trust signals, residential and commercial routing, performance-based pricing. No monthly retainer."
+description: "AI-first electrician websites with 24/7 phone agents, organic SEO, license-forward trust signals, and performance-based pricing."
 icon: "⚡"
 weight: 40
 draft: false
