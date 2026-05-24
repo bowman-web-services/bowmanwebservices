@@ -993,6 +993,46 @@
   to = "/services/vacation-club-marketing/"
   status = 301
 
+[[redirects]]
+  from = "/product/create-social-property/"
+  to = "/services/social-media-setup/"
+  status = 301
+
+[[redirects]]
+  from = "/product/create-social-property"
+  to = "/services/social-media-setup/"
+  status = 301
+
+[[redirects]]
+  from = "/product/link-building-99/"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/product/link-building-99"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-content/uploads/2020/11/Revised_2B_Thomas-Bowman-Jr.-Ver-1.pdf"
+  to = "/resume/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-web-design/"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-web-design"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-content/uploads/2020/01/BWS-logo-with-number.png"
+  to = "/images/og-default.jpg"
+  status = 301
+
 # HTTP → HTTPS (catch stray http: references)
 [[redirects]]
   from = "http://bowmanwebservices.com/*"
