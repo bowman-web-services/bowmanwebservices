@@ -490,6 +490,16 @@
   status = 301
 
 [[redirects]]
+  from = "/tag/new-smyrna-beach-web-design/"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-web-design"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
   from = "/tag/*"
   to = "/blog/"
   status = 301
@@ -502,6 +512,26 @@
 # ─────────────────────────────────────────────────────────────
 # WP PRODUCT / SHOP PAGES → PRICING
 # ─────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/product/create-social-property/"
+  to = "/services/social-media-setup/"
+  status = 301
+
+[[redirects]]
+  from = "/product/create-social-property"
+  to = "/services/social-media-setup/"
+  status = 301
+
+[[redirects]]
+  from = "/product/link-building-99/"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/product/link-building-99"
+  to = "/services/performance-seo/"
+  status = 301
 
 [[redirects]]
   from = "/product/*"
