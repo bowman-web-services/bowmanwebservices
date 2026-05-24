@@ -952,6 +952,47 @@
   to = "/services/performance-seo/"
   status = 301
 
+# Confirmed 404 preservation from 2026-05-24 Search Console/backlink audit
+[[redirects]]
+  from = "/contact-us/"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/contact-us"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/varla-scooter-honest-review-fraud-alert/"
+  to = "/projects/allegedfraud/"
+  status = 301
+
+[[redirects]]
+  from = "/varla-scooter-honest-review-fraud-alert"
+  to = "/projects/allegedfraud/"
+  status = 301
+
+[[redirects]]
+  from = "/tapestri-get-paid-for-your-cookie-data/"
+  to = "/cookie-policy/"
+  status = 301
+
+[[redirects]]
+  from = "/tapestri-get-paid-for-your-cookie-data"
+  to = "/cookie-policy/"
+  status = 301
+
+[[redirects]]
+  from = "/vacation-store-miami-how-to-stop-them-from-taking-your-resorts-traffic/"
+  to = "/services/vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/vacation-store-miami-how-to-stop-them-from-taking-your-resorts-traffic"
+  to = "/services/vacation-club-marketing/"
+  status = 301
+
 # HTTP → HTTPS (catch stray http: references)
 [[redirects]]
   from = "http://bowmanwebservices.com/*"
