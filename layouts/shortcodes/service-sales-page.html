@@ -251,6 +251,251 @@
     "ctaTitle" "What keeps falling through the cracks?"
     "ctaText" "Send the repeated task, the tools involved, and what should happen automatically."
   }}
+{{ else if eq $type "lead-generation" }}
+  {{ $data = dict
+    "eyebrow" "Lead generation"
+    "title" "Own the lead flow instead of renting attention."
+    "lede" "A lead system connects the website, search, calls, forms, AI qualification, CRM handoff, and follow-up so the business is not dependent on shared lead vendors."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my lead flow"
+    "secondaryHref" "/pricing/lead-machine/"
+    "secondaryText" "See Lead Machine"
+    "visual" "map"
+    "metric1" "Own"
+    "metric1Label" "traffic and leads"
+    "metric2" "Fast"
+    "metric2Label" "follow-up path"
+    "metric3" "Track"
+    "metric3Label" "calls and forms"
+    "proofs" (slice
+      (dict "k" "Find" "v" "Service pages, local SEO, GBP, content, and citations help customers find the business before an ad is needed.")
+      (dict "k" "Capture" "v" "Calls, forms, chat, booking, and landing pages make the next step clear.")
+      (dict "k" "Qualify" "v" "AI phone, forms, and chat can collect the details before the owner follows up.")
+      (dict "k" "Follow" "v" "Leads move into alerts, CRM, email, SMS, or the tool the business already uses."))
+    "steps" (slice
+      (dict "t" "Map the money leads" "d" "We define the services, cities, customer types, and lead quality that actually matter.")
+      (dict "t" "Build the capture paths" "d" "Website pages, phone, forms, booking, and landing pages are connected around clear conversion paths.")
+      (dict "t" "Close the follow-up gap" "d" "Lead alerts, summaries, CRM handoff, and simple follow-up keep opportunities from dying in an inbox."))
+    "bad" (slice "Shared leads everyone bought" "Weak intent and fake numbers" "Vendor owns the channel" "No follow-up system")
+    "good" (slice "Owned website and content" "Calls and forms tracked" "Qualified lead summaries" "Follow-up path you control")
+    "fitGood" "Service businesses, clinics, restaurants, hospitality operators, and regional brands that need more direct inquiries and less dependence on rented lead channels."
+    "fitBad" "Businesses expecting instant volume without offer clarity, proof, local signals, or a realistic follow-up process."
+    "deliverables" (slice
+      (dict "t" "Lead-flow audit" "d" "Current website, traffic, calls, forms, GBP, tracking, and follow-up are reviewed together.")
+      (dict "t" "Offer and page structure" "d" "Services, cities, proof, FAQs, and calls to action are arranged around buying intent.")
+      (dict "t" "Phone and form capture" "d" "AI phone, quote forms, booking requests, or chat can collect useful lead details.")
+      (dict "t" "Tracking" "d" "Calls, forms, and pages become visible enough to make decisions.")
+      (dict "t" "Handoff" "d" "Leads can move to email, SMS, Telegram, CRM, Airtable, HubSpot, GoHighLevel, or Sheets.")
+      (dict "t" "Growth plan" "d" "SEO, content, citations, ads, and automation get prioritized by the market and budget."))
+    "cases" (slice
+      (dict "t" "DaytonaHandy.com" "d" "Local service structure built around search demand, phone capture, and Volusia County intent.")
+      (dict "t" "BWS service stack" "d" "Lead generation works best when site, phone, chat, forms, SEO, and CRM are treated as one system.")
+      (dict "t" "Travel properties" "d" "Large content systems show how organic demand can compound when the site owns the topic.")
+      (dict "t" "Support domains" "d" "Local AI domains can support authority and route attention back to BWS without becoming duplicate doorway sites."))
+    "faq" (slice
+      (dict "q" "Is this the same as buying leads?" "a" "No. The goal is to build assets the business owns: website, content, search visibility, call paths, data, and follow-up.")
+      (dict "q" "Can ads be part of it?" "a" "Yes, but ads work better after the landing page, phone path, and follow-up are not leaking.")
+      (dict "q" "What should a small business start with?" "a" "Usually website rescue, AI phone or form capture, GBP/local SEO, and a simple follow-up workflow."))
+    "ctaTitle" "Want to know where your leads are leaking?"
+    "ctaText" "Send the site, city, and type of leads you want more of. I will look for the first fix."
+  }}
+{{ else if eq $type "google-business-profile" }}
+  {{ $data = dict
+    "eyebrow" "Google Business Profile"
+    "title" "Make the map listing earn trust before they click."
+    "lede" "Google Business Profile cleanup and management for local businesses that need better categories, services, photos, reviews, posts, Q&A, and call paths."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my profile"
+    "secondaryHref" "/services/local-seo/"
+    "secondaryText" "See local SEO"
+    "visual" "map"
+    "metric1" "Map"
+    "metric1Label" "first impression"
+    "metric2" "NAP"
+    "metric2Label" "consistency"
+    "metric3" "Calls"
+    "metric3Label" "profile intent"
+    "proofs" (slice
+      (dict "k" "Own" "v" "Profile access, recovery, and ownership get handled before more work is layered on top.")
+      (dict "k" "Align" "v" "Categories, services, service areas, website pages, and citations support the same search intent.")
+      (dict "k" "Prove" "v" "Photos, posts, Q&A, reviews, and responses make the profile feel active and trustworthy.")
+      (dict "k" "Capture" "v" "Map-pack calls need a website and phone path that can actually handle the demand."))
+    "steps" (slice
+      (dict "t" "Check access and accuracy" "d" "We review ownership, phone, address, hours, service area, categories, and duplicate risks.")
+      (dict "t" "Fill the trust gaps" "d" "Services, photos, posts, Q&A, review patterns, and descriptions get cleaned up.")
+      (dict "t" "Connect the website" "d" "GBP, local pages, citations, AI phone, and review requests support one local search system."))
+    "bad" (slice "Wrong hours or phone" "Thin categories and services" "Old photos and no posts" "Reviews ignored")
+    "good" (slice "Accurate profile data" "Service/category alignment" "Fresh proof and posts" "Calls routed into the lead system")
+    "fitGood" "Local businesses where customers compare map listings before calling: trades, clinics, salons, restaurants, home services, and professional offices."
+    "fitBad" "Businesses that need national SEO first or do not have a real local service area, address, or local customer intent."
+    "deliverables" (slice
+      (dict "t" "Profile access review" "d" "Ownership, managers, recovery risk, duplicate listings, and basic accuracy get checked.")
+      (dict "t" "Category and service cleanup" "d" "Primary category, secondary categories, services, service areas, and description align with real search intent.")
+      (dict "t" "Photo and proof plan" "d" "Real work photos, team photos, branded images, and proof assets make the listing feel alive.")
+      (dict "t" "Posts and Q&A" "d" "Updates and common questions help customers understand the business before they call.")
+      (dict "t" "Review path" "d" "Review request and response patterns improve trust and support local conversion.")
+      (dict "t" "Website alignment" "d" "Service pages, schema, citations, and the phone path back up what GBP promises."))
+    "cases" (slice
+      (dict "t" "Local SEO stack" "d" "GBP works best when the website, citations, reviews, and phone capture all agree.")
+      (dict "t" "Service businesses" "d" "Map-pack visitors often call before reading the full website, so the profile has to carry trust quickly.")
+      (dict "t" "Lead Machine" "d" "GBP cleanup can become part of a larger direct-lead system with AI phone and follow-up.")
+      (dict "t" "Reputation layer" "d" "Reviews and responses support both rankings and conversion."))
+    "faq" (slice
+      (dict "q" "Can you recover access?" "a" "Sometimes. We review the ownership situation and use the correct recovery path where possible.")
+      (dict "q" "Is GBP enough by itself?" "a" "No. The profile matters, but the website, citations, reviews, phone path, and service pages need to support it.")
+      (dict "q" "Do posts matter?" "a" "They are not magic, but fresh, useful updates help the profile feel active and give customers more context."))
+    "ctaTitle" "Want to know why the map listing is not pulling its weight?"
+    "ctaText" "Send the business name, city, and profile link if you have it."
+  }}
+{{ else if eq $type "reputation-management" }}
+  {{ $data = dict
+    "eyebrow" "Reputation"
+    "title" "Turn happy customers into public proof."
+    "lede" "Review requests, response support, monitoring, and trust workflows that help local businesses look safer before the next customer calls."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my reputation"
+    "secondaryHref" "/services/google-business-profile/"
+    "secondaryText" "Fix the map listing"
+    "visual" "website"
+    "metric1" "Proof"
+    "metric1Label" "before the call"
+    "metric2" "Fast"
+    "metric2Label" "review alerts"
+    "metric3" "Trust"
+    "metric3Label" "compounds monthly"
+    "proofs" (slice
+      (dict "k" "Ask" "v" "Happy customers get asked at the right time instead of leaving reviews to chance.")
+      (dict "k" "Respond" "v" "Good reviews get thanked and tough reviews get calm, professional responses.")
+      (dict "k" "Monitor" "v" "New reviews can trigger alerts so nothing sits unanswered.")
+      (dict "k" "Use" "v" "Strong proof can support GBP, website sections, landing pages, and sales conversations."))
+    "steps" (slice
+      (dict "t" "Choose the platforms" "d" "Google usually matters most, but Yelp, Facebook, industry directories, or niche sites may matter too.")
+      (dict "t" "Build the ask" "d" "Email, text, QR, booking, CRM, or follow-up workflows ask customers while the experience is still fresh.")
+      (dict "t" "Close the loop" "d" "Alerts, response patterns, and private feedback help the business improve and protect trust."))
+    "bad" (slice "Reviews left to chance" "No response pattern" "Complaints unanswered" "Proof missing from the website")
+    "good" (slice "Timed review requests" "Calm public responses" "Alerts and feedback loop" "Proof reused across sales pages")
+    "fitGood" "Businesses with happy customers but weak public proof, especially local services, clinics, hospitality, trades, and appointment-based businesses."
+    "fitBad" "Businesses with operational problems they are not willing to fix. Review systems amplify the experience that already exists."
+    "deliverables" (slice
+      (dict "t" "Platform review" "d" "Current review count, rating, response pattern, and platform mix get reviewed.")
+      (dict "t" "Request workflow" "d" "Email, SMS, QR, CRM, booking, or manual workflows ask at the right time.")
+      (dict "t" "Response templates" "d" "Good, neutral, and bad reviews get calm response patterns that sound human.")
+      (dict "t" "Alerts" "d" "New review notifications help the owner respond quickly.")
+      (dict "t" "Proof placement" "d" "Strong reviews can support the website, landing pages, GBP, and sales conversations.")
+      (dict "t" "Feedback loop" "d" "Private complaints become operational signals before they turn into public damage."))
+    "cases" (slice
+      (dict "t" "Google Business Profile" "d" "Reputation is one of the biggest conversion signals on a local profile.")
+      (dict "t" "Landing pages" "d" "Paid and organic pages convert better when visitors can see real trust signals.")
+      (dict "t" "Service businesses" "d" "Home-service customers often decide based on reviews before comparing the full site.")
+      (dict "t" "Lead Machine" "d" "Review requests can connect to booking, CRM, AI phone summaries, or follow-up."))
+    "faq" (slice
+      (dict "q" "Can you remove bad reviews?" "a" "Only platform-violating reviews have a real removal path. Most work is response, process, and earning more honest proof.")
+      (dict "q" "Should every customer get asked?" "a" "The business should ask fairly and consistently, with timing that makes sense for the service.")
+      (dict "q" "Can this be automated?" "a" "Yes, review requests and alerts can often be connected to booking, CRM, email, SMS, or job completion workflows."))
+    "ctaTitle" "Want more proof showing before prospects call?"
+    "ctaText" "Send the business name and the platforms customers use to judge you."
+  }}
+{{ else if eq $type "booking-systems" }}
+  {{ $data = dict
+    "eyebrow" "Booking systems"
+    "title" "Let customers take the next step while they are ready."
+    "lede" "Booking, scheduling, intake, reminders, calendar connections, and payment paths for businesses tired of phone tag and missed appointments."
+    "primaryHref" "/contact/"
+    "primaryText" "Plan my booking flow"
+    "secondaryHref" "/services/ai-chat/"
+    "secondaryText" "Pair with AI chat"
+    "visual" "phone"
+    "metric1" "Less"
+    "metric1Label" "phone tag"
+    "metric2" "Auto"
+    "metric2Label" "reminders"
+    "metric3" "Fit"
+    "metric3Label" "tool or custom"
+    "bubbles" (slice
+      "Do you have openings this week?"
+      "Yes. Which service do you need?"
+      "Estimate for Friday."
+      "I can collect the details.")
+    "proofs" (slice
+      (dict "k" "Book" "v" "Visitors can request an appointment, estimate, consultation, service window, or reservation when intent is high.")
+      (dict "k" "Screen" "v" "Intake questions collect the details before the business starts cold.")
+      (dict "k" "Remind" "v" "Email or text confirmations and reminders reduce confusion and no-shows.")
+      (dict "k" "Connect" "v" "Booking can live on the website, GBP, AI phone, chat, email, ads, and social profiles."))
+    "steps" (slice
+      (dict "t" "Define the appointment rules" "d" "Services, duration, buffers, locations, travel limits, staff, blackout dates, and capacity get mapped.")
+      (dict "t" "Choose the right tool" "d" "Calendly, Cal.com, Square, GoHighLevel, embeds, forms, or custom workflows are chosen by fit.")
+      (dict "t" "Connect reminders and handoff" "d" "Confirmations, intake, calendar sync, deposits, CRM, or lead alerts get wired as needed."))
+    "bad" (slice "Phone tag and delays" "No clear next step" "No reminders" "Booking plugin blocking the rebuild")
+    "good" (slice "Simple booking path" "Useful intake details" "Calendar and alert handoff" "External or custom replacement options")
+    "fitGood" "Appointment-based businesses, service companies, clinics, salons, restaurants, consultations, estimates, and any business losing people between interest and scheduling."
+    "fitBad" "Highly complex scheduling with many constraints that needs custom scoping before a simple package price."
+    "deliverables" (slice
+      (dict "t" "Booking audit" "d" "Current scheduling, forms, calendars, staff rules, no-shows, and tool constraints get reviewed.")
+      (dict "t" "Tool selection" "d" "The booking system is matched to the business instead of forcing one platform.")
+      (dict "t" "Intake questions" "d" "Customers provide the details needed for a useful appointment or estimate.")
+      (dict "t" "Reminders" "d" "Email or text confirmations and reminders reduce friction.")
+      (dict "t" "Website placement" "d" "Booking CTAs are placed where visitors are ready to act.")
+      (dict "t" "Integration plan" "d" "Calendar, CRM, payment, AI phone, chat, or API connections are scoped if needed."))
+    "cases" (slice
+      (dict "t" "Website rescue" "d" "WordPress booking plugins can often be replaced instead of blocking a static rebuild.")
+      (dict "t" "AI phone" "d" "Phone agents can route qualified callers toward scheduling or estimate requests.")
+      (dict "t" "AI chat" "d" "Chat can answer questions and move visitors toward a booking path.")
+      (dict "t" "CRM follow-up" "d" "Booking requests should not sit in a random inbox."))
+    "faq" (slice
+      (dict "q" "Do I need a custom booking system?" "a" "Usually no. Many businesses are better served by a good external tool or embedded workflow.")
+      (dict "q" "Can deposits be added?" "a" "Sometimes. It depends on the business, payment tool, and rules around cancellations or no-shows.")
+      (dict "q" "Can it replace a WordPress plugin?" "a" "Often yes, but the existing plugin needs review before promising the replacement path."))
+    "ctaTitle" "Want customers to book before they cool off?"
+    "ctaText" "Send the services, calendar tool, and how people schedule today."
+  }}
+{{ else if eq $type "crm-automation" }}
+  {{ $data = dict
+    "eyebrow" "CRM and pipeline"
+    "title" "Getting the lead is step one. Follow-up closes the gap."
+    "lede" "CRM setup, lead routing, reminders, pipeline stages, and reporting so calls, forms, chats, and bookings do not die in an inbox."
+    "primaryHref" "/contact/"
+    "primaryText" "Fix my pipeline"
+    "secondaryHref" "/services/ai-automation/"
+    "secondaryText" "See automation"
+    "visual" "map"
+    "metric1" "1"
+    "metric1Label" "clear pipeline"
+    "metric2" "Fast"
+    "metric2Label" "owner alerts"
+    "metric3" "Next"
+    "metric3Label" "step tracked"
+    "proofs" (slice
+      (dict "k" "Route" "v" "Forms, AI phone, chat, booking, and manual leads can land in one usable place.")
+      (dict "k" "Track" "v" "New, contacted, estimate sent, booked, won, lost, and follow-up later become visible stages.")
+      (dict "k" "Remind" "v" "Tasks and reminders reduce the odds that a quote or callback gets forgotten.")
+      (dict "k" "Report" "v" "Lead sources and bottlenecks become easier to see."))
+    "steps" (slice
+      (dict "t" "Choose the simplest usable system" "d" "Airtable, HubSpot, GoHighLevel, Google Sheets, or another tool is selected by how the business actually works.")
+      (dict "t" "Connect lead sources" "d" "Website forms, AI phone summaries, chat, booking, ad forms, and manual entries get routed.")
+      (dict "t" "Add follow-up discipline" "d" "Stages, owner alerts, tasks, reminders, and reports make the next step visible."))
+    "bad" (slice "Leads scattered across inboxes" "No status or owner" "Quotes forgotten" "No source visibility")
+    "good" (slice "One lead destination" "Clear stages and reminders" "Owner alerts" "Simple reporting")
+    "fitGood" "Businesses receiving leads from multiple places and owners who need a practical pipeline before adding more marketing spend."
+    "fitBad" "Teams that want a giant CRM build before agreeing on a simple sales process or who will not use the tool after launch."
+    "deliverables" (slice
+      (dict "t" "Pipeline map" "d" "Stages, owners, statuses, handoff rules, and follow-up timing are defined plainly.")
+      (dict "t" "CRM or database setup" "d" "Airtable, HubSpot, GoHighLevel, Sheets, or another tool gets configured around the process.")
+      (dict "t" "Lead routing" "d" "Forms, AI calls, chats, bookings, ad leads, and manual leads can land where they belong.")
+      (dict "t" "Alerts and reminders" "d" "Email, SMS, Telegram, Slack, or CRM tasks can alert the right person.")
+      (dict "t" "Follow-up workflows" "d" "Quote reminders, appointment follow-up, and no-response sequences can be added.")
+      (dict "t" "Reporting" "d" "Weekly or monthly views show sources, volume, status, and obvious bottlenecks."))
+    "cases" (slice
+      (dict "t" "AI phone summaries" "d" "Call details become usable lead records instead of loose notes.")
+      (dict "t" "Website forms" "d" "Quote forms can route into a pipeline with owner alerts and confirmations.")
+      (dict "t" "Booking systems" "d" "Appointments and estimate requests should connect to follow-up.")
+      (dict "t" "Lead Machine" "d" "A CRM layer makes the rest of the marketing system easier to measure."))
+    "faq" (slice
+      (dict "q" "Which CRM should I use?" "a" "The right answer depends on the business. Airtable or Sheets may be enough for a simple owner-operated business.")
+      (dict "q" "Can you connect my existing CRM?" "a" "Usually, if the tool has workable forms, API access, webhooks, or integration options.")
+      (dict "q" "Do I need this before more marketing?" "a" "If leads are already getting lost, yes. Better follow-up can pay off before buying more traffic."))
+    "ctaTitle" "Want fewer leads disappearing after they arrive?"
+    "ctaText" "Send the current lead sources and what happens after someone contacts you."
+  }}
 {{ else }}
   {{ $data = dict
     "eyebrow" "Local SEO"
