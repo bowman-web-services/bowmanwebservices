@@ -209,7 +209,7 @@
     var openFn = function(){
       var modal = document.getElementById('bwsv-modal-{{ $uid }}');
       var slot = document.getElementById('bwsv-slot-{{ $uid }}');
-      slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}?rel=0&autoplay=1&modestbranding=1" title="{{ $title }}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+      slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}?rel=0&modestbranding=1" title="{{ $title }}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
       modal.classList.add('bwsv-open');
       document.body.style.overflow = 'hidden';
     };

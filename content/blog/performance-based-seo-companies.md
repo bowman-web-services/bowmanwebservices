@@ -133,7 +133,7 @@ Common variants:
 
 <div id="blog-perf-video-modal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.88);z-index:9999;align-items:center;justify-content:center;" onclick="this.style.display='none'">
   <div style="position:relative;width:86vw;max-width:960px;aspect-ratio:16/9;" onclick="event.stopPropagation()">
-    <iframe src="https://www.youtube-nocookie.com/embed/FgbPBkC1KAw?autoplay=1" style="width:100%;height:100%;border:0;border-radius:8px;" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/FgbPBkC1KAw?rel=0" style="width:100%;height:100%;border:0;border-radius:8px;" allow="encrypted-media;fullscreen" allowfullscreen></iframe>
     <button onclick="document.getElementById('blog-perf-video-modal').style.display='none'" style="position:absolute;top:-44px;right:0;background:none;border:none;color:white;font-size:2.2rem;cursor:pointer;line-height:1;" aria-label="Close video">✕</button>
   </div>
 </div>

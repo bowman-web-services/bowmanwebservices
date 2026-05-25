@@ -158,7 +158,7 @@ slug: "amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn"
       src="https://www.youtube.com/embed/y3mz0IVm_Ao"
       title="Amazon Renewed Allegedly Shipped Me a Compromised Laptop — The Forensic Smoking Gun"
       loading="lazy"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
       referrerpolicy="strict-origin-when-cross-origin"
       allowfullscreen></iframe>
   </div>

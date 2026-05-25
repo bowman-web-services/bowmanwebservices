@@ -1,33 +1,77 @@
 {{- /*
-  floating-video shortcode — small, neat YouTube player that floats with text
-  wrapping around it. Self-contained: inline CSS + lazy iframe + nocookie embed.
+  floating-video shortcode
+  Renders a YouTube thumbnail teaser. The iframe is created only after click.
 
   Usage:
     {{< floating-video id="VIDEO_ID" side="right" caption="Watch the pitch" >}}
 
   Params:
-    id       — YouTube video ID (required)
-    side     — "right" (default) or "left"
-    caption  — optional caption rendered in the dark band under the player
-    title    — optional iframe title for a11y (defaults to "Bowman Web Services")
+    id      - YouTube video ID, required
+    side    - right, default, or left
+    caption - optional caption under the thumbnail
+    title   - optional accessible label
 */ -}}
 {{- $id := .Get "id" -}}
 {{- $side := .Get "side" | default "right" -}}
-{{- $title := .Get "title" | default "Bowman Web Services" -}}
+{{- $title := .Get "title" | default "Watch video" -}}
 {{- $caption := .Get "caption" -}}
+{{- $uid := delimit (slice "bwsfv" $id (string .Ordinal)) "-" -}}
+{{- $jsuid := replace $uid "-" "" -}}
 <style>
-.bws-fv{float:right;width:min(380px,46%);margin:.25rem 0 1.25rem 1.5rem;border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(11,30,58,.18);background:#000;line-height:0}
+.bws-fv{float:right;width:min(380px,46%);margin:.25rem 0 1.25rem 1.5rem;line-height:0}
 .bws-fv[data-side="left"]{float:left;margin:.25rem 1.5rem 1.25rem 0}
-.bws-fv__embed{position:relative;padding-bottom:56.25%;height:0}
-.bws-fv__embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.bws-fv__cap{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.82rem;line-height:1.35;font-weight:600;color:#fff;background:linear-gradient(135deg,#0b1e3a,#1a3658);padding:.55rem .8rem;text-align:left}
+.bws-fv__button{display:block;width:100%;padding:0;border:0;background:transparent;cursor:pointer;text-align:left}
+.bws-fv__frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#102033;box-shadow:0 10px 28px rgba(11,30,58,.18)}
+.bws-fv__frame img{width:100%;height:100%;object-fit:cover;display:block;opacity:.84}
+.bws-fv__play{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;background:rgba(245,189,31,.95);display:flex;align-items:center;justify-content:center;color:#102033;font-weight:900;font-size:1.5rem;padding-left:4px}
+.bws-fv__cap{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.82rem;line-height:1.35;font-weight:600;color:#fff;background:linear-gradient(135deg,#0b1e3a,#1a3658);padding:.55rem .8rem;text-align:left;border-radius:0 0 14px 14px}
 .bws-fv__cap small{display:block;font-weight:500;font-size:.72rem;opacity:.8;margin-top:.18rem}
+.bws-fv__modal{display:none;position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.9);align-items:center;justify-content:center;padding:1rem}
+.bws-fv__modal.is-open{display:flex}
+.bws-fv__inner{position:relative;width:min(960px,92vw);aspect-ratio:16/9}
+.bws-fv__slot,.bws-fv__slot iframe{width:100%;height:100%}
+.bws-fv__slot iframe{border:0;border-radius:8px}
+.bws-fv__close{position:absolute;right:0;top:-44px;background:transparent;border:0;color:#fff;font-size:2rem;line-height:1;cursor:pointer}
 @media (max-width:640px){.bws-fv,.bws-fv[data-side="left"]{float:none;width:100%;margin:1.25rem 0}}
-.bws-fv-clear{clear:both}
 </style>
 <div class="bws-fv" data-side="{{ $side }}">
-  <div class="bws-fv__embed">
-    <iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}?rel=0" title="{{ $title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-  </div>
-  {{- with $caption }}<span class="bws-fv__cap">▶ {{ . | safeHTML }}</span>{{ end -}}
+  <button type="button" class="bws-fv__button" aria-label="{{ $title }} - opens video popup" onclick="bwsfvOpen{{ $jsuid | safeJS }}()">
+    <span class="bws-fv__frame">
+      <img src="https://i.ytimg.com/vi/{{ $id }}/hqdefault.jpg" alt="{{ $title }}" loading="lazy">
+      <span class="bws-fv__play" aria-hidden="true">&#9658;</span>
+    </span>
+    {{- with $caption }}<span class="bws-fv__cap">&#9658; {{ . | safeHTML }}</span>{{ end -}}
+  </button>
 </div>
+<div class="bws-fv__modal" id="bws-fv-modal-{{ $uid }}" role="dialog" aria-modal="true" aria-label="{{ $title }}" onclick="if(event.target===this){bwsfvClose{{ $jsuid | safeJS }}();}">
+  <div class="bws-fv__inner">
+    <button type="button" class="bws-fv__close" aria-label="Close video" onclick="bwsfvClose{{ $jsuid | safeJS }}();">x</button>
+    <div class="bws-fv__slot" id="bws-fv-slot-{{ $uid }}"></div>
+  </div>
+</div>
+<script>
+(function(){
+  var openFn = function(){
+    var modal = document.getElementById('bws-fv-modal-{{ $uid }}');
+    var slot = document.getElementById('bws-fv-slot-{{ $uid }}');
+    slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}?rel=0&modestbranding=1" title="{{ $title }}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+    modal.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+  };
+  var closeFn = function(){
+    var modal = document.getElementById('bws-fv-modal-{{ $uid }}');
+    var slot = document.getElementById('bws-fv-slot-{{ $uid }}');
+    slot.innerHTML = '';
+    modal.classList.remove('is-open');
+    document.body.style.overflow = '';
+  };
+  window.bwsfvOpen{{ $jsuid | safeJS }} = openFn;
+  window.bwsfvClose{{ $jsuid | safeJS }} = closeFn;
+  document.addEventListener('keydown', function(event){
+    if(event.key === 'Escape'){
+      var modal = document.getElementById('bws-fv-modal-{{ $uid }}');
+      if(modal && modal.classList.contains('is-open')) closeFn();
+    }
+  });
+})();
+</script>

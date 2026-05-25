@@ -614,7 +614,7 @@ Bowman Web Services LLC builds AI voice agents, chatbots, and automation systems
       src="https://www.youtube.com/embed/GBFTutz75WE"
       title="AI Voice Agent Live Demo — Bowman Web Services LLC, Daytona Beach"
       loading="lazy"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
       referrerpolicy="strict-origin-when-cross-origin"
       allowfullscreen></iframe>
   </div>
