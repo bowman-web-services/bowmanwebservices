@@ -110,7 +110,7 @@ If you already know you want the service version, start with the [BWS performanc
 <div style="overflow:hidden;margin:1.5rem 0;">
 <figure style="float:right;width:360px;max-width:44%;margin:0 0 1rem 2rem;cursor:pointer;" onclick="document.getElementById('blog-perf-video-modal').style.display='flex'">
   <div style="position:relative;">
-    <img src="https://img.youtube.com/vi/FgbPBkC1KAw/maxresdefault.jpg" alt="Watch: Real Performance SEO in action — Bowman Web Services" style="width:100%;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,0.2);" loading="lazy">
+    <img src="https://i.ytimg.com/vi/FgbPBkC1KAw/hqdefault.jpg" alt="Watch: Real Performance SEO in action — Bowman Web Services" style="width:100%;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,0.2);" loading="lazy">
     <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.65);border-radius:50%;width:52px;height:52px;display:flex;align-items:center;justify-content:center;">
       <span style="color:#fff;font-size:1.5rem;margin-left:4px;">▶</span>
     </div>
