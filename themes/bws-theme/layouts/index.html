@@ -1,8 +1,8 @@
 {{ define "head" }}
 <style>
-/* Homepage specials redesign */
+/* Homepage offer redesign */
 .home-specials {
-    background: #f6f9fc;
+    background: #f4f7fb;
     color: #13233a;
 }
 
@@ -17,16 +17,16 @@
 
 .home-hero {
     background:
-        linear-gradient(180deg, rgba(15, 29, 49, 0.97), rgba(15, 29, 49, 0.92)),
-        radial-gradient(circle at 82% 8%, rgba(245, 189, 31, 0.2), transparent 26rem);
+        linear-gradient(135deg, rgba(15, 29, 49, 0.98), rgba(17, 47, 71, 0.94)),
+        url("/images/og-default.jpg") center / cover;
     color: #ffffff;
-    padding: clamp(3.25rem, 7vw, 6.5rem) 0 2rem;
+    padding: clamp(3rem, 6vw, 5.75rem) 0 2.25rem;
     overflow: hidden;
 }
 
 .home-hero-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.03fr) minmax(320px, 0.97fr);
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 0.78fr);
     gap: clamp(2rem, 5vw, 3.5rem);
     align-items: center;
 }
@@ -60,15 +60,15 @@
     max-width: 820px;
     margin: 1.25rem 0 1rem;
     color: #ffffff;
-    font-size: clamp(2.65rem, 6vw, 4.8rem);
-    line-height: 0.98;
+    font-size: clamp(2.45rem, 5.4vw, 4.65rem);
+    line-height: 1;
     letter-spacing: 0;
 }
 
 .home-hero p {
     max-width: 660px;
     margin: 0 0 1.55rem;
-    color: rgba(255, 255, 255, 0.8);
+    color: rgba(255, 255, 255, 0.82);
     font-size: clamp(1.05rem, 1.7vw, 1.22rem);
     line-height: 1.6;
     font-family: var(--font-body);
@@ -78,6 +78,24 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
+}
+
+.home-trust-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin: 1.35rem 0 0;
+}
+
+.home-pill {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+    padding: 0.45rem 0.65rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.78);
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    font-weight: 800;
 }
 
 .home-btn {
@@ -119,6 +137,28 @@
     border-radius: 10px;
     padding: 1.05rem;
     box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
+}
+
+.home-visual-topline {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.75rem;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    font-family: var(--font-body);
+}
+
+.home-visual-topline strong {
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+.home-visual-topline span {
+    color: #73e0ad;
+    font-size: 0.72rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
 }
 
 .home-video-trigger {
@@ -165,6 +205,34 @@
     font-family: var(--font-body);
     font-size: 0.84rem;
     line-height: 1.45;
+}
+
+.home-signal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+    margin-top: 0.8rem;
+}
+
+.home-signal {
+    padding: 0.7rem;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.home-signal strong {
+    display: block;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+}
+
+.home-signal span {
+    display: block;
+    margin-top: 0.2rem;
+    color: rgba(255, 255, 255, 0.65);
+    font-family: var(--font-body);
+    font-size: 0.72rem;
 }
 
 .home-special-grid {
@@ -219,6 +287,11 @@
     background: #fff0ec;
 }
 
+.home-tag-blue {
+    color: #1647a6;
+    background: #ecf3ff;
+}
+
 .home-special-card h2,
 .home-special-card h3 {
     margin: 0;
@@ -233,6 +306,17 @@
     font-family: var(--font-body);
     font-size: 0.98rem;
     font-weight: 900;
+}
+
+.home-offer-note {
+    margin-top: auto;
+    padding: 0.7rem 0.8rem;
+    border-radius: 8px;
+    background: #f7faff;
+    color: #344760;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 800;
 }
 
 .home-special-card p,
@@ -274,6 +358,29 @@
     padding: clamp(2.5rem, 6vw, 4.5rem) 0;
 }
 
+.home-section-header {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(240px, 0.48fr);
+    gap: 1.5rem;
+    align-items: end;
+    margin-bottom: 1.5rem;
+}
+
+.home-section-header h2,
+.home-section-header .home-section-intro {
+    margin-bottom: 0;
+}
+
+.home-small-proof {
+    padding: 1rem;
+    border-left: 4px solid #10a46b;
+    background: #f4fff9;
+    color: #31465d;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
 .home-section-white {
     background: #ffffff;
     border-top: 1px solid #d7e0ea;
@@ -306,9 +413,10 @@
 
 .home-mini-card {
     min-height: 112px;
-    padding: 0.95rem 1rem;
+    padding: 1rem;
     border-left: 4px solid #2368f2;
     background: #f7faff;
+    text-decoration: none;
 }
 
 .home-mini-card:nth-child(2) {
@@ -343,6 +451,40 @@
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0.9rem;
+}
+
+.home-package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.home-package {
+    min-height: 250px;
+    padding: 1.1rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.home-package strong {
+    display: block;
+    margin: 0.5rem 0;
+    color: #13233a;
+    font-family: var(--font-body);
+    font-size: 1.08rem;
+}
+
+.home-package p {
+    margin: 0;
+    color: #5a6b80;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.home-package .home-price {
+    margin-top: 0.75rem;
 }
 
 .home-step {
@@ -506,11 +648,13 @@
 
 @media (max-width: 940px) {
     .home-hero-grid,
-    .home-proof {
+    .home-proof,
+    .home-section-header {
         grid-template-columns: 1fr;
     }
 
-    .home-special-grid {
+    .home-special-grid,
+    .home-package-grid {
         grid-template-columns: 1fr;
     }
 
@@ -542,6 +686,10 @@
         width: 100%;
     }
 
+    .home-signal-grid {
+        grid-template-columns: 1fr;
+    }
+
     .home-video-close {
         right: 0.35rem;
         top: 0.35rem;
@@ -557,59 +705,76 @@
             <div class="home-hero-grid">
                 <div>
                     <div class="home-kicker">WordPress Escape + Growth Systems</div>
-                    <h1>Stop paying for a site that just sits there.</h1>
-                    <p>Bowman Web Services rebuilds slow WordPress sites into fast static websites, then layers in AI phone answering, local SEO, content, and follow-up automation based on what the business actually needs.</p>
+                    <h1>Get out of WordPress. Turn the website into a lead system.</h1>
+                    <p>Free static website rebuilds are available with qualifying monthly plans. Start with a faster site, then add AI phone answering, local SEO, content, citations, ads, and automation only where the business actually needs them.</p>
                     <div class="home-actions">
-                        <a class="home-btn home-btn-primary" href="/contact/">Check My Website</a>
-                        <a class="home-btn home-btn-secondary" href="/specials/">See Current Specials</a>
+                        <a class="home-btn home-btn-primary" href="/contact/">Check My Current Site</a>
+                        <a class="home-btn home-btn-secondary" href="/services/website-rescue/">See the Rebuild Offer</a>
+                    </div>
+                    <div class="home-trust-row" aria-label="Bowman Web Services strengths">
+                        <span class="home-pill">Static Hugo + Netlify builds</span>
+                        <span class="home-pill">AI phone and lead capture</span>
+                        <span class="home-pill">Local SEO and content systems</span>
                     </div>
                 </div>
 
                 <div class="home-video-card">
+                    <div class="home-visual-topline">
+                        <strong>Watch the walkthrough</strong>
+                        <span>Click to play</span>
+                    </div>
                     <button class="home-video-trigger" type="button" data-video-id="-OnIhsSdDbg" aria-label="Watch the Bowman Web Services walkthrough">
                         <span class="home-video-play" aria-hidden="true">&#9658;</span>
                     </button>
-                    <p class="home-video-caption">Watch the walkthrough when you are ready. No autoplay, no background video, and no hidden iframe until you click.</p>
+                    <p class="home-video-caption">A quick look at the thinking behind the new build style, lead capture, and AI systems. The video loads only after you click.</p>
+                    <div class="home-signal-grid" aria-label="Quick proof points">
+                        <div class="home-signal"><strong>2.1M+</strong><span>organic impressions</span></div>
+                        <div class="home-signal"><strong>25+</strong><span>years building online</span></div>
+                        <div class="home-signal"><strong>1</strong><span>operator, no layers</span></div>
+                    </div>
                 </div>
             </div>
 
             <div class="home-special-grid" aria-label="Featured Bowman Web Services offers">
                 <article class="home-special-card home-special-card-featured">
                     <div class="home-tag home-tag-gold">Lead Offer</div>
-                    <h2>Free Static Rebuild With a Qualifying Monthly Plan</h2>
-                    <div class="home-price">Starting around $399/mo depending on scope</div>
-                    <p>Best for local businesses that need to get away from WordPress fees, plugin drama, and slow pages.</p>
+                    <h2>Free Website Rebuild With a Monthly Growth Plan</h2>
+                    <div class="home-price">$399/mo+ qualifying plans</div>
+                    <p>For businesses paying for a slow WordPress site that needs maintenance but does not reliably produce leads.</p>
                     <ul class="home-list">
                         <li>Fast Hugo + Netlify website</li>
-                        <li>10-page or 10-post SEO foundation</li>
+                        <li>10-page or 10-post niche SEO foundation</li>
                         <li>Temporary preview before launch</li>
                     </ul>
+                    <div class="home-offer-note">Best first step for most small businesses.</div>
                     <a class="home-btn home-btn-primary" href="/services/website-rescue/">See the Escape Plan</a>
                 </article>
 
                 <article class="home-special-card">
                     <div class="home-tag home-tag-green">Service Business</div>
                     <h2>AI Phone Answering for Busy Operators</h2>
-                    <div class="home-price">Built for lawn care, trades, clinics, rentals, and local services</div>
+                    <div class="home-price">For trades, clinics, rentals, and local services</div>
                     <p>The phone gets answered while the owner is on a job, in the truck, with a customer, or after hours.</p>
                     <ul class="home-list">
                         <li>Call capture and qualification</li>
                         <li>Text or email lead notifications</li>
                         <li>Upgrade into follow-up automation</li>
                     </ul>
+                    <div class="home-offer-note">Great add-on when missed calls cost real money.</div>
                     <a class="home-btn home-btn-primary" href="/services/ai-voice-systems/">Explore AI Voice</a>
                 </article>
 
                 <article class="home-special-card">
                     <div class="home-tag home-tag-coral">Market Takeover</div>
                     <h2>Mega Local SEO and Content Campaign</h2>
-                    <div class="home-price">For businesses ready to push harder</div>
+                    <div class="home-price">$799/mo+ when the market is worth owning</div>
                     <p>More citations, more useful content, better location and service coverage, and a plan to own local search.</p>
                     <ul class="home-list">
                         <li>Citation and authority buildout</li>
                         <li>Monthly content engine</li>
                         <li>Google and Meta campaigns later</li>
                     </ul>
+                    <div class="home-offer-note">Built for cities, niches, and service lines worth pursuing.</div>
                     <a class="home-btn home-btn-primary" href="/services/local-seo/">Build Local Authority</a>
                 </article>
             </div>
@@ -618,8 +783,13 @@
 
     <section class="home-section home-section-white">
         <div class="home-wrap">
-            <h2>The homepage now sells the full ladder without boxing you into one package.</h2>
-            <p class="home-section-intro">A lawn service may need a fast site, AI phone answering, and simple follow-up. A restaurant may need menu integrations. A clinic may need booking. The offer starts simple, then grows into the exact system the business needs.</p>
+            <div class="home-section-header">
+                <div>
+                    <h2>Pick the starting point. Build only what helps the business grow.</h2>
+                    <p class="home-section-intro">A lawn service may need calls answered while the crew is mowing. A restaurant may need menus and ordering links cleaned up. A clinic may need booking and follow-up. The monthly plan starts with the right foundation, then adds the pieces that make sense.</p>
+                </div>
+                <div class="home-small-proof">No bloated agency package. No pretending every business needs the same stack. The offer is scoped around the business, the market, and the amount of opportunity.</div>
+            </div>
             <div class="home-mini-grid">
                 <a class="home-mini-card" href="/services/website-rescue/">
                     <strong>Website Rescue</strong>
@@ -643,12 +813,43 @@
 
     <section class="home-section">
         <div class="home-wrap">
-            <h2>A cleaner path from stuck website to working growth system.</h2>
+            <div class="home-section-header">
+                <div>
+                    <h2>Three packages, then custom scope where needed.</h2>
+                    <p class="home-section-intro">The pricing conversation stays simple up front. Specialty work such as booking rebuilds, menu integrations, CRM migrations, ecommerce, or app-style features gets scoped separately before anything surprises you.</p>
+                </div>
+            </div>
+            <div class="home-package-grid" aria-label="Bowman Web Services package ladder">
+                <div class="home-package">
+                    <div class="home-tag home-tag-gold">Starter</div>
+                    <strong>Website Rescue</strong>
+                    <p>Convert the current website into a fast static build, clean up the core pages, and put a useful SEO foundation in place.</p>
+                    <div class="home-price">$399/mo+ qualifying plans</div>
+                </div>
+                <div class="home-package">
+                    <div class="home-tag home-tag-green">Operator</div>
+                    <strong>AI Phone + Follow-Up</strong>
+                    <p>Answer calls, capture lead details, route notifications, and add simple automations so fewer opportunities disappear.</p>
+                    <div class="home-price">Scoped by call flow and volume</div>
+                </div>
+                <div class="home-package">
+                    <div class="home-tag home-tag-coral">Growth</div>
+                    <strong>Local Authority Push</strong>
+                    <p>Content, citations, city coverage, Google Business Profile improvements, and future ad campaigns when the foundation is ready.</p>
+                    <div class="home-price">$799/mo+ market campaigns</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-section-white">
+        <div class="home-wrap">
+            <h2>From stuck website to working growth system.</h2>
             <div class="home-flow">
                 <div class="home-step">
                     <div class="home-step-num">01</div>
-                    <strong>Show the pain</strong>
-                    <span>WordPress fees, missed calls, slow pages, plugin mess, and no real lead system.</span>
+                    <strong>Audit the real situation</strong>
+                    <span>Current website, plugins, speed, rankings, missed calls, lead flow, and what the business actually sells.</span>
                 </div>
                 <div class="home-step">
                     <div class="home-step-num">02</div>
@@ -669,7 +870,7 @@
         </div>
     </section>
 
-    <section class="home-section home-section-white">
+    <section class="home-section">
         <div class="home-wrap home-proof">
             <div class="home-proof-panel">
                 <h2>Not a template shop. Not another bloated agency.</h2>
