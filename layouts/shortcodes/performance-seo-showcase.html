@@ -176,7 +176,11 @@
     margin: 1rem 0 2.25rem;
   }
   .seo-showcase__proof,
-  .seo-showcase__step {
+  .seo-showcase__step,
+  .seo-showcase__fit,
+  .seo-showcase__deliverable,
+  .seo-showcase__case,
+  .seo-showcase__faq {
     border: 1px solid #dbe6f0;
     background: #fff;
     border-radius: 8px;
@@ -211,6 +215,13 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1rem;
   }
+  .seo-showcase__grid-2,
+  .seo-showcase__grid-3 {
+    display: grid;
+    gap: 1rem;
+  }
+  .seo-showcase__grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .seo-showcase__grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .seo-showcase__step b {
     display: inline-flex;
     align-items: center;
@@ -227,6 +238,107 @@
     color: #102033;
     font-size: 1.05rem;
     margin: 0 0 .4rem;
+  }
+  .seo-showcase__fit h3,
+  .seo-showcase__deliverable h3,
+  .seo-showcase__case h3,
+  .seo-showcase__faq h3 {
+    font-family: var(--font-body);
+    color: #102033;
+    font-size: 1rem;
+    margin: 0 0 .45rem;
+  }
+  .seo-showcase__fit p,
+  .seo-showcase__deliverable p,
+  .seo-showcase__case p,
+  .seo-showcase__faq p {
+    color: #5b6b7b;
+    font-size: .92rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .seo-showcase__fit--good { border-top: 4px solid #16a34a; }
+  .seo-showcase__fit--bad { border-top: 4px solid #dc2626; }
+  .seo-showcase__video {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: 1rem;
+    align-items: center;
+    border-radius: 8px;
+    border: 1px solid #dbe6f0;
+    background: #f6f9fc;
+    padding: 1rem;
+  }
+  .seo-showcase__video-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #102033;
+    box-shadow: 0 18px 45px rgba(16,32,51,.18);
+  }
+  .seo-showcase__video-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: .82;
+  }
+  .seo-showcase__play {
+    position: absolute;
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -50%);
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: rgba(245,189,31,.94);
+    color: #102033;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.45rem;
+    padding-left: 3px;
+  }
+  .seo-showcase__note {
+    display: inline-block;
+    color: #2563eb;
+    font-weight: 800;
+    font-size: .78rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    margin: 0 0 .5rem;
+  }
+  .seo-showcase__modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0,0,0,.88);
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  .seo-showcase__modal-inner {
+    position: relative;
+    width: min(960px, 92vw);
+    aspect-ratio: 16 / 9;
+  }
+  .seo-showcase__modal iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 8px;
+  }
+  .seo-showcase__close {
+    position: absolute;
+    right: 0;
+    top: -44px;
+    background: transparent;
+    border: 0;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
   }
   .seo-showcase__compare {
     display: grid;
@@ -284,7 +396,10 @@
   @media (max-width: 860px) {
     .seo-showcase__hero,
     .seo-showcase__steps,
-    .seo-showcase__compare {
+    .seo-showcase__compare,
+    .seo-showcase__grid-2,
+    .seo-showcase__grid-3,
+    .seo-showcase__video {
       grid-template-columns: 1fr;
     }
     .seo-showcase__band {
@@ -408,5 +523,132 @@
       <span>We can look at your city, services, and current rankings before deciding whether performance pricing makes sense.</span>
     </div>
     <a href="/contact/">Start the review</a>
+  </div>
+
+  <section class="seo-showcase__section">
+    <h2>Who this is actually for.</h2>
+    <div class="seo-showcase__grid-2">
+      <div class="seo-showcase__fit seo-showcase__fit--good">
+        <h3>Good fit</h3>
+        <p>Local service businesses, resorts, vacation clubs, contractors, and operators where one qualified lead is worth real money and organic visibility can change the month.</p>
+      </div>
+      <div class="seo-showcase__fit seo-showcase__fit--bad">
+        <h3>Bad fit</h3>
+        <p>Businesses that need results tomorrow, want the cheapest option, will not share real business details, or want to rent a website instead of owning the asset.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-showcase__section">
+    <h2>Two ways to work together.</h2>
+    <div class="seo-showcase__grid-2">
+      <div class="seo-showcase__fit">
+        <h3>Setup plus performance</h3>
+        <p>You fund the foundation: site structure, technical SEO, local pages, Google Business Profile, citations, and tracking. Ongoing fees start when rankings or qualified leads meet the agreed trigger.</p>
+      </div>
+      <div class="seo-showcase__fit">
+        <h3>Lean shared-growth path</h3>
+        <p>If cash is tight but the market is real, we can structure a lighter start where basic costs are covered and the upside comes from verified movement. This requires trust and a serious business.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-showcase__section">
+    <h2>What gets built.</h2>
+    <div class="seo-showcase__grid-3">
+      <div class="seo-showcase__deliverable">
+        <h3>Fast website foundation</h3>
+        <p>Hugo/Netlify pages that load quickly, avoid plugin mess, and give Google clean service and location signals.</p>
+      </div>
+      <div class="seo-showcase__deliverable">
+        <h3>Money-page content</h3>
+        <p>Service pages, city pages, FAQs, proof sections, and internal links built around terms people actually search.</p>
+      </div>
+      <div class="seo-showcase__deliverable">
+        <h3>Local search signals</h3>
+        <p>Google Business Profile work, citation consistency, schema, review paths, and local relevance that supports map and organic rankings.</p>
+      </div>
+      <div class="seo-showcase__deliverable">
+        <h3>Lead capture</h3>
+        <p>Forms, phone CTAs, AI voice intake if useful, and alerts so organic traffic turns into real conversations.</p>
+      </div>
+      <div class="seo-showcase__deliverable">
+        <h3>Proof dashboard</h3>
+        <p>Google Search Console and lead data become the source of truth. No proprietary dashboard theater.</p>
+      </div>
+      <div class="seo-showcase__deliverable">
+        <h3>Asset ownership</h3>
+        <p>You keep the website, copy, phone number, domain, and rankings. No hostage model.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-showcase__section">
+    <h2>Proof, not a PowerPoint.</h2>
+    <div class="seo-showcase__grid-2">
+      <div class="seo-showcase__case">
+        <h3>DaytonaHandy.com</h3>
+        <p>Local handyman system for Volusia County with service pages, city targeting, and AI-powered phone intake. Built to rank without paid ads.</p>
+      </div>
+      <div class="seo-showcase__case">
+        <h3>IWantToTravelTo.com</h3>
+        <p>Travel content property with 379,000+ organic impressions, built around destination search demand instead of ad spend.</p>
+      </div>
+      <div class="seo-showcase__case">
+        <h3>SandosPromo.com</h3>
+        <p>Bilingual resort promotion system with automated lead capture and organic search pages in a competitive travel niche.</p>
+      </div>
+      <div class="seo-showcase__case">
+        <h3>VacationClubPromo.com</h3>
+        <p>Large resort content build with hundreds of pages, schema, and bilingual structure designed for long-term organic visibility.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-showcase__section">
+    <div class="seo-showcase__video">
+      <div class="seo-showcase__video-frame" onclick="document.getElementById('perf-video-modal').style.display='flex'">
+        <img src="https://img.youtube.com/vi/FgbPBkC1KAw/maxresdefault.jpg" alt="Performance SEO video preview" loading="lazy">
+        <span class="seo-showcase__play">&#9658;</span>
+      </div>
+      <div>
+        <span class="seo-showcase__note">Watch the walkthrough</span>
+        <h2>See the thinking before we talk.</h2>
+        <p class="seo-showcase__lede" style="color:#5b6b7b;margin-bottom:0;">This video shows the kind of real Search Console data and working-site proof I use when deciding whether performance SEO makes sense for a business.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-showcase__section">
+    <h2>Quick answers.</h2>
+    <div class="seo-showcase__grid-3">
+      <div class="seo-showcase__faq">
+        <h3>Do I pay before anything ranks?</h3>
+        <p>Sometimes there is a setup fee for the foundation. The ongoing performance fee is tied to verified movement, not busywork.</p>
+      </div>
+      <div class="seo-showcase__faq">
+        <h3>How long does it take?</h3>
+        <p>Local movement can start in 60 to 90 days. Competitive markets take longer. Anyone promising instant SEO is selling something else.</p>
+      </div>
+      <div class="seo-showcase__faq">
+        <h3>What do I keep?</h3>
+        <p>The website, content, phone number, tracking setup, and rankings stay yours. That is part of the point.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="seo-showcase__cta">
+    <div>
+      <strong>Bring me your market. I will tell you if it is worth pursuing.</strong>
+      <span>No pitch deck. We look at the terms, the city, the current site, and the economics.</span>
+    </div>
+    <a href="/contact/">Request the review</a>
+  </div>
+
+  <div id="perf-video-modal" class="seo-showcase__modal" onclick="this.style.display='none'">
+    <div class="seo-showcase__modal-inner" onclick="event.stopPropagation()">
+      <iframe src="https://www.youtube-nocookie.com/embed/FgbPBkC1KAw?autoplay=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+      <button class="seo-showcase__close" onclick="document.getElementById('perf-video-modal').style.display='none'" aria-label="Close video">x</button>
+    </div>
   </div>
 </div>
