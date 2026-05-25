@@ -157,7 +157,8 @@
     gap: 1rem;
 }
 
-.contact-form button[type="submit"] {
+.contact-form button[type="submit"],
+.contact-form button[type="button"] {
     width: 100%;
     background: var(--amber);
     color: var(--slate);
@@ -172,7 +173,8 @@
     margin-top: 0.5rem;
     letter-spacing: 0.01em;
 }
-.contact-form button[type="submit"]:hover {
+.contact-form button[type="submit"]:hover,
+.contact-form button[type="button"]:hover {
     background: var(--amber-hover);
     transform: translateY(-2px);
     box-shadow: 0 10px 30px rgba(245,158,11,0.35);
@@ -299,6 +301,11 @@
 
                   if (!name || !phone || !email || !message) {
                     errEl.textContent = 'Please fill in name, phone, email, and message.';
+                    errEl.style.display = 'block';
+                    return;
+                  }
+                  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                    errEl.textContent = 'Please enter a valid email address.';
                     errEl.style.display = 'block';
                     return;
                   }
