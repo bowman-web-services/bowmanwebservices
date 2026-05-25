@@ -1,20 +1,20 @@
 ---
 title: "Case Study: VacationClubPromo.com"
-description: "A new vacation club promotional property currently in development. Building the foundation for multi-resort coverage."
+description: "A 467-URL vacation club promotional property in development, built as a multi-resort authority foundation."
 draft: false
-hero_subtitle: "Coming Soon: The Next Promotional Property"
-proof_kicker: "Foundation Phase Property"
-proof_summary: "A newer multi-resort promotional property showing how BWS starts a domain, structure, and content foundation before authority begins to compound."
+hero_subtitle: "467 URLs. Multi-Resort Structure. Authority Foundation."
+proof_kicker: "Vacation Club Authority Build"
+proof_summary: "A newer multi-resort promotional property with a 467-URL sitemap foundation, built to grow into a broader vacation club authority asset."
 live_url: "https://vacationclubpromo.com"
 proof_metrics:
- - value: "87"
-   label: "Impressions"
- - value: "1"
-   label: "Click"
- - value: "New"
-   label: "Build Phase"
+ - value: "467"
+   label: "Sitemap URLs"
  - value: "Multi"
-   label: "Resort Target"
+   label: "Resort Structure"
+ - value: "Static"
+   label: "Fast Foundation"
+ - value: "Next"
+   label: "Authority Asset"
 proof_stack:
  - "Domain strategy"
  - "Static foundation"
@@ -22,9 +22,9 @@ proof_stack:
  - "Multi-resort structure"
  - "Promotional content"
 proof_points:
- - "New authority properties start with structure before the traffic arrives."
+ - "New authority properties start with structure, internal coverage, and topical depth before the traffic arrives."
  - "The SandosPromo model can expand into broader resort and vacation club coverage."
- - "Early-stage pages are useful when they show the build strategy honestly."
+ - "The current proof is not the click count; it is the size and direction of the platform being built."
 proof_cta_title: "Have a resort offer to build around?"
 proof_cta_text: "If the program has real inventory, real terms, and long-term upside, this kind of platform can be built around it."
 proof_cta_label: "Talk Resort Marketing"
@@ -38,7 +38,7 @@ chat_suggestions:
  - "How does vacation club marketing work?"
  - "How is this different from SandosPromo?"
  - "Can I get involved early?"
-chat_context: "You are an AI assistant on a case study page for VacationClubPromo.com, built by Bowman Web Services. Key facts:\n- New property currently in development, 87 impressions so far\n- Building infrastructure for multi-resort vacation club promotional coverage\n- Sister site to SandosPromo.com (124K impressions)\n- Will cover multiple resort brands and vacation club programs\n- Hugo static site, Netlify hosting, same tech stack as other BWS properties\n- Part of a broader travel/resort marketing portfolio including SandosPromo, MexicanTravelVIP, VillaPromo, and IWTTT\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- Early stage getting in now means early access to a growing platform\n\nAnswer questions about the project and vacation club marketing. Keep answers concise. If asked about hiring BWS or partnership, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
+chat_context: "You are an AI assistant on a case study page for VacationClubPromo.com, built by Bowman Web Services. Key facts:\n- New multi-resort vacation club promotional property in development\n- Live sitemap currently has 467 URLs\n- Building infrastructure for multi-resort vacation club promotional coverage\n- Sister site to SandosPromo.com (124K impressions)\n- Will cover multiple resort brands and vacation club programs\n- Hugo static site, Netlify hosting, same tech stack as other BWS properties\n- Part of a broader travel/resort marketing portfolio including SandosPromo, MexicanTravelVIP, VillaPromo, and IWTTT\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- Early stage getting in now means early access to a growing platform\n\nAnswer questions about the project and vacation club marketing. Keep answers concise. If asked about hiring BWS or partnership, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
 <script type="application/ld+json">
 {
@@ -48,7 +48,7 @@ chat_context: "You are an AI assistant on a case study page for VacationClubProm
  "@type": "Article",
  "@id": "https://bowmanwebservices.com/case-studies/vacation-club-promo/#article",
  "headline": "Case Study: VacationClubPromo.com",
- "description": "A new vacation club promotional property currently in development. Building the foundation for multi-resort coverage.",
+ "description": "A 467-URL vacation club promotional property in development, built as a multi-resort authority foundation.",
  "url": "https://bowmanwebservices.com/case-studies/vacation-club-promo/",
  "datePublished": "2026-04-28",
  "dateModified": "2026-04-28",
@@ -72,13 +72,13 @@ chat_context: "You are an AI assistant on a case study page for VacationClubProm
 }
 </script>
 
-Not every site in the portfolio is fully built yet. This one is just getting started.
+Not every site in the portfolio is fully mature yet. This one is in the authority-build stage.
 
 ---
 
 ## The Plan
 
-VacationClubPromo.com will be a broader promotional platform - not tied to a single resort chain like SandosPromo.com. The goal: capture vacation club promotional searches across multiple programs and destinations.
+VacationClubPromo.com is being built as a broader promotional platform - not tied to a single resort chain like SandosPromo.com. The goal: capture vacation club promotional searches across multiple programs and destinations.
 
 ---
 
@@ -86,11 +86,11 @@ VacationClubPromo.com will be a broader promotional platform - not tied to a sin
 
 | Metric | Value |
 |--------|-------|
-| Total Impressions | 87 |
-| Total Clicks | 1 |
-| Status | Foundation phase |
+| Sitemap URLs | 467 |
+| Market focus | Vacation club and resort promotions |
+| Status | Authority-build phase |
 
-The domain is registered. The infrastructure is ready. Content development is next.
+The domain is live. The structure is expanding. The current proof is not a mature traffic number yet - it is the size and direction of the platform being built.
 
 ---
 

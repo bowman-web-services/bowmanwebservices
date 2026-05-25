@@ -1251,6 +1251,70 @@
             opacity: 0.8;
             font-weight: 400;
         }
+        .cs-proof-intro {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+            gap: 2rem;
+            align-items: center;
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+        }
+        .cs-proof-intro-copy h2 {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+        }
+        .cs-proof-intro-copy p {
+            color: var(--text-mid);
+            font-size: 1rem;
+            line-height: 1.7;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .cs-proof-intro-stats {
+            display: grid;
+            gap: 0.8rem;
+        }
+        .cs-proof-intro-stats div {
+            background: var(--light-gray);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+        }
+        .cs-proof-intro-stats span {
+            display: block;
+            color: var(--green);
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            line-height: 1;
+        }
+        .cs-proof-intro-stats small {
+            color: var(--text-light);
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            margin-top: 0.35rem;
+            text-transform: uppercase;
+        }
+        .cs-lane-heading {
+            margin-bottom: 1.25rem;
+        }
+        .cs-lane-heading span {
+            color: var(--blue);
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 0.35rem;
+        }
+        .cs-lane-heading h2 {
+            font-size: 1.8rem;
+        }
         .cs-card-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -1371,6 +1435,9 @@
             color: var(--blue);
         }
         @media (max-width: 900px) {
+            .cs-proof-intro {
+                grid-template-columns: 1fr;
+            }
             .cs-card-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
