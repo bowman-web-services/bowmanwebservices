@@ -157,7 +157,8 @@
     gap: 1rem;
 }
 
-.contact-form button[type="submit"] {
+.contact-form button[type="submit"],
+.contact-form button[type="button"] {
     width: 100%;
     background: var(--amber);
     color: var(--slate);
@@ -172,7 +173,8 @@
     margin-top: 0.5rem;
     letter-spacing: 0.01em;
 }
-.contact-form button[type="submit"]:hover {
+.contact-form button[type="submit"]:hover,
+.contact-form button[type="button"]:hover {
     background: var(--amber-hover);
     transform: translateY(-2px);
     box-shadow: 0 10px 30px rgba(245,158,11,0.35);
@@ -200,8 +202,8 @@
     <div class="container">
         <div class="contact-grid">
             <div class="contact-left">
-                <h1>Let's Talk About <span class="accent">Your Business</span></h1>
-                <p class="lede">Tell me what you're trying to accomplish and I'll tell you honestly whether AI, SEO, or a new website is the right move — even if the answer is "you don't need any of this right now."</p>
+                <h1>Send the Site. Get the <span class="accent">Honest Read</span>.</h1>
+                <p class="lede">Tell me what you are trying to fix: WordPress costs, missed calls, weak local search, messy follow-up, or a site that does not turn visitors into leads. I will tell you the practical next move, even if that means starting smaller.</p>
 
                 <div class="contact-quick">
                     <a href="tel:3863848445">
@@ -212,9 +214,9 @@
                         <span class="icon">✉️</span>
                         <span><span class="label">Email</span><span class="value">contact@bowmanwebservices.com</span></span>
                     </a>
-                    <a href="/specials/">
-                        <span class="icon">🔥</span>
-                        <span><span class="label">Or Browse</span><span class="value">Current Specials &amp; Free Audits</span></span>
+                    <a href="/services/website-rescue/">
+                        <span class="icon">→</span>
+                        <span><span class="label">Start Here</span><span class="value">Website Rescue Offer</span></span>
                     </a>
                 </div>
 
@@ -256,7 +258,7 @@
 
                     <div class="field">
                         <label for="bws-message">What are you looking to accomplish? <span class="req">*</span></label>
-                        <textarea id="bws-message" name="message" required placeholder="Tell me about your business and what you're trying to do — more leads, a new website, AI phone agent, escape from WordPress, all of the above…"></textarea>
+                        <textarea id="bws-message" name="message" required placeholder="Tell me about your business and what you are trying to do: more leads, a new website, AI phone agent, escape from WordPress, better local SEO, or all of the above."></textarea>
                     </div>
 
                     <div class="field">
@@ -271,7 +273,7 @@
 
                     <p id="bws-contact-error" style="display:none; color:#dc2626; background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:0.75rem 1rem; margin:0 0 1rem; font-size:0.9rem;"></p>
 
-                    <button type="button" id="bws-contact-submit" onclick="submitBwsContact()">Send Message →</button>
+                    <button type="button" id="bws-contact-submit" onclick="submitBwsContact()">Send Message</button>
 
                     <p class="privacy-note">Your info goes straight to Tom. No newsletter signup, no third-party sharing, no spam. Ever.</p>
                 </div>
@@ -299,6 +301,11 @@
 
                   if (!name || !phone || !email || !message) {
                     errEl.textContent = 'Please fill in name, phone, email, and message.';
+                    errEl.style.display = 'block';
+                    return;
+                  }
+                  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                    errEl.textContent = 'Please enter a valid email address.';
                     errEl.style.display = 'block';
                     return;
                   }
@@ -338,7 +345,7 @@
                     } else { throw new Error('non-2xx'); }
                   })
                   .catch(function() {
-                    btn.textContent = 'Send Message →';
+                    btn.textContent = 'Send Message';
                     btn.disabled = false;
                     errEl.textContent = 'Something went wrong. Please call 386-384-8445 or email contact@bowmanwebservices.com.';
                     errEl.style.display = 'block';

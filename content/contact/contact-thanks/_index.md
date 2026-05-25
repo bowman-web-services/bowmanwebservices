@@ -11,7 +11,7 @@ Your message just hit my Telegram and landed in the lead pipeline. I'll reply pe
 
 While you wait, you might want to check out:
 
-- [🔥 Current Specials &amp; Free Audits](/specials/)
+- [Current specials and first-look reviews](/specials/)
 - [🏨 Resort Revenue Engine](/services/hotels-resorts/) (if you operate a hotel or resort)
 - [Portfolio — Every BWS Property](/portfolio/) (proof of work)
 
