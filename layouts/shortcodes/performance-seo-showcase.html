@@ -1,15 +1,25 @@
 <style>
   .seo-showcase {
-    width: min(1120px, calc(100vw - 2rem));
+    width: 100%;
+    max-width: 100%;
     margin: 0 auto 2.75rem;
     font-family: var(--font-body);
+    overflow-x: clip;
   }
   .seo-showcase * { box-sizing: border-box; }
+  .seo-showcase p,
+  .seo-showcase h2,
+  .seo-showcase h3,
+  .seo-showcase li,
+  .seo-showcase span,
+  .seo-showcase a {
+    overflow-wrap: anywhere;
+  }
   .seo-showcase a { text-decoration: none; }
   .seo-showcase__hero {
     display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr);
-    gap: 2rem;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, .82fr);
+    gap: clamp(1rem, 2.5vw, 1.5rem);
     align-items: center;
     background:
       radial-gradient(circle at 82% 18%, rgba(245, 189, 31, .18), transparent 28%),
@@ -40,7 +50,7 @@
   }
   .seo-showcase__title {
     font-family: var(--font-heading);
-    font-size: clamp(2rem, 5vw, 4.4rem);
+    font-size: clamp(2rem, 4vw, 3.45rem);
     line-height: .96;
     margin: 0 0 1rem;
     color: #fff;
@@ -108,7 +118,7 @@
   }
   .seo-showcase__chart {
     position: relative;
-    height: 174px;
+    height: clamp(132px, 18vw, 170px);
     margin: 1rem 0;
     border-left: 1px solid #dbe6f0;
     border-bottom: 1px solid #dbe6f0;
@@ -161,7 +171,7 @@
   }
   .seo-showcase__band {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: .9rem;
     margin: 1rem 0 2.25rem;
   }
@@ -198,7 +208,7 @@
   }
   .seo-showcase__steps {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1rem;
   }
   .seo-showcase__step b {
@@ -220,7 +230,7 @@
   }
   .seo-showcase__compare {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
     margin-top: 1rem;
   }
@@ -273,10 +283,12 @@
   }
   @media (max-width: 860px) {
     .seo-showcase__hero,
-    .seo-showcase__band,
     .seo-showcase__steps,
     .seo-showcase__compare {
       grid-template-columns: 1fr;
+    }
+    .seo-showcase__band {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .seo-showcase__dash {
       order: -1;
@@ -289,8 +301,19 @@
     .seo-showcase__metrics {
       grid-template-columns: 1fr;
     }
+    .seo-showcase__band {
+      grid-template-columns: 1fr;
+    }
+    .seo-showcase__actions,
+    .seo-showcase__btn,
+    .seo-showcase__cta a {
+      width: 100%;
+    }
     .seo-showcase__hero {
       padding: 1rem;
+    }
+    .seo-showcase__dash {
+      padding: .85rem;
     }
   }
 </style>
