@@ -1,5 +1,5 @@
 ---
-title: "Performance Based SEO Companies: Pay-for-Performance Guide"
+title: "Performance Based SEO Companies: What to Watch For"
 date: 2026-04-07T09:00:00-04:00
 lastmod: 2026-05-19T10:00:00-04:00
 draft: false
@@ -102,6 +102,10 @@ slug: "performance-based-seo-companies"
 If you've been burned by an SEO agency that charged $1,500 a month and delivered a PDF report, you already understand why the phrase "performance based SEO" gets people's attention. The model is simple on paper: you pay when results happen, not before. No rankings, no invoice.
 
 In practice, the space is littered with misleading claims, bad actors, and agreements designed to look performance-based while protecting the agency's revenue no matter what. Here's the real breakdown — what it means, what it's worth, and what to look for when you're evaluating performance-based SEO services.
+
+**Fast answer:** real performance based SEO companies tie payment to independently verifiable outcomes: rankings in Google Search Console, qualified organic leads, or revenue from organic search. If the agreement still requires a full monthly retainer before results arrive, it is not truly performance based. It is normal SEO with better copy.
+
+If you already know you want the service version, start with the [BWS performance SEO program](/services/performance-seo/). If you are comparing the business model, keep reading.
 
 <div style="overflow:hidden;margin:1.5rem 0;">
 <figure style="float:right;width:360px;max-width:44%;margin:0 0 1rem 2rem;cursor:pointer;" onclick="document.getElementById('blog-perf-video-modal').style.display='flex'">

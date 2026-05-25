@@ -1,6 +1,6 @@
 ---
-title: "Local SEO"
-description: "Rank in your city for the services you offer. Google Map pack and organic search optimization for local Daytona Beach and Volusia County service businesses."
+title: "Local SEO Services in Daytona Beach & Volusia County"
+description: "Local SEO services for Daytona Beach, Ormond Beach, Port Orange, and New Smyrna Beach businesses that need map rankings and calls."
 icon: "📍"
 weight: 6
 hero_subtitle: "Dominate Your City on Google"
@@ -11,6 +11,18 @@ hero_subtitle: "Dominate Your City on Google"
 When someone in Daytona Beach searches "plumber near me" or "best massage daytona beach" — do you show up?
 
 If not, you're losing customers to competitors who do.
+
+Bowman Web Services builds local SEO systems for Volusia County service businesses: Google Business Profile work, citation cleanup, service pages, city pages, schema, and fast websites that can turn local search traffic into phone calls.
+
+The goal is not "more traffic" in the abstract. The goal is to show up when someone searches:
+
+- local SEO services Daytona Beach
+- local SEO services New Smyrna Beach Florida
+- Ormond Beach SEO
+- Port Orange SEO
+- service plus city searches like "handyman Daytona Beach" or "HVAC Ormond Beach"
+
+If performance pricing is a better fit than a normal retainer, this can connect directly into the [performance based SEO program](/services/performance-seo/).
 
 ## What Local SEO Includes
 
@@ -51,12 +63,24 @@ These are my own sites. I rank them first, then apply what works to client proje
 
 ## Areas I Serve
 
-- Daytona Beach
-- Ormond Beach
-- Port Orange
-- New Smyrna Beach
-- Ponce Inlet
-- All of Volusia County
+- [Daytona Beach](/daytona-beach-seo-website-development/)
+- [Ormond Beach](/ormond-beach-seo-website-development/)
+- [Port Orange](/locations/port-orange/)
+- [New Smyrna Beach](/new-smyrna-beach-seo-website-development/)
+- [Ponce Inlet](/ponce-inlet-website-development-seo/)
+- [All of Volusia County](/locations/volusia-county/)
+
+## How Local SEO Turns Into Calls
+
+Local SEO works when the pieces reinforce each other:
+
+1. Your Google Business Profile matches what people actually search.
+2. Your website has service pages for the jobs you want.
+3. Your location pages show real local relevance instead of copied city-name swaps.
+4. Your citations use the same name, address, and phone across the web.
+5. Your calls and forms are tracked so we know which pages are working.
+
+That is why I treat local SEO as a system, not a checklist.
 
 ## What It Costs
 

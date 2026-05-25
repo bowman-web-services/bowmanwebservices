@@ -1,6 +1,6 @@
 ---
-title: "Pay for Performance SEO Marketing Agency | Bowman Web Services"
-description: "Pay for performance SEO where you pay when rankings or qualified leads arrive. 749K+ verified impressions, $0 ad spend, Florida-based."
+title: "Pay for Performance SEO Agency | Results-Based SEO"
+description: "Pay for performance SEO for service businesses: rankings, leads, and Google Search Console proof before ongoing fees."
 draft: false
 url: "/pay-for-performance-seo-marketing-agency/"
 hero_subtitle: "You Pay When You Rank. Not Before. Not on a Retainer. On Results."
@@ -79,6 +79,15 @@ Most SEO agencies charge $1,500–$5,000 per month whether they rank you or not.
 
 This isn't a gimmick. It's possible because of how this business is structured and what 15+ years of documented ranking experience looks like when you don't have an agency's overhead to carry.
 
+**Short version:** if you are looking for a pay for performance SEO agency, the offer is simple: we agree on the keywords, market, tracking source, and payment trigger before work starts. If the rankings or qualified leads do not arrive, the ongoing performance fee does not start.
+
+Best-fit businesses:
+
+- Local service companies where one new customer is worth real money
+- Florida and Volusia County businesses that need organic leads, not more ad spend
+- Owners who want Google Search Console proof instead of agency reports
+- Businesses willing to own the website, content, phone number, and rankings outright
+
 ## What "Pay for Performance" Means at BWS
 
 Performance triggers are agreed upon before work begins. Three common models:
@@ -115,4 +124,4 @@ It's not the right model if you need enterprise-scale content production, multi-
 
 [Call 386-384-8445](tel:386-384-8445) or [get in touch here](/contact/). First call is free. We'll look at your current GSC data together and tell you whether performance-based pricing is viable for your situation — and if not, why.
 
-See also: [Performance-Based SEO Services](/services/performance-seo/) · [Full Pricing](/pricing/)
+See also: [Performance-Based SEO Services](/services/performance-seo/) · [Local SEO Services](/services/local-seo/) · [Full Pricing](/pricing/)

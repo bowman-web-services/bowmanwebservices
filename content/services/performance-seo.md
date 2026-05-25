@@ -1,6 +1,6 @@
 ---
-title: "Performance Based SEO Services in Florida (2026)"
-description: "Performance based SEO for businesses that want rankings, leads, and accountability. 749K+ verified impressions, $0 ad spend, no retainers."
+title: "Performance Based SEO Services | Pay for Results"
+description: "Performance based SEO services for local businesses: pay for rankings, qualified leads, and verified organic results."
 icon: "🎯"
 weight: 5
 draft: false
@@ -96,6 +96,15 @@ Most SEO agencies charge $1,500 to $5,000 a month. They send you reports full of
 
 That's not how I work.
 
+This page is for business owners searching for **performance based SEO services**, **pay for performance SEO**, or a **results-based SEO program** that does not behave like a normal retainer with nicer packaging.
+
+The model is strongest when:
+
+- You sell a service where one qualified lead is worth hundreds or thousands of dollars
+- You can define target cities, services, and keywords before work starts
+- You want Google Search Console and call/form data as the scoreboard
+- You want to own the website and content, not rent them from an agency
+
 I'm Tom Bowman Jr. — one operator with 15+ years of SEO experience and an AI stack that does what used to require a full agency team. I've built and ranked 15+ websites across local services, travel, resort promotion, and investigative journalism — all without paid advertising. Not one dollar in Google Ads. Just content, structure, and showing Google what your business actually does.
 
 The video to the right is me showing you exactly how I work — real Search Console data, real sites, real results. Hit play if you want to see what performance SEO actually looks like before we talk.
@@ -146,6 +155,8 @@ That's what performance SEO looks like when it's actually working. If you want a
 ---
 
 {{< accent-band >}}
+For city-specific ranking work, see [Local SEO Services](/services/local-seo/) and the local pages for [Ormond Beach](/ormond-beach-seo-website-development/), [New Smyrna Beach](/new-smyrna-beach-seo-website-development/), and [Daytona Beach](/daytona-beach-seo-website-development/).
+
 Your competitors are paying $500/month for a PDF report. You could be paying for results.
 {{< /accent-band >}}
 
