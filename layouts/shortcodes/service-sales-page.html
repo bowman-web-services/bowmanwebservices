@@ -1,0 +1,766 @@
+{{ $type := .Get "type" | default "local-seo" }}
+
+{{ $data := dict }}
+{{ if eq $type "website-development" }}
+  {{ $data = dict
+    "eyebrow" "Website development"
+    "title" "A fast website that does the selling before you answer the phone."
+    "lede" "Clean Hugo and Netlify websites for local businesses that need speed, ownership, SEO structure, and fewer headaches than WordPress."
+    "primaryHref" "/contact/"
+    "primaryText" "Talk through the build"
+    "secondaryHref" "/pricing/"
+    "secondaryText" "See website pricing"
+    "visual" "website"
+    "metric1" "<1 sec"
+    "metric1Label" "target load feel"
+    "metric2" "0"
+    "metric2Label" "plugin updates"
+    "metric3" "You own it"
+    "metric3Label" "domain, content, code"
+    "proofs" (slice
+      (dict "k" "Fast" "v" "Static pages load quickly and give search visitors a smoother first impression.")
+      (dict "k" "Clean" "v" "No plugin stack, no mystery hosting, no fragile admin panel.")
+      (dict "k" "Rank" "v" "The site structure is built around services, locations, schema, and intent.")
+      (dict "k" "Own" "v" "The website is an asset, not a rented funnel you lose later."))
+    "steps" (slice
+      (dict "t" "Map the offer" "d" "We define the pages, services, proof, contact paths, and local SEO targets before design starts.")
+      (dict "t" "Build the foundation" "d" "Hugo, Netlify, clean templates, mobile-first layouts, schema, speed, and internal links.")
+      (dict "t" "Launch with a plan" "d" "Redirects, Search Console, analytics, contact tracking, and the next content targets are handled together."))
+    "bad" (slice "Slow WordPress pages" "Plugin and hosting drama" "Pretty pages with no search plan" "No ownership clarity")
+    "good" (slice "Fast static architecture" "Clear service and location pages" "Proof, CTAs, and tracking" "Simple long-term maintenance")
+    "fitGood" "Local businesses, contractors, service companies, and small brands that need a serious website without a fragile WordPress maintenance bill."
+    "fitBad" "Projects that need a huge custom software platform, daily editor workflows, or a site owner who does not want to provide basic business details."
+    "deliverables" (slice
+      (dict "t" "Modern site structure" "d" "Homepage, service pages, contact paths, and local relevance arranged so visitors and Google understand the business.")
+      (dict "t" "Speed-first build" "d" "Static Hugo pages on Netlify with clean markup, responsive layouts, and low maintenance overhead.")
+      (dict "t" "SEO foundation" "d" "Titles, descriptions, schema, internal links, redirects, and Search Console readiness from day one.")
+      (dict "t" "Conversion paths" "d" "Calls, forms, quote requests, booking links, and AI intake can all point into one lead flow.")
+      (dict "t" "Content cleanup" "d" "Old pages can be trimmed, merged, rewritten, or redirected so the site feels focused instead of bloated.")
+      (dict "t" "Ownership" "d" "You keep the site assets, domain direction, copy, and structure. No hostage model."))
+    "cases" (slice
+      (dict "t" "BowmanWebServices.com" "d" "This site runs on the same Hugo/Netlify stack and is being rebuilt into a stronger sales system in public.")
+      (dict "t" "DaytonaHandy.com" "d" "Local service site with city and service structure, phone capture, and organic search intent.")
+      (dict "t" "SandosPromo.com" "d" "Bilingual resort promotion site built around travel search demand and lead capture.")
+      (dict "t" "VacationClubPromo.com" "d" "Large content system with resort pages, schema, and a long-term organic architecture."))
+    "faq" (slice
+      (dict "q" "Do I have to use WordPress?" "a" "No. Most local businesses do better with a faster, simpler static site that does not need plugin maintenance.")
+      (dict "q" "Can you migrate an old site?" "a" "Yes. We can preserve useful content, redirect old URLs, and leave behind the clutter.")
+      (dict "q" "Is hosting expensive?" "a" "Usually no. Netlify is efficient for this kind of site, and there is no bloated hosting reseller model."))
+    "ctaTitle" "Ready for a site that feels like a real business asset?"
+    "ctaText" "Bring the current URL, the services you want to sell, and the cities you want to win."
+  }}
+{{ else if eq $type "ai-voice" }}
+  {{ $data = dict
+    "eyebrow" "AI voice systems"
+    "title" "Stop losing the calls that happen while you are busy working."
+    "lede" "A 24/7 AI phone agent for Daytona Beach and Volusia County service businesses. It answers, qualifies, routes, and alerts you before the lead disappears."
+    "primaryHref" "/contact/"
+    "primaryText" "Build my phone agent"
+    "secondaryHref" "/blog/ai-appointment-setting-bots-for-service-businesses/"
+    "secondaryText" "Read the breakdown"
+    "visual" "phone"
+    "metric1" "24/7"
+    "metric1Label" "phone coverage"
+    "metric2" "80/mo"
+    "metric2Label" "real call-volume example"
+    "metric3" "EN/ES"
+    "metric3Label" "available when needed"
+    "proofs" (slice
+      (dict "k" "Answer" "v" "The caller gets a real response instead of voicemail.")
+      (dict "k" "Qualify" "v" "Budget, timeline, service type, and location can be captured automatically.")
+      (dict "k" "Alert" "v" "You get the details by text, email, Telegram, or your CRM.")
+      (dict "k" "Book" "v" "For the right business, the agent can move qualified calls straight to scheduling."))
+    "steps" (slice
+      (dict "t" "Write the call brain" "d" "Services, pricing ranges, service areas, FAQs, and handoff rules become the agent's script.")
+      (dict "t" "Connect the number" "d" "Telnyx-powered calling, routing, notifications, and optional calendar or CRM handoff get wired together.")
+      (dict "t" "Tune from real calls" "d" "The agent improves around what callers actually ask, not what we guessed in a planning meeting."))
+    "bad" (slice "Voicemail after hours" "Missed calls on job sites" "No qualification notes" "Slow follow-up")
+    "good" (slice "Every call gets answered" "Lead details arrive instantly" "Only serious calls interrupt you" "Follow-up is easier")
+    "fitGood" "Contractors, handymen, plumbers, HVAC companies, house cleaners, salons, and local businesses where a missed call can mean a lost job."
+    "fitBad" "Businesses that require complex live human support on every call, legal/medical intake without review, or a call center replacement on day one."
+    "deliverables" (slice
+      (dict "t" "AI call flow" "d" "A plain-language call path for greeting, service questions, lead qualification, and handoff.")
+      (dict "t" "Phone routing" "d" "Business number setup, transfer behavior, after-hours rules, and fallback paths.")
+      (dict "t" "Lead alerts" "d" "Instant summaries sent where you actually see them: text, email, Telegram, or CRM.")
+      (dict "t" "Booking logic" "d" "Optional appointment booking or estimate request flow for qualified leads.")
+      (dict "t" "Site connection" "d" "Website CTAs, forms, and the phone agent can support the same lead process.")
+      (dict "t" "Tuning plan" "d" "Review real call patterns and adjust the agent instead of leaving it frozen."))
+    "cases" (slice
+      (dict "t" "Daytona Handy" "d" "Built around a real local-service workflow: missed calls, job-site interruptions, qualification, and instant alerts.")
+      (dict "t" "Service businesses" "d" "Best where callers need quick answers about availability, service area, pricing range, and next steps.")
+      (dict "t" "Resort and travel leads" "d" "The same intake logic can qualify promotional travel inquiries and route them into the right follow-up.")
+      (dict "t" "BWS stack" "d" "Works best when the site, forms, phone, and CRM are treated as one lead system."))
+    "faq" (slice
+      (dict "q" "Will it sound robotic?" "a" "The goal is a conversational intake agent, not a press-1 phone tree. It still needs the right script and tuning.")
+      (dict "q" "Can I still answer live?" "a" "Yes. The agent can transfer, take messages, or cover only missed and after-hours calls.")
+      (dict "q" "Is it included in Lead Machine?" "a" "Yes, AI voice is part of the Lead Machine direction when the business needs phone capture."))
+    "ctaTitle" "Want to hear what your business could sound like?"
+    "ctaText" "Send the services you offer, your service area, and the calls you keep missing."
+  }}
+{{ else }}
+  {{ $data = dict
+    "eyebrow" "Local SEO"
+    "title" "Show up when nearby customers are ready to call."
+    "lede" "A local search system for Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, and Volusia County businesses that need map visibility, service pages, and real phone calls."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my local market"
+    "secondaryHref" "/services/performance-seo/"
+    "secondaryText" "See performance SEO"
+    "visual" "map"
+    "metric1" "Map Pack"
+    "metric1Label" "primary local target"
+    "metric2" "40+"
+    "metric2Label" "citation targets"
+    "metric3" "60-120"
+    "metric3Label" "day movement window"
+    "proofs" (slice
+      (dict "k" "GBP" "v" "Google Business Profile has to match what people actually search.")
+      (dict "k" "Pages" "v" "Service and city pages give Google a reason to rank you.")
+      (dict "k" "Citations" "v" "Name, address, and phone consistency builds local trust.")
+      (dict "k" "Calls" "v" "Tracking shows which terms and pages are producing leads."))
+    "steps" (slice
+      (dict "t" "Pick the money searches" "d" "We map the services, cities, and neighborhoods where ranking would actually matter.")
+      (dict "t" "Fix the local foundation" "d" "GBP, citations, schema, pages, speed, and internal links all support the same search intent.")
+      (dict "t" "Track what rings" "d" "Search Console, call flow, and form activity show which local pages are earning attention."))
+    "bad" (slice "City-name swap pages" "Incomplete GBP fields" "Inconsistent phone/address data" "Reports with no call visibility")
+    "good" (slice "Specific service and city targets" "GBP and website working together" "Citation cleanup and schema" "Calls and forms tied to pages")
+    "fitGood" "Local service businesses, contractors, clinics, salons, restaurants, and professional services that win or lose based on city-level search visibility."
+    "fitBad" "Businesses that want instant rankings, refuse to share real service details, or need national SEO before their local foundation works."
+    "deliverables" (slice
+      (dict "t" "Google Business Profile" "d" "Categories, services, description, photos, posts, review path, and Q&A structure.")
+      (dict "t" "City and service pages" "d" "Focused pages for the work you want and the places you serve.")
+      (dict "t" "Citation consistency" "d" "Directory and local listing cleanup so Google sees one business identity.")
+      (dict "t" "Schema markup" "d" "Structured data that explains your services, location, and business details.")
+      (dict "t" "Internal linking" "d" "Your best pages support each other instead of floating alone.")
+      (dict "t" "Lead tracking" "d" "Calls and forms become the scoreboard, not just traffic charts."))
+    "cases" (slice
+      (dict "t" "DaytonaHandy.com" "d" "Local handyman property built around Volusia County service searches and phone intake.")
+      (dict "t" "DaytonaBeachMassages.com" "d" "Local search proof around a specific service and city demand pattern.")
+      (dict "t" "BWS location pages" "d" "Ormond Beach, New Smyrna Beach, Daytona Beach, Ponce Inlet, and Port Orange pages support local relevance.")
+      (dict "t" "Performance SEO path" "d" "For the right market, local SEO can connect directly into pay-for-results work."))
+    "faq" (slice
+      (dict "q" "How long does local SEO take?" "a" "Most local movement takes 60 to 120 days depending on competition, site condition, and how complete the business signals are.")
+      (dict "q" "Do I need city pages?" "a" "Usually yes, but they need real local relevance, not copied paragraphs with the city name swapped.")
+      (dict "q" "Is GBP enough by itself?" "a" "No. GBP matters a lot, but the website, citations, reviews, and service pages need to support it."))
+    "ctaTitle" "Want to know if your city is winnable?"
+    "ctaText" "Send your business, city, and top services. I will look at the local search field before we talk scope."
+  }}
+{{ end }}
+
+<style>
+  .service-sales {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 2.75rem;
+    font-family: var(--font-body);
+    overflow-x: clip;
+  }
+  .service-sales * { box-sizing: border-box; }
+  .service-sales h2,
+  .service-sales h3,
+  .service-sales p,
+  .service-sales li,
+  .service-sales span,
+  .service-sales a { overflow-wrap: anywhere; }
+  .service-sales a { text-decoration: none; }
+  .service-sales h2,
+  .service-sales h3 {
+    border: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+  }
+  .service-sales__hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, .82fr);
+    gap: clamp(1rem, 2.5vw, 1.5rem);
+    align-items: center;
+    background:
+      radial-gradient(circle at 82% 18%, rgba(245, 189, 31, .18), transparent 28%),
+      linear-gradient(135deg, #0b1728 0%, #132235 50%, #102a43 100%);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 8px;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    box-shadow: 0 22px 60px rgba(11, 23, 40, .22);
+    overflow: hidden;
+  }
+  .service-sales__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    color: #f5bd1f;
+    font-size: .78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin: 0 0 .85rem;
+  }
+  .service-sales__eyebrow::before {
+    content: "";
+    width: 26px;
+    height: 2px;
+    background: #f5bd1f;
+  }
+  .service-sales__title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3.35rem);
+    line-height: .98;
+    margin: 0 0 1rem;
+    color: #fff;
+    letter-spacing: 0;
+  }
+  .service-sales__lede {
+    color: rgba(255,255,255,.82);
+    font-size: clamp(1rem, 1.6vw, 1.16rem);
+    line-height: 1.65;
+    max-width: 58ch;
+    margin: 0 0 1.35rem;
+  }
+  .service-sales__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: 1.25rem;
+  }
+  .service-sales__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: .75rem 1rem;
+    border-radius: 7px;
+    font-weight: 800;
+    line-height: 1.1;
+  }
+  .service-sales__btn--primary {
+    background: #f5bd1f;
+    color: #122033;
+  }
+  .service-sales__btn--ghost {
+    border: 1px solid rgba(255,255,255,.24);
+    color: #fff;
+    background: rgba(255,255,255,.06);
+  }
+  .service-sales__visual {
+    background: rgba(255,255,255,.96);
+    color: #102033;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 24px 70px rgba(0,0,0,.32);
+  }
+  .service-sales__browser-top,
+  .service-sales__phone-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: .85rem;
+    border-bottom: 1px solid #e5edf5;
+  }
+  .service-sales__dots { display: flex; gap: .35rem; }
+  .service-sales__dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #d9e2ec;
+  }
+  .service-sales__visual-label {
+    font-size: .74rem;
+    color: #627386;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .service-sales__map {
+    position: relative;
+    min-height: 205px;
+    margin: 1rem 0;
+    border-radius: 8px;
+    overflow: hidden;
+    background:
+      linear-gradient(90deg, rgba(219,230,240,.75) 1px, transparent 1px),
+      linear-gradient(rgba(219,230,240,.75) 1px, transparent 1px),
+      #f6f9fc;
+    background-size: 46px 46px;
+  }
+  .service-sales__pin {
+    position: absolute;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #f5bd1f;
+    border: 4px solid #102033;
+    box-shadow: 0 0 0 8px rgba(245,189,31,.22);
+  }
+  .service-sales__pin:nth-child(1) { left: 18%; top: 28%; }
+  .service-sales__pin:nth-child(2) { left: 54%; top: 18%; }
+  .service-sales__pin:nth-child(3) { left: 68%; top: 58%; }
+  .service-sales__pin:nth-child(4) { left: 30%; top: 68%; }
+  .service-sales__route {
+    position: absolute;
+    left: 20%;
+    top: 38%;
+    width: 54%;
+    height: 36%;
+    border: 3px solid #2563eb;
+    border-left: 0;
+    border-bottom: 0;
+    border-radius: 0 40px 0 0;
+    opacity: .75;
+  }
+  .service-sales__site-preview {
+    margin: 1rem 0;
+    border: 1px solid #dbe6f0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f6f9fc;
+  }
+  .service-sales__site-hero {
+    min-height: 78px;
+    background: linear-gradient(135deg, #2563eb, #102033);
+  }
+  .service-sales__site-lines { padding: 1rem; }
+  .service-sales__line {
+    display: block;
+    height: 12px;
+    border-radius: 999px;
+    background: #dbe6f0;
+    margin: .55rem 0;
+  }
+  .service-sales__line:nth-child(1) { width: 72%; background: #f5bd1f; }
+  .service-sales__line:nth-child(2) { width: 92%; }
+  .service-sales__line:nth-child(3) { width: 58%; }
+  .service-sales__phone-screen {
+    margin: 1rem auto;
+    width: min(100%, 250px);
+    min-height: 250px;
+    border-radius: 28px;
+    border: 8px solid #102033;
+    background: #f6f9fc;
+    padding: 1rem .85rem;
+  }
+  .service-sales__bubble {
+    display: block;
+    border-radius: 14px;
+    padding: .65rem .75rem;
+    font-size: .78rem;
+    line-height: 1.35;
+    margin: .65rem 0;
+    color: #102033;
+    background: #e5edf5;
+  }
+  .service-sales__bubble:nth-child(2),
+  .service-sales__bubble:nth-child(4) {
+    margin-left: auto;
+    background: #f5bd1f;
+    max-width: 82%;
+  }
+  .service-sales__metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: .65rem;
+  }
+  .service-sales__metric {
+    background: #f6f9fc;
+    border: 1px solid #e5edf5;
+    border-radius: 7px;
+    padding: .75rem;
+  }
+  .service-sales__metric strong {
+    display: block;
+    color: #102033;
+    font-size: 1.08rem;
+    line-height: 1;
+  }
+  .service-sales__metric span {
+    display: block;
+    color: #627386;
+    font-size: .74rem;
+    margin-top: .35rem;
+  }
+  .service-sales__band,
+  .service-sales__steps,
+  .service-sales__grid-2,
+  .service-sales__grid-3 {
+    display: grid;
+    gap: 1rem;
+  }
+  .service-sales__band {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .9rem;
+    margin: 1rem 0 2.25rem;
+  }
+  .service-sales__steps,
+  .service-sales__grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .service-sales__grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .service-sales__proof,
+  .service-sales__step,
+  .service-sales__fit,
+  .service-sales__deliverable,
+  .service-sales__case,
+  .service-sales__faq {
+    border: 1px solid #dbe6f0;
+    background: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+  }
+  .service-sales__proof strong {
+    display: block;
+    color: #0f2744;
+    font-size: 1.45rem;
+    line-height: 1;
+    margin-bottom: .45rem;
+  }
+  .service-sales__proof span,
+  .service-sales__step p,
+  .service-sales__fit p,
+  .service-sales__deliverable p,
+  .service-sales__case p,
+  .service-sales__faq p {
+    color: #5b6b7b;
+    font-size: .92rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .service-sales__section { margin: 2.25rem 0; }
+  .service-sales__section h2 {
+    font-family: var(--font-heading);
+    color: #102033;
+    font-size: clamp(1.65rem, 3vw, 2.45rem);
+    line-height: 1.07;
+    margin: 0 0 1rem;
+  }
+  .service-sales__step b {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #102033;
+    color: #f5bd1f;
+    margin-bottom: .85rem;
+  }
+  .service-sales__step h3,
+  .service-sales__fit h3,
+  .service-sales__deliverable h3,
+  .service-sales__case h3,
+  .service-sales__faq h3 {
+    font-family: var(--font-body);
+    color: #102033;
+    font-size: 1rem;
+    margin: 0 0 .45rem;
+  }
+  .service-sales__fit--good { border-top: 4px solid #16a34a; }
+  .service-sales__fit--bad { border-top: 4px solid #dc2626; }
+  .service-sales__compare {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  .service-sales__compare div {
+    border-radius: 8px;
+    padding: 1rem;
+    border: 1px solid #dbe6f0;
+  }
+  .service-sales__compare h3 {
+    font-size: .92rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    margin: 0 0 .65rem;
+  }
+  .service-sales__compare ul {
+    margin: 0;
+    padding-left: 1.15rem;
+  }
+  .service-sales__compare li { margin: .45rem 0; }
+  .service-sales__bad { background: #fff7f7; }
+  .service-sales__good { background: #f4fbf7; }
+  .service-sales__video {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: 1rem;
+    align-items: center;
+    border-radius: 8px;
+    border: 1px solid #dbe6f0;
+    background: #f6f9fc;
+    padding: 1rem;
+  }
+  .service-sales__video-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #102033;
+    box-shadow: 0 18px 45px rgba(16,32,51,.18);
+    cursor: pointer;
+  }
+  .service-sales__video-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: .82;
+  }
+  .service-sales__play {
+    position: absolute;
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -50%);
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: rgba(245,189,31,.94);
+    color: #102033;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.45rem;
+    padding-left: 3px;
+  }
+  .service-sales__modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0,0,0,.88);
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  .service-sales__modal-inner {
+    position: relative;
+    width: min(960px, 92vw);
+    aspect-ratio: 16 / 9;
+  }
+  .service-sales__modal iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 8px;
+  }
+  .service-sales__close {
+    position: absolute;
+    right: 0;
+    top: -44px;
+    background: transparent;
+    border: 0;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+  }
+  .service-sales__cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background: #f5bd1f;
+    color: #102033;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin: 2rem 0;
+  }
+  .service-sales__cta strong {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: .25rem;
+  }
+  .service-sales__cta span { color: rgba(16,32,51,.78); }
+  .service-sales__cta a {
+    background: #102033;
+    color: #fff;
+    border-radius: 7px;
+    padding: .8rem 1rem;
+    font-weight: 800;
+  }
+  @media (max-width: 860px) {
+    .service-sales__hero,
+    .service-sales__steps,
+    .service-sales__compare,
+    .service-sales__grid-2,
+    .service-sales__grid-3,
+    .service-sales__video {
+      grid-template-columns: 1fr;
+    }
+    .service-sales__band {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .service-sales__visual { order: -1; }
+  }
+  @media (max-width: 520px) {
+    .service-sales { width: min(100%, calc(100vw - 1rem)); }
+    .service-sales__metrics,
+    .service-sales__band { grid-template-columns: 1fr; }
+    .service-sales__actions,
+    .service-sales__btn,
+    .service-sales__cta a { width: 100%; }
+    .service-sales__hero { padding: 1rem; }
+    .service-sales__visual { padding: .85rem; }
+  }
+</style>
+
+<div class="service-sales service-sales--{{ $type }}">
+  <section class="service-sales__hero">
+    <div>
+      <p class="service-sales__eyebrow">{{ $data.eyebrow }}</p>
+      <h2 class="service-sales__title">{{ $data.title }}</h2>
+      <p class="service-sales__lede">{{ $data.lede }}</p>
+      <div class="service-sales__actions">
+        <a class="service-sales__btn service-sales__btn--primary" href="{{ $data.primaryHref }}">{{ $data.primaryText }}</a>
+        <a class="service-sales__btn service-sales__btn--ghost" href="{{ $data.secondaryHref }}">{{ $data.secondaryText }}</a>
+      </div>
+    </div>
+    <div class="service-sales__visual" aria-label="{{ $data.eyebrow }} visual">
+      <div class="service-sales__browser-top">
+        <div class="service-sales__dots"><span></span><span></span><span></span></div>
+        <div class="service-sales__visual-label">{{ $data.eyebrow }}</div>
+      </div>
+      {{ if eq $data.visual "website" }}
+        <div class="service-sales__site-preview">
+          <div class="service-sales__site-hero"></div>
+          <div class="service-sales__site-lines"><span class="service-sales__line"></span><span class="service-sales__line"></span><span class="service-sales__line"></span></div>
+        </div>
+      {{ else if eq $data.visual "phone" }}
+        <div class="service-sales__phone-screen">
+          <span class="service-sales__bubble">Thanks for calling. What service do you need?</span>
+          <span class="service-sales__bubble">AC repair. Today if possible.</span>
+          <span class="service-sales__bubble">Got it. What city are you in?</span>
+          <span class="service-sales__bubble">Port Orange.</span>
+        </div>
+      {{ else }}
+        <div class="service-sales__map"><span class="service-sales__pin"></span><span class="service-sales__pin"></span><span class="service-sales__pin"></span><span class="service-sales__pin"></span><span class="service-sales__route"></span></div>
+      {{ end }}
+      <div class="service-sales__metrics">
+        <div class="service-sales__metric"><strong>{{ $data.metric1 }}</strong><span>{{ $data.metric1Label }}</span></div>
+        <div class="service-sales__metric"><strong>{{ $data.metric2 }}</strong><span>{{ $data.metric2Label }}</span></div>
+        <div class="service-sales__metric"><strong>{{ $data.metric3 }}</strong><span>{{ $data.metric3Label }}</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="service-sales__band">
+    {{ range $data.proofs }}
+      <div class="service-sales__proof"><strong>{{ .k }}</strong><span>{{ .v }}</span></div>
+    {{ end }}
+  </div>
+
+  <section class="service-sales__section">
+    <h2>How this turns into revenue.</h2>
+    <div class="service-sales__steps">
+      {{ range $i, $step := $data.steps }}
+      <div class="service-sales__step">
+        <b>{{ add $i 1 }}</b>
+        <h3>{{ $step.t }}</h3>
+        <p>{{ $step.d }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="service-sales__section">
+    <h2>What we are replacing.</h2>
+    <div class="service-sales__compare">
+      <div class="service-sales__bad">
+        <h3>Old way</h3>
+        <ul>{{ range $data.bad }}<li>{{ . }}</li>{{ end }}</ul>
+      </div>
+      <div class="service-sales__good">
+        <h3>BWS way</h3>
+        <ul>{{ range $data.good }}<li>{{ . }}</li>{{ end }}</ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="service-sales__cta">
+    <div>
+      <strong>{{ $data.ctaTitle }}</strong>
+      <span>{{ $data.ctaText }}</span>
+    </div>
+    <a href="/contact/">Start the review</a>
+  </div>
+
+  <section class="service-sales__section">
+    <h2>Who this is for.</h2>
+    <div class="service-sales__grid-2">
+      <div class="service-sales__fit service-sales__fit--good">
+        <h3>Good fit</h3>
+        <p>{{ $data.fitGood }}</p>
+      </div>
+      <div class="service-sales__fit service-sales__fit--bad">
+        <h3>Bad fit</h3>
+        <p>{{ $data.fitBad }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-sales__section">
+    <h2>What gets built.</h2>
+    <div class="service-sales__grid-3">
+      {{ range $data.deliverables }}
+      <div class="service-sales__deliverable">
+        <h3>{{ .t }}</h3>
+        <p>{{ .d }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="service-sales__section">
+    <h2>Proof and context.</h2>
+    <div class="service-sales__grid-2">
+      {{ range $data.cases }}
+      <div class="service-sales__case">
+        <h3>{{ .t }}</h3>
+        <p>{{ .d }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ if eq $type "ai-voice" }}
+  <section class="service-sales__section">
+    <div class="service-sales__video">
+      <div class="service-sales__video-frame" onclick="document.getElementById('voice-video-modal').style.display='flex'">
+        <img src="https://i.ytimg.com/vi/BbMETbm7-9Q/hqdefault.jpg" alt="AI voice system video preview" loading="lazy">
+        <span class="service-sales__play">&#9658;</span>
+      </div>
+      <div>
+        <p class="service-sales__eyebrow">Watch the stack</p>
+        <h2>See how the website, phone agent, alerts, and AI work together.</h2>
+        <p style="color:#5b6b7b;line-height:1.6;margin:0;">This is the kind of practical lead-capture system the page is talking about: not a gimmick, a business workflow.</p>
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  <section class="service-sales__section">
+    <h2>Quick answers.</h2>
+    <div class="service-sales__grid-3">
+      {{ range $data.faq }}
+      <div class="service-sales__faq">
+        <h3>{{ .q }}</h3>
+        <p>{{ .a }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <div class="service-sales__cta">
+    <div>
+      <strong>Bring me the messy version. I will tell you what to fix first.</strong>
+      <span>No agency theater. We look at the site, the market, the calls, and the economics.</span>
+    </div>
+    <a href="/contact/">Request the review</a>
+  </div>
+
+  {{ if eq $type "ai-voice" }}
+  <div id="voice-video-modal" class="service-sales__modal" onclick="this.style.display='none'">
+    <div class="service-sales__modal-inner" onclick="event.stopPropagation()">
+      <iframe src="https://www.youtube-nocookie.com/embed/BbMETbm7-9Q?autoplay=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+      <button class="service-sales__close" onclick="document.getElementById('voice-video-modal').style.display='none'" aria-label="Close video">x</button>
+    </div>
+  </div>
+  {{ end }}
+</div>
