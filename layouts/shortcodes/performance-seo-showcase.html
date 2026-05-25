@@ -607,7 +607,7 @@
 
   <section class="seo-showcase__section">
     <div class="seo-showcase__video">
-      <div class="seo-showcase__video-frame" onclick="document.getElementById('perf-video-modal').style.display='flex'">
+      <div class="seo-showcase__video-frame" onclick="perfSeoOpenVideo()">
         <img src="https://i.ytimg.com/vi/FgbPBkC1KAw/hqdefault.jpg" alt="Performance SEO video preview" loading="lazy">
         <span class="seo-showcase__play">&#9658;</span>
       </div>
@@ -645,10 +645,24 @@
     <a href="/contact/">Request the review</a>
   </div>
 
-  <div id="perf-video-modal" class="seo-showcase__modal" onclick="this.style.display='none'">
+  <div id="perf-video-modal" class="seo-showcase__modal" onclick="perfSeoCloseVideo()">
     <div class="seo-showcase__modal-inner" onclick="event.stopPropagation()">
-      <iframe src="https://www.youtube-nocookie.com/embed/FgbPBkC1KAw?rel=0" allow="encrypted-media; fullscreen" allowfullscreen></iframe>
-      <button class="seo-showcase__close" onclick="document.getElementById('perf-video-modal').style.display='none'" aria-label="Close video">x</button>
+      <div id="perf-video-slot" style="width:100%;height:100%;"></div>
+      <button class="seo-showcase__close" onclick="perfSeoCloseVideo()" aria-label="Close video">x</button>
     </div>
   </div>
+  <script>
+    function perfSeoOpenVideo() {
+      var modal = document.getElementById('perf-video-modal');
+      var slot = document.getElementById('perf-video-slot');
+      slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/FgbPBkC1KAw?rel=0" allow="encrypted-media; fullscreen" allowfullscreen></iframe>';
+      modal.style.display = 'flex';
+    }
+    function perfSeoCloseVideo() {
+      var modal = document.getElementById('perf-video-modal');
+      var slot = document.getElementById('perf-video-slot');
+      slot.innerHTML = '';
+      modal.style.display = 'none';
+    }
+  </script>
 </div>

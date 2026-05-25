@@ -722,7 +722,7 @@
   {{ if eq $type "ai-voice" }}
   <section class="service-sales__section">
     <div class="service-sales__video">
-      <div class="service-sales__video-frame" onclick="document.getElementById('voice-video-modal').style.display='flex'">
+      <div class="service-sales__video-frame" onclick="serviceSalesOpenVoiceVideo()">
         <img src="https://i.ytimg.com/vi/BbMETbm7-9Q/hqdefault.jpg" alt="AI voice system video preview" loading="lazy">
         <span class="service-sales__play">&#9658;</span>
       </div>
@@ -756,11 +756,25 @@
   </div>
 
   {{ if eq $type "ai-voice" }}
-  <div id="voice-video-modal" class="service-sales__modal" onclick="this.style.display='none'">
+  <div id="voice-video-modal" class="service-sales__modal" onclick="serviceSalesCloseVoiceVideo()">
     <div class="service-sales__modal-inner" onclick="event.stopPropagation()">
-      <iframe src="https://www.youtube-nocookie.com/embed/BbMETbm7-9Q?rel=0" allow="encrypted-media; fullscreen" allowfullscreen></iframe>
-      <button class="service-sales__close" onclick="document.getElementById('voice-video-modal').style.display='none'" aria-label="Close video">x</button>
+      <div id="voice-video-slot" style="width:100%;height:100%;"></div>
+      <button class="service-sales__close" onclick="serviceSalesCloseVoiceVideo()" aria-label="Close video">x</button>
     </div>
   </div>
+  <script>
+    function serviceSalesOpenVoiceVideo() {
+      var modal = document.getElementById('voice-video-modal');
+      var slot = document.getElementById('voice-video-slot');
+      slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/BbMETbm7-9Q?rel=0" allow="encrypted-media; fullscreen" allowfullscreen></iframe>';
+      modal.style.display = 'flex';
+    }
+    function serviceSalesCloseVoiceVideo() {
+      var modal = document.getElementById('voice-video-modal');
+      var slot = document.getElementById('voice-video-slot');
+      slot.innerHTML = '';
+      modal.style.display = 'none';
+    }
+  </script>
   {{ end }}
 </div>

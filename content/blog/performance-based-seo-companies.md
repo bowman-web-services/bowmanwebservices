@@ -108,7 +108,7 @@ In practice, the space is littered with misleading claims, bad actors, and agree
 If you already know you want the service version, start with the [BWS performance SEO program](/services/performance-seo/). If you are comparing the business model, keep reading.
 
 <div style="overflow:hidden;margin:1.5rem 0;">
-<figure style="float:right;width:360px;max-width:44%;margin:0 0 1rem 2rem;cursor:pointer;" onclick="document.getElementById('blog-perf-video-modal').style.display='flex'">
+<figure style="float:right;width:360px;max-width:44%;margin:0 0 1rem 2rem;cursor:pointer;" onclick="blogPerfOpenVideo()">
   <div style="position:relative;">
     <img src="https://i.ytimg.com/vi/FgbPBkC1KAw/hqdefault.jpg" alt="Watch: Real Performance SEO in action — Bowman Web Services" style="width:100%;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,0.2);" loading="lazy">
     <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.65);border-radius:50%;width:52px;height:52px;display:flex;align-items:center;justify-content:center;">
@@ -131,12 +131,31 @@ Common variants:
 
 </div>
 
-<div id="blog-perf-video-modal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.88);z-index:9999;align-items:center;justify-content:center;" onclick="this.style.display='none'">
+<div id="blog-perf-video-modal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.88);z-index:9999;align-items:center;justify-content:center;" onclick="blogPerfCloseVideo()">
   <div style="position:relative;width:86vw;max-width:960px;aspect-ratio:16/9;" onclick="event.stopPropagation()">
-    <iframe src="https://www.youtube-nocookie.com/embed/FgbPBkC1KAw?rel=0" style="width:100%;height:100%;border:0;border-radius:8px;" allow="encrypted-media;fullscreen" allowfullscreen></iframe>
+    <div id="blog-perf-video-slot" style="width:100%;height:100%;"></div>
     <button onclick="document.getElementById('blog-perf-video-modal').style.display='none'" style="position:absolute;top:-44px;right:0;background:none;border:none;color:white;font-size:2.2rem;cursor:pointer;line-height:1;" aria-label="Close video">✕</button>
   </div>
 </div>
+
+<script>
+function blogPerfOpenVideo() {
+  var modal = document.getElementById('blog-perf-video-modal');
+  var slot = document.getElementById('blog-perf-video-slot');
+  slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/FgbPBkC1KAw?rel=0" style="width:100%;height:100%;border:0;border-radius:8px;" allow="encrypted-media;fullscreen" allowfullscreen></iframe>';
+  modal.style.display = 'flex';
+}
+function blogPerfCloseVideo() {
+  var modal = document.getElementById('blog-perf-video-modal');
+  var slot = document.getElementById('blog-perf-video-slot');
+  slot.innerHTML = '';
+  modal.style.display = 'none';
+}
+document.addEventListener('DOMContentLoaded', function() {
+  var closeButton = document.querySelector('#blog-perf-video-modal [aria-label="Close video"]');
+  if (closeButton) closeButton.addEventListener('click', blogPerfCloseVideo);
+});
+</script>
 
 ## The Bait-and-Switch Patterns
 
