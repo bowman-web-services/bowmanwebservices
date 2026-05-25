@@ -1,0 +1,71 @@
+{{ define "main" }}
+<div class="case-proof-hero">
+    <div class="container">
+        <div class="case-proof-kicker">{{ default "BWS Proof Page" .Params.proof_kicker }}</div>
+        <h1 class="case-proof-title">{{ .Title }}</h1>
+        {{ with .Params.proof_summary }}
+            <p class="case-proof-subtitle">{{ . }}</p>
+        {{ else }}
+            {{ with .Params.hero_subtitle }}<p class="case-proof-subtitle">{{ . }}</p>{{ end }}
+        {{ end }}
+        <div class="case-proof-actions">
+            {{ with .Params.live_url }}<a class="btn btn-primary" href="{{ . }}" target="_blank" rel="noopener">Visit Live Site</a>{{ end }}
+            <a class="btn btn-secondary" href="/contact/">Request a Review</a>
+        </div>
+        {{ with .Params.proof_metrics }}
+            <div class="case-proof-metrics">
+                {{ range . }}
+                    <div class="case-proof-metric">
+                        <span class="case-proof-metric-value">{{ .value }}</span>
+                        <span class="case-proof-metric-label">{{ .label }}</span>
+                    </div>
+                {{ end }}
+            </div>
+        {{ end }}
+    </div>
+</div>
+
+<section class="case-proof-shell">
+    <div class="container">
+        <div class="case-proof-layout">
+            <article class="case-proof-main">
+                <div class="page-content">
+                    {{ .Content }}
+                </div>
+            </article>
+
+            <aside class="case-proof-side" aria-label="Case study summary">
+                {{ with .Params.proof_points }}
+                    <div class="case-proof-panel">
+                        <h2>What This Proves</h2>
+                        <div class="case-proof-proof">
+                            {{ range . }}
+                                <div class="case-proof-proof-item">{{ . }}</div>
+                            {{ end }}
+                        </div>
+                    </div>
+                {{ end }}
+
+                {{ with .Params.proof_stack }}
+                    <div class="case-proof-panel">
+                        <h2>System Built</h2>
+                        <div class="case-proof-pill-list">
+                            {{ range . }}<span class="case-proof-pill">{{ . }}</span>{{ end }}
+                        </div>
+                    </div>
+                {{ end }}
+
+                <div class="case-proof-panel case-proof-cta">
+                    <h3>{{ default "Want This Kind of Proof?" .Params.proof_cta_title }}</h3>
+                    <p>{{ default "Send the current site and the market you want to win. I will tell you what is worth fixing first." .Params.proof_cta_text }}</p>
+                    <a class="btn btn-primary" href="{{ default "/contact/" .Params.proof_cta_url }}">{{ default "Start the Review" .Params.proof_cta_label }}</a>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+{{ if .Params.chat_enabled }}
+    {{ partial "project-chat.html" . }}
+{{ end }}
+{{ end }}

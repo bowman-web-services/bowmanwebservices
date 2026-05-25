@@ -1389,6 +1389,218 @@
                 font-size: 2rem;
             }
         }
+
+        /* ===== CASE STUDY PROOF PAGES ===== */
+        .case-proof-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #16375f 58%, #2563eb 100%);
+            color: var(--white);
+            padding: 4rem 0 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .case-proof-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.055) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.055) 1px, transparent 1px);
+            background-size: 34px 34px;
+            mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
+            pointer-events: none;
+        }
+        .case-proof-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+        .case-proof-kicker {
+            color: var(--amber);
+            font-family: var(--font-body);
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+        }
+        .case-proof-title {
+            color: var(--white);
+            font-size: 3rem;
+            max-width: 880px;
+            margin: 0 auto 0.9rem;
+        }
+        .case-proof-subtitle {
+            max-width: 760px;
+            margin: 0 auto;
+            color: #dbeafe;
+            font-size: 1.15rem;
+            line-height: 1.65;
+        }
+        .case-proof-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.8rem;
+            margin-top: 1.7rem;
+        }
+        .case-proof-actions .btn-secondary {
+            border-color: rgba(255,255,255,0.35);
+        }
+        .case-proof-metrics {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 2.25rem;
+        }
+        .case-proof-metric {
+            background: rgba(255,255,255,0.09);
+            border: 1px solid rgba(255,255,255,0.16);
+            border-radius: 8px;
+            padding: 1.1rem 1rem;
+        }
+        .case-proof-metric-value {
+            display: block;
+            color: #34d399;
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            line-height: 1.1;
+        }
+        .case-proof-metric-label {
+            display: block;
+            margin-top: 0.35rem;
+            color: #cbd5e1;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+        .case-proof-shell {
+            background: linear-gradient(180deg, #f8fafc 0%, #fff 38%);
+        }
+        .case-proof-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 320px;
+            gap: 2rem;
+            align-items: start;
+        }
+        .case-proof-main {
+            min-width: 0;
+        }
+        .case-proof-main .page-content {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            padding: 2rem;
+            max-width: none;
+        }
+        .case-proof-side {
+            display: grid;
+            gap: 1rem;
+            position: sticky;
+            top: 118px;
+        }
+        .case-proof-panel {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            padding: 1.25rem;
+        }
+        .case-proof-panel h2,
+        .case-proof-panel h3 {
+            font-family: var(--font-body);
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--slate);
+            margin: 0 0 0.8rem;
+        }
+        .case-proof-pill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            justify-content: center;
+        }
+        .case-proof-pill {
+            background: var(--blue-light);
+            color: var(--blue);
+            border-radius: 999px;
+            padding: 0.35rem 0.65rem;
+            font-size: 0.76rem;
+            font-weight: 700;
+        }
+        .case-proof-proof {
+            display: grid;
+            gap: 0.7rem;
+        }
+        .case-proof-proof-item {
+            border-left: 3px solid var(--green);
+            background: var(--green-light);
+            border-radius: 0 8px 8px 0;
+            padding: 0.75rem 0.85rem;
+            color: var(--text-mid);
+            font-size: 0.88rem;
+            line-height: 1.55;
+        }
+        .case-proof-cta {
+            background: var(--slate);
+            color: #cbd5e1;
+        }
+        .case-proof-cta h3 {
+            color: var(--white);
+        }
+        .case-proof-cta p {
+            color: #cbd5e1;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        .case-proof-cta .btn {
+            width: 100%;
+        }
+        .case-proof-main .page-content h1 {
+            display: none;
+        }
+        .case-proof-main .page-content h2 {
+            margin-top: 2.4rem;
+        }
+        .case-proof-main .page-content h2:first-child {
+            margin-top: 0;
+        }
+        @media (max-width: 960px) {
+            .case-proof-title {
+                font-size: 2.35rem;
+            }
+            .case-proof-metrics {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .case-proof-layout {
+                grid-template-columns: 1fr;
+            }
+            .case-proof-side {
+                position: static;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (max-width: 620px) {
+            .case-proof-hero {
+                padding: 3rem 0 2.25rem;
+            }
+            .case-proof-title {
+                font-size: 1.9rem;
+            }
+            .case-proof-subtitle {
+                font-size: 1rem;
+            }
+            .case-proof-metrics,
+            .case-proof-side {
+                grid-template-columns: 1fr;
+            }
+            .case-proof-main .page-content {
+                padding: 1.25rem;
+            }
+        }
     </style>
 
     {{ partial "schema-sitewide.html" . }}

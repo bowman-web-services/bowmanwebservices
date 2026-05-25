@@ -7,6 +7,34 @@ draft: false
 url: /case-studies/sandos-promo/
 slug: sandos-promo
 type: case-study
+hero_subtitle: "15+ years of bilingual resort promotion, original video, AI phone, automation, and zero ad spend."
+proof_kicker: "Resort Promotion Credential"
+proof_summary: "A long-running bilingual resort promotion property showing what 15+ years of content, transparency, original video, AI phone systems, and automation can become."
+live_url: "https://sandospromo.com"
+proof_metrics:
+ - value: "124,157+"
+   label: "Impressions"
+ - value: "15+"
+   label: "Years"
+ - value: "2"
+   label: "Languages"
+ - value: "$0"
+   label: "Ad Spend"
+proof_stack:
+ - "Bilingual EN/ES site"
+ - "Telnyx AI voice"
+ - "N8N automation"
+ - "Airtable lead flow"
+ - "Original resort videos"
+ - "Compliance disclosures"
+proof_points:
+ - "Long-term authority comes from real operating history, not a quick campaign."
+ - "Transparent qualification and terms improve lead quality in a sensitive offer category."
+ - "Resort marketing works best when content, calls, contracts, and follow-up are one system."
+proof_cta_title: "Run a resort or vacation program?"
+proof_cta_text: "This is the kind of build-and-operate engine BWS can bring to the right long-term resort partnership."
+proof_cta_label: "Explore Growth Partnership"
+proof_cta_url: "/services/growth-partnership/"
 keywords:
  - performance based seo
  - vacation club marketing case study
