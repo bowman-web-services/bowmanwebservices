@@ -1,94 +1,125 @@
 ---
-title: "🔥 Current Specials"
-description: "Active seasonal promotions, free audits, and launch-window specials from Bowman Web Services. For full pricing see the Pricing page."
-hero_subtitle: "Active right now. When they're gone, they're gone."
-date: 2026-04-24
+title: "Current Specials"
+description: "Current Bowman Web Services offers for website rescue, qualifying static rebuilds, AI phone answering, local SEO, and lead automation."
+hero_subtitle: "Simple starting points for getting away from WordPress and building a better lead system."
+date: 2026-05-25
 ---
 
-This page lists **active seasonal promotions** only. For the full pricing grid — Clean Slate, Lead Machine, Resort, premium engagements, and à la carte services — see **[the Pricing page](/pricing/)**.
+This page is the short version of the offer ladder. The exact recommendation still depends on the current website, the business, and which systems need to work together.
+
+For full package details, see [Pricing](/pricing/). If you are not sure where you fit, [send the current website](/contact/) and I will tell you the practical starting point.
 
 ---
 
-## 🎁 Always-On Free Audits
+<span id="freebies"></span>
 
-Before you sign with anybody, you should know what you're working with. These cost you nothing.
+## Free First Looks
+
+Before you sign with anybody, you should know what you are working with. These are meant to find the obvious leaks before money gets wasted.
 
 <div class="card-grid" style="margin-top: 2rem;">
 
 <div class="card">
-<h3>Free SEO Audit</h3>
-<p>A real audit, not an automated PDF. I personally crawl your site, check your Google Business Profile, look at your competitors, and tell you exactly what's hurting your rankings. Usually $250.</p>
+<h3>Free Website Rescue Review</h3>
+<p>Send the current site. I will look for WordPress bloat, speed problems, broken lead paths, plugin dependence, old pages worth preserving, and whether a static rebuild makes sense.</p>
 <p><strong>Cost: $0</strong></p>
-<a href="/contact/?subject=Free%20SEO%20Audit">Claim Your Audit →</a>
+<a href="/contact/?subject=Website%20Rescue%20Review">Review My Website -></a>
 </div>
 
 <div class="card">
-<h3>Free Website Audit</h3>
-<p>Speed test, mobile check, security headers, broken links, missing meta tags, conversion blockers. Delivered as a punch list you can hand to your current developer or use to vet a new one.</p>
+<h3>Free Local SEO Check</h3>
+<p>A practical look at the website, Google Business Profile, city/service targets, citations, and whether the local market is worth pushing harder.</p>
 <p><strong>Cost: $0</strong></p>
-<a href="/contact/?subject=Free%20Website%20Audit">Get Your Audit →</a>
+<a href="/contact/?subject=Local%20SEO%20Check">Check My Market -></a>
 </div>
 
 <div class="card">
-<h3>Free GBP Tune-Up</h3>
-<p>Most local businesses leave 60% of their Google Business Profile features unused. I'll log in, fix the gaps, optimize the categories, and show you what's missing — in one screen-share session.</p>
+<h3>Free AI Phone Fit Check</h3>
+<p>For businesses missing calls during jobs, appointments, after hours, or busy service windows. I will tell you whether AI phone answering is likely to help or just add noise.</p>
 <p><strong>Cost: $0</strong></p>
-<a href="/contact/?subject=Free%20GBP%20Tune-Up">Book the Session →</a>
-</div>
-
-<div class="card">
-<h3>Free Strategy Call</h3>
-<p>30 minutes, no sales pitch. Tell me about your business, and I'll give you a real opinion on where AI and SEO can move the needle for you — and just as importantly, where they can't.</p>
-<p><strong>Cost: $0</strong></p>
-<a href="/contact/?subject=Free%20Strategy%20Call">Schedule the Call →</a>
+<a href="/contact/?subject=AI%20Phone%20Fit%20Check">Check My Call Flow -></a>
 </div>
 
 </div>
 
 ---
 
-## 🚀 Launch Window Promotions
+<span id="web"></span>
 
-These are tied to the launch of new BWS pricing tiers or seasonal moments. They expire. When they expire, they expire.
+## Website Rescue Offer
 
 <div class="card-grid" style="margin-top: 2rem;">
 
 <div class="card">
-<h3>Clean Slate Launch Special</h3>
-<p>Brand-new BWS tier. Lock in the launch pricing of <strong>$497 setup / $97 per month</strong> for a full WordPress escape to Hugo + Netlify. Price goes up after the launch window closes.</p>
-<p><strong>$497 setup + $97/mo</strong> · 12-month minimum</p>
-<a href="/pricing/clean-slate/">See Clean Slate Details →</a>
+<h3>Free Static Rebuild With a Qualifying Monthly Plan</h3>
+<p>For businesses stuck with slow WordPress pages, plugin maintenance, surprise fees, and a site that still does not create enough leads.</p>
+<p><strong>$399/mo+ qualifying plans</strong></p>
+<a href="/services/website-rescue/">See Website Rescue -></a>
 </div>
 
 <div class="card">
-<h3>Lead Machine Rush</h3>
-<p>Need it live this week? <strong>$4,997 Rush setup</strong> gets your site, AI agent, and lead pipeline shipped in a 3-day sprint. Rolls into the Core tier afterward. For the person who needs the phone ringing now.</p>
-<p><strong>$4,997 one-time + Core monthly</strong></p>
-<a href="/pricing/lead-machine/">See the Lead Machine →</a>
-</div>
-
-<div class="card">
-<h3>Performance SEO — Pay When You Rank</h3>
-<p>Available to active Lead Machine clients on additional keywords beyond the included scope. No upfront fee, no retainer — you pay per keyword when it hits page one. If it never ranks, you never pay. The risk is mine.</p>
-<p><strong>$0 upfront. Paid on results.</strong></p>
-<a href="/services/performance-seo/">How It Works →</a>
-</div>
-
-<div class="card">
-<h3>30-Day AI Trial</h3>
-<p>Not sure AI will work for your business? I'll set up a voice agent and run it for 30 days. If it doesn't book at least 3 qualified leads in the first month, you pay nothing. I eat the setup cost.</p>
-<p><strong>$0 if it doesn't perform.</strong></p>
-<a href="/contact/?subject=30-Day%20AI%20Trial">Start the Trial →</a>
+<h3>Clean Static Foundation</h3>
+<p>Hugo + Netlify, preserved useful URLs, cleaner content, launch preview, Search Console readiness, and a simple path to add AI phone, SEO, or automation later.</p>
+<p><strong>Scoped after review</strong></p>
+<a href="/pricing/clean-slate/">See Clean Slate Pricing -></a>
 </div>
 
 </div>
 
 ---
 
-## How To Claim Any Special
+<span id="ai"></span>
 
-There's no coupon code. Call **[386-384-8445](tel:3863848445)** or [use the contact form](/contact/) and tell me which one you're interested in. I'll confirm availability, answer your questions, and either get started or point you somewhere better.
+## AI Phone and Follow-Up
 
-**These specials are real but not unlimited.** I'm one person. When I'm booked solid, I pause new clients until I can deliver on existing ones. If you see this page, it means slots are still open.
+<div class="card-grid" style="margin-top: 2rem;">
 
-[Call 386-384-8445](tel:3863848445) · [Send a Message](/contact/) · [See Full Pricing](/pricing/)
+<div class="card">
+<h3>AI Phone Answering for Busy Operators</h3>
+<p>The phone gets answered while the owner is mowing, driving, on a job, with a customer, or closed for the day. Calls can be qualified and routed into a simple follow-up path.</p>
+<p><strong>Scoped by call flow and volume</strong></p>
+<a href="/services/ai-voice-systems/">Explore AI Voice -></a>
+</div>
+
+<div class="card">
+<h3>Lead Capture and Follow-Up Setup</h3>
+<p>Forms, calls, alerts, notes, CRM, email, text, Telegram, booking, and review requests can connect into one practical system instead of scattered inboxes.</p>
+<p><strong>Add-on or growth-plan scope</strong></p>
+<a href="/services/crm-automation/">See CRM Automation -></a>
+</div>
+
+</div>
+
+---
+
+<span id="seo"></span>
+
+## Local Growth Campaigns
+
+<div class="card-grid" style="margin-top: 2rem;">
+
+<div class="card">
+<h3>Mega Local SEO and Content Push</h3>
+<p>For markets worth owning: citations, Google Business Profile, service pages, city coverage, useful content, internal links, proof, and campaign pages working together.</p>
+<p><strong>$799/mo+ market campaigns</strong></p>
+<a href="/services/local-seo/">Build Local Authority -></a>
+</div>
+
+<div class="card">
+<h3>Performance SEO Path</h3>
+<p>For the right active clients and keyword sets, additional performance-based SEO can be discussed after the foundation is in place and tracking is clean.</p>
+<p><strong>Discuss after review</strong></p>
+<a href="/services/performance-seo/">See Performance SEO -></a>
+</div>
+
+</div>
+
+---
+
+## How To Claim a Special
+
+There is no coupon code. Call [386-384-8445](tel:3863848445) or [use the contact form](/contact/) and tell me which path you are interested in.
+
+I will confirm whether the offer fits your business, what has to be scoped separately, and whether the best next move is website rescue, AI phone, local growth, or something smaller.
+
+[Send the Current Website](/contact/) | [See Full Pricing](/pricing/) | [Call 386-384-8445](tel:3863848445)

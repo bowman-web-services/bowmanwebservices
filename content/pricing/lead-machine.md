@@ -1,6 +1,6 @@
 ---
-title: "The Lead Machine"
-description: "BWS Lead Machine pricing - AI voice, fast website, local SEO, content, lead capture, and automation for businesses that need the phone to ring."
+title: "Lead Machine Growth System Pricing"
+description: "Lead Machine pricing for AI phone answering, fast websites, local SEO, content, lead capture, and follow-up automation."
 draft: false
 hero_subtitle: "AI phone, local SEO, content, and lead capture working as one system."
 ---
@@ -106,10 +106,10 @@ Longer terms exist because the bigger plans require more work up front. If somet
 
 ## Start With the Right Question
 
-The question is not “Which package can I sell you?”
+The question is not "Which package can I sell you?"
 
 The question is: what does your business need first?
 
 A small lawn service may need a fast site, AI phone, and simple follow-up. A pizza shop may need menu or ordering connections. A clinic may need booking rules. A larger business may need content, citations, ads, and custom CRM work right away.
 
-[Call 386-384-8445](tel:3863848445) or [book a free strategy call](/contact/). Bring the current website URL and the business model, and we will map the practical starting point.
+[Call 386-384-8445](tel:3863848445) or [send the current website](/contact/). Bring the current URL and the business model, and we will map the practical starting point.

@@ -310,20 +310,20 @@ piecemeal:
         detail: "Same brain as your voice agent, but on your website. Chat + call = unified pipeline."
 
 # ----------------------------------------------------------------
-# SEASONAL / PROMO DISCOUNTS — powers the /specials/ page
+# SEASONAL / PROMO DISCOUNTS - powers the /specials/ page
 # ----------------------------------------------------------------
 
 specials:
   active:
-    - name: "Free SEO Audit"
-      blurb: "A real audit, not an automated PDF. I personally crawl your site, check your GBP, look at your competitors, and hand you a punch list. Usually $250."
+    - name: "Free Website Rescue Review"
+      blurb: "Send the current site. I will check WordPress bloat, speed, broken lead paths, local search basics, and whether a static rebuild makes sense."
       price: "FREE"
       url: "/contact/"
-    - name: "Free Strategy Call"
-      blurb: "30 minutes, no pitch. I'll tell you where AI and SEO can actually move the needle for your business — and where they can't."
+    - name: "Free AI Phone Fit Check"
+      blurb: "I will look at the business, missed-call risk, service flow, and whether AI phone answering would help or just add noise."
       price: "FREE"
       url: "/contact/"
-    - name: "Clean Slate Escape — Launch Special"
-      blurb: "Brand new tier. Lock in $497 setup / $97 monthly for a WordPress escape to Hugo + Netlify. Offer runs through the launch window."
-      price: "$497 + $97/mo"
-      url: "/pricing/clean-slate/"
+    - name: "Qualifying Static Rebuild"
+      blurb: "For qualifying monthly plans, a static Hugo and Netlify rebuild can be included or heavily discounted after the current site is reviewed."
+      price: "$399/mo+ qualifying plans"
+      url: "/services/website-rescue/"

@@ -1,6 +1,6 @@
 ---
-title: "The Clean Slate"
-description: "BWS Clean Slate pricing - Escape, Escape+, and Escape Pro. Get off WordPress and onto a fast modern site, starting at $497 setup / $97 per month."
+title: "Clean Slate Website Rescue Pricing"
+description: "Clean Slate pricing for getting off WordPress and onto a fast Hugo and Netlify website, with a path into AI phone, local SEO, and lead automation."
 draft: false
 hero_subtitle: "Get off WordPress. Keep your site live. Stop overpaying for something that barely works."
 ---
@@ -89,4 +89,4 @@ Clients who start on Clean Slate and graduate to Lead Machine keep the same foun
 
 ## Ready?
 
-[Call 386-384-8445](tel:3863848445) or [book a free strategy call](/contact/). Bring the current website URL and the business model. I will tell you whether this is a simple escape, a growth-plan rebuild, or a custom scope.
+[Call 386-384-8445](tel:3863848445) or [send the current website](/contact/). Bring the current URL and the business model. I will tell you whether this is a simple escape, a qualifying growth-plan rebuild, or a custom scope.
