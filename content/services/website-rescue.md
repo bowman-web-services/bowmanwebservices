@@ -1,105 +1,113 @@
 ---
 title: "Website Rescue"
-description: "Escape overpriced WordPress maintenance. Migrate to fast, secure, modern hosting. Own your website again."
-icon: "🛟"
+description: "Escape WordPress maintenance, plugin bloat, and surprise website fees with a faster static rebuild and practical monthly growth system."
+icon: "site"
 weight: 13
 draft: false
-hero_subtitle: "Escape Overpriced WordPress. Own Your Website Again."
----
-You're paying a "web guy" or agency hundreds per month. Your site is slow. It's on WordPress with 47 plugins. You can't make simple changes without paying extra. And it still doesn't rank.
-
-Sound familiar?
-
-I rescue businesses from bad web situations every week.
-
+hero_subtitle: "Get away from WordPress fees and rebuild on a faster foundation."
 ---
 
-## The Problem
+Your website should not feel like a monthly hostage situation.
 
-Most small businesses got sold a WordPress site 5-10 years ago. The agency set it up, promised to "maintain" it, and now you're stuck:
+If you are paying for WordPress maintenance, plugin updates, slow hosting, security patches, and still not getting leads, Bowman Web Services can move you to a faster static website and build the next layer around what your business actually needs.
 
-- **$200-800/month** in hosting and "maintenance" fees
-- **Slow load times** because of bloated plugins and cheap hosting
-- **Security nightmares** - WordPress is the #1 hacked platform on the planet
-- **Can't leave** because they "own" your site or you don't have access
-- **Still not ranking** after years of payments
-
-Meanwhile, your competitor with a simple, fast site is eating your lunch on Google.
+The goal is not to sell every business the same package. A lawn service, restaurant, clinic, contractor, vacation rental operator, and professional office all need different systems. The starting point is the same: get the website clean, fast, owned, trackable, and useful.
 
 ---
 
-## The Solution
+## The Escape Offer
 
-I migrate you off the mess and onto a modern static site.
+For qualifying monthly service plans, the website rebuild can be included or heavily discounted as part of the monthly growth system.
 
-**What you get:**
+That may include:
 
-- **Lightning fast** - static sites load in under 1 second
-- **Unhackable** - no database, no plugins, no vulnerabilities
-- **$0-20/month hosting** - Netlify, not overpriced shared hosting
-- **You own everything** - domain, code, content, all of it
-- **Actually ranks** - Google rewards fast, clean sites
+- A fast Hugo + Netlify rebuild instead of WordPress
+- Up to 10 core pages or a 10-post local SEO launch foundation
+- Basic SEO cleanup, schema, sitemap, and redirects
+- Contact paths for calls, forms, quote requests, or booking
+- Temporary Netlify preview before DNS cutover
+- A practical plan for email forwarding or mailbox setup
 
-**What I do:**
-
-1. Audit your current mess
-2. Extract your content (I don't lose anything)
-3. Rebuild on Hugo/Netlify - clean, fast, modern
-4. Set up proper SEO, analytics, and tracking
-5. Hand you the keys
+The exact plan depends on the business. Some businesses need AI phone answering right away. Some need citation cleanup and local pages. Some need Google Ads or Facebook later. Some need a booking tool, menu connection, payment flow, CRM, or custom app.
 
 ---
 
-## Who This Is For
+## Where the Monthly Value Comes From
 
-- Businesses paying $200+ per month for WordPress "maintenance"
-- Anyone whose web guy disappeared or takes 3 weeks to make a text change
-- Sites that got hacked or keep having security issues
-- Business owners who've been told "you can't leave" or don't have access to their own site
-- Anyone sick of the WordPress plugin update treadmill
+The rebuild gets you away from the old website mess. The monthly plan keeps the system moving.
 
----
+For a local service business, that could mean:
 
-## Who This Is NOT For
+- AI phone answering while the owner is on a job
+- Lead notifications by text or email
+- Simple follow-up automation
+- Local SEO pages and blog content
+- Google Business Profile work
+- Citation cleanup
+- Review and reputation support
 
-- People happy with their current setup (if it works, don't fix it)
-- Businesses that need e-commerce with 10,000 products (different solution)
-- Anyone looking for the cheapest option (I do it right, not cheap)
+For a more complex business, that could mean:
 
----
+- Booking, menu, form, or CRM integrations
+- Rebuilding plugin-dependent features in a cleaner format
+- API work with third-party systems
+- Landing pages for paid ads
+- Larger content campaigns
+- Custom app or workflow development
 
-## The Proof
-
-I migrated my own portfolio off $800/month in SiteGround hosting.
-
-**Before:** 7 WordPress sites, constant updates, security scares, slow load times, massive bills.
-
-**After:** Static sites on Netlify, sub-second load times, zero security issues, nearly free hosting.
-
-Same content. Same rankings. Fraction of the cost and headache.
-
-I've been building websites for 25 years. The WordPress era is over for most small businesses. The agencies won't tell you that because they make money on the maintenance treadmill.
-
-I will.
+No shocking surprise fees. The scope is discussed before work starts, and specialty systems are separated from the basic website rescue.
 
 ---
 
-## What It Costs
+## What Changes When You Leave WordPress
 
-Two paths off WordPress, both on the public chart:
+Most small-business WordPress sites carry too much baggage: plugins, admin panels, database issues, slow shared hosting, update anxiety, and mystery maintenance charges.
+
+The BWS rebuild moves the public website to a static stack:
+
+- Faster page loads
+- Fewer security problems
+- No plugin update treadmill
+- Cleaner SEO structure
+- Easier deployment previews
+- Better ownership and portability
+
+If the current WordPress site has useful pages, we preserve or rewrite them. If it has old junk, we trim it. If URLs already have search value, we redirect them carefully instead of burning the equity.
+
+---
+
+## Specialty Features Are Scoped Separately
+
+Some WordPress sites use plugins for real business functions. That does not mean you are stuck.
+
+Bowman Web Services can review and scope replacement paths for:
+
+- Booking and appointment tools
+- Restaurant menus or ordering links
+- Quote forms and intake workflows
+- Payment links or ecommerce flows
+- CRM handoffs
+- Review requests
+- Email follow-up
+- Third-party APIs
+- AI voice or chat systems
+
+Simple features may be quick. Business-critical systems need proper review before promising timeline or price.
+
+---
+
+## Public Pricing Paths
+
+The public pricing chart still matters, but the final plan depends on your business, your current website, and the systems you need.
 
 {{< pricing-cta package="clean_slate" second="lead_machine" >}}
 
-**Clean Slate** is the no-frills escape — get off WordPress, onto modern hosting, done. **Lead Machine** is the full rebuild for businesses that want the website actually generating leads, not just existing.
-
-Most businesses need Lead Machine. The website isn't the goal — the leads are. But if you just need a clean escape from a bad situation, Clean Slate exists for that exact reason.
+Clean Slate is the simple escape path. Lead Machine is the stronger growth path when the site, AI phone, local SEO, content, and lead capture need to work together.
 
 ---
 
-## Ready to Escape?
+## Ready to See What Your Site Needs?
 
-Call me: **[386-384-8445](tel:3863848445)**
+Send the current website URL and the type of business you run.
 
-Or fill out the contact form with your current website URL. I'll take a look and tell you straight up what it would take to rescue it.
-
-No pressure. No scare tactics. Just an honest assessment.
+Call **[386-384-8445](tel:3863848445)** or use the contact form. Bowman Web Services will look at the site and tell you whether this is a simple rescue, an AI phone opportunity, a local SEO buildout, or a larger custom system.

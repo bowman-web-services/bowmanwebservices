@@ -1,9 +1,9 @@
 ---
-title: "How Hotels Get Cited by Claude and ChatGPT — Answer Engine Optimization"
+title: "Answer Engine Optimization for Hotels"
 date: 2026-05-01T12:00:00-04:00
 lastmod: 2026-05-01T12:00:00-04:00
 draft: false
-description: "Travelers are using Claude, ChatGPT, and Perplexity to find hotels. Answer Engine Optimization is how your property gets cited in those answers. Here's the playbook."
+description: "How hotels structure websites and content so Claude, ChatGPT, Perplexity, and Google can cite direct booking pages."
 keywords:
   - answer engine optimization hotels
   - AEO for hotels

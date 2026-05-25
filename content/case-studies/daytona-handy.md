@@ -1,18 +1,18 @@
 ---
-title: "Case Study: DaytonaHandy.com"
-description: "How a local handyman business generated 351,563 impressions and 1,615 clicks with zero ad spend."
+title: "DaytonaHandy.com Case Study"
+description: "Local handyman SEO proof: 351,563 impressions, 1,615 clicks, AI phone answering, and zero ad spend."
 draft: false
-hero_subtitle: "351,563 Impressions. 1,615 Clicks. $0 Ad Spend."
+hero_subtitle: "Local service proof: search visibility, AI phone, and no ad spend."
 chat_enabled: true
 chat_title: "Ask About This Case Study"
 chat_subtitle: "Questions about local SEO for service businesses? Ask below."
 chat_placeholder: "Ask about DaytonaHandy.com..."
 chat_suggestions:
-  - "How did it rank so high with $0 ad spend?"
+  - "How did it rank with no ad spend?"
   - "What SEO strategy was used?"
   - "How does the AI phone agent work?"
   - "Can you do this for my business?"
-chat_context: "You are an AI assistant on a case study page for DaytonaHandy.com, built by Bowman Web Services. Key facts:\n- 351,563 impressions, 1,615 clicks, $0 ad spend\n- Local handyman business in Volusia County, Florida\n- Ranking #3-5 for 'handyman daytona beach' and surrounding cities\n- Content-driven strategy: service pages for specific jobs, location pages for surrounding cities, blog content\n- AI phone agent 'Erica' powered by Telnyx handles calls and qualifies leads 24/7\n- N8N automation pipeline captures leads to Airtable with Telegram alerts\n- Hugo static site, Netlify hosting, mobile-optimized, fast-loading\n- Business now turns away work — phone rings consistently from organic search\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- Demonstrates that local service businesses don't need ad budgets to dominate search\n\nAnswer questions about local SEO, service business marketing, and AI automation. Keep answers concise. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
+chat_context: "You are an AI assistant on a case study page for DaytonaHandy.com, built by Bowman Web Services. Key facts: 351,563 impressions, 1,615 clicks, zero ad spend, local handyman business in Volusia County, ranking for handyman Daytona Beach terms, content-driven service and location pages, AI phone agent powered by Telnyx, N8N automation, Airtable lead capture, Telegram alerts, Hugo static site, Netlify hosting. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
 <script type="application/ld+json">
 {
@@ -21,24 +21,15 @@ chat_context: "You are an AI assistant on a case study page for DaytonaHandy.com
     {
       "@type": "Article",
       "@id": "https://bowmanwebservices.com/case-studies/daytona-handy/#article",
-      "headline": "Case Study: DaytonaHandy.com",
-      "description": "How a local handyman business generated 351,563 impressions and 1,615 clicks with zero ad spend.",
+      "headline": "DaytonaHandy.com Case Study",
+      "description": "Local handyman SEO proof: 351,563 impressions, 1,615 clicks, AI phone answering, and zero ad spend.",
       "url": "https://bowmanwebservices.com/case-studies/daytona-handy/",
       "datePublished": "2026-04-28",
-      "dateModified": "2026-04-28",
-      "author": {
-        "@id": "https://bowmanwebservices.com/#tom-bowman"
-      },
-      "publisher": {
-        "@id": "https://bowmanwebservices.com/#organization"
-      },
-      "isPartOf": {
-        "@id": "https://bowmanwebservices.com/#website"
-      },
-      "about": {
-        "@type": "Thing",
-        "name": "Digital Marketing Case Study"
-      },
+      "dateModified": "2026-05-25",
+      "author": { "@id": "https://bowmanwebservices.com/#tom-bowman" },
+      "publisher": { "@id": "https://bowmanwebservices.com/#organization" },
+      "isPartOf": { "@id": "https://bowmanwebservices.com/#website" },
+      "about": { "@type": "Thing", "name": "Local SEO and AI phone case study" },
       "genre": "Case Study",
       "inLanguage": "en-US"
     }
@@ -46,26 +37,34 @@ chat_context: "You are an AI assistant on a case study page for DaytonaHandy.com
 }
 </script>
 
-A local handyman business in Volusia County, Florida. No marketing budget. No agency. Just a website built to rank.
+DaytonaHandy.com is the clearest local-service proof property in the BWS portfolio.
+
+It shows what happens when a simple service business gets the basics right: fast website, service pages, local targeting, search structure, AI phone answering, and lead capture.
 
 ---
 
 ## The Challenge
 
-Handyman services are competitive. Every guy with a truck and a toolbox is on Google. The big national franchises spend thousands on ads. Local guys can't compete on budget.
+Handyman work is competitive because the barrier to entry is low. A customer can choose a franchise, a local operator, a Facebook-only handyman, or the first person who answers the phone.
 
-But they can compete on SEO.
+That means the website has to do three jobs:
+
+- Look trustworthy enough to earn the call
+- Rank for service and location searches
+- Capture the lead when the owner is busy
 
 ---
 
-## What We Built
+## What Was Built
 
-A content-driven website targeting every handyman-related search in the Daytona Beach area. Not just "handyman daytona beach" - every variation, every service, every neighborhood.
-
-- Service pages for specific jobs (drywall, painting, pressure washing, etc.)
-- Location pages for surrounding cities (Port Orange, Ormond Beach, New Smyrna)
-- Blog content answering real questions people search
-- Mobile-optimized, fast-loading static site
+- Hugo + Netlify static website
+- Service pages for common handyman jobs
+- Location targeting for Volusia County cities
+- Blog content answering practical homeowner searches
+- Google Search Console and analytics
+- AI phone agent for call capture and qualification
+- N8N and Airtable lead flow
+- Telegram lead alerts
 
 ---
 
@@ -73,12 +72,12 @@ A content-driven website targeting every handyman-related search in the Daytona 
 
 | Metric | Value |
 |--------|-------|
-| Total Impressions | 351,563 |
-| Total Clicks | 1,615 |
-| Ad Spend | $0 |
-| Time Period | 12 months |
+| Total impressions | 351,563 |
+| Total clicks | 1,615 |
+| Ad spend | $0 |
+| Period shown | 12 months |
 
-**Top Ranking Keywords:**
+Top ranking examples:
 
 | Keyword | Position | Impressions |
 |---------|----------|-------------|
@@ -90,20 +89,26 @@ A content-driven website targeting every handyman-related search in the Daytona 
 
 ---
 
+## Why It Worked
+
+**Service specificity.** The site was not just a homepage. It had pages for the work people search for.
+
+**Local relevance.** City and service targeting helped Google understand where the business mattered.
+
+**Speed and structure.** Hugo + Netlify kept the site fast and clean.
+
+**Lead capture.** The phone and automation layer turned search visibility into actual inquiries.
+
+---
+
 ## See It Live
 
-Visit the site: **[DaytonaHandy.com](https://daytonahandy.com)**
+[Visit DaytonaHandy.com](https://daytonahandy.com)
 
 ---
 
 ## The Takeaway
 
-This business now turns away work. The phone rings. The leads come in. No ad spend required.
+Local service businesses do not always need massive ad budgets. They need a site that answers the search, proves the business is real, and captures the call.
 
-Local SEO works. You just have to build it right.
-
----
-
-## Want Results Like This?
-
-Call me: **386-384-8445**
+Want a similar review for your market? [Contact Bowman Web Services](/contact/) or call **[386-384-8445](tel:3863848445)**.

@@ -1,9 +1,9 @@
 ---
-title: "AI Marketing for Hotels and Resorts in 2026 | Bowman Web Services"
+title: "AI Marketing for Hotels and Resorts"
 date: 2026-05-01T09:00:00-04:00
 lastmod: 2026-05-01T09:00:00-04:00
 draft: false
-description: "What AI marketing actually looks like for an independent hotel or resort in 2026 — direct booking, AI concierge, voice agents, content engines. Real stack, real outcomes."
+description: "Direct booking, AI concierge, voice agents, content engines, and AI search visibility for independent hotels and resorts."
 keywords:
   - AI marketing for hotels
   - AI marketing for resorts

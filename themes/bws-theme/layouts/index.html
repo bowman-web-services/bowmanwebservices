@@ -1,526 +1,762 @@
 {{ define "head" }}
 <style>
-/* ===== NEW HOMEPAGE HERO V2 — salesy + animated workflow ===== */
-
-/* Tighter hero headline for the 3-line story */
-.hero-home-v2 .page-hero-title {
-    font-size: clamp(2rem, 5vw, 3.5rem);
-    line-height: 1.08;
-    margin-bottom: 1rem;
-    max-width: 900px;
-    margin-left: auto;
-    margin-right: auto;
-}
-.hero-home-v2 .page-hero-title .line { display: block; }
-
-.hero-home-v2 .page-hero-subtitle {
-    max-width: 780px;
-    font-size: 1.2rem;
-    margin-bottom: 1.25rem;
+/* Homepage specials redesign */
+.home-specials {
+    background: #f6f9fc;
+    color: #13233a;
 }
 
-.hero-home-v2 .hero-pitch {
-    max-width: 720px;
-    margin: 0 auto 2rem;
-    color: rgba(255,255,255,0.8);
-    font-size: 1rem;
-    line-height: 1.65;
-    font-family: var(--font-body);
+.home-specials * {
+    box-sizing: border-box;
 }
-.hero-home-v2 .hero-pitch strong { color: var(--white); font-weight: 600; }
 
-/* Trust badge — live pulse dot */
-.hero-live-badge {
+.home-wrap {
+    width: min(1180px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.home-hero {
+    background:
+        linear-gradient(180deg, rgba(15, 29, 49, 0.97), rgba(15, 29, 49, 0.92)),
+        radial-gradient(circle at 82% 8%, rgba(245, 189, 31, 0.2), transparent 26rem);
+    color: #ffffff;
+    padding: clamp(3.25rem, 7vw, 6.5rem) 0 2rem;
+    overflow: hidden;
+}
+
+.home-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.03fr) minmax(320px, 0.97fr);
+    gap: clamp(2rem, 5vw, 3.5rem);
+    align-items: center;
+}
+
+.home-kicker {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    background: rgba(16, 185, 129, 0.12);
-    border: 1px solid rgba(16, 185, 129, 0.35);
-    padding: 0.4rem 1rem;
-    border-radius: 100px;
-    font-size: 0.78rem;
-    font-weight: 600;
-    color: #34d399;
-    margin-bottom: 1.25rem;
-    letter-spacing: 0.03em;
+    color: #73e0ad;
+    border: 1px solid rgba(115, 224, 173, 0.34);
+    background: rgba(16, 164, 107, 0.11);
+    border-radius: 999px;
+    padding: 0.45rem 0.8rem;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
     font-family: var(--font-body);
 }
-.hero-live-badge::before {
-    content: '';
+
+.home-kicker::before {
+    content: "";
     width: 8px;
     height: 8px;
-    background: #10b981;
     border-radius: 50%;
-    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
-    animation: bws-pulse-dot 2s infinite;
-}
-@keyframes bws-pulse-dot {
-    0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-    70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    background: #10a46b;
+    box-shadow: 0 0 0 6px rgba(16, 164, 107, 0.14);
 }
 
-/* CTA row — button + phone fallback */
-.hero-cta-row {
+.home-hero h1 {
+    max-width: 820px;
+    margin: 1.25rem 0 1rem;
+    color: #ffffff;
+    font-size: clamp(2.65rem, 6vw, 4.8rem);
+    line-height: 0.98;
+    letter-spacing: 0;
+}
+
+.home-hero p {
+    max-width: 660px;
+    margin: 0 0 1.55rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: clamp(1.05rem, 1.7vw, 1.22rem);
+    line-height: 1.6;
+    font-family: var(--font-body);
+}
+
+.home-actions {
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-    margin-top: 1.5rem;
-    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
 }
-@media (min-width: 640px) {
-    .hero-cta-row { flex-direction: row; justify-content: center; gap: 1.5rem; }
-}
-.hero-cta-phone {
+
+.home-btn {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    color: rgba(255,255,255,0.9);
-    border: 1px solid rgba(255,255,255,0.25);
-    padding: 0.95rem 1.6rem;
-    border-radius: 6px;
-    font-weight: 600;
-    font-size: 0.98rem;
-    transition: all 0.2s;
+    justify-content: center;
+    min-height: 48px;
+    border-radius: 7px;
+    padding: 0 1.15rem;
+    border: 1px solid transparent;
     font-family: var(--font-body);
-}
-.hero-cta-phone:hover {
-    border-color: var(--amber);
-    color: var(--amber);
-}
-
-/* ===== WORKFLOW VISUAL ===== */
-.bws-flow-wrap {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding-top: 1rem;
-}
-.bws-flow-label {
-    font-size: 0.7rem;
-    letter-spacing: 0.3em;
-    color: rgba(255,255,255,0.45);
-    text-transform: uppercase;
-    margin-bottom: 1.25rem;
-    font-weight: 600;
-    font-family: var(--font-body);
-}
-.bws-flow-svg {
-    width: 100%;
-    height: auto;
-    max-height: 280px;
-    display: block;
+    font-weight: 900;
+    text-decoration: none;
+    transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
 }
 
-@keyframes bws-flow-dash { to { stroke-dashoffset: -20; } }
-@keyframes bws-flow-pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.85; transform: scale(1.03); }
-}
-@keyframes bws-ring-pulse {
-    0% { transform: scale(0.85); opacity: 0.9; }
-    100% { transform: scale(1.5); opacity: 0; }
+.home-btn:hover {
+    transform: translateY(-1px);
 }
 
-.bws-flow-line {
-    stroke-dasharray: 6 6;
-    animation: bws-flow-dash 1.5s linear infinite;
-}
-.bws-flow-node-pulse {
-    animation: bws-flow-pulse 2.8s ease-in-out infinite;
-    transform-origin: center;
-    transform-box: fill-box;
-}
-.bws-flow-ring {
-    animation: bws-ring-pulse 2s ease-out infinite;
-    transform-origin: center;
-    transform-box: fill-box;
+.home-btn-primary {
+    color: #161209;
+    background: #f5bd1f;
 }
 
-@media (max-width: 768px) {
-    .bws-flow-svg { max-height: 220px; }
-    .bws-flow-label { font-size: 0.62rem; letter-spacing: 0.2em; }
-    .hero-home-v2 .hero-pitch { font-size: 0.95rem; }
+.home-btn-secondary {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.28);
 }
 
-/* ===== HERO SPLIT — text + video side-by-side on desktop ≥900px, stacked on mobile ===== */
-.hero-split {
-    display: grid;
-    gap: 2rem;
-    align-items: center;
-    margin: 0 auto 2rem;
-    max-width: 1200px;
-}
-.hero-split-text {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1.25rem;
-}
-.hero-split-text .hero-cta-row { margin-top: 0.5rem; margin-bottom: 0; }
-.hero-split-media { width: 100%; }
-
-@media (min-width: 900px) {
-    .hero-split {
-        grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-        gap: 3rem;
-        align-items: center;
-    }
-    .hero-split-text {
-        align-items: flex-start;
-        text-align: left;
-    }
-    .hero-split-text .hero-live-badge { align-self: flex-start; }
-    .hero-split-text .page-hero-title {
-        margin-left: 0;
-        margin-right: 0;
-        text-align: left;
-    }
-    .hero-split-text .page-hero-subtitle {
-        margin-left: 0;
-        margin-right: 0;
-        max-width: 540px;
-        text-align: left;
-    }
-    .hero-split-text .hero-pitch {
-        margin-left: 0;
-        margin-right: 0;
-        max-width: 540px;
-        text-align: left;
-    }
-    .hero-split-text .hero-cta-row {
-        flex-direction: row;
-        justify-content: flex-start;
-    }
-    .hero-split-media .hero-video-wrap { margin: 0; padding: 0; max-width: none; }
+.home-btn-secondary:hover {
+    border-color: #f5bd1f;
+    color: #f5bd1f;
 }
 
-/* ===== HERO VIDEO — leads above the fold ===== */
-.hero-video-wrap {
-    max-width: 760px;
-    margin: 0.5rem auto 2rem;
-    padding: 0 1rem;
+.home-video-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    padding: 1.05rem;
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
 }
-.hero-video-frame {
+
+.home-video-trigger {
     position: relative;
-    padding-bottom: 56.25%;
-    height: 0;
-    border-radius: 12px;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
     overflow: hidden;
-    background: #000;
-    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(245, 189, 31, 0.25);
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    background:
+        linear-gradient(145deg, rgba(35, 104, 242, 0.34), rgba(16, 164, 107, 0.22)),
+        url("https://i.ytimg.com/vi/-OnIhsSdDbg/hqdefault.jpg") center / cover;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
 }
-.hero-video-frame iframe {
-    position: absolute; inset: 0;
-    width: 100%; height: 100%;
+
+.home-video-trigger::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(15, 29, 49, 0.08), rgba(15, 29, 49, 0.42));
+}
+
+.home-video-play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    display: grid;
+    width: 82px;
+    height: 82px;
+    place-items: center;
+    border-radius: 50%;
+    background: #f5bd1f;
+    color: #111111;
+    font-size: 2rem;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+}
+
+.home-video-caption {
+    margin: 0.75rem 0 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    line-height: 1.45;
+}
+
+.home-special-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-bottom: 0.25rem;
+}
+
+.home-special-card {
+    display: flex;
+    min-height: 252px;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.25rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 14px 34px rgba(22, 40, 62, 0.08);
+}
+
+.home-special-card-featured {
+    border: 2px solid #f5bd1f;
+    transform: translateY(-8px);
+    box-shadow: 0 22px 52px rgba(22, 40, 62, 0.14);
+}
+
+.home-tag {
+    width: fit-content;
+    border-radius: 999px;
+    padding: 0.4rem 0.6rem;
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.home-tag-gold {
+    color: #8a6000;
+    background: #fff6d7;
+}
+
+.home-tag-green {
+    color: #08764c;
+    background: #e8faf2;
+}
+
+.home-tag-coral {
+    color: #ab321b;
+    background: #fff0ec;
+}
+
+.home-special-card h2,
+.home-special-card h3 {
+    margin: 0;
+    color: #13233a;
+    font-size: clamp(1.25rem, 2vw, 1.55rem);
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.home-price {
+    color: #0f1d31;
+    font-family: var(--font-body);
+    font-size: 0.98rem;
+    font-weight: 900;
+}
+
+.home-special-card p,
+.home-mini-card span,
+.home-step span {
+    margin: 0;
+    color: #5a6b80;
+    font-family: var(--font-body);
+    line-height: 1.5;
+}
+
+.home-special-card p {
+    font-size: 0.9rem;
+}
+
+.home-list {
+    display: grid;
+    gap: 0.48rem;
+    margin: 0;
+    padding: 0;
+    color: #33445a;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    list-style: none;
+}
+
+.home-list li {
+    display: flex;
+    gap: 0.45rem;
+}
+
+.home-list li::before {
+    content: "\2713";
+    color: #10a46b;
+    font-weight: 900;
+}
+
+.home-section {
+    padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+}
+
+.home-section-white {
+    background: #ffffff;
+    border-top: 1px solid #d7e0ea;
+    border-bottom: 1px solid #d7e0ea;
+}
+
+.home-section h2 {
+    max-width: 780px;
+    margin: 0 0 1.1rem;
+    color: #13233a;
+    font-size: clamp(1.9rem, 4vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: 0;
+}
+
+.home-section-intro {
+    max-width: 780px;
+    margin: 0 0 1.5rem;
+    color: #5a6b80;
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.home-mini-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.home-mini-card {
+    min-height: 112px;
+    padding: 0.95rem 1rem;
+    border-left: 4px solid #2368f2;
+    background: #f7faff;
+}
+
+.home-mini-card:nth-child(2) {
+    border-color: #10a46b;
+    background: #f4fff9;
+}
+
+.home-mini-card:nth-child(3) {
+    border-color: #f5bd1f;
+    background: #fffaf0;
+}
+
+.home-mini-card:nth-child(4) {
+    border-color: #e95f43;
+    background: #fff7f4;
+}
+
+.home-mini-card strong {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #13233a;
+    font-family: var(--font-body);
+    font-size: 0.98rem;
+}
+
+.home-mini-card span {
+    display: block;
+    font-size: 0.84rem;
+}
+
+.home-flow {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.home-step {
+    padding: 1.15rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.home-step-num {
+    margin-bottom: 0.65rem;
+    color: #2368f2;
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    font-weight: 900;
+}
+
+.home-step strong {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: #13233a;
+    font-family: var(--font-body);
+}
+
+.home-step span {
+    display: block;
+    font-size: 0.84rem;
+}
+
+.home-proof {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.home-proof-panel {
+    padding: clamp(1.25rem, 3vw, 2rem);
+    border-radius: 8px;
+    background: #0f1d31;
+    color: #ffffff;
+}
+
+.home-proof-panel h2 {
+    color: #ffffff;
+}
+
+.home-proof-panel p {
+    margin: 0 0 1rem;
+    color: rgba(255, 255, 255, 0.76);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+.home-proof-list {
+    display: grid;
+    gap: 0.85rem;
+}
+
+.home-proof-item {
+    padding: 1rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.home-proof-item strong {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: #13233a;
+    font-family: var(--font-body);
+}
+
+.home-proof-item span {
+    color: #5a6b80;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.home-final-cta {
+    background: #13233a;
+    color: #ffffff;
+    text-align: center;
+}
+
+.home-final-cta h2 {
+    margin-right: auto;
+    margin-left: auto;
+    color: #ffffff;
+}
+
+.home-final-cta p {
+    max-width: 720px;
+    margin: 0 auto 1.5rem;
+    color: rgba(255, 255, 255, 0.78);
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.home-final-cta .home-actions {
+    justify-content: center;
+}
+
+.home-video-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+    background: rgba(8, 15, 25, 0.82);
+}
+
+.home-video-modal[aria-hidden="false"] {
+    display: flex;
+}
+
+.home-video-dialog {
+    position: relative;
+    width: min(960px, 100%);
+    border-radius: 10px;
+    background: #05070b;
+    box-shadow: 0 28px 100px rgba(0, 0, 0, 0.55);
+}
+
+.home-video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.home-video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
     border: 0;
 }
-.hero-video-cap {
-    margin: 0.85rem 0 0;
-    text-align: center;
-    font-size: 0.82rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    color: rgba(255, 255, 255, 0.7);
-    font-family: var(--font-body);
+
+.home-video-close {
+    position: absolute;
+    right: -0.75rem;
+    top: -0.75rem;
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: #f5bd1f;
+    color: #111111;
+    cursor: pointer;
+    font-size: 1.35rem;
+    font-weight: 900;
 }
-@media (max-width: 768px) {
-    .hero-video-wrap { margin: 0.25rem auto 1.5rem; padding: 0 0.5rem; }
-    .hero-video-cap { font-size: 0.76rem; }
+
+@media (max-width: 940px) {
+    .home-hero-grid,
+    .home-proof {
+        grid-template-columns: 1fr;
+    }
+
+    .home-special-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-special-card-featured {
+        transform: none;
+    }
+
+    .home-mini-grid,
+    .home-flow {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .home-wrap {
+        width: min(100% - 24px, 1180px);
+    }
+
+    .home-mini-grid,
+    .home-flow {
+        grid-template-columns: 1fr;
+    }
+
+    .home-actions {
+        flex-direction: column;
+    }
+
+    .home-btn {
+        width: 100%;
+    }
+
+    .home-video-close {
+        right: 0.35rem;
+        top: 0.35rem;
+    }
 }
 </style>
 {{ end }}
 
 {{ define "main" }}
-<div class="page-hero hero-home hero-home-v2">
-    <div class="container">
-        <!-- Decorative abstract shapes -->
-        <svg class="hero-decoration hero-decoration-right" width="300" height="300" viewBox="0 0 300 300" fill="none">
-            <circle cx="150" cy="150" r="140" stroke="white" stroke-width="1"/>
-            <circle cx="150" cy="150" r="100" stroke="white" stroke-width="1"/>
-            <circle cx="150" cy="150" r="60" stroke="white" stroke-width="1"/>
-            <path d="M150 10 L150 290" stroke="white" stroke-width="0.5"/>
-            <path d="M10 150 L290 150" stroke="white" stroke-width="0.5"/>
-        </svg>
-        <svg class="hero-decoration hero-decoration-left" width="200" height="200" viewBox="0 0 200 200" fill="none">
-            <polygon points="100,10 190,60 190,140 100,190 10,140 10,60" stroke="white" stroke-width="1" fill="none"/>
-            <polygon points="100,40 160,70 160,130 100,160 40,130 40,70" stroke="white" stroke-width="0.5" fill="none"/>
-        </svg>
-
-        <div class="hero-split">
-            <div class="hero-split-text">
-                <div class="hero-live-badge">AI AGENTS LIVE · ANSWERING CALLS 24/7</div>
-
-                <h1 class="page-hero-title">
-                    <span class="line">Your Phone Rings.</span>
-                    <span class="line"><span class="accent">My AI Answers.</span></span>
-                    <span class="line">You Close the Deal.</span>
-                </h1>
-
-                <p class="page-hero-subtitle">AI-Powered Websites + 24/7 Phone Agents + Lead Automation for Local Businesses and Resorts</p>
-
-                <p class="hero-pitch">
-                    I don't sell ad spend. I build <strong>the machine that makes ads obsolete</strong>. Watch how it runs — then call me.
-                </p>
-
-                <div class="hero-cta-row">
-                    <a href="/contact/" class="btn btn-primary" style="font-size: 1.05rem; padding: 1rem 2.5rem;">Build My Lead Machine →</a>
-                    <a href="tel:386-384-8445" class="hero-cta-phone">
-                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                        Or call 386-384-8445
-                    </a>
-                </div>
-            </div>
-
-            <div class="hero-split-media">
-                <!-- Hero video — Video 3, BWS for-hire walkthrough -->
-                <div class="hero-video-wrap">
-                    <div class="hero-video-frame">
-                        <iframe src="https://www.youtube-nocookie.com/embed/-OnIhsSdDbg?rel=0" title="Bowman Web Services LLC — for hire (24-min walkthrough · Claude AI · Cowork · Code)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<div class="home-specials">
+    <section class="home-hero">
+        <div class="home-wrap">
+            <div class="home-hero-grid">
+                <div>
+                    <div class="home-kicker">WordPress Escape + Growth Systems</div>
+                    <h1>Stop paying for a site that just sits there.</h1>
+                    <p>Bowman Web Services rebuilds slow WordPress sites into fast static websites, then layers in AI phone answering, local SEO, content, and follow-up automation based on what the business actually needs.</p>
+                    <div class="home-actions">
+                        <a class="home-btn home-btn-primary" href="/contact/">Check My Website</a>
+                        <a class="home-btn home-btn-secondary" href="/specials/">See Current Specials</a>
                     </div>
-                    <p class="hero-video-cap">▶ Bowman Web Services LLC — for hire · 24-min walkthrough · Claude AI · Cowork · Code</p>
+                </div>
+
+                <div class="home-video-card">
+                    <button class="home-video-trigger" type="button" data-video-id="-OnIhsSdDbg" aria-label="Watch the Bowman Web Services walkthrough">
+                        <span class="home-video-play" aria-hidden="true">&#9658;</span>
+                    </button>
+                    <p class="home-video-caption">Watch the walkthrough when you are ready. No autoplay, no background video, and no hidden iframe until you click.</p>
+                </div>
+            </div>
+
+            <div class="home-special-grid" aria-label="Featured Bowman Web Services offers">
+                <article class="home-special-card home-special-card-featured">
+                    <div class="home-tag home-tag-gold">Lead Offer</div>
+                    <h2>Free Static Rebuild With a Qualifying Monthly Plan</h2>
+                    <div class="home-price">Starting around $399/mo depending on scope</div>
+                    <p>Best for local businesses that need to get away from WordPress fees, plugin drama, and slow pages.</p>
+                    <ul class="home-list">
+                        <li>Fast Hugo + Netlify website</li>
+                        <li>10-page or 10-post SEO foundation</li>
+                        <li>Temporary preview before launch</li>
+                    </ul>
+                    <a class="home-btn home-btn-primary" href="/services/website-rescue/">See the Escape Plan</a>
+                </article>
+
+                <article class="home-special-card">
+                    <div class="home-tag home-tag-green">Service Business</div>
+                    <h2>AI Phone Answering for Busy Operators</h2>
+                    <div class="home-price">Built for lawn care, trades, clinics, rentals, and local services</div>
+                    <p>The phone gets answered while the owner is on a job, in the truck, with a customer, or after hours.</p>
+                    <ul class="home-list">
+                        <li>Call capture and qualification</li>
+                        <li>Text or email lead notifications</li>
+                        <li>Upgrade into follow-up automation</li>
+                    </ul>
+                    <a class="home-btn home-btn-primary" href="/services/ai-voice-systems/">Explore AI Voice</a>
+                </article>
+
+                <article class="home-special-card">
+                    <div class="home-tag home-tag-coral">Market Takeover</div>
+                    <h2>Mega Local SEO and Content Campaign</h2>
+                    <div class="home-price">For businesses ready to push harder</div>
+                    <p>More citations, more useful content, better location and service coverage, and a plan to own local search.</p>
+                    <ul class="home-list">
+                        <li>Citation and authority buildout</li>
+                        <li>Monthly content engine</li>
+                        <li>Google and Meta campaigns later</li>
+                    </ul>
+                    <a class="home-btn home-btn-primary" href="/services/local-seo/">Build Local Authority</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-section-white">
+        <div class="home-wrap">
+            <h2>The homepage now sells the full ladder without boxing you into one package.</h2>
+            <p class="home-section-intro">A lawn service may need a fast site, AI phone answering, and simple follow-up. A restaurant may need menu integrations. A clinic may need booking. The offer starts simple, then grows into the exact system the business needs.</p>
+            <div class="home-mini-grid">
+                <a class="home-mini-card" href="/services/website-rescue/">
+                    <strong>Website Rescue</strong>
+                    <span>Get away from WordPress maintenance, plugins, surprise fixes, and bloated hosting.</span>
+                </a>
+                <a class="home-mini-card" href="/services/ai-voice-systems/">
+                    <strong>AI Voice</strong>
+                    <span>Answer calls, capture leads, and help small teams look bigger without hiring staff.</span>
+                </a>
+                <a class="home-mini-card" href="/services/local-seo/">
+                    <strong>Local SEO</strong>
+                    <span>Blogs, city pages, Google Business Profile, citations, and search visibility.</span>
+                </a>
+                <a class="home-mini-card" href="/services/website-development/">
+                    <strong>Custom Systems</strong>
+                    <span>Booking, menus, forms, CRM, APIs, and plugin replacements scoped as needed.</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section">
+        <div class="home-wrap">
+            <h2>A cleaner path from stuck website to working growth system.</h2>
+            <div class="home-flow">
+                <div class="home-step">
+                    <div class="home-step-num">01</div>
+                    <strong>Show the pain</strong>
+                    <span>WordPress fees, missed calls, slow pages, plugin mess, and no real lead system.</span>
+                </div>
+                <div class="home-step">
+                    <div class="home-step-num">02</div>
+                    <strong>Rebuild the foundation</strong>
+                    <span>Move the site to a fast static stack with clean SEO, tracking, and ownership.</span>
+                </div>
+                <div class="home-step">
+                    <div class="home-step-num">03</div>
+                    <strong>Add the right growth layer</strong>
+                    <span>AI phone, follow-up automation, citations, content, ads, or custom workflows.</span>
+                </div>
+                <div class="home-step">
+                    <div class="home-step-num">04</div>
+                    <strong>Scale what works</strong>
+                    <span>Keep monthly costs predictable while adding services when the business is ready.</span>
                 </div>
             </div>
         </div>
+    </section>
 
-        <!-- Animated workflow visual -->
-        <div class="bws-flow-wrap">
-            <div class="bws-flow-label">⚡ HOW IT RUNS · 24/7 · NO HUMAN REQUIRED</div>
-            <svg class="bws-flow-svg" viewBox="0 0 1100 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-                <defs>
-                    <linearGradient id="bwsNodeBlue" x1="0%" y1="0%" x2="0%" y2="100%">
-                        <stop offset="0%" stop-color="#1e3a5f"/>
-                        <stop offset="100%" stop-color="#0f2341"/>
-                    </linearGradient>
-                    <linearGradient id="bwsNodeGold" x1="0%" y1="0%" x2="0%" y2="100%">
-                        <stop offset="0%" stop-color="#f5bd1f"/>
-                        <stop offset="100%" stop-color="#d19a0a"/>
-                    </linearGradient>
-                    <linearGradient id="bwsNodeGreen" x1="0%" y1="0%" x2="0%" y2="100%">
-                        <stop offset="0%" stop-color="#34d399"/>
-                        <stop offset="100%" stop-color="#10b981"/>
-                    </linearGradient>
-                    <filter id="bwsGlow">
-                        <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
-                        <feMerge>
-                            <feMergeNode in="coloredBlur"/>
-                            <feMergeNode in="SourceGraphic"/>
-                        </feMerge>
-                    </filter>
-                </defs>
-
-                <!-- Connector lines -->
-                <line class="bws-flow-line" x1="155" y1="130" x2="295" y2="130" stroke="#f5bd1f" stroke-width="2" opacity="0.7"/>
-                <line class="bws-flow-line" x1="405" y1="130" x2="545" y2="130" stroke="#f5bd1f" stroke-width="2" opacity="0.7"/>
-                <line class="bws-flow-line" x1="655" y1="130" x2="795" y2="130" stroke="#f5bd1f" stroke-width="2" opacity="0.7"/>
-                <line class="bws-flow-line" x1="905" y1="130" x2="1045" y2="130" stroke="#f5bd1f" stroke-width="2" opacity="0.7"/>
-
-                <!-- Flowing particles -->
-                <circle r="4" fill="#f5bd1f" filter="url(#bwsGlow)">
-                    <animateMotion dur="3s" repeatCount="indefinite" path="M 155 130 L 1045 130"/>
-                    <animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite"/>
-                </circle>
-                <circle r="3" fill="#34d399" filter="url(#bwsGlow)">
-                    <animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M 155 130 L 1045 130"/>
-                    <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="1s" repeatCount="indefinite"/>
-                </circle>
-                <circle r="4" fill="#f5bd1f" filter="url(#bwsGlow)">
-                    <animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M 155 130 L 1045 130"/>
-                    <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="2s" repeatCount="indefinite"/>
-                </circle>
-
-                <!-- Node 1: Customer Call -->
-                <g transform="translate(50, 80)">
-                    <rect class="bws-flow-node-pulse" width="105" height="100" rx="12" fill="url(#bwsNodeBlue)" stroke="#f5bd1f" stroke-width="1.5" opacity="0.95"/>
-                    <text x="52" y="35" text-anchor="middle" font-size="26">📞</text>
-                    <text x="52" y="62" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">CUSTOMER</text>
-                    <text x="52" y="78" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">CALLS</text>
-                    <text x="52" y="92" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.55)">any hour</text>
-                </g>
-
-                <!-- Node 2: AI Agent (center, pulsing) -->
-                <g transform="translate(295, 80)">
-                    <circle cx="55" cy="50" r="58" fill="url(#bwsNodeGold)" opacity="0.25" class="bws-flow-ring"/>
-                    <rect class="bws-flow-node-pulse" width="110" height="100" rx="12" fill="url(#bwsNodeGold)" stroke="#fff" stroke-width="2"/>
-                    <text x="55" y="35" text-anchor="middle" font-size="26">🤖</text>
-                    <text x="55" y="62" text-anchor="middle" font-size="11" fill="#0f2341" font-weight="800">AI AGENT</text>
-                    <text x="55" y="78" text-anchor="middle" font-size="11" fill="#0f2341" font-weight="800">ANSWERS</text>
-                    <text x="55" y="92" text-anchor="middle" font-size="9" fill="rgba(15,35,65,0.7)">Telnyx + GPT</text>
-                </g>
-
-                <!-- Node 3: Qualify -->
-                <g transform="translate(545, 80)">
-                    <rect class="bws-flow-node-pulse" width="110" height="100" rx="12" fill="url(#bwsNodeBlue)" stroke="#f5bd1f" stroke-width="1.5" opacity="0.95"/>
-                    <text x="55" y="35" text-anchor="middle" font-size="26">✅</text>
-                    <text x="55" y="62" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">QUALIFY</text>
-                    <text x="55" y="78" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">&amp; SCORE</text>
-                    <text x="55" y="92" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.55)">smart routing</text>
-                </g>
-
-                <!-- Node 4: CRM -->
-                <g transform="translate(795, 80)">
-                    <rect class="bws-flow-node-pulse" width="110" height="100" rx="12" fill="url(#bwsNodeBlue)" stroke="#f5bd1f" stroke-width="1.5" opacity="0.95"/>
-                    <text x="55" y="35" text-anchor="middle" font-size="26">📊</text>
-                    <text x="55" y="62" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">CRM +</text>
-                    <text x="55" y="78" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">ALERT</text>
-                    <text x="55" y="92" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.55)">Airtable · SMS</text>
-                </g>
-
-                <!-- Node 5: You (win) -->
-                <g transform="translate(1045, 80)">
-                    <rect class="bws-flow-node-pulse" width="55" height="100" rx="12" fill="url(#bwsNodeGreen)" stroke="#fff" stroke-width="2"/>
-                    <text x="27" y="35" text-anchor="middle" font-size="22">📱</text>
-                    <text x="27" y="60" text-anchor="middle" font-size="10" fill="#0f2341" font-weight="800">YOU</text>
-                    <text x="27" y="75" text-anchor="middle" font-size="9" fill="#0f2341" font-weight="700">CLOSE</text>
-                    <text x="27" y="90" text-anchor="middle" font-size="8" fill="rgba(15,35,65,0.75)">✓ lead</text>
-                </g>
-
-                <!-- Step labels -->
-                <text x="50" y="220" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">STEP 1</text>
-                <text x="295" y="220" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">STEP 2</text>
-                <text x="545" y="220" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">STEP 3</text>
-                <text x="795" y="220" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">STEP 4</text>
-                <text x="1040" y="220" font-size="9" fill="rgba(52,211,153,0.9)" letter-spacing="1.5" font-weight="700">DONE</text>
-
-                <!-- Timing -->
-                <text x="225" y="248" text-anchor="middle" font-size="9" fill="#f5bd1f" opacity="0.7">~0.8s</text>
-                <text x="475" y="248" text-anchor="middle" font-size="9" fill="#f5bd1f" opacity="0.7">~1.2s</text>
-                <text x="725" y="248" text-anchor="middle" font-size="9" fill="#f5bd1f" opacity="0.7">instant</text>
-                <text x="975" y="248" text-anchor="middle" font-size="9" fill="#34d399" font-weight="700">LEAD IN &lt; 3s</text>
-            </svg>
-        </div>
-    </div>
-</div>
-
-<div class="stats-bar">
-    <div class="container">
-        <div class="stats-grid">
-            <div>
-                <div class="stat-number">749K+</div>
-                <div class="stat-label">Organic Impressions Earned</div>
+    <section class="home-section home-section-white">
+        <div class="home-wrap home-proof">
+            <div class="home-proof-panel">
+                <h2>Not a template shop. Not another bloated agency.</h2>
+                <p>Tom Bowman builds and manages the system directly. That keeps the offer practical: fast static websites, AI tools that answer real calls, and SEO work aimed at leads instead of agency busywork.</p>
+                <div class="home-actions">
+                    <a class="home-btn home-btn-primary" href="/about/">Meet Bowman Web Services</a>
+                    <a class="home-btn home-btn-secondary" href="/services/performance-seo/">Performance SEO</a>
+                </div>
             </div>
-            <div>
-                <div class="stat-number">$0</div>
-                <div class="stat-label">Ad Budget Required</div>
-            </div>
-            <div>
-                <div class="stat-number">Page 1</div>
-                <div class="stat-label">Google Rankings Across 15+ Niches</div>
-            </div>
-            <div>
-                <div class="stat-number">25+</div>
-                <div class="stat-label">Years Building Businesses</div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- ===== AI Readiness Audit promo band — inserted 2026-05-08 for conversion lift ===== -->
-<section class="audit-promo-band" style="background:linear-gradient(135deg,#0f2341 0%,#1e3a5f 100%);padding:3.5rem 0;color:#fff;position:relative;overflow:hidden;">
-    <div style="position:absolute;top:-30px;right:-30px;width:200px;height:200px;background:radial-gradient(circle,rgba(245,189,31,0.15) 0%,transparent 70%);pointer-events:none;"></div>
-    <div class="container" style="position:relative;z-index:1;">
-        <div style="display:grid;gap:2rem;align-items:center;max-width:1100px;margin:0 auto;grid-template-columns:1fr;">
-            <div style="text-align:center;">
-                <div style="display:inline-block;padding:0.4rem 0.9rem;background:rgba(245,189,31,0.15);border:1px solid rgba(245,189,31,0.4);border-radius:999px;font-size:0.78rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#f5bd1f;margin-bottom:1.25rem;">★ Free · 60 Seconds · No Email Required</div>
-                <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 1rem 0;font-weight:700;color:#fff;">Not ready to call? Get your AI Readiness Score first.</h2>
-                <p style="font-size:1.1rem;line-height:1.6;margin:0 0 1.75rem 0;color:#cbd5e1;max-width:740px;margin-left:auto;margin-right:auto;">Drop a URL. I'll grade your site on 12 things AI agents and modern buyers check before they decide whether to contact you. You get a score, a letter grade, and the one fix that moves the needle most. No upsell that doesn't come with the math.</p>
-                <div style="display:flex;flex-direction:column;gap:0.85rem;align-items:center;">
-                    <a href="/ai-audit/" data-cta="audit-promo-band-primary" class="btn btn-primary audit-btn" style="background:#f5bd1f;color:#0f2341;font-size:1.1rem;font-weight:700;padding:1.05rem 2.6rem;border-radius:8px;text-decoration:none;display:inline-block;box-shadow:0 4px 14px rgba(245,189,31,0.35);transition:transform 0.15s ease,box-shadow 0.15s ease;">Run My Free AI Audit →</a>
-                    <p style="font-size:0.85rem;color:#94a3b8;margin:0;">12-point check · honest score · email only if you want the full report</p>
+            <div class="home-proof-list">
+                <div class="home-proof-item">
+                    <strong>Static sites instead of plugin upkeep</strong>
+                    <span>Hugo + Netlify removes the constant WordPress update cycle, database attack surface, and slow shared-hosting bottleneck.</span>
+                </div>
+                <div class="home-proof-item">
+                    <strong>AI answering for real-world small businesses</strong>
+                    <span>Busy owners can keep working while calls are captured, qualified, and sent into a simple follow-up process.</span>
+                </div>
+                <div class="home-proof-item">
+                    <strong>Scope grows with the business</strong>
+                    <span>Menus, booking systems, CRMs, ecommerce, custom apps, and API connections are scoped separately when the business needs them.</span>
                 </div>
             </div>
         </div>
-    </div>
-</section>
-<!-- ===== /AI Readiness Audit promo band ===== -->
+    </section>
 
-<section>
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title">What Makes This Different</h2>
-            <p class="section-subtitle section-subtitle-center">Most agencies charge monthly retainers whether they get results or not. I don't.</p>
-        </div>
-
-        <div class="card-grid">
-            <div class="card">
-                <h3>🎯 Performance-Based SEO</h3>
-                <p>You pay when you rank. Not before. I can do this because I know what works — and I don't carry the overhead of a traditional agency.</p>
-                <a href="/services/performance-seo/">Learn more →</a>
-            </div>
-            <div class="card">
-                <h3>🤖 AI Lead Generation</h3>
-                <p>Phone systems that answer 24/7, chat that captures leads, and automation that follows up instantly. The same stack I use for my own businesses.</p>
-                <a href="/services/lead-generation/">Learn more →</a>
-            </div>
-            <div class="card">
-                <h3>⚡ Websites That Fly</h3>
-                <p>No WordPress bloat. No $800/month hosting. Fast, secure sites that Google loves and you actually own.</p>
-                <a href="/services/website-development/">Learn more →</a>
+    <section class="home-section home-final-cta">
+        <div class="home-wrap">
+            <h2>Send the current website. Get the honest version.</h2>
+            <p>Bowman Web Services will look at the site, the business, and the real growth opportunity before recommending a plan. Some businesses need a simple rescue. Some need AI voice. Some need a bigger local SEO push. The first step is knowing which one you are.</p>
+            <div class="home-actions">
+                <a class="home-btn home-btn-primary" href="/contact/">Request a Website Check</a>
+                <a class="home-btn home-btn-secondary" href="tel:3863848445">Call 386-384-8445</a>
             </div>
         </div>
-        <div style="text-align:center; margin-top:2.5rem;">
-            <a href="/services/" class="btn btn-outline">View All Services →</a>
-        </div>
-    </div>
-</section>
+    </section>
+</div>
 
-<section class="alt">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title">The Proof</h2>
-            <p class="section-subtitle section-subtitle-center">I don't just talk about SEO. I do it for my own businesses. Here's what you can verify right now.</p>
-        </div>
-
-        <div class="card-grid">
-            <div class="card">
-                <h3>DaytonaHandy.com</h3>
-                <p><strong>189,977 impressions. Zero ad spend.</strong></p>
-                <p>Page 1 for "handyman daytona beach" — my own handyman business ranking against competitors who actually pay for marketing.</p>
-                <a href="/case-studies/daytona-handy/">See the numbers →</a>
-            </div>
-            <div class="card">
-                <h3>DaytonaBeachMassages.com</h3>
-                <p><strong>5 pages. $12 domain. Position #3.</strong></p>
-                <p>Ranking for "foot massage daytona beach" with a site I built for free. No link building. No budget. Just execution.</p>
-                <a href="/case-studies/massage-site/">See the numbers →</a>
-            </div>
-            <div class="card">
-                <h3>SandosPromo.com</h3>
-                <p><strong>96K impressions. Full automation stack.</strong></p>
-                <p>AI phone answering, automated lead capture, bilingual content — a complete booking system I built and run.</p>
-                <a href="/case-studies/sandos-promo/">See the numbers →</a>
-            </div>
-        </div>
-        <div style="text-align:center; margin-top:2.5rem;">
-            <a href="/case-studies/" class="btn btn-outline">View All Case Studies →</a>
-        </div>
-    </div>
-</section>
-
-<section>
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title">Local to Volusia County</h2>
-            <p class="section-subtitle section-subtitle-center">Based in the Daytona Beach area. I know this market because I've been ranking in it for over a decade.</p>
-        </div>
-
-        <div class="location-tags">
-            <a href="/locations/daytona-beach/" class="location-tag">Daytona Beach</a>
-            <a href="/locations/ormond-beach/" class="location-tag">Ormond Beach</a>
-            <a href="/locations/port-orange/" class="location-tag">Port Orange</a>
-            <a href="/locations/new-smyrna-beach/" class="location-tag">New Smyrna Beach</a>
-            <a href="/locations/ponce-inlet/" class="location-tag">Ponce Inlet</a>
-        </div>
-    </div>
-</section>
-
-<div class="cta-section">
-    <div class="container">
-        <h2 class="section-title" style="margin-bottom: 1rem;">Ready to Talk?</h2>
-        <p class="section-subtitle section-subtitle-center" style="margin-bottom: 2rem;">No pitch deck. No sales team. Just a conversation about what you need and whether I can help.</p>
-        <a href="/contact/" class="btn btn-primary" style="font-size: 1.05rem; padding: 1rem 2.5rem;">Get In Touch</a>
+<div class="home-video-modal" id="home-video-modal" aria-hidden="true">
+    <div class="home-video-dialog" role="dialog" aria-modal="true" aria-label="Bowman Web Services walkthrough video">
+        <button class="home-video-close" type="button" aria-label="Close video">&times;</button>
+        <div class="home-video-frame" data-video-slot></div>
     </div>
 </div>
+
+<script>
+(function () {
+    var modal = document.getElementById("home-video-modal");
+    if (!modal) return;
+
+    var slot = modal.querySelector("[data-video-slot]");
+    var closeButton = modal.querySelector(".home-video-close");
+    var triggers = document.querySelectorAll(".home-video-trigger");
+    var previousFocus = null;
+
+    function openVideo(videoId) {
+        previousFocus = document.activeElement;
+        slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId) + '?rel=0" title="Bowman Web Services walkthrough" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+        modal.setAttribute("aria-hidden", "false");
+        closeButton.focus();
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeVideo() {
+        modal.setAttribute("aria-hidden", "true");
+        slot.innerHTML = "";
+        document.body.style.overflow = "";
+        if (previousFocus && previousFocus.focus) previousFocus.focus();
+    }
+
+    triggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+            openVideo(trigger.getAttribute("data-video-id"));
+        });
+    });
+
+    closeButton.addEventListener("click", closeVideo);
+    modal.addEventListener("click", function (event) {
+        if (event.target === modal) closeVideo();
+    });
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && modal.getAttribute("aria-hidden") === "false") {
+            closeVideo();
+        }
+    });
+})();
+</script>
 
 <script type="application/ld+json">
 {
@@ -530,7 +766,7 @@
       "@type": "ProfessionalService",
       "@id": "https://bowmanwebservices.com/#business",
       "name": "Bowman Web Services LLC",
-      "description": "AI Lead Generation Specialist serving Volusia County. Performance-based SEO, AI voice agents, and lead automation for local businesses and resorts.",
+      "description": "AI lead generation, WordPress rescue, performance-based SEO, AI voice agents, and lead automation for local businesses and resorts.",
       "url": "https://bowmanwebservices.com/",
       "telephone": "+1-386-384-8445",
       "email": "contact@bowmanwebservices.com",
@@ -561,12 +797,13 @@
         { "@type": "AdministrativeArea", "name": "Volusia County, Florida" }
       ],
       "serviceType": [
+        "WordPress Rescue",
+        "Website Development",
         "Performance-Based SEO",
         "Local SEO",
         "AI Voice Agents",
         "AI Chat Systems",
         "Lead Generation",
-        "Website Development",
         "Google Business Profile Management",
         "Marketing Automation",
         "Reputation Management",
@@ -576,11 +813,11 @@
         "@type": "OfferCatalog",
         "name": "Bowman Web Services Offerings",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Performance-Based SEO", "description": "Pay when you rank. No retainers." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "WordPress Rescue", "description": "Move away from WordPress maintenance into a fast Hugo and Netlify website." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Voice Agents", "description": "24/7 phone answering with lead qualification and CRM logging." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local SEO", "description": "Map pack rankings and Google Business Profile optimization." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI-Powered Websites", "description": "Fast static Hugo sites that rank and convert." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lead Generation Automation", "description": "End-to-end pipelines from capture to follow-up." } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local SEO", "description": "Map pack rankings, Google Business Profile optimization, content, and citations." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Performance-Based SEO", "description": "SEO programs tied to measurable ranking and lead outcomes." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Web Systems", "description": "Booking, menu, form, CRM, API, and plugin replacement workflows scoped as needed." } }
         ]
       },
       "sameAs": [
@@ -604,15 +841,15 @@
           "name": "What does Bowman Web Services do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bowman Web Services builds AI-powered websites, 24/7 AI phone agents, and lead automation systems for local businesses and resorts. The agency operates on a performance-based SEO model where clients pay when they rank, not before. Tom Bowman runs the agency solo using AI tooling to deliver agency-level work without agency overhead."
+            "text": "Bowman Web Services rebuilds slow or expensive websites into fast static websites, adds AI voice agents that answer calls, and builds local SEO, content, and automation systems for small businesses and resorts."
           }
         },
         {
           "@type": "Question",
-          "name": "What is performance-based SEO?",
+          "name": "What is the WordPress Escape offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Performance-based SEO means the client pays based on measurable outcomes such as keyword rankings, organic traffic, or qualified leads, rather than a fixed monthly retainer. Bowman Web Services offers this model because the agency owner has 15+ years of SEO experience and confidence in delivering results, plus low solo-operator overhead. If the rankings do not materialize, the client does not pay."
+            "text": "The WordPress Escape offer helps businesses move away from WordPress maintenance, plugin updates, security concerns, and slow hosting. Qualifying monthly service plans may include a free or discounted static rebuild, with final scope based on the business, current website, and required integrations."
           }
         },
         {
@@ -620,23 +857,7 @@
           "name": "How does an AI voice agent work for a small business?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An AI voice agent answers your business phone 24/7 using natural conversation, qualifies the caller, captures contact information and service details, logs the lead to your CRM, and sends you an instant alert. Bowman Web Services builds these on the Telnyx platform with custom prompts per business. Typical response time from call to lead alert is under 3 seconds."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where is Bowman Web Services located?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bowman Web Services LLC is based in Port Orange, Florida, and serves Volusia County including Daytona Beach, Ormond Beach, New Smyrna Beach, and Ponce Inlet. The agency works with clients across Florida and nationwide for performance SEO and AI voice agent deployments."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What makes Bowman Web Services different from a traditional agency?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tom Bowman is a single operator using AI tooling instead of a full team of junior staff. Clients talk directly to the person doing the work — no account managers, no project managers, no telephone game between layers. The result is senior-level expertise at solo-operator pricing, with performance-based engagement terms instead of mandatory monthly retainers."
+            "text": "An AI voice agent answers the business phone using natural conversation, qualifies the caller, captures contact information and service details, and sends the owner a lead notification. This is useful for owners who are working in the field, with clients, or after hours."
           }
         },
         {
@@ -646,6 +867,22 @@
             "@type": "Answer",
             "text": "No. Bowman Web Services builds on the Hugo static site generator hosted on Netlify. This produces faster page load times, eliminates plugin maintenance and security patching, removes monthly hosting bloat, and makes the site easier to scale and rank. Existing WordPress sites can be migrated to the Hugo stack with no loss of SEO equity."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my WordPress site uses booking, ecommerce, menus, forms, or special plugins?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Specialty systems are scoped separately. Bowman Web Services can often replace plugin-dependent workflows with faster static forms, third-party embeds, API connections, CRM workflows, booking tools, menu systems, or custom software depending on what the business actually needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Bowman Web Services located?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bowman Web Services LLC is based in Port Orange, Florida, and serves Volusia County including Daytona Beach, Ormond Beach, New Smyrna Beach, and Ponce Inlet. The agency also works with clients across Florida and nationwide."
+          }
         }
       ]
     },
@@ -653,10 +890,10 @@
       "@type": "WebPage",
       "@id": "https://bowmanwebservices.com/#webpage",
       "url": "https://bowmanwebservices.com/",
-      "name": "Bowman Web Services LLC | AI Lead Generation Specialist",
+      "name": "Bowman Web Services LLC | WordPress Escape, AI Voice, and Local SEO",
       "isPartOf": { "@id": "https://bowmanwebservices.com/#website" },
       "about": { "@id": "https://bowmanwebservices.com/#business" },
-      "description": "AI-powered websites, 24/7 AI phone agents, and lead automation for local businesses and resorts. Built and run by one operator with 25+ years experience.",
+      "description": "Get away from WordPress maintenance with a fast static website, AI phone answering, local SEO, content, citations, and automation built around your business needs.",
       "inLanguage": "en-US"
     }
   ]

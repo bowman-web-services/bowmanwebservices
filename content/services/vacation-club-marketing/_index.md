@@ -1,104 +1,103 @@
 ---
-title: "Vacation Club Marketing Services | AI-Powered, Bilingual, No Retainer"
-description: "Owned marketing assets for vacation clubs and resorts. SEO, AI phone systems, automated booking. No ad spend. Real results."
-icon: "🏖️"
+title: "Vacation Club Marketing Services"
+description: "Owned marketing systems for vacation clubs and resorts: SEO, bilingual content, AI phone, promotional offers, lead qualification, and booking automation."
+icon: "travel"
 weight: 14
 draft: false
-hero_subtitle: "Full Marketing Systems for Resorts and Vacation Clubs"
----
-You're spending hundreds of thousands on digital marketing. Agencies send you reports. Your team posts on social media. You're buying leads from vendors who sell the same leads to your competitors.
-
-And your cost per acquisition keeps climbing.
-
-I do it differently.
-
+hero_subtitle: "Build owned demand instead of renting weak leads."
 ---
 
-## The Problem With Resort Marketing Today
+Vacation club and promotional-stay marketing is not normal hotel marketing.
 
-**Paid ads are a money pit.** You're bidding against Expedia, Booking.com, and every other resort in your market. CPCs keep rising. The moment you stop paying, traffic stops.
+The audience needs education. The offer needs qualification. The sales path may involve presentations, eligibility rules, follow-up, booking windows, and bilingual support.
 
-**Lead vendors sell garbage.** They blast the same "free vacation" offer to the same list and sell those leads to 5 different programs. Your sales team wastes hours on people who never qualified.
-
-**Your website doesn't rank.** Search "vacation club [your destination]" and you're nowhere. OTAs and aggregators own page one because their SEO is better than yours.
-
-**You don't own anything.** Your agency owns the ad accounts. The lead vendor owns the list. When you stop paying, you have nothing.
+Bowman Web Services builds owned marketing assets for that kind of program.
 
 ---
 
-## What I Build
+## The Problem
 
-I build owned marketing assets that generate qualified leads without ad spend.
+Many vacation club programs depend on paid ads, generic lead vendors, stale landing pages, or agencies that do not understand the qualification process.
 
-**Full promotional websites** - Not a landing page. A real content-driven site built to rank for vacation club and promotional stay keywords in your target markets. English and Spanish. Optimized for organic search.
+That creates familiar problems:
 
-**AI-powered phone systems** - Leads call, AI qualifies them in real-time, books the appointment, sends to your sales team. No more wasted hours on tire-kickers. 24/7 coverage, bilingual.
+- Leads sold to multiple programs
+- Weak or unqualified inquiries
+- Rising ad costs
+- No organic search asset
+- No bilingual content depth
+- No connected phone, CRM, and booking flow
+- No long-term owned audience
 
-**Automated booking flows** - Website to qualification to booking to confirmation to CRM. No manual data entry. No leads falling through cracks.
-
-**Content that ranks** - Blog posts, destination guides, resort comparisons. The stuff that captures search traffic and positions you as the authority.
-
----
-
-## The Proof
-
-**SandosPromo.com** - Built from scratch for Sandos Resorts promotional bookings. Four properties across Mexico. Bilingual site with AI phone agents handling English and Spanish calls. Fully automated booking flow. Ranking for vacation club promotional keywords across North America.
-
-**IWantToTravelTo.com** - Travel content site: **379,000+ impressions** from organic search. No ad spend. Built to capture destination and resort queries hemisphere-wide.
-
-**The model works.** I've done it. Not with a 50-person agency. Just me, AI systems, and 25 years of SEO expertise.
+The better path is an owned promotional engine.
 
 ---
 
-## What You Get
+## What BWS Builds
 
-**You own everything:**
-- The domain (or I manage DNS, your choice)
-- The website and all content
-- The phone numbers and AI agents
-- The booking systems and automations
-- All leads generated - no sharing, no reselling
+**Promotional websites.** Real content-driven sites built around vacation club, resort, destination, and promotional-stay search demand.
 
-**I deliver results:**
-- Organic rankings in your target markets
-- Qualified leads to your sales team
-- Automated systems that work 24/7
-- Bilingual coverage (English/Spanish, Portuguese possible)
+**Bilingual content.** English and Spanish content that fits the market instead of relying on generic translation.
 
-**Transparent pricing:**
-- Resort Revenue Engine tiers — every price on the public chart
-- Multi-year terms (24-36 months) because OTA-displacement work compounds
-- Buyout option if you want to take it all in-house
-- No hidden fees, no marked-up ad spend
+**AI phone qualification.** AI phone agents can answer common questions, collect lead details, qualify basic fit, and route the inquiry.
+
+**Booking and presentation flows.** The website, phone, forms, and CRM can support booking requests, presentation scheduling, and follow-up.
+
+**Content that compounds.** Destination guides, resort comparisons, offer explanations, FAQs, and article clusters help create search visibility over time.
+
+---
+
+## Proof of Model
+
+[SandosPromo.com](/case-studies/sandos-promo/) is the clearest example: bilingual resort promotion, original video, organic search, AI phone, automation, and sales follow-up built around a long-running vacation club marketing relationship.
+
+The model works because the assets are owned instead of rented.
+
+---
+
+## What You Own
+
+Depending on the scope, the program can own:
+
+- Domain and website
+- Content and offer pages
+- Phone numbers and AI agents
+- Lead forms and automations
+- CRM data
+- Email/SMS follow-up paths
+- Search visibility and authority
+
+No shared-lead model. No vendor list that disappears when the invoice stops.
+
+---
+
+## Pricing Path
+
+Vacation club work usually belongs under the Resort Revenue Engine path because it takes time, content, qualification, and follow-up to compound.
 
 {{< pricing-cta package="resort" >}}
 
 ---
 
-## Who This Is For
+## Good Fit
 
-- Vacation club programs looking to own their lead generation
-- Resort marketing directors tired of agency overhead and weak results
-- Hotel groups expanding into promotional stays or mini-vac programs
-- Anyone who wants hemisphere-wide search presence without million-dollar ad budgets
+- Vacation club programs
+- Resort promotional-stay teams
+- Loyalty or membership programs
+- Hospitality groups with qualified-buyer offers
+- Programs that want bilingual owned demand
 
----
+## Not a Fit
 
-## Who This Is NOT For
-
-- Programs looking for cheap, fast leads (those are garbage leads)
-- Marketing teams that need to justify a big agency spend to their board
-- Anyone not ready to build long-term owned assets
-- Resorts that just want another vendor to blame when results don't come
+- Programs looking for cheap instant leads
+- Teams that only want a disposable landing page
+- Offers without a real qualification or fulfillment process
+- Businesses unwilling to build owned assets over time
 
 ---
 
 ## Let's Talk
 
-I work with a limited number of resort clients. If you're serious about owning your marketing instead of renting it, let's have a conversation.
+Send the current offer, destination, qualification rules, and what is not working now.
 
-Call me directly: **[386-384-8445](tel:3863848445)**
-
-Or email: **contact@bowmanwebservices.com**
-
-I'll give you a straight assessment of your current situation and what it would take to build something better. No pitch deck. No 10-person Zoom call. Just a real conversation.
+[Request a vacation club marketing review](/contact/?subject=Vacation%20Club%20Marketing) or call **[386-384-8445](tel:3863848445)**.

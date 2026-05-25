@@ -1,60 +1,68 @@
 ---
 title: "BWS Onsite"
-description: "On-location installation of the full BWS stack. Tom travels to your business to install, configure, and train on your website, AI agents, and automation."
+description: "On-location setup, installation, and team training for websites, AI phone, CRM, automation, and the BWS growth stack."
 draft: false
-hero_subtitle: "Fly me out. I install the whole stack in person."
+hero_subtitle: "When remote setup is not enough, I come install the system with you."
 ---
 
-## When You Want Somebody To Just Handle It
+Some businesses do not need another screen-share call.
 
-Some business owners don't want to learn Cowork. Don't want to figure out how Airtable integrates with Telegram. Don't want a six-week remote onboarding where half the steps don't land because the internet dropped.
+They need the system installed, the team trained, the accounts connected, the phone tested, and the workflow made real while everyone is in the same room.
 
-They want somebody to **show up, install everything, train the team, and leave them with a working system.**
+That is BWS Onsite.
 
-That's BWS Onsite.
+---
 
 ## How It Works
 
-I fly to your business. Bring my laptop and the BWS operator stack. We spend 1 to 5 days together depending on the scope. When I leave, your system is running and your team knows how to use it.
+I come to your business for a focused implementation sprint. The scope can be one day or multiple days depending on what needs to be installed.
 
-You cover travel, lodging, and meals. There's a daily professional rate on top, scoped per engagement on a call. Not complicated. Not fancy. Just somebody who knows the stack on the ground with you.
+The work may include:
 
-## Three Scales
+- Website planning or launch support
+- AI phone setup and testing
+- CRM or Airtable pipeline setup
+- Lead capture and notification workflows
+- Booking or form workflows
+- Team training
+- Account access cleanup
+- Content and local SEO setup
+- Operating procedures for day-to-day use
 
-### Onsite Essentials — 1 Day
+You cover travel, lodging, local transportation, meals, and the professional day rate. The engagement is scoped before anything is booked.
 
-The basics, on-site. I install Cowork on your machine, scaffold a BWS Hugo site for your business, set up the core automations (lead capture → CRM → phone alerts), and walk you through how to actually use it day to day.
+---
 
-You leave the day with a working site, working automations, and the muscle memory to keep it running.
+## Engagement Levels
 
-**Best for:** single-owner businesses, solo operators, or anybody who's tried remote onboarding three times and it never stuck.
+### Onsite Essentials
 
-### Onsite Full Build — 2 to 3 Days
+One focused day to install the basics, clean up access, connect the core lead flow, and train the owner or key operator.
 
-Everything in Essentials **plus** full brand setup (colors, fonts, logo integration), content stocking (real pages, real blog posts, real local SEO), AI voice agent deployment with a dedicated phone number, and a training session with your frontline staff so they know what the agent does and doesn't handle.
+Best for solo operators, small teams, and businesses where remote onboarding has not stuck.
 
-By end of day three, the phone rings with the AI agent on it. Your receptionist knows the handoff. Your calendar is booking itself.
+### Onsite Full Build
 
-**Best for:** small teams, established local businesses ready to modernize the whole operation in one shot.
+Two to three days for a deeper build: brand setup, site launch support, AI phone deployment, CRM handoff, automation, content stocking, and staff training.
 
-### Onsite Immersion — Multi-Day, Custom Scope
+Best for established local businesses ready to modernize the whole front-end operation.
 
-Embedded engagement. Multi-location rollouts. Franchise setups. Departments that each need their own configuration. I stay on-site as long as it takes to get the whole organization wired.
+### Onsite Immersion
 
-**Best for:** multi-location brands, franchise groups, and businesses with real operational complexity that can't be scoped in a two-hour phone call.
+Custom multi-day scope for multi-location businesses, franchise groups, departments, or operationally messy environments.
 
-## What You Cover, What I Cover
+Best for businesses where the real work is not just technical setup, but getting the people and process aligned.
 
-**You cover:** flights, lodging, transportation once I'm there, meals, and a professional daily rate scoped per engagement.
+---
 
-**I cover:** my time, my tools, my stack, my training materials, and every piece of software and infrastructure you'll run on. When I leave, it's all on accounts you own, so there's nothing to cancel if we ever part ways.
+## What You Own
 
-## This Is Not On The Pricing Page
+The accounts, phone numbers, workflows, content, and site assets are set up so the business can own them. BWS may manage the system if that is part of the scope, but the engagement is not built around hostage access.
 
-On purpose. Every engagement is scoped on a call because no two businesses have the same level of chaos to unwind. I don't quote Onsite without a conversation first.
+---
 
-## Request a Quote
+## Request an Onsite Scope
 
-Call **[386-384-8445](tel:3863848445)** or [book a strategy call](/contact/). Tell me what you're dealing with. I'll tell you what it would take and what it would cost.
+Onsite is limited and quoted only after a real conversation.
 
-I take a limited number of Onsite engagements per quarter. If slots are full I'll tell you when the next one opens.
+[Request an onsite quote](/contact/?subject=Onsite%20Setup%20Quote) or call **[386-384-8445](tel:3863848445)**.

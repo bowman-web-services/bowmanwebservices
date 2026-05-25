@@ -1,13 +1,15 @@
 ---
 title: "Pricing"
-description: "Transparent pricing for Bowman Web Services — Clean Slate WordPress escapes, Lead Machine AI + SEO, Resort Revenue Engine, and on-site engagements."
+description: "Transparent pricing for Bowman Web Services - Clean Slate WordPress escapes, Lead Machine AI and SEO systems, resort marketing, and custom growth work."
 draft: false
-hero_subtitle: "Straight Talk. Real Numbers. No Hidden Fees."
+hero_subtitle: "Real numbers, flexible scope, and no surprise website fees."
 ---
 
-Every price on this page is real. Every feature is what you actually get. Pick the package that fits where your business is today — or build your own from the à la carte menu at the bottom.
+The pricing here is the public starting point. The final recommendation depends on the business, the current website, and which systems need to work together.
 
-Not sure where you fit? [Book a free strategy call](/contact/) and I'll tell you straight.
+A simple local business may need a WordPress escape, AI phone answering, and basic follow-up. Another business may need booking, menus, CRM, ads, content, citations, or custom API work. The goal is to keep the monthly plan practical and predictable instead of selling the same package to everyone.
+
+Not sure where you fit? [Send the current website](/contact/) and I will tell you straight.
 
 {{< pricing-compare >}}
 
@@ -17,35 +19,43 @@ Not sure where you fit? [Book a free strategy call](/contact/) and I'll tell you
 
 ---
 
-## The Long Game — What You're Actually Buying
+## How to Think About the Packages
 
-Every package on this page is building toward the same thing: **the point where Google decides your site is trustworthy.**
+**Clean Slate** is the escape path. It gets you away from WordPress maintenance, plugin problems, slow hosting, and unclear ownership.
 
-When that switch flips — and it does flip — you stop begging for traffic and start getting pulled into the rich results, the knowledge panels, the video carousels, the "People also ask" boxes. Your business becomes the default answer in your market. Competitors have to pay to advertise against you. You don't have to pay to advertise at all.
+**Lead Machine** is the growth path. It combines the website with AI phone answering, local SEO, content, lead capture, and automation.
 
-Getting there takes three things working together at the same time:
+**A la carte services** are for businesses that already have some pieces working and need to add one missing part.
 
-1. **Technical foundation** — a fast, clean, well-structured site Google can actually understand
-2. **Authority signals** — citations, links, and real reviews that tell Google other trusted sources vouch for you
-3. **Content depth** — enough published material on enough topics that you look like the expert, not a guy with a landing page
+**Custom scope** is for specialty systems: booking, ecommerce, menus, CRM workflows, API connections, custom apps, or plugin replacements.
 
-The packages at the top handle all three on a schedule. The à la carte menu below lets you attack one piece at a time if you've already got the others covered.
+---
 
-**No matter which path you pick, you own every page, every link, every account. If you leave, you take it all.**
+## The Long Game
+
+Every package is moving toward the same outcome: a business that is easier to find, easier to contact, and easier to follow up with.
+
+That takes three things working together:
+
+1. **Technical foundation** - a fast, clean, well-structured site Google can understand
+2. **Authority signals** - citations, links, reviews, and real-world trust signals
+3. **Content depth** - useful pages and posts that answer what customers actually search for
+
+No matter which path you pick, you should own the important assets: domain, content, accounts, pages, and lead paths.
 
 ---
 
 ## Premium Engagements
 
-For businesses that want me on-location or in a long-term operator role. Not everybody needs these — most businesses are fine on a package. But if this is you, you know it.
+For businesses that want me on-location or in a deeper operator role. Most businesses do not need these, but if this is you, you will know.
 
 {{< pricing-premium >}}
 
 ---
 
-## À La Carte Services
+## A La Carte Services
 
-Already have most of the pieces and just need to plug a gap? Pick the service, pick the tier. Every line item links to the service page that explains exactly what you get.
+Already have most of the pieces and just need to plug a gap? Pick the service, pick the tier. Every line item links to the service page that explains the work.
 
 {{< pricing-piecemeal >}}
 
@@ -59,10 +69,10 @@ Already have most of the pieces and just need to plug a gap? Pick the service, p
 
 ## How to Buy
 
-There's no online checkout. Everything goes through a real conversation so I can scope it right the first time.
+There is no online checkout. Everything starts with a real conversation so the scope is right the first time.
 
-**Call:** [386-384-8445](tel:3863848445)
-**Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
+**Call:** [386-384-8445](tel:3863848445)  
+**Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)  
 **Or:** [Book a free strategy call](/contact/)
 
-No pressure. If a package on this page isn't right for you, I'll say so and suggest what is.
+No pressure. If a package is not right for you, I will say so and suggest what is.

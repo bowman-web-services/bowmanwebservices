@@ -1,9 +1,9 @@
 ---
-title: "Cancún and Riviera Maya Resorts — AI Direct Booking Strategy"
+title: "Cancun and Riviera Maya AI Direct Booking"
 date: 2026-05-01T13:30:00-04:00
 lastmod: 2026-05-01T13:30:00-04:00
 draft: false
-description: "Cancún and Riviera Maya resorts face fierce OTA dependence and rising AI search adoption. Here's how AI marketing builds direct bookings — bilingual, branded, end-to-end."
+description: "AI direct booking strategy for Cancun and Riviera Maya resorts, with bilingual content, guest support, and owned search visibility."
 keywords:
   - Cancun resort AI marketing
   - Riviera Maya AI direct booking

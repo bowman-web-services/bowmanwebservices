@@ -1,6 +1,6 @@
 ---
 title: "AI Systems for Resorts"
-description: "The catalog of AI systems featured on Changing Timeshare. Front desk, bilingual closer, post-call pipeline, concierge chat, multilingual content. Real cost bands, real deployments, ready to run on your property."
+description: "AI systems for resort marketing: front desk, bilingual closer, concierge chat, post-call pipeline, and multilingual content."
 draft: false
 date: 2026-05-06
 ---

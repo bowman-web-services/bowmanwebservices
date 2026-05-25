@@ -1,9 +1,9 @@
 ---
-title: "AI Content Engines for Resort Websites — From Property Pages to Local Guides"
+title: "AI Content Engines for Resort Websites"
 date: 2026-05-01T12:30:00-04:00
 lastmod: 2026-05-01T12:30:00-04:00
 draft: false
-description: "An AI content engine produces property pages, room descriptions, and local guides at scale — structured for both Google and AI search. Here's how resorts use them."
+description: "How resorts use AI content engines for property pages, room descriptions, local guides, Google search, and AI search."
 keywords:
   - AI content engine resort
   - AI content for hotels

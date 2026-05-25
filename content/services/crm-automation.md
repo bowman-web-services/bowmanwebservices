@@ -1,63 +1,73 @@
 ---
-title: "CRM & Pipeline Automation"
-description: "Stop losing leads to bad follow-up. Automated CRM, pipeline tracking, and task management for small business."
-icon: "📊"
+title: "CRM and Pipeline Automation"
+description: "CRM setup, lead routing, pipeline tracking, reminders, and follow-up automation so fewer leads fall through the cracks."
+icon: "pipeline"
 weight: 10
 draft: false
-hero_subtitle: "Automated Follow-Up. Nothing Falls Through."
----
-You got the lead. Then what? It sits in your email. You forget to call back. Three days later you remember, but they already hired someone else.
-
-This is fixable.
-
+hero_subtitle: "Getting the lead is only step one. Follow-up closes the gap."
 ---
 
-## What We Build
+A lead that sits in an inbox is not a system.
 
-**Lead capture to CRM** - Every lead from every source flows into one place. Website forms, phone calls, chat, social - all captured automatically.
+The website can work. The phone can ring. The form can submit. But if nobody follows up, the opportunity still dies.
 
-**Automated follow-up** - Lead comes in, follow-up sequence starts. Email, text, or both. No manual work.
-
-**Pipeline tracking** - See every lead, where they are in your process, what needs to happen next.
-
-**Task automation** - Lead books an appointment? Task created. Estimate sent? Follow-up scheduled. Proposal pending? Reminder triggered.
-
-**Notifications** - Know the moment something needs your attention. Telegram, email, SMS - however you want it.
+CRM and pipeline automation make sure new inquiries have a place to go and a next step.
 
 ---
 
-## Tools We Work With
+## What Gets Connected
 
-- **Airtable** - Flexible database that works like a spreadsheet but acts like a CRM
-- **N8N** - Automation engine connecting all your tools
-- **Make/Zapier** - Alternative automation platforms
-- **GoHighLevel** - All-in-one platform for some businesses
-- **Custom builds** - Whatever your situation requires
+**Lead sources.** Website forms, AI phone summaries, chat conversations, booking requests, ad forms, and manual entries.
 
-We're not religious about tools. We use what works for your business.
+**CRM or database.** Airtable, HubSpot, GoHighLevel, Google Sheets, or another tool the business already uses.
+
+**Notifications.** Email, text, Telegram, Slack, or other alerts when a new lead needs attention.
+
+**Pipeline stages.** New lead, contacted, estimate sent, appointment booked, won, lost, follow-up later.
+
+**Tasks and reminders.** Follow-up reminders after quotes, missed calls, proposals, or appointments.
+
+**Reporting.** Weekly or monthly views of leads, sources, statuses, and obvious bottlenecks.
 
 ---
 
 ## Why This Matters
 
-The difference between a $100K business and a $500K business often isn't more leads. It's converting more of the leads you already get.
+Many businesses do not need more leads first. They need to convert more of the leads they already receive.
 
-If you're closing 20% and could close 35% with better follow-up, that's not a small improvement. That's transformational.
+If better follow-up turns missed calls and forgotten forms into booked work, the system pays for itself quickly.
+
+---
+
+## Tool Stack
+
+BWS is not religious about CRM tools. The right setup depends on the business.
+
+Common options include:
+
+- Airtable for a lightweight pipeline
+- HubSpot for a more traditional CRM
+- GoHighLevel for all-in-one local marketing
+- Google Sheets for very simple tracking
+- N8N, Make, or Zapier for workflow glue
+- Email, SMS, and Telegram for alerts
+
+The goal is a process the business will actually use.
 
 ---
 
 ## What It Costs
 
-**Setup fee** for building your CRM, automations, and integrations.
+CRM automation can be a standalone setup, a monthly workflow package, or part of Lead Machine.
 
-**Monthly fee** for platform costs and ongoing optimization.
+{{< pricing-cta package="lead_machine" second="clean_slate" >}}
 
-The ROI is usually obvious within 30 days. One extra closed job pays for months of service.
+Simple pipelines are quick. Multi-location, sales-team, booking, payment, or custom API workflows need a proper scope.
 
 ---
 
-## Ready To Stop Losing Leads?
+## Ready To Stop Losing Leads After They Arrive?
 
-Call me: **[386-384-8445](tel:3863848445)**
+Send the current lead sources, the tool you use now, and what happens after someone contacts you.
 
-Or email: **contact@bowmanwebservices.com**
+[Request a CRM review](/contact/) or call **[386-384-8445](tel:3863848445)**.

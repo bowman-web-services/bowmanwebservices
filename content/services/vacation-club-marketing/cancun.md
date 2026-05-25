@@ -1,6 +1,6 @@
 ---
 title: "Vacation Club Marketing in Cancún, Mexico"
-description: "SEO and digital marketing for Cancún resorts, hotels, and vacation club operators. Built by an agency that ranks for travel and hospitality terms across Mexico's Caribbean coast."
+description: "SEO and digital marketing for Cancun resorts, hotels, and vacation club operators across Mexico's Caribbean coast."
 date: 2026-04-28
 draft: false
 slug: "cancun"

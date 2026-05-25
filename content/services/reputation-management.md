@@ -1,66 +1,71 @@
 ---
 title: "Reputation Management"
-description: "Get more reviews. Respond to feedback. Monitor your online reputation. Turn customers into 5-star proof."
-icon: "⭐"
+description: "Review requests, review responses, reputation monitoring, and trust-building workflows for local businesses."
+icon: "reviews"
 weight: 12
 draft: false
-hero_subtitle: "Reviews Are The New Word of Mouth."
----
-Before someone calls you, they check your reviews. Google, Yelp, Facebook - whatever shows up when they search.
-
-4.8 stars with 50 reviews? They call.
-
-3.2 stars with 6 reviews? They scroll to your competitor.
-
+hero_subtitle: "Reviews are often the final click before the call."
 ---
 
-## The Problem
+Before someone calls, they check your reviews.
 
-Most businesses have a review problem:
+Google, Yelp, Facebook, industry directories, and map results all shape the first impression. A business with strong reviews feels safer. A business with few reviews or unanswered complaints feels risky.
 
-- **Not enough reviews** - Happy customers don't think to leave reviews unless you ask.
-- **Bad reviews visible** - One angry customer outweighs ten happy ones.
-- **No responses** - Unanswered reviews (good or bad) look neglected.
-- **Wrong platforms** - Great Yelp reviews don't help if everyone checks Google.
+Reputation management helps happy customers become public proof.
 
 ---
 
-## What We Do
+## What Gets Built
 
-**Review generation** - Automated requests sent after every job. Text and email. Makes it easy for happy customers to leave reviews.
+**Review requests.** Email or text requests after jobs, appointments, visits, or completed projects.
 
-**Review monitoring** - Alerts when new reviews come in across all platforms.
+**Timing logic.** Requests go out when the customer is most likely to respond, not weeks later.
 
-**Response management** - Every review gets a response. Good reviews thanked. Bad reviews addressed professionally.
+**Monitoring.** New review alerts across the platforms that matter for the business.
 
-**Damage control** - Strategies for recovering from negative reviews and pushing them down in visibility.
+**Response support.** Good reviews get thanked. Bad reviews get calm, professional responses.
 
-**Platform focus** - We prioritize the platforms that matter most for your business.
+**Platform focus.** Google usually matters most for local search, but the right mix depends on the business.
+
+**Feedback loops.** Private feedback can reveal operational issues before they become public reviews.
 
 ---
 
-## The Math
+## Where It Fits
 
-Let's say you do 20 jobs a month. Most businesses get reviews from maybe 5% of customers - 1 review per month.
+Reputation work supports:
 
-With an automated review request system, 20-30% response rate is normal. That's 4-6 reviews per month.
+- Google Business Profile ranking and conversion
+- Local SEO trust signals
+- Website proof sections
+- Paid ad landing pages
+- AI phone and follow-up workflows
+- Sales conversations
 
-In a year, you go from 12 new reviews to 60. That's the difference between looking like a small operation and looking like the established choice.
+More reviews do not just look nice. They make the next visitor more comfortable calling.
+
+---
+
+## The Simple Math
+
+If a business completes 20 jobs a month but only gets one review, the public proof grows slowly.
+
+With a clean review request process, more happy customers are asked at the right time. Even a small increase each month compounds into a stronger local trust signal.
 
 ---
 
 ## What It Costs
 
-**Setup fee** for building your review funnel and connecting platforms.
+Reputation management can be standalone, part of Local SEO, or part of Lead Machine.
 
-**Monthly fee** for monitoring, responses, and ongoing optimization.
+{{< pricing-cta package="lead_machine" second="clean_slate" >}}
 
-Can be standalone or part of a full local SEO package.
+The scope depends on platforms, review volume, response needs, and whether review requests should connect to booking, CRM, email, SMS, or AI workflows.
 
 ---
 
-## Ready To Build Your Reputation?
+## Ready To Build Better Public Proof?
 
-Call me: **[386-384-8445](tel:3863848445)**
+Send the business name, main review platforms, and how customers are currently asked for reviews.
 
-Or email: **contact@bowmanwebservices.com**
+[Request a reputation review](/contact/) or call **[386-384-8445](tel:3863848445)**.

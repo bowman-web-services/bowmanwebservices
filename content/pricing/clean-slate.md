@@ -1,6 +1,6 @@
 ---
 title: "The Clean Slate"
-description: "BWS Clean Slate pricing — Escape, Escape+, and Escape Pro. Get off WordPress and onto a fast modern site, starting at $497 setup / $97 per month."
+description: "BWS Clean Slate pricing - Escape, Escape+, and Escape Pro. Get off WordPress and onto a fast modern site, starting at $497 setup / $97 per month."
 draft: false
 hero_subtitle: "Get off WordPress. Keep your site live. Stop overpaying for something that barely works."
 ---
@@ -11,8 +11,8 @@ hero_subtitle: "Get off WordPress. Keep your site live. Stop overpaying for some
     {
       "@type": "Service",
       "@id": "https://bowmanwebservices.com/pricing/clean-slate/#service",
-      "name": "The Clean Slate \u2014 WordPress to Hugo Migration",
-      "description": "Three-tier package to escape WordPress and move to a fast Hugo + Netlify static site. Starting at $497 setup / $97/month.",
+      "name": "The Clean Slate - WordPress to Hugo Migration",
+      "description": "Three-tier package to escape WordPress and move to a fast Hugo + Netlify static site. Starting at $497 setup / $97 per month.",
       "url": "https://bowmanwebservices.com/pricing/clean-slate/",
       "provider": {
         "@id": "https://bowmanwebservices.com/#organization"
@@ -36,7 +36,7 @@ hero_subtitle: "Get off WordPress. Keep your site live. Stop overpaying for some
           "name": "What is included in the Clean Slate package?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Full migration from WordPress to Hugo + Netlify. Content migration, URL preservation, redirect setup, schema markup, and mobile optimization. Three tiers: Escape ($497/$97mo), Escape+ ($797/$147mo), and Escape Pro ($1,197/$197mo). Higher tiers add AI phone agent, SEO program, and content creation."
+            "text": "Clean Slate moves a business website from WordPress to Hugo + Netlify with content migration, URL preservation, redirects, SEO hygiene, schema, and mobile optimization. Public tiers are Escape ($497 setup / $97 per month), Escape+ ($997 setup / $147 per month), and Escape Pro ($1,997 setup / $247 per month). Higher tiers add Google Business Profile work, local SEO tune-up, citation cleanup, blog content, reporting, and review automation."
           }
         },
         {
@@ -44,7 +44,7 @@ hero_subtitle: "Get off WordPress. Keep your site live. Stop overpaying for some
           "name": "How long does a WordPress to Hugo migration take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Standard migrations take 7\u201314 days depending on site size and content volume. Clean break migrations (no WP content to preserve) take 3\u20135 days. Complex sites with significant content libraries are quoted per project."
+            "text": "Standard migrations usually take 7 to 14 days depending on site size, content quality, and whether old URLs need to be preserved. Complex sites with booking, ecommerce, menus, CRM workflows, or plugin-dependent features are scoped separately."
           }
         }
       ]
@@ -53,35 +53,40 @@ hero_subtitle: "Get off WordPress. Keep your site live. Stop overpaying for some
 }
 </script>
 
+You have a WordPress site that costs too much, loads too slow, and breaks every time somebody updates a plugin. You may not need a full marketing program yet. You may just need out.
 
-You have a WordPress site that costs you too much, loads too slow, and breaks every time somebody updates a plugin. You don't need a full marketing program. You just need out.
-
-The Clean Slate is for that. Three tiers. All three migrate you off WordPress onto Hugo + Netlify — the same stack that runs every BWS property. Once you're on it, your hosting costs drop to near zero, your site stops getting hacked, and you finally have a clean foundation to actually grow from later.
+The Clean Slate is for that. Three tiers. All three migrate you off WordPress onto Hugo + Netlify, the same stack that runs BWS properties. Once you are on it, the website gets faster, the plugin treadmill goes away, and you finally have a clean foundation to grow from later.
 
 {{< pricing-package family="clean_slate" >}}
 
 ## What You Get On Every Tier
 
-**Migration off WordPress.** Your content moves. Your URLs stay. Your SEO doesn't drop. I do the rebuild on Hugo + Netlify — no plugins to break, no database to get hacked, no monthly hosting bill creeping up every year.
+**Migration off WordPress.** Useful content moves. Important URLs are preserved or redirected. The rebuild runs on Hugo + Netlify with no plugin stack, no database to patch, and no bloated hosting reseller model.
 
-**Real hosting.** Netlify CDN. Instant load times. Free SSL. Global delivery. No more $30/month for a "premium WordPress host" that still times out.
+**Real hosting.** Netlify CDN, SSL, fast delivery, and a cleaner publishing workflow. The site is built to be stable instead of constantly asking for plugin updates.
 
-**You own everything.** Code, content, domain, analytics. If you ever leave BWS, you take the site with you. I hand over the GitHub repo and the Netlify account on request. No hostages.
+**You own everything.** Code, content, domain direction, analytics, and site structure. No hostage model.
 
-**Monitoring.** Your site stays up. I know if it doesn't. You get alerts before your customers do.
+**Monitoring.** The site is watched so outages and obvious issues do not sit unnoticed.
+
+## How This Connects to the Rebuild Offer
+
+Some businesses qualify for a free or heavily discounted static rebuild when the rebuild is part of a monthly growth plan. That plan may include AI phone answering, local SEO, content, citations, automation, ads, or custom systems.
+
+The public tiers below are the baseline. The final recommendation depends on the current website, the business model, and whether specialty features need to be rebuilt or integrated.
 
 ## Where Clean Slate Ends and Lead Machine Begins
 
-Clean Slate is **maintenance-grade.** It keeps your site alive, modern, and cheap to run. It does some light SEO hygiene at the higher tiers. It is not a lead generation program.
+Clean Slate is the escape path. It keeps the website alive, fast, modern, and easier to maintain. It includes some light SEO hygiene at the higher tiers, but it is not the full lead-generation program.
 
-[The Lead Machine](/pricing/lead-machine/) is the lead generation program. AI voice agents, aggressive SEO, paid ads, content schedules, the whole pipeline. If you want your phone ringing with new customers — that's the product.
+[The Lead Machine](/pricing/lead-machine/) is the growth path. AI voice, stronger SEO, content schedules, lead capture, automation, and paid traffic can all sit on top of the same fast website foundation.
 
 ## Upgrade Path
 
-**Move from Clean Slate to Lead Machine anytime and get 50% off the new setup fee.** One sentence. No spreadsheet.
+**Move from Clean Slate to Lead Machine anytime and get 50% off the new setup fee.**
 
-Clients who start on Clean Slate and graduate to Lead Machine keep everything they've built — same site, same content, same domain. We just turn on the lead generation layer on top.
+Clients who start on Clean Slate and graduate to Lead Machine keep the same foundation. We just add the lead-generation layer on top.
 
 ## Ready?
 
-[Call 386-384-8445](tel:3863848445) or [book a free strategy call](/contact/). I'll quote your migration on the call — no "it depends" runaround.
+[Call 386-384-8445](tel:3863848445) or [book a free strategy call](/contact/). Bring the current website URL and the business model. I will tell you whether this is a simple escape, a growth-plan rebuild, or a custom scope.

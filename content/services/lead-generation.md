@@ -1,69 +1,70 @@
 ---
 title: "Lead Generation Systems"
-description: "Complete lead generation systems. Website, phone, forms, CRM - all connected. Leads generated and qualified automatically."
-icon: "🧲"
+description: "Lead generation systems that connect website traffic, phone calls, forms, AI qualification, CRM handoff, and follow-up automation."
+icon: "leads"
 weight: 4
 draft: false
-hero_subtitle: "Stop Buying Leads. Start Generating Them."
----
-You're paying lead vendors for garbage. Shared leads. Fake numbers. People who never requested a quote. You call them, they say "I never asked for this."
-
-Sound familiar?
-
-I build systems that generate your own leads. Leads that come to you. Leads you own.
-
+hero_subtitle: "Stop renting leads. Build the system that creates your own."
 ---
 
-## What A Lead Generation System Includes
+Buying leads can feel like renting attention from someone who can raise the price tomorrow.
 
-**Website** - Built to rank and convert. Not a pretty brochure. A lead generation machine.
-
-**SEO** - Organic traffic from people searching for what you offer. No ad spend.
-
-**AI Phone** - Every call answered, qualified, and logged. 24/7.
-
-**AI Chat** - Website and social messaging handled instantly.
-
-**Forms & Landing Pages** - Capture leads from every traffic source.
-
-**CRM Integration** - Leads flow into your pipeline automatically. No manual entry.
-
-**Automated Follow-Up** - Sequences that nurture leads until they're ready to buy.
+Shared leads, fake numbers, slow follow-up, and weak intent are expensive. A better system helps people find you, contact you, get qualified, and land in a follow-up path you own.
 
 ---
 
-## You Own Everything
+## What a Lead System Connects
 
-This is the key difference.
+**Website.** A fast site with pages for the services, cities, proof, and questions that matter.
 
-When you buy leads from a vendor, they own the list. They can sell those leads to your competitors. They can raise prices. They can disappear.
+**Search.** Local SEO, content, citations, and Google Business Profile work so people find the business before they need an ad.
 
-When you generate your own leads, you own the asset. The website. The rankings. The phone number. The email list. All of it.
+**Phone.** AI answering or call routing so calls are not lost while the owner is working.
 
-Stop renting. Start owning.
+**Forms and landing pages.** Quote requests, estimate forms, booking requests, and ad landing pages with clear next steps.
+
+**CRM handoff.** Leads can flow into Airtable, HubSpot, GoHighLevel, email, Telegram, or the tool the business already uses.
+
+**Follow-up.** Simple email or text follow-up can be added first, then deeper automation when the business is ready.
 
 ---
 
-## The Proof
+## You Own the Asset
 
-**2.1 million impressions** across my portfolio. **10,000+ clicks**. **$0 ad spend.**
+When you buy leads from a vendor, the vendor owns the list, the traffic source, and the pricing power.
 
-I've built lead generation systems for handymen, massage therapists, vacation clubs, and more. They work because they're built on fundamentals - not tricks, not hacks, not paid ads that disappear when you stop paying.
+When you build your own lead system, you own the website, content, search presence, phone path, lead data, and follow-up process. That asset can keep working for years.
+
+---
+
+## Real-World Fit
+
+Lead generation systems work well for:
+
+- Lawn care and landscaping
+- Handyman and home services
+- HVAC, plumbing, electrical, painting, and cleaning
+- Clinics and appointment-based businesses
+- Restaurants and local hospitality
+- Vacation club and resort marketing
+- Multi-location service brands
+
+The details change by business. The principle does not: capture the demand, qualify it, and follow up quickly.
 
 ---
 
 ## What It Costs
 
-**Setup fee** for building the full system - website, SEO, AI, integrations.
+Lead generation can be part of Lead Machine, Performance SEO, or a custom build.
 
-**Monthly retainer** for ongoing SEO, optimization, and system management.
+{{< pricing-cta package="lead_machine" second="clean_slate" >}}
 
-This isn't cheap. But it's an asset that generates leads for years, not a vendor bill that generates nothing when you stop paying.
+Simple businesses may start with website rescue, AI phone, and basic follow-up. More competitive markets may need content, citations, ads, landing pages, and a stronger CRM process.
 
 ---
 
-## Ready To Own Your Lead Generation?
+## Ready To Own the Lead Flow?
 
-Call me: **[386-384-8445](tel:3863848445)**
+Send the current site, service area, and the kind of lead you want more of.
 
-Or email: **contact@bowmanwebservices.com**
+[Request a lead system review](/contact/) or call **[386-384-8445](tel:3863848445)**.

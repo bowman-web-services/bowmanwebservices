@@ -8,41 +8,41 @@ chat_title: "Ask About This Project"
 chat_subtitle: "Questions about vacation club marketing or this new property? Ask below."
 chat_placeholder: "Ask about VacationClubPromo.com..."
 chat_suggestions:
-  - "What will this site do?"
-  - "How does vacation club marketing work?"
-  - "How is this different from SandosPromo?"
-  - "Can I get involved early?"
-chat_context: "You are an AI assistant on a case study page for VacationClubPromo.com, built by Bowman Web Services. Key facts:\n- New property currently in development, 87 impressions so far\n- Building infrastructure for multi-resort vacation club promotional coverage\n- Sister site to SandosPromo.com (124K impressions)\n- Will cover multiple resort brands and vacation club programs\n- Hugo static site, Netlify hosting, same tech stack as other BWS properties\n- Part of a broader travel/resort marketing portfolio including SandosPromo, MexicanTravelVIP, VillaPromo, and IWTTT\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- Early stage — getting in now means early access to a growing platform\n\nAnswer questions about the project and vacation club marketing. Keep answers concise. If asked about hiring BWS or partnership, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
+ - "What will this site do?"
+ - "How does vacation club marketing work?"
+ - "How is this different from SandosPromo?"
+ - "Can I get involved early?"
+chat_context: "You are an AI assistant on a case study page for VacationClubPromo.com, built by Bowman Web Services. Key facts:\n- New property currently in development, 87 impressions so far\n- Building infrastructure for multi-resort vacation club promotional coverage\n- Sister site to SandosPromo.com (124K impressions)\n- Will cover multiple resort brands and vacation club programs\n- Hugo static site, Netlify hosting, same tech stack as other BWS properties\n- Part of a broader travel/resort marketing portfolio including SandosPromo, MexicanTravelVIP, VillaPromo, and IWTTT\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- Early stage getting in now means early access to a growing platform\n\nAnswer questions about the project and vacation club marketing. Keep answers concise. If asked about hiring BWS or partnership, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://bowmanwebservices.com/case-studies/vacation-club-promo/#article",
-      "headline": "Case Study: VacationClubPromo.com",
-      "description": "A new vacation club promotional property currently in development. Building the foundation for multi-resort coverage.",
-      "url": "https://bowmanwebservices.com/case-studies/vacation-club-promo/",
-      "datePublished": "2026-04-28",
-      "dateModified": "2026-04-28",
-      "author": {
-        "@id": "https://bowmanwebservices.com/#tom-bowman"
-      },
-      "publisher": {
-        "@id": "https://bowmanwebservices.com/#organization"
-      },
-      "isPartOf": {
-        "@id": "https://bowmanwebservices.com/#website"
-      },
-      "about": {
-        "@type": "Thing",
-        "name": "Digital Marketing Case Study"
-      },
-      "genre": "Case Study",
-      "inLanguage": "en-US"
-    }
-  ]
+ "@context": "https://schema.org",
+ "@graph": [
+ {
+ "@type": "Article",
+ "@id": "https://bowmanwebservices.com/case-studies/vacation-club-promo/#article",
+ "headline": "Case Study: VacationClubPromo.com",
+ "description": "A new vacation club promotional property currently in development. Building the foundation for multi-resort coverage.",
+ "url": "https://bowmanwebservices.com/case-studies/vacation-club-promo/",
+ "datePublished": "2026-04-28",
+ "dateModified": "2026-04-28",
+ "author": {
+ "@id": "https://bowmanwebservices.com/#tom-bowman"
+ },
+ "publisher": {
+ "@id": "https://bowmanwebservices.com/#organization"
+ },
+ "isPartOf": {
+ "@id": "https://bowmanwebservices.com/#website"
+ },
+ "about": {
+ "@type": "Thing",
+ "name": "Digital Marketing Case Study"
+ },
+ "genre": "Case Study",
+ "inLanguage": "en-US"
+ }
+ ]
 }
 </script>
 

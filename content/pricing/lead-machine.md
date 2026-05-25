@@ -1,8 +1,8 @@
 ---
 title: "The Lead Machine"
-description: "BWS Lead Machine pricing — Core, Plus, Max, and Rush tiers. AI voice agents, SEO, and lead gen. Starts at $999 setup / $999 per month."
+description: "BWS Lead Machine pricing - AI voice, fast website, local SEO, content, lead capture, and automation for businesses that need the phone to ring."
 draft: false
-hero_subtitle: "The flagship. AI + SEO + Lead Gen. Makes the phone ring."
+hero_subtitle: "AI phone, local SEO, content, and lead capture working as one system."
 ---
 <script type="application/ld+json">
 {
@@ -11,8 +11,8 @@ hero_subtitle: "The flagship. AI + SEO + Lead Gen. Makes the phone ring."
     {
       "@type": "Service",
       "@id": "https://bowmanwebservices.com/pricing/lead-machine/#service",
-      "name": "The Lead Machine \u2014 AI-First Lead Generation System",
-      "description": "Complete AI-powered lead generation system: Hugo website, AI voice agent, local SEO, and CRM automation. Starting at $999 setup / $999/month.",
+      "name": "The Lead Machine - AI-First Lead Generation System",
+      "description": "Complete AI-powered lead generation system: fast website, AI voice agent, local SEO, content, CRM handoff, and lead automation. Starting at $999 setup / $999 per month.",
       "url": "https://bowmanwebservices.com/pricing/lead-machine/",
       "provider": {
         "@id": "https://bowmanwebservices.com/#organization"
@@ -33,10 +33,10 @@ hero_subtitle: "The flagship. AI + SEO + Lead Gen. Makes the phone ring."
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What does the Lead Machine package include?",
+          "name": "What does the Lead Machine include?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hugo + Netlify website with local SEO structure, AI phone agent (24/7 lead qualification), Google Business Profile setup and optimization, Airtable CRM pipeline, and automated lead notification. Performance component available: rank-based or lead-based pricing model."
+            "text": "Lead Machine combines a fast Hugo + Netlify website, AI phone answering, local SEO, Google Business Profile work, content, lead capture, CRM handoff, and follow-up automation. Exact scope depends on the tier and the business."
           }
         },
         {
@@ -44,7 +44,15 @@ hero_subtitle: "The flagship. AI + SEO + Lead Gen. Makes the phone ring."
           "name": "Who is the Lead Machine built for?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Local service businesses \u2014 handymen, HVAC, plumbers, electricians, painters, cleaning services \u2014 and small hospitality operators who need a complete lead generation infrastructure without an in-house marketing team."
+            "text": "Lead Machine is built for service businesses and local operators that need more calls, better follow-up, and a website that works with the phone, search, and CRM instead of sitting alone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can specialty systems be included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Booking, menus, ecommerce, payment flows, CRMs, and third-party API work can be scoped into or alongside Lead Machine when the business needs them."
           }
         }
       ]
@@ -53,52 +61,55 @@ hero_subtitle: "The flagship. AI + SEO + Lead Gen. Makes the phone ring."
 }
 </script>
 
+The Lead Machine is the full BWS growth system for a local business that needs more than a prettier website.
 
-The Lead Machine is the full BWS operating system for a local service business. You don't just get a website — you get the lead pipeline, the AI voice agent that answers when you can't, the content that ranks you in Google, and a real human (me) making sure it all works together.
-
-Four tiers. Pick the one that matches your growth stage.
+It is for the owner who misses calls while working. The contractor who needs service pages and city visibility. The restaurant or clinic that needs booking or menu connections. The business that wants a website, phone, search, and follow-up system working together.
 
 {{< pricing-package family="lead_machine" >}}
 
 ## What You Get On Every Tier
 
-**A real website.** Hugo + Netlify. Fast, secure, cheap to host, and built to rank. Not a WordPress template. Not a Wix page. A real site you own end to end.
+**A fast website foundation.** Hugo + Netlify, built for speed, ownership, SEO structure, tracking, and clean conversion paths.
 
-**An AI voice agent.** Telnyx-powered, trained on your business. Answers your phone 24/7, qualifies leads, books appointments, drops everything into your CRM and your Telegram. You stop missing calls. You start closing more business without hiring more people.
+**AI phone answering.** A trained phone agent can answer calls, qualify leads, take notes, and notify you while you are working, driving, helping a customer, or closed for the day.
 
-**Local SEO.** Citations, Google Business Profile, on-page optimization, schema markup. The stuff that makes you actually rank, not just "we monitored your rankings this month."
+**Local SEO structure.** Google Business Profile, citations, schema, service pages, city pages, internal links, and content support the same local search goals.
 
-**Content on a schedule.** Two blog posts a month at Core. Four at Plus. Eight at Max. Keyword-researched, internally linked, published on your site, and built to rank — not filler.
+**Content on a schedule.** Blog posts, service pages, city pages, or landing pages are planned around actual search demand instead of random filler.
 
-**Lead capture that works.** Web form → Airtable → Telegram alert on your phone in under 30 seconds. Email auto-responder. Calendar booking. Everything wired together.
+**Lead capture and follow-up.** Forms, call notes, email, text, Telegram, Airtable, HubSpot, GoHighLevel, or other CRM paths can be wired based on what the business uses.
 
-**Performance SEO eligible.** Stay enrolled in a Lead Machine tier and you qualify for performance SEO pricing on additional keywords — you pay when a specific keyword hits page one, not before.
+**Room to grow.** Ads, reputation, review requests, AI chat, custom booking, menu systems, API connections, and workflow automations can be added when they make sense.
 
-## Ad Spend Works Differently at BWS
+## Why This Is Different From a Normal Website Package
 
-Most agencies take a cut of your ad spend and call it a "management fee." I don't.
+Most website packages stop at launch. Lead Machine starts there.
 
-**On Plus,** I manage one paid ad channel for you (Google or Meta) and cover up to $1,000/month of client-funded ad spend inside the monthly fee. You pay Google directly. I handle the campaign work.
+The site gives the business a fast foundation. The AI phone agent answers missed calls. The local SEO work helps people find it. The lead capture and automation make sure inquiries do not disappear.
 
-**On Max,** I manage up to three paid ad channels and cover up to $5,000/month of client-funded ad spend. Same deal — you pay the platform directly, zero markup from me.
+That is the point: fewer loose pieces, fewer surprise fees, and a system that can start simple and grow.
 
-**Above $5,000/month,** we talk. Those scopes are custom.
+## Ad Spend Works Differently
 
-This is different from the agency model where they hide a 15% commission in your invoice. Not how I do it.
+Ad spend goes directly from you to Google or Meta. BWS does not hide a markup inside the ad budget.
 
-## The Honest Truth About Contract Terms
+If paid traffic belongs in the plan, the campaign work is scoped around the tier, business, and market. Some businesses should start with SEO and AI phone before ads. Some are ready for paid traffic immediately.
+
+## Contract Terms
 
 - **Core** is 12 months.
 - **Plus** is 18 months.
 - **Max** is 24 months.
-- **Rush** is 12 months (after the 3-day sprint, it becomes Core).
+- **Rush** is 12 months after the sprint rolls into Core.
 
-Longer contracts on bigger packages because the bigger the package, the more I'm building for you on day one and the less sense it makes for you to walk after three months. That protects both of us — you get real results because I have time to produce them, and I'm not building you a $30K stack and watching you hire a cousin to "maintain it" in month four.
+Longer terms exist because the bigger plans require more work up front. If something is not working, we talk, adjust, and fix the system instead of letting it drift.
 
-If something isn't working, we talk and fix it. We don't ghost each other.
+## Start With the Right Question
 
-## Ready?
+The question is not “Which package can I sell you?”
 
-[Call 386-384-8445](tel:3863848445) or [book a free strategy call](/contact/) and let's figure out which tier fits.
+The question is: what does your business need first?
 
-Want to escape WordPress first and upgrade later? See [The Clean Slate](/pricing/clean-slate/). Credit 50% of the new setup fee when you graduate up.
+A small lawn service may need a fast site, AI phone, and simple follow-up. A pizza shop may need menu or ordering connections. A clinic may need booking rules. A larger business may need content, citations, ads, and custom CRM work right away.
+
+[Call 386-384-8445](tel:3863848445) or [book a free strategy call](/contact/). Bring the current website URL and the business model, and we will map the practical starting point.

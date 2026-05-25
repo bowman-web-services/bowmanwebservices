@@ -1,68 +1,80 @@
 ---
-title: "Marketing Automation for Daytona Beach, FL Businesses"
-description: "Workflow automation, lead capture, and follow-up sequences for Daytona Beach and Volusia County business. Runs 24/7 across Florida."
-icon: "⚙️"
+title: "AI Automation"
+description: "Practical automation for small businesses: lead alerts, follow-up, CRM updates, reports, reminders, and workflow connections."
+icon: "automation"
 weight: 3
+draft: false
+hero_subtitle: "Start with the simple automations that save missed leads."
 ---
 
-## What If Your Daytona Beach Business Never Missed a Call?
+Automation should make the business easier to run, not create another confusing dashboard.
 
-Every missed call is a missed customer. But you can't answer the phone 24/7 across Volusia County. You have other things to do.
+For most small businesses, the first wins are simple: capture the lead, notify the owner, send a follow-up, update the CRM, remind the customer, and keep the next step from getting lost.
 
-That's where AI comes in.
+---
 
-## What I Build for Florida Small Business
+## Simple Automations First
 
-### AI Phone Systems
-- Answers calls in natural conversation
-- Captures caller information
-- Books appointments
-- Sends you instant notifications
-- Works 24/7/365
+Good starter workflows include:
 
-### Lead Capture Automation
-- Form submissions go directly to your CRM
-- Instant notifications via text or Telegram
-- Automatic follow-up sequences
-- No leads falling through cracks
+- Website form to email, text, Telegram, or CRM
+- Missed-call or AI-call summary to the owner
+- Quote request confirmation email
+- Appointment reminder
+- Review request after a job
+- New lead added to Airtable, HubSpot, or GoHighLevel
+- Weekly lead report
+- Follow-up sequence for people who did not respond
 
-### Workflow Automation
-- Connect your tools (forms, email, calendars, CRM)
-- Automate repetitive tasks
-- Free up your time for actual work
+For many businesses, these small workflows create more value than a giant custom system on day one.
 
-## The Stack I Use for Daytona Beach Deployments
+---
 
-- **Telnyx** — AI voice agents that sound natural
-- **N8N** — Workflow automation (the glue that connects everything)
-- **Airtable** — Database for leads and contacts
-- **Telegram** — Instant notifications to your phone
+## Where AI Fits
 
-This is the same stack I use for my own Volusia County businesses. It's battle-tested.
+AI can help summarize calls, classify leads, draft responses, answer common questions, route inquiries, and support chat or voice systems.
 
-## Real Example: SandosPromo.com
+The important part is not “AI everywhere.” The important part is having the right handoff:
 
-For my vacation booking site, I built:
-1. AI phone agent that answers questions about resort packages
-2. Captures caller name, contact, and interests
-3. Logs everything to Airtable automatically
-4. Sends me a Telegram notification within seconds
+1. Customer asks for help.
+2. Website, form, phone, or chat captures the details.
+3. The business gets a useful summary.
+4. The customer gets a timely response.
+5. The next step is tracked.
 
-I can be anywhere and know instantly when a lead comes in.
+---
 
-## Who This Is For in Volusia County
+## Tools That Can Be Connected
 
-- **Service businesses** who miss calls while on jobs
-- **Restaurants** who can't always answer during rush
-- **Professional services** who want after-hours coverage
-- **Anyone** who's tired of playing phone tag
+BWS automation work may involve:
 
-## What It Costs for a Florida Small Business
+- Telnyx for AI voice
+- N8N for workflow glue
+- Airtable for lightweight lead tracking
+- Email and SMS
+- Telegram alerts
+- Google Sheets
+- HubSpot or GoHighLevel
+- Booking tools
+- Website forms
+- Third-party APIs
 
-Setup varies by complexity, typically $500-2,000.
+The stack depends on the business. A lawn service does not need the same system as a clinic, restaurant, resort, or multi-location brand.
 
-Monthly costs depend on usage (usually $50-200 for small businesses).
+---
 
-The math usually works out to: **cost of system < revenue from calls you would have missed**
+## Add It When the Business Is Ready
 
-[Let's discuss your automation needs →](/contact/)
+Automation can start as a small add-on and grow over time.
+
+One business may need a simple monthly follow-up workflow. Another may need booking, payments, CRM, reporting, and AI phone tied together. The goal is predictable growth, not surprise scope creep.
+
+{{< pricing-cta package="lead_machine" second="clean_slate" >}}
+
+---
+
+## Ready To Stop Losing the Easy Stuff?
+
+Send the current website, the tools you use, and the steps you keep doing by hand.
+
+[Request an automation review](/contact/) or call **[386-384-8445](tel:3863848445)**.

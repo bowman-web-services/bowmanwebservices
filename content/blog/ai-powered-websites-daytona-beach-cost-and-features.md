@@ -1,5 +1,5 @@
 ---
-title: "AI-Powered Websites for Daytona Beach Businesses: What It Costs and What It Does"
+title: "AI-Powered Websites for Daytona Beach"
 date: 2026-04-21T12:20:00-04:00
 lastmod: 2026-04-21T12:20:00-04:00
 draft: false

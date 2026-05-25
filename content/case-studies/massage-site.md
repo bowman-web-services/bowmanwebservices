@@ -8,41 +8,41 @@ chat_title: "Ask About This Case Study"
 chat_subtitle: "Questions about ranking a site with minimal investment? Ask below."
 chat_placeholder: "Ask about DaytonaBeachMassages.com..."
 chat_suggestions:
-  - "How did 5 pages rank in the top 3?"
-  - "What made the $12 domain work?"
-  - "What's the SEO strategy here?"
-  - "Can you replicate this for my business?"
-chat_context: "You are an AI assistant on a case study page for DaytonaBeachMassages.com, built by Bowman Web Services. Key facts:\n- 64,802 impressions, 911 clicks, $0 ad spend\n- Only 5 pages total — proof you don't need a massive site to rank\n- Domain cost: $12. Total investment: minimal\n- Ranking position #2.9 for core massage keywords in Daytona Beach area\n- AI phone agent powered by Telnyx handles calls\n- Setmore booking integration for online appointments\n- Hugo static site, Netlify hosting\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- Demonstrates that SEO success comes from strategy, not budget\n\nAnswer questions about minimal-investment SEO, local service business marketing. Keep answers concise. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
+ - "How did 5 pages rank in the top 3?"
+ - "What made the $12 domain work?"
+ - "What's the SEO strategy here?"
+ - "Can you replicate this for my business?"
+chat_context: "You are an AI assistant on a case study page for DaytonaBeachMassages.com, built by Bowman Web Services. Key facts:\n- 64,802 impressions, 911 clicks, $0 ad spend\n- Only 5 pages total proof you don't need a massive site to rank\n- Domain cost: $12. Total investment: minimal\n- Ranking position #2.9 for core massage keywords in Daytona Beach area\n- AI phone agent powered by Telnyx handles calls\n- Setmore booking integration for online appointments\n- Hugo static site, Netlify hosting\n- Built by Tom Bowman of Bowman Web Services LLC, Port Orange, Florida\n- Demonstrates that SEO success comes from strategy, not budget\n\nAnswer questions about minimal-investment SEO, local service business marketing. Keep answers concise. If asked about hiring BWS, direct them to call 386-384-8445 or email contact@bowmanwebservices.com."
 ---
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://bowmanwebservices.com/case-studies/massage-site/#article",
-      "headline": "Case Study: DaytonaBeachMassages.com",
-      "description": "A 5-page website ranking in the top 3 for competitive massage keywords. 64,802 impressions. $12 domain.",
-      "url": "https://bowmanwebservices.com/case-studies/massage-site/",
-      "datePublished": "2026-04-28",
-      "dateModified": "2026-04-28",
-      "author": {
-        "@id": "https://bowmanwebservices.com/#tom-bowman"
-      },
-      "publisher": {
-        "@id": "https://bowmanwebservices.com/#organization"
-      },
-      "isPartOf": {
-        "@id": "https://bowmanwebservices.com/#website"
-      },
-      "about": {
-        "@type": "Thing",
-        "name": "Digital Marketing Case Study"
-      },
-      "genre": "Case Study",
-      "inLanguage": "en-US"
-    }
-  ]
+ "@context": "https://schema.org",
+ "@graph": [
+ {
+ "@type": "Article",
+ "@id": "https://bowmanwebservices.com/case-studies/massage-site/#article",
+ "headline": "Case Study: DaytonaBeachMassages.com",
+ "description": "A 5-page website ranking in the top 3 for competitive massage keywords. 64,802 impressions. $12 domain.",
+ "url": "https://bowmanwebservices.com/case-studies/massage-site/",
+ "datePublished": "2026-04-28",
+ "dateModified": "2026-04-28",
+ "author": {
+ "@id": "https://bowmanwebservices.com/#tom-bowman"
+ },
+ "publisher": {
+ "@id": "https://bowmanwebservices.com/#organization"
+ },
+ "isPartOf": {
+ "@id": "https://bowmanwebservices.com/#website"
+ },
+ "about": {
+ "@type": "Thing",
+ "name": "Digital Marketing Case Study"
+ },
+ "genre": "Case Study",
+ "inLanguage": "en-US"
+ }
+ ]
 }
 </script>
 

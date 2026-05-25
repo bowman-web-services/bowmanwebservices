@@ -1,9 +1,9 @@
 ---
-title: "AI Front Desk for Hotels — How Florida Properties Handle After-Hours Calls"
+title: "AI Front Desk for Florida Hotels"
 date: 2026-05-01T11:30:00-04:00
 lastmod: 2026-05-01T11:30:00-04:00
 draft: false
-description: "An AI front desk answers every call your hotel misses — bookings, FAQs, after-hours requests — in English and Spanish. Here's how Florida properties are using it."
+description: "AI front desk systems for Florida hotels: after-hours calls, bookings, guest questions, and bilingual support."
 keywords:
   - AI front desk hotel
   - AI front desk Florida hotel
