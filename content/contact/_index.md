@@ -1,21 +1,21 @@
 ---
-title: "Contact"
-description: "Get in touch with Bowman Web Services. Free 30-minute strategy calls for hotels, resorts, regional brands, and local service businesses."
+title: "Contact Bowman Web Services"
+description: "Send your current website to Bowman Web Services for an honest review of WordPress rescue, AI phone systems, local SEO, and lead automation options."
 ---
 
 ## What Happens Next
 
-Once you hit Send, the message routes straight to my phone via Telegram alert and lands in my Airtable lead pipeline. I usually reply within 2-4 hours during business hours, and within 24 hours on weekends.
+Once you hit Send, the message routes straight to my phone and lands in my lead pipeline. I usually reply within a few hours during business hours, and within 24 hours on weekends.
 
-If your situation is urgent — site down, hacked, or you need a real conversation today — **call 386-384-8445 directly**. The same AI phone agent that runs DaytonaHandy answers my line, qualifies the call, and pages me immediately if it's something time-sensitive.
+If your situation is urgent - site down, hacked, domain problem, or you need a real conversation today - **call 386-384-8445 directly**. The same AI phone workflow I build for local businesses helps qualify the call and page me when it is time-sensitive.
 
 ## Who I Work With
 
-- **Hotels &amp; resorts** — independent properties, all-inclusives, and small chains looking to escape OTA dependency. [See the Resort Revenue Engine →](/services/hotels-resorts/)
-- **Regional service brands** — multi-location businesses competing across cities, counties, or states with the [Performance SEO pay-when-you-rank model](/services/performance-seo/)
-- **Local service businesses** — handymen, contractors, salons, professionals who want to dominate their city on Google
-- **Anyone stuck on WordPress** — if your site is slow, hacked, or eating your monthly hosting budget, the migration path is the same one that powers every property in [the portfolio](/portfolio/)
+- **Local service businesses** - handymen, contractors, lawn care, HVAC, plumbers, salons, clinics, and professionals that need calls and booked work.
+- **Anyone stuck on WordPress** - if your site is slow, hacked, plugin-heavy, or eating a monthly maintenance budget, the rescue path starts here.
+- **Regional service brands** - multi-location businesses competing across cities, counties, or states with the [Performance SEO pay-when-you-rank model](/services/performance-seo/).
+- **Hotels and resorts** - independent properties, all-inclusives, and small chains looking to escape OTA dependency. [See the resort marketing path](/services/hotels-resorts/).
 
 ## What I Don't Do
 
-I'm not the right person for big-agency retainer engagements, generic "social media management" packages, or anything that doesn't move a measurable number on your business. If that's what you need, I'll tell you on the strategy call and point you somewhere better.
+I'm not the right person for generic posting packages, vague branding retainers, or projects where nobody can define what a good lead is. If the best next move is smaller than a full rebuild or AI system, I will say that too.

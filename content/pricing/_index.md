@@ -1,13 +1,13 @@
 ---
-title: "Pricing"
-description: "Transparent pricing for Bowman Web Services - Clean Slate WordPress escapes, Lead Machine AI and SEO systems, resort marketing, and custom growth work."
+title: "Pricing for Website Rescue, AI Phone, and Local Growth"
+description: "Transparent Bowman Web Services pricing for WordPress rescue, static website rebuilds, AI phone systems, local SEO, lead automation, and custom growth work."
 draft: false
-hero_subtitle: "Real numbers, flexible scope, and no surprise website fees."
+hero_subtitle: "Start with the right foundation, then add only the growth systems the business needs."
 ---
 
 The pricing here is the public starting point. The final recommendation depends on the business, the current website, and which systems need to work together.
 
-A simple local business may need a WordPress escape, AI phone answering, and basic follow-up. Another business may need booking, menus, CRM, ads, content, citations, or custom API work. The goal is to keep the monthly plan practical and predictable instead of selling the same package to everyone.
+The front-door offer is simple: if the monthly plan qualifies, the static website rebuild can be included or heavily discounted. From there, the plan may add AI phone answering, local SEO, content, citations, CRM, booking, ads, or custom integrations depending on what will actually help the business.
 
 Not sure where you fit? [Send the current website](/contact/) and I will tell you straight.
 
@@ -24,7 +24,7 @@ Not sure where you fit? [Send the current website](/contact/) and I will tell yo
 </div>
 <div class="card">
 <h3>Mega Local Growth</h3>
-<p>For markets worth taking over: content depth, citations, GBP, local pages, automation, proof, and campaign pages in one bigger push.</p>
+<p>For markets worth taking over: content depth, citations, Google Business Profile, local pages, automation, proof, and campaign pages in one bigger push.</p>
 <a href="/pricing/lead-machine/">See Lead Machine -></a>
 </div>
 </div>
@@ -91,6 +91,6 @@ There is no online checkout. Everything starts with a real conversation so the s
 
 **Call:** [386-384-8445](tel:3863848445)  
 **Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)  
-**Or:** [Book a free strategy call](/contact/)
+**Or:** [send the current website for review](/contact/)
 
 No pressure. If a package is not right for you, I will say so and suggest what is.
