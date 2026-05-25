@@ -159,4 +159,4 @@ If you're missing calls and losing leads to voicemail, this is a same-week fix. 
 - [AI-Powered Sales Call Analysis](/ai-powered-sales-call-analysis/)
 - [Lead Generation Services](/services/lead-generation/)
 - [CRM Automation](/services/crm-automation/)
-- [Performance-Based SEO: What It Is and Who Actually Offers It](/performance-based-seo-companies/)
+- [Performance-Based SEO: What It Is and Who Actually Offers It](/blog/performance-based-seo-companies/)

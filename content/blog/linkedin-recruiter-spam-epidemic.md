@@ -186,4 +186,4 @@ If you have received similar outreach, document it. File a BBB complaint. Report
 
 *Read the full documented exhibit file: [AllegedFraud.com/linkedin-recruiter-spam](https://allegedfraud.com/linkedin-recruiter-spam/)*
 
-*[Contact Bowman Web Services](https://bowmanwebservices.com/contact/) | [Portfolio](https://bowmanwebservices.com/portfolio/) | [Hire Tom](https://bowmanwebservices.com/hire-me/)*
+*[Contact Bowman Web Services](https://bowmanwebservices.com/contact/) | [Portfolio](https://bowmanwebservices.com/portfolio/) | [Hire Tom](https://bowmanwebservices.com/contact/)*
