@@ -496,6 +496,150 @@
     "ctaTitle" "Want fewer leads disappearing after they arrive?"
     "ctaText" "Send the current lead sources and what happens after someone contacts you."
   }}
+{{ else if eq $type "social-media-setup" }}
+  {{ $data = dict
+    "eyebrow" "Social footprint"
+    "title" "Look like the same real business everywhere customers check."
+    "lede" "Professional profile setup, branding, links, starter posts, and trust signals for businesses that need a credible footprint without pretending every company needs a giant social retainer."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my profiles"
+    "secondaryHref" "/services/reputation-management/"
+    "secondaryText" "Build public proof"
+    "visual" "website"
+    "metric1" "Clean"
+    "metric1Label" "profile setup"
+    "metric2" "Same"
+    "metric2Label" "brand and links"
+    "metric3" "Trust"
+    "metric3Label" "before the call"
+    "proofs" (slice
+      (dict "k" "Claim" "v" "Profiles are claimed, cleaned up, created, or connected where they matter.")
+      (dict "k" "Match" "v" "Logo, cover images, descriptions, contact info, links, and service areas match the website.")
+      (dict "k" "Signal" "v" "Customers and Google see a consistent business footprint instead of abandoned pages.")
+      (dict "k" "Connect" "v" "Profiles point back to the website, offers, contact paths, and proof."))
+    "steps" (slice
+      (dict "t" "Pick the right platforms" "d" "We choose the profiles that matter for the business instead of chasing every network.")
+      (dict "t" "Clean up the footprint" "d" "Branding, descriptions, links, contact info, photos, and calls to action are aligned.")
+      (dict "t" "Create a starter system" "d" "Pinned posts, simple prompts, share previews, and website links give the business a practical base."))
+    "bad" (slice "Half-built social pages" "Wrong links or old phone numbers" "Abandoned profiles" "Vanity posting with no lead path")
+    "good" (slice "Consistent business identity" "Profiles connected to the site" "Starter content structure" "Trust signals that support conversion")
+    "fitGood" "Businesses launching, rebuilding, rebranding, or cleaning up a messy footprint before pushing SEO, ads, reputation, or AI lead capture."
+    "fitBad" "Businesses expecting daily social management, influencer campaigns, or full creative production without a separate content scope."
+    "deliverables" (slice
+      (dict "t" "Profile inventory" "d" "Existing profiles, access, ownership, branding, links, and consistency are reviewed.")
+      (dict "t" "Brand cleanup" "d" "Logos, cover images, descriptions, services, hours, contact info, and URLs are aligned.")
+      (dict "t" "Platform setup" "d" "Facebook, Instagram, LinkedIn, Yelp, YouTube, TikTok, Pinterest, or other profiles are handled when relevant.")
+      (dict "t" "Starter posts" "d" "Pinned posts, launch posts, proof posts, or simple prompts give the profiles a professional base.")
+      (dict "t" "Website connection" "d" "Social links, share previews, contact paths, and tracking connect back to the main website.")
+      (dict "t" "Next-step plan" "d" "The business can decide whether ongoing content, paid social, or a light maintenance rhythm makes sense."))
+    "cases" (slice
+      (dict "t" "Website rebuilds" "d" "A new site feels stronger when the outside profiles match it.")
+      (dict "t" "Local SEO" "d" "Consistent name, address, phone, links, and services support trust signals.")
+      (dict "t" "Reputation" "d" "Profiles give customers another place to validate reviews, photos, and proof.")
+      (dict "t" "New offers" "d" "Social profiles can point visitors to specials, pricing, case studies, and contact paths."))
+    "faq" (slice
+      (dict "q" "Do I need every platform?" "a" "No. Most businesses need the right profiles cleaned up, not a scattered presence everywhere.")
+      (dict "q" "Is this ongoing social media management?" "a" "No. This is setup and foundation work. Ongoing social is scoped separately when it makes business sense.")
+      (dict "q" "Can you fix old profiles?" "a" "Often yes, depending on access. Profile recovery or ownership issues are reviewed before promising the path."))
+    "ctaTitle" "Want the outside footprint to match the new website?"
+    "ctaText" "Send the current site and social links. I will tell you what needs cleanup first."
+  }}
+{{ else if eq $type "onsite-setup" }}
+  {{ $data = dict
+    "eyebrow" "BWS Onsite"
+    "title" "When remote setup is not enough, install the system in the room."
+    "lede" "On-location setup, training, account cleanup, phone testing, CRM workflow, booking, automation, and launch support for businesses that need the system made real with the team present."
+    "primaryHref" "/contact/?subject=Onsite%20Setup%20Quote"
+    "primaryText" "Request onsite scope"
+    "secondaryHref" "/services/growth-partnership/"
+    "secondaryText" "See Growth Partner"
+    "visual" "map"
+    "metric1" "1-3"
+    "metric1Label" "day sprint options"
+    "metric2" "Team"
+    "metric2Label" "trained live"
+    "metric3" "Done"
+    "metric3Label" "accounts connected"
+    "proofs" (slice
+      (dict "k" "Install" "v" "The system gets connected with the owner, staff, devices, accounts, and workflows present.")
+      (dict "k" "Train" "v" "The team learns the process in the real environment instead of another abstract screen share.")
+      (dict "k" "Test" "v" "Phone, forms, CRM, booking, alerts, and handoffs can be tested in context.")
+      (dict "k" "Own" "v" "Accounts, numbers, workflows, content, and site assets are set up with clear ownership."))
+    "steps" (slice
+      (dict "t" "Scope the visit" "d" "We define what must be installed, who needs to be present, and what accounts or access are required.")
+      (dict "t" "Run the onsite sprint" "d" "Website, AI phone, CRM, booking, automation, content, local SEO, and training work happen in a focused block.")
+      (dict "t" "Leave an operating rhythm" "d" "The business leaves with procedures, ownership clarity, and a practical next-step plan."))
+    "bad" (slice "Endless screen shares" "Accounts nobody can access" "Tools installed but unused" "No staff training")
+    "good" (slice "Hands-on setup" "Real workflow testing" "Team training" "Ownership and next steps clear")
+    "fitGood" "Local businesses, small teams, hospitality operators, or operationally messy environments where the setup only becomes real when people and tools are in the same room."
+    "fitBad" "Simple remote installs, businesses not ready to gather access, or teams that do not want to commit staff time during the visit."
+    "deliverables" (slice
+      (dict "t" "Pre-visit scope" "d" "Goals, accounts, tools, team members, schedule, and travel details are confirmed before booking.")
+      (dict "t" "System setup" "d" "Website, AI phone, CRM, forms, booking, notifications, and automation can be installed or tuned.")
+      (dict "t" "Access cleanup" "d" "Logins, ownership, managers, recovery paths, and account roles are organized.")
+      (dict "t" "Live testing" "d" "Calls, forms, alerts, bookings, and handoffs are tested with the people who use them.")
+      (dict "t" "Team training" "d" "Owners and staff learn the daily process, not just the tool names.")
+      (dict "t" "Operating notes" "d" "The business gets a practical runbook for what happens next."))
+    "cases" (slice
+      (dict "t" "AI phone launches" "d" "Live testing helps catch call routing and staff handoff issues quickly.")
+      (dict "t" "CRM adoption" "d" "Pipelines work better when the team understands the stages and reminders.")
+      (dict "t" "Website launches" "d" "DNS, forms, contact paths, and proof can be checked with the owner present.")
+      (dict "t" "Growth Partner" "d" "Onsite work can be a focused installation or part of a deeper operating relationship."))
+    "faq" (slice
+      (dict "q" "Do you travel anywhere?" "a" "Onsite is selective and quoted case by case. Travel, lodging, transportation, meals, and day rate are scoped before booking.")
+      (dict "q" "Can one day be enough?" "a" "For focused setup, yes. Deeper builds or staff training may need two to three days or a custom scope.")
+      (dict "q" "What should be ready before onsite?" "a" "Account access, decision makers, staff availability, current tools, and the priority workflow need to be ready."))
+    "ctaTitle" "Need the system installed with the team present?"
+    "ctaText" "Send the business, location, tools, and what needs to be working by the end of the visit."
+  }}
+{{ else if eq $type "growth-partnership" }}
+  {{ $data = dict
+    "eyebrow" "Growth Partner"
+    "title" "For businesses that need an operator, not another vendor."
+    "lede" "Selective fractional CMO and long-term growth partnership for companies where website, SEO, content, AI, automation, ads, and follow-up need one accountable operator tying them together."
+    "primaryHref" "/contact/?subject=Growth%20Partner%20Application"
+    "primaryText" "Apply for partnership"
+    "secondaryHref" "/case-studies/sandos-promo/"
+    "secondaryText" "See proof model"
+    "visual" "website"
+    "metric1" "12-24"
+    "metric1Label" "month horizon"
+    "metric2" "One"
+    "metric2Label" "growth operator"
+    "metric3" "Shared"
+    "metric3Label" "upside possible"
+    "proofs" (slice
+      (dict "k" "Own" "v" "The growth function is treated as one operating system, not a list of vendor tasks.")
+      (dict "k" "Build" "v" "Website, SEO, content, AI phone, CRM, automation, reporting, and offers move together.")
+      (dict "k" "Measure" "v" "Strategy and execution stay connected through the numbers that matter.")
+      (dict "k" "Compound" "v" "The engagement lasts long enough for brand, search, content, and systems to build value."))
+    "steps" (slice
+      (dict "t" "Qualify the opportunity" "d" "We look at revenue stage, market, owner fit, bottlenecks, economics, and whether BWS can create real leverage.")
+      (dict "t" "Define the operating role" "d" "Monthly scope, responsibilities, reporting, channels, systems, and decision rights are clarified.")
+      (dict "t" "Build and adjust" "d" "We plan, ship, measure, tune, and keep pushing the growth system forward over time."))
+    "bad" (slice "Task-only vendor relationship" "Channel silos" "Short-term campaign thinking" "No accountability for the whole system")
+    "good" (slice "Operator-level ownership" "Full growth stack" "Long-term compounding" "Fee plus upside possible")
+    "fitGood" "Established businesses with real revenue, a meaningful growth bottleneck, and owners who want an accountable operator tied to the outcome."
+    "fitBad" "Pre-revenue ideas looking for a cofounder, owners who only want task execution, or businesses where BWS cannot add real operator judgment."
+    "deliverables" (slice
+      (dict "t" "Opportunity review" "d" "Market, revenue stage, current systems, bottlenecks, proof, search demand, and upside are reviewed.")
+      (dict "t" "Growth operating plan" "d" "Website, SEO, content, AI, automation, CRM, reporting, and offer priorities are sequenced.")
+      (dict "t" "Execution rhythm" "d" "The relationship has shipping cadence, measurement, review, and adjustment.")
+      (dict "t" "Stack leadership" "d" "The BWS stack comes with the role: site, phone, content, lead capture, CRM, and automation.")
+      (dict "t" "Reporting" "d" "Useful numbers guide decisions instead of status theater.")
+      (dict "t" "Partnership structure" "d" "Monthly fee, performance upside, or equity-style participation can be discussed when appropriate."))
+    "cases" (slice
+      (dict "t" "SandosPromo.com" "d" "Long-running resort promotion engine with organic search, bilingual content, video, AI phone, automation, and partner-side follow-up.")
+      (dict "t" "VacationClubPromo.com" "d" "Large SEO content architecture built for a multi-resort, long-game organic strategy.")
+      (dict "t" "BWS stack" "d" "The same tools used across the site become a repeatable operating model.")
+      (dict "t" "Selective fit" "d" "This is intentionally not for every business. The economics and relationship have to make sense."))
+    "faq" (slice
+      (dict "q" "Is this a normal retainer?" "a" "No. It is deeper and more selective than a task retainer because the role touches strategy and execution.")
+      (dict "q" "How long does it last?" "a" "Meaningful growth partnerships usually need a 12 to 24 month horizon because SEO, brand, content, and systems compound.")
+      (dict "q" "Can compensation include upside?" "a" "Possibly. Monthly fee plus performance upside or equity-style participation depends on stage, scope, risk, and opportunity."))
+    "ctaTitle" "Think the growth function needs an operator?"
+    "ctaText" "Send the business, current stage, bottleneck, and why partnership beats a normal package."
+  }}
 {{ else }}
   {{ $data = dict
     "eyebrow" "Local SEO"
