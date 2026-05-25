@@ -1,0 +1,389 @@
+<style>
+  .seo-showcase {
+    width: min(1120px, calc(100vw - 2rem));
+    margin: 0 auto 2.75rem;
+    font-family: var(--font-body);
+  }
+  .seo-showcase * { box-sizing: border-box; }
+  .seo-showcase a { text-decoration: none; }
+  .seo-showcase__hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr);
+    gap: 2rem;
+    align-items: center;
+    background:
+      radial-gradient(circle at 82% 18%, rgba(245, 189, 31, .18), transparent 28%),
+      linear-gradient(135deg, #0b1728 0%, #132235 50%, #102a43 100%);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 8px;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    box-shadow: 0 22px 60px rgba(11, 23, 40, .22);
+    overflow: hidden;
+  }
+  .seo-showcase__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    color: #f5bd1f;
+    font-size: .78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin: 0 0 .85rem;
+  }
+  .seo-showcase__eyebrow::before {
+    content: "";
+    width: 26px;
+    height: 2px;
+    background: #f5bd1f;
+  }
+  .seo-showcase__title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 5vw, 4.4rem);
+    line-height: .96;
+    margin: 0 0 1rem;
+    color: #fff;
+    letter-spacing: 0;
+  }
+  .seo-showcase__lede {
+    color: rgba(255,255,255,.82);
+    font-size: clamp(1rem, 1.6vw, 1.16rem);
+    line-height: 1.65;
+    max-width: 58ch;
+    margin: 0 0 1.35rem;
+  }
+  .seo-showcase__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: 1.25rem;
+  }
+  .seo-showcase__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: .75rem 1rem;
+    border-radius: 7px;
+    font-weight: 800;
+    line-height: 1.1;
+  }
+  .seo-showcase__btn--primary {
+    background: #f5bd1f;
+    color: #122033;
+  }
+  .seo-showcase__btn--ghost {
+    border: 1px solid rgba(255,255,255,.24);
+    color: #fff;
+    background: rgba(255,255,255,.06);
+  }
+  .seo-showcase__dash {
+    background: rgba(255,255,255,.96);
+    color: #102033;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 24px 70px rgba(0,0,0,.32);
+  }
+  .seo-showcase__dash-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: .85rem;
+    border-bottom: 1px solid #e5edf5;
+  }
+  .seo-showcase__dots { display: flex; gap: .35rem; }
+  .seo-showcase__dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #d9e2ec;
+  }
+  .seo-showcase__dash-label {
+    font-size: .74rem;
+    color: #627386;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .seo-showcase__chart {
+    position: relative;
+    height: 174px;
+    margin: 1rem 0;
+    border-left: 1px solid #dbe6f0;
+    border-bottom: 1px solid #dbe6f0;
+    background:
+      linear-gradient(to top, rgba(15, 116, 188, .08), transparent),
+      repeating-linear-gradient(to top, transparent 0, transparent 42px, #eef4f9 43px);
+  }
+  .seo-showcase__bar {
+    position: absolute;
+    bottom: 0;
+    width: 11%;
+    border-radius: 6px 6px 0 0;
+    background: linear-gradient(180deg, #f5bd1f, #f59e0b);
+  }
+  .seo-showcase__bar:nth-child(1) { left: 6%; height: 34%; }
+  .seo-showcase__bar:nth-child(2) { left: 23%; height: 47%; }
+  .seo-showcase__bar:nth-child(3) { left: 40%; height: 59%; }
+  .seo-showcase__bar:nth-child(4) { left: 57%; height: 78%; }
+  .seo-showcase__bar:nth-child(5) { left: 74%; height: 92%; }
+  .seo-showcase__line {
+    position: absolute;
+    inset: 24px 22px 34px 22px;
+    border-bottom: 4px solid #2563eb;
+    transform: skewY(-12deg);
+    transform-origin: left bottom;
+    opacity: .85;
+  }
+  .seo-showcase__metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: .65rem;
+  }
+  .seo-showcase__metric {
+    background: #f6f9fc;
+    border: 1px solid #e5edf5;
+    border-radius: 7px;
+    padding: .75rem;
+  }
+  .seo-showcase__metric strong {
+    display: block;
+    color: #102033;
+    font-size: 1.12rem;
+    line-height: 1;
+  }
+  .seo-showcase__metric span {
+    display: block;
+    color: #627386;
+    font-size: .76rem;
+    margin-top: .35rem;
+  }
+  .seo-showcase__band {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: .9rem;
+    margin: 1rem 0 2.25rem;
+  }
+  .seo-showcase__proof,
+  .seo-showcase__step {
+    border: 1px solid #dbe6f0;
+    background: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+  }
+  .seo-showcase__proof strong {
+    display: block;
+    color: #0f2744;
+    font-size: 1.55rem;
+    line-height: 1;
+    margin-bottom: .45rem;
+  }
+  .seo-showcase__proof span,
+  .seo-showcase__step p {
+    color: #5b6b7b;
+    font-size: .9rem;
+    line-height: 1.45;
+    margin: 0;
+  }
+  .seo-showcase__section {
+    margin: 2.25rem 0;
+  }
+  .seo-showcase__section h2 {
+    font-family: var(--font-heading);
+    color: #102033;
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    line-height: 1.05;
+    margin: 0 0 1rem;
+  }
+  .seo-showcase__steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+  .seo-showcase__step b {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #102033;
+    color: #f5bd1f;
+    margin-bottom: .85rem;
+  }
+  .seo-showcase__step h3 {
+    font-family: var(--font-body);
+    color: #102033;
+    font-size: 1.05rem;
+    margin: 0 0 .4rem;
+  }
+  .seo-showcase__compare {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  .seo-showcase__compare div {
+    border-radius: 8px;
+    padding: 1rem;
+    border: 1px solid #dbe6f0;
+  }
+  .seo-showcase__compare h3 {
+    font-size: .92rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    margin: 0 0 .65rem;
+  }
+  .seo-showcase__compare ul {
+    margin: 0;
+    padding-left: 1.15rem;
+  }
+  .seo-showcase__compare li {
+    margin: .45rem 0;
+  }
+  .seo-showcase__bad { background: #fff7f7; }
+  .seo-showcase__good { background: #f4fbf7; }
+  .seo-showcase__cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background: #f5bd1f;
+    color: #102033;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin: 2rem 0;
+  }
+  .seo-showcase__cta strong {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: .25rem;
+  }
+  .seo-showcase__cta span {
+    color: rgba(16,32,51,.78);
+  }
+  .seo-showcase__cta a {
+    background: #102033;
+    color: #fff;
+    border-radius: 7px;
+    padding: .8rem 1rem;
+    font-weight: 800;
+  }
+  @media (max-width: 860px) {
+    .seo-showcase__hero,
+    .seo-showcase__band,
+    .seo-showcase__steps,
+    .seo-showcase__compare {
+      grid-template-columns: 1fr;
+    }
+    .seo-showcase__dash {
+      order: -1;
+    }
+  }
+  @media (max-width: 520px) {
+    .seo-showcase {
+      width: min(100%, calc(100vw - 1rem));
+    }
+    .seo-showcase__metrics {
+      grid-template-columns: 1fr;
+    }
+    .seo-showcase__hero {
+      padding: 1rem;
+    }
+  }
+</style>
+
+<div class="seo-showcase" aria-label="Performance SEO visual overview">
+  <section class="seo-showcase__hero">
+    <div>
+      <p class="seo-showcase__eyebrow">Performance SEO system</p>
+      <h2 class="seo-showcase__title">Pay when the search work earns it.</h2>
+      <p class="seo-showcase__lede">A more grown-up SEO offer: target the right city and service terms, track the proof in Google Search Console, and tie the ongoing fee to rankings or qualified leads instead of vague monthly activity.</p>
+      <div class="seo-showcase__actions">
+        <a class="seo-showcase__btn seo-showcase__btn--primary" href="/contact/">Talk through your market</a>
+        <a class="seo-showcase__btn seo-showcase__btn--ghost" href="/pricing/">See pricing paths</a>
+      </div>
+    </div>
+    <div class="seo-showcase__dash" aria-label="Search performance dashboard illustration">
+      <div class="seo-showcase__dash-top">
+        <div class="seo-showcase__dots"><span></span><span></span><span></span></div>
+        <div class="seo-showcase__dash-label">Verified organic growth</div>
+      </div>
+      <div class="seo-showcase__chart">
+        <span class="seo-showcase__bar"></span>
+        <span class="seo-showcase__bar"></span>
+        <span class="seo-showcase__bar"></span>
+        <span class="seo-showcase__bar"></span>
+        <span class="seo-showcase__bar"></span>
+        <span class="seo-showcase__line"></span>
+      </div>
+      <div class="seo-showcase__metrics">
+        <div class="seo-showcase__metric"><strong>749K+</strong><span>verified impressions</span></div>
+        <div class="seo-showcase__metric"><strong>$0</strong><span>paid ad spend</span></div>
+        <div class="seo-showcase__metric"><strong>15+</strong><span>ranked properties</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="seo-showcase__band">
+    <div class="seo-showcase__proof"><strong>Rank</strong><span>Target terms are agreed on before the work starts.</span></div>
+    <div class="seo-showcase__proof"><strong>Prove</strong><span>Search Console and lead data become the scoreboard.</span></div>
+    <div class="seo-showcase__proof"><strong>Own</strong><span>Your website, content, number, and rankings stay yours.</span></div>
+    <div class="seo-showcase__proof"><strong>Grow</strong><span>Once a page works, we build the next page around the next service.</span></div>
+  </div>
+
+  <section class="seo-showcase__section">
+    <h2>The page has to feel like a system, not a wall of text.</h2>
+    <div class="seo-showcase__steps">
+      <div class="seo-showcase__step">
+        <b>1</b>
+        <h3>Map the money terms</h3>
+        <p>Choose service and city keywords where ranking can turn into calls, forms, and revenue.</p>
+      </div>
+      <div class="seo-showcase__step">
+        <b>2</b>
+        <h3>Build the proof assets</h3>
+        <p>Fast pages, local content, schema, GBP signals, citations, and call tracking all support the same target.</p>
+      </div>
+      <div class="seo-showcase__step">
+        <b>3</b>
+        <h3>Pay on verified movement</h3>
+        <p>Rankings and qualified leads are checked against the agreed scoreboard, not a decorative report.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-showcase__section">
+    <h2>What we are trying to signal visually.</h2>
+    <div class="seo-showcase__compare">
+      <div class="seo-showcase__bad">
+        <h3>Old agency feel</h3>
+        <ul>
+          <li>Long pages with no rhythm</li>
+          <li>Generic promises</li>
+          <li>Reports instead of proof</li>
+          <li>No clear next step</li>
+        </ul>
+      </div>
+      <div class="seo-showcase__good">
+        <h3>BWS direction</h3>
+        <ul>
+          <li>Visual proof and scannable sections</li>
+          <li>Clear fit and pricing logic</li>
+          <li>Ownership and accountability</li>
+          <li>Contact paths throughout the page</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="seo-showcase__cta">
+    <div>
+      <strong>Want this model for your market?</strong>
+      <span>We can look at your city, services, and current rankings before deciding whether performance pricing makes sense.</span>
+    </div>
+    <a href="/contact/">Start the review</a>
+  </div>
+</div>

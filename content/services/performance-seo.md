@@ -81,6 +81,8 @@ keywords:
 }
 </script>
 
+{{< performance-seo-showcase >}}
+
 <div style="overflow:hidden;margin-bottom:1.5rem;">
 <figure style="float:right;width:380px;max-width:45%;margin:0 0 1rem 2rem;cursor:pointer;" onclick="document.getElementById('perf-video-modal').style.display='flex'">
   <div style="position:relative;">
