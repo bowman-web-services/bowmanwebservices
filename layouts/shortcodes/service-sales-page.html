@@ -49,6 +49,54 @@
     "ctaTitle" "Ready for a site that feels like a real business asset?"
     "ctaText" "Bring the current URL, the services you want to sell, and the cities you want to win."
   }}
+{{ else if eq $type "website-rescue" }}
+  {{ $data = dict
+    "eyebrow" "WordPress escape"
+    "title" "Trade the maintenance bill for a faster site that can grow."
+    "lede" "A clean rebuild path for business owners stuck with plugin bloat, slow hosting, surprise fees, and a website that still is not producing leads."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my old site"
+    "secondaryHref" "/pricing/"
+    "secondaryText" "See rescue pricing"
+    "visual" "website"
+    "metric1" "10"
+    "metric1Label" "page or blog starter"
+    "metric2" "0"
+    "metric2Label" "plugin treadmill"
+    "metric3" "Preview"
+    "metric3Label" "before DNS cutover"
+    "proofs" (slice
+      (dict "k" "Escape" "v" "Move away from fragile WordPress maintenance, bloated plugins, and unclear ownership.")
+      (dict "k" "Rebuild" "v" "Keep what has value, rewrite what is weak, and redirect old URLs carefully.")
+      (dict "k" "Connect" "v" "Calls, forms, AI phone, booking, email, and CRM can feed one lead path.")
+      (dict "k" "Grow" "v" "The monthly plan can add local SEO, content, citations, automation, and ads when the business is ready."))
+    "steps" (slice
+      (dict "t" "Audit the current mess" "d" "We check pages, search value, plugins, hosting, forms, email, analytics, and anything the business actually depends on.")
+      (dict "t" "Rebuild the foundation" "d" "The public site moves to a faster Hugo and Netlify setup with clean pages, schema, redirects, and tracking.")
+      (dict "t" "Add the growth layer" "d" "AI phone, blog content, citations, GBP, automations, or specialty integrations get scoped around the business model."))
+    "bad" (slice "Monthly maintenance with no leads" "Plugin updates and security anxiety" "Slow pages and bloated themes" "Mystery fees when anything changes")
+    "good" (slice "Static speed and cleaner ownership" "Preview site before launch" "Redirects and SEO preserved" "Monthly plan tied to real growth work")
+    "fitGood" "Small businesses paying for WordPress upkeep, local service companies that need calls, and owners who want one practical system instead of a pile of disconnected tools."
+    "fitBad" "Sites that need a full custom software rebuild before launch, ecommerce catalogs with complex inventory, or owners who want to keep editing inside WordPress every day."
+    "deliverables" (slice
+      (dict "t" "Current-site review" "d" "Pages, plugins, forms, hosting, analytics, Search Console, and hidden dependencies get checked before promises are made.")
+      (dict "t" "Static rebuild" "d" "A faster Hugo and Netlify site with responsive layouts, clean content, schema, sitemap, and launch controls.")
+      (dict "t" "Redirect plan" "d" "Useful old URLs are preserved or redirected so existing search value is not thrown away.")
+      (dict "t" "Lead paths" "d" "Calls, contact forms, quote requests, booking links, and AI intake can support the same follow-up process.")
+      (dict "t" "Content launch pack" "d" "Qualifying plans can include core pages or a 10-post local SEO starter batch.")
+      (dict "t" "Monthly roadmap" "d" "Citations, GBP, blogging, AI phone, automation, ads, and specialty rebuilds get prioritized by impact."))
+    "cases" (slice
+      (dict "t" "BowmanWebServices.com" "d" "The same stack is being used here: fast static pages, proof, offers, and system-based sales paths.")
+      (dict "t" "DaytonaHandy.com" "d" "Local service site structure built around calls, service areas, and organic demand.")
+      (dict "t" "VacationClubPromo.com" "d" "A larger static content system showing how deep SEO architecture can grow without WordPress bloat.")
+      (dict "t" "Support domains" "d" "Local AI domains route authority back to the main BWS brand instead of becoming messy duplicate sites."))
+    "faq" (slice
+      (dict "q" "Is the rebuild really free?" "a" "For qualifying monthly plans, the rebuild can be included or heavily discounted. The exact scope depends on the site and business needs.")
+      (dict "q" "What if my WordPress site uses plugins?" "a" "Simple features may be replaced quickly. Booking, payments, menus, CRM, or specialty workflows are reviewed and scoped separately.")
+      (dict "q" "Can email move too?" "a" "Email is reviewed during planning. Some businesses only need forwarding, while others need a mailbox provider or a separate setup path."))
+    "ctaTitle" "Want to know what can be rescued and what should be rebuilt?"
+    "ctaText" "Send the current URL and the business type. I will separate the quick wins from the custom work."
+  }}
 {{ else if eq $type "ai-voice" }}
   {{ $data = dict
     "eyebrow" "AI voice systems"
@@ -65,6 +113,11 @@
     "metric2Label" "real call-volume example"
     "metric3" "EN/ES"
     "metric3Label" "available when needed"
+    "bubbles" (slice
+      "Thanks for calling. What service do you need?"
+      "AC repair. Today if possible."
+      "Got it. What city are you in?"
+      "Port Orange.")
     "proofs" (slice
       (dict "k" "Answer" "v" "The caller gets a real response instead of voicemail.")
       (dict "k" "Qualify" "v" "Budget, timeline, service type, and location can be captured automatically.")
@@ -96,6 +149,107 @@
       (dict "q" "Is it included in Lead Machine?" "a" "Yes, AI voice is part of the Lead Machine direction when the business needs phone capture."))
     "ctaTitle" "Want to hear what your business could sound like?"
     "ctaText" "Send the services you offer, your service area, and the calls you keep missing."
+  }}
+{{ else if eq $type "ai-chat" }}
+  {{ $data = dict
+    "eyebrow" "AI chat and messaging"
+    "title" "Give website visitors an answer before they disappear."
+    "lede" "AI chat for service questions, lead capture, booking paths, and human handoff. Built as part of the same lead system as the website, phone, forms, and follow-up."
+    "primaryHref" "/contact/"
+    "primaryText" "Plan my chat flow"
+    "secondaryHref" "/services/ai-voice-systems/"
+    "secondaryText" "Pair with AI voice"
+    "visual" "phone"
+    "metric1" "24/7"
+    "metric1Label" "instant answers"
+    "metric2" "5+"
+    "metric2Label" "handoff paths"
+    "metric3" "Lead"
+    "metric3Label" "summary-ready"
+    "bubbles" (slice
+      "Do you service Port Orange?"
+      "Yes. What do you need help with?"
+      "I need a quote this week."
+      "Great. I can collect the details.")
+    "proofs" (slice
+      (dict "k" "Answer" "v" "Visitors get help with services, pricing ranges, areas, hours, booking, and next steps.")
+      (dict "k" "Capture" "v" "Name, contact info, need, location, timeline, and budget can be collected before handoff.")
+      (dict "k" "Route" "v" "Qualified leads can move to email, SMS, CRM, calendar, or a human follow-up.")
+      (dict "k" "Learn" "v" "Real questions reveal what the website needs to explain better."))
+    "steps" (slice
+      (dict "t" "Map the questions" "d" "We collect the questions customers ask before they call, book, or request a quote.")
+      (dict "t" "Build the chat brain" "d" "Services, policies, areas, pricing ranges, objections, and handoff rules become the response system.")
+      (dict "t" "Connect the lead path" "d" "The chat sends useful summaries to the business instead of leaving raw conversations buried in a dashboard."))
+    "bad" (slice "Visitors hunt for answers" "Generic chatbot scripts" "Raw transcripts nobody reads" "Leads vanish after hours")
+    "good" (slice "Clear instant answers" "Structured lead capture" "Useful summaries" "Chat, forms, and phone aligned")
+    "fitGood" "Service businesses, clinics, restaurants, hospitality sites, and appointment-based businesses that answer the same questions repeatedly."
+    "fitBad" "Sensitive professional intake without review, complex support desks, or businesses that need every answer approved live."
+    "deliverables" (slice
+      (dict "t" "Question map" "d" "A practical list of visitor questions, objections, lead details, and handoff rules.")
+      (dict "t" "Chat copy and logic" "d" "A conversational response path that sounds like the business instead of a novelty bot.")
+      (dict "t" "Lead capture" "d" "Name, phone, email, service need, city, timeline, and notes captured when appropriate.")
+      (dict "t" "Human handoff" "d" "When a real person is needed, the business receives a clean summary with next steps.")
+      (dict "t" "Channel planning" "d" "Website chat can later connect with SMS, Facebook, Instagram, WhatsApp, or CRM workflows.")
+      (dict "t" "Tuning loop" "d" "Visitor questions become a roadmap for better pages, FAQs, offers, and automations."))
+    "cases" (slice
+      (dict "t" "Lead Machine stack" "d" "Chat works best when it is part of the site, phone, forms, and follow-up system.")
+      (dict "t" "Local service pages" "d" "Trade-specific pages give the chat better answers and better conversion context.")
+      (dict "t" "Resort inquiries" "d" "Travel and vacation club visitors can be routed by property, dates, language, and offer fit.")
+      (dict "t" "Automation layer" "d" "Chat summaries can trigger alerts, sheets, CRMs, email, or follow-up sequences."))
+    "faq" (slice
+      (dict "q" "Is this a support chatbot?" "a" "No. The first goal is lead capture and useful answers, not replacing a full support department.")
+      (dict "q" "Can it hand off to a person?" "a" "Yes. The handoff can be email, text, CRM, calendar, or a simple instruction to call.")
+      (dict "q" "Can it work with AI voice?" "a" "Yes. The strongest setup lets visitors choose chat, phone, form, or booking without losing context."))
+    "ctaTitle" "Want the site to answer the easy questions for you?"
+    "ctaText" "Send the questions customers ask most and where you want new leads to go."
+  }}
+{{ else if eq $type "ai-automation" }}
+  {{ $data = dict
+    "eyebrow" "AI automation"
+    "title" "Stop letting good leads die in the handoff."
+    "lede" "Simple automations for lead alerts, follow-up, CRM updates, reminders, review requests, and reports. Start small, then connect more when the business is ready."
+    "primaryHref" "/contact/"
+    "primaryText" "Find my first workflow"
+    "secondaryHref" "/pricing/lead-machine/"
+    "secondaryText" "See Lead Machine"
+    "visual" "map"
+    "metric1" "55/mo"
+    "metric1Label" "starter add-on path"
+    "metric2" "1st"
+    "metric2Label" "lead response wins"
+    "metric3" "CRM"
+    "metric3Label" "optional handoff"
+    "proofs" (slice
+      (dict "k" "Alert" "v" "New calls, forms, and chat leads can notify the owner where they actually look.")
+      (dict "k" "Follow" "v" "Confirmations, reminders, review requests, and no-response follow-ups can run automatically.")
+      (dict "k" "Organize" "v" "Leads can move into Airtable, Sheets, HubSpot, GoHighLevel, or another workflow.")
+      (dict "k" "Scale" "v" "Start with one useful workflow before building a larger system."))
+    "steps" (slice
+      (dict "t" "Find the leak" "d" "We identify the moment where leads, appointments, reviews, or follow-up keep getting lost.")
+      (dict "t" "Build one useful workflow" "d" "A small automation proves value before adding more tools or complexity.")
+      (dict "t" "Connect the next piece" "d" "Forms, AI phone, chat, CRM, email, SMS, sheets, bookings, and reports can grow into one system."))
+    "bad" (slice "Manual follow-up gets skipped" "Leads buried in email" "No reminder or review process" "Too many disconnected dashboards")
+    "good" (slice "Instant lead alerts" "Simple follow-up" "Clear owner handoff" "Automation grows only when useful")
+    "fitGood" "Businesses that miss callbacks, repeat the same admin steps, need review requests, or want leads summarized without living in a dashboard."
+    "fitBad" "Teams that want a giant custom platform before proving one workflow, or businesses with regulated workflows that need formal process review first."
+    "deliverables" (slice
+      (dict "t" "Workflow map" "d" "A plain-English picture of the trigger, action, owner, customer message, and expected outcome.")
+      (dict "t" "Lead alert" "d" "Calls, forms, or chat events can send clean summaries by email, SMS, Telegram, CRM, or sheet.")
+      (dict "t" "Customer response" "d" "Confirmations, next steps, reminders, and follow-ups can be automated where appropriate.")
+      (dict "t" "Tool connection" "d" "Telnyx, forms, N8N, Airtable, Sheets, HubSpot, GoHighLevel, booking tools, and APIs can be connected.")
+      (dict "t" "Reporting" "d" "Weekly lead or activity reports keep the business from guessing.")
+      (dict "t" "Expansion plan" "d" "The next automations are prioritized by money saved, leads recovered, and owner time freed."))
+    "cases" (slice
+      (dict "t" "AI voice summaries" "d" "Call details can become owner alerts, CRM notes, appointment requests, or follow-up tasks.")
+      (dict "t" "Website forms" "d" "Quote requests can trigger customer confirmations and owner notifications instantly.")
+      (dict "t" "Local service businesses" "d" "Small automations often matter most when the owner is on a job and cannot respond immediately.")
+      (dict "t" "Growth plan" "d" "Automation becomes more valuable after the site, phone, and lead paths are clean."))
+    "faq" (slice
+      (dict "q" "Do I need a huge system?" "a" "No. Most businesses should start with one workflow that saves a lead or saves owner time.")
+      (dict "q" "Can this connect to my existing tools?" "a" "Usually yes, depending on the tool and API access. We check that before promising the scope.")
+      (dict "q" "Can AI write responses?" "a" "AI can summarize, classify, and draft, but business-critical messages should have clear rules and review where needed."))
+    "ctaTitle" "What keeps falling through the cracks?"
+    "ctaText" "Send the repeated task, the tools involved, and what should happen automatically."
   }}
 {{ else }}
   {{ $data = dict
@@ -590,7 +744,7 @@
     .service-sales__visual { order: -1; }
   }
   @media (max-width: 520px) {
-    .service-sales { width: min(100%, calc(100vw - 1rem)); }
+    .service-sales { width: 100%; }
     .service-sales__metrics,
     .service-sales__band { grid-template-columns: 1fr; }
     .service-sales__actions,
@@ -624,10 +778,9 @@
         </div>
       {{ else if eq $data.visual "phone" }}
         <div class="service-sales__phone-screen">
-          <span class="service-sales__bubble">Thanks for calling. What service do you need?</span>
-          <span class="service-sales__bubble">AC repair. Today if possible.</span>
-          <span class="service-sales__bubble">Got it. What city are you in?</span>
-          <span class="service-sales__bubble">Port Orange.</span>
+          {{ range $data.bubbles }}
+            <span class="service-sales__bubble">{{ . }}</span>
+          {{ end }}
         </div>
       {{ else }}
         <div class="service-sales__map"><span class="service-sales__pin"></span><span class="service-sales__pin"></span><span class="service-sales__pin"></span><span class="service-sales__pin"></span><span class="service-sales__route"></span></div>

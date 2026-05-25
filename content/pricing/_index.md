@@ -11,6 +11,24 @@ A simple local business may need a WordPress escape, AI phone answering, and bas
 
 Not sure where you fit? [Send the current website](/contact/) and I will tell you straight.
 
+<div class="card-grid" style="margin:2rem 0 2.25rem;">
+<div class="card">
+<h3>WordPress Escape</h3>
+<p>For qualifying monthly plans, the rebuild can be included or heavily discounted so the site stops draining money before it starts creating leads.</p>
+<a href="/services/website-rescue/">See the rescue path -></a>
+</div>
+<div class="card">
+<h3>AI Phone + Follow-Up</h3>
+<p>Best for owners who miss calls while working. The phone, site, forms, alerts, and follow-up all support the same lead flow.</p>
+<a href="/services/ai-voice-systems/">See AI voice systems -></a>
+</div>
+<div class="card">
+<h3>Mega Local Growth</h3>
+<p>For markets worth taking over: content depth, citations, GBP, local pages, automation, proof, and campaign pages in one bigger push.</p>
+<a href="/pricing/lead-machine/">See Lead Machine -></a>
+</div>
+</div>
+
 {{< pricing-compare >}}
 
 {{< pricing-guarantee >}}
