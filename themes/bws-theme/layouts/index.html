@@ -84,7 +84,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0.55rem;
-    margin: 1.35rem 0 0;
+    margin: 1.1rem 0 0;
 }
 
 .home-pill {
@@ -127,6 +127,96 @@
     font-family: var(--font-body);
     font-size: 0.76rem;
     line-height: 1.45;
+}
+
+.home-hero-panel {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    padding: clamp(1.1rem, 2.4vw, 1.8rem);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+}
+
+.home-panel-label {
+    width: fit-content;
+    border-radius: 999px;
+    padding: 0.38rem 0.62rem;
+    background: #fff6d7;
+    color: #8a6000;
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.home-hero-panel h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(1.7rem, 3vw, 2.45rem);
+    line-height: 1.05;
+    letter-spacing: 0;
+}
+
+.home-hero-panel p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+.home-panel-list {
+    display: grid;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    color: rgba(255, 255, 255, 0.86);
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    list-style: none;
+}
+
+.home-panel-list li {
+    display: flex;
+    gap: 0.45rem;
+}
+
+.home-panel-list li::before {
+    content: "\2713";
+    color: #73e0ad;
+    font-weight: 900;
+}
+
+.home-panel-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+}
+
+.home-panel-stat {
+    padding: 0.7rem;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.home-panel-stat strong {
+    display: block;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+}
+
+.home-panel-stat span {
+    display: block;
+    margin-top: 0.18rem;
+    color: rgba(255, 255, 255, 0.62);
+    font-family: var(--font-body);
+    font-size: 0.7rem;
 }
 
 .home-btn {
@@ -794,6 +884,23 @@
         width: min(100% - 24px, 1180px);
     }
 
+    .home-hero {
+        padding-top: 2rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .home-hero h1 {
+        font-size: clamp(2.05rem, 12vw, 2.75rem);
+    }
+
+    .home-hero p {
+        font-size: 1rem;
+    }
+
+    .home-hero-panel {
+        display: none;
+    }
+
     .home-mini-grid,
     .home-flow,
     .home-rescue-strip,
@@ -844,22 +951,23 @@
                         <span class="home-pill">AI phone and lead capture</span>
                         <span class="home-pill">Local SEO and content systems</span>
                     </div>
-                    <div class="home-rescue-strip" aria-label="Website rescue process preview">
-                        <div class="home-rescue-step">
-                            <strong>1. Send the current site</strong>
-                            <span>I look at speed, structure, offer clarity, rankings, and missed lead paths.</span>
-                        </div>
-                        <div class="home-rescue-step">
-                            <strong>2. Preview the rebuild</strong>
-                            <span>The new static site can live on a temporary Netlify domain before launch.</span>
-                        </div>
-                        <div class="home-rescue-step">
-                            <strong>3. Grow from there</strong>
-                            <span>Add AI phone, SEO, content, citations, and automation only when useful.</span>
-                        </div>
-                    </div>
                 </div>
 
+                <div class="home-hero-panel">
+                    <div class="home-panel-label">Lead Offer</div>
+                    <h2>Free static rebuild with monthly service.</h2>
+                    <p>For businesses stuck with slow WordPress pages, plugin upkeep, weak lead flow, or a site that looks dated before the sales conversation even starts.</p>
+                    <ul class="home-panel-list">
+                        <li>Fast Hugo + Netlify website foundation</li>
+                        <li>Core SEO cleanup and launch preview</li>
+                        <li>AI phone, local SEO, and automations when useful</li>
+                    </ul>
+                    <div class="home-panel-stats">
+                        <div class="home-panel-stat"><strong>2.1M+</strong><span>organic impressions</span></div>
+                        <div class="home-panel-stat"><strong>$399+</strong><span>qualifying plans</span></div>
+                        <div class="home-panel-stat"><strong>25+</strong><span>years online</span></div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
