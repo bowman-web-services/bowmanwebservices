@@ -98,6 +98,37 @@
     font-weight: 800;
 }
 
+.home-rescue-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-top: 1.35rem;
+}
+
+.home-rescue-step {
+    min-height: 96px;
+    padding: 0.85rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.home-rescue-step strong {
+    display: block;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 0.86rem;
+}
+
+.home-rescue-step span {
+    display: block;
+    margin-top: 0.28rem;
+    color: rgba(255, 255, 255, 0.66);
+    font-family: var(--font-body);
+    font-size: 0.76rem;
+    line-height: 1.45;
+}
+
 .home-btn {
     display: inline-flex;
     align-items: center;
@@ -487,6 +518,79 @@
     margin-top: 0.75rem;
 }
 
+.home-proof-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.home-proof-card {
+    display: grid;
+    min-height: 265px;
+    align-content: space-between;
+    padding: 1.15rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+    text-decoration: none;
+    box-shadow: 0 14px 34px rgba(22, 40, 62, 0.08);
+}
+
+.home-proof-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.home-proof-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    place-items: center;
+    border-radius: 8px;
+    background: #ecf3ff;
+    color: #2368f2;
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 900;
+}
+
+.home-proof-metric {
+    color: #10a46b;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 900;
+    text-align: right;
+}
+
+.home-proof-card h3 {
+    margin: 0 0 0.55rem;
+    color: #13233a;
+    font-size: clamp(1.25rem, 2vw, 1.55rem);
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.home-proof-card p {
+    margin: 0;
+    color: #5a6b80;
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    line-height: 1.52;
+}
+
+.home-proof-link {
+    display: inline-flex;
+    margin-top: 1rem;
+    color: #2368f2;
+    font-family: var(--font-body);
+    font-size: 0.86rem;
+    font-weight: 900;
+}
+
 .home-step {
     padding: 1.15rem;
     border: 1px solid #d7e0ea;
@@ -631,6 +735,7 @@
 
 .home-video-close {
     position: absolute;
+    z-index: 2;
     right: -0.75rem;
     top: -0.75rem;
     display: grid;
@@ -663,7 +768,9 @@
     }
 
     .home-mini-grid,
-    .home-flow {
+    .home-flow,
+    .home-rescue-strip,
+    .home-proof-cards {
         grid-template-columns: 1fr 1fr;
     }
 }
@@ -674,7 +781,9 @@
     }
 
     .home-mini-grid,
-    .home-flow {
+    .home-flow,
+    .home-rescue-strip,
+    .home-proof-cards {
         grid-template-columns: 1fr;
     }
 
@@ -705,16 +814,30 @@
             <div class="home-hero-grid">
                 <div>
                     <div class="home-kicker">WordPress Escape + Growth Systems</div>
-                    <h1>Get out of WordPress. Turn the website into a lead system.</h1>
-                    <p>Free static website rebuilds are available with qualifying monthly plans. Start with a faster site, then add AI phone answering, local SEO, content, citations, ads, and automation only where the business actually needs them.</p>
+                    <h1>Get off WordPress. Get a faster website that brings in leads.</h1>
+                    <p>Qualifying monthly plans include a static website rebuild, a cleaner SEO foundation, and a path into AI phone answering, local search, content, citations, ads, and automation when the business is ready.</p>
                     <div class="home-actions">
-                        <a class="home-btn home-btn-primary" href="/contact/">Check My Current Site</a>
+                        <a class="home-btn home-btn-primary" href="/contact/">Send My Current Site</a>
                         <a class="home-btn home-btn-secondary" href="/services/website-rescue/">See the Rebuild Offer</a>
                     </div>
                     <div class="home-trust-row" aria-label="Bowman Web Services strengths">
                         <span class="home-pill">Static Hugo + Netlify builds</span>
                         <span class="home-pill">AI phone and lead capture</span>
                         <span class="home-pill">Local SEO and content systems</span>
+                    </div>
+                    <div class="home-rescue-strip" aria-label="Website rescue process preview">
+                        <div class="home-rescue-step">
+                            <strong>1. Send the current site</strong>
+                            <span>I look at speed, structure, offer clarity, rankings, and missed lead paths.</span>
+                        </div>
+                        <div class="home-rescue-step">
+                            <strong>2. Preview the rebuild</strong>
+                            <span>The new static site can live on a temporary Netlify domain before launch.</span>
+                        </div>
+                        <div class="home-rescue-step">
+                            <strong>3. Grow from there</strong>
+                            <span>Add AI phone, SEO, content, citations, and automation only when useful.</span>
+                        </div>
                     </div>
                 </div>
 
@@ -871,6 +994,53 @@
     </section>
 
     <section class="home-section">
+        <div class="home-wrap">
+            <div class="home-section-header">
+                <div>
+                    <h2>Proof that this is more than a prettier website.</h2>
+                    <p class="home-section-intro">The goal is not to decorate a weak offer. The goal is to build faster pages, clearer sales paths, and search assets that can keep working after the launch.</p>
+                </div>
+                <div class="home-small-proof">The proof library shows local services, resort/travel assets, and larger content systems that Bowman Web Services built or shaped directly.</div>
+            </div>
+            <div class="home-proof-cards" aria-label="Selected Bowman Web Services proof">
+                <a class="home-proof-card" href="/case-studies/daytona-handy/">
+                    <div>
+                        <div class="home-proof-card-top">
+                            <span class="home-proof-icon">DH</span>
+                            <span class="home-proof-metric">189K impressions</span>
+                        </div>
+                        <h3>DaytonaHandy.com</h3>
+                        <p>A local service proof asset with real search demand, practical service pages, and page-one visibility in a competitive local category.</p>
+                    </div>
+                    <span class="home-proof-link">View case study</span>
+                </a>
+                <a class="home-proof-card" href="/case-studies/sandos-promo/">
+                    <div>
+                        <div class="home-proof-card-top">
+                            <span class="home-proof-icon">SP</span>
+                            <span class="home-proof-metric">96K impressions</span>
+                        </div>
+                        <h3>SandosPromo.com</h3>
+                        <p>A bilingual resort marketing asset built around destination intent, branded demand, and cleaner paths for resort buyers.</p>
+                    </div>
+                    <span class="home-proof-link">View case study</span>
+                </a>
+                <a class="home-proof-card" href="/case-studies/vacation-club-promo/">
+                    <div>
+                        <div class="home-proof-card-top">
+                            <span class="home-proof-icon">VC</span>
+                            <span class="home-proof-metric">467 indexed URLs</span>
+                        </div>
+                        <h3>VacationClubPromo.com</h3>
+                        <p>A multi-resort authority build with hundreds of structured pages designed to support a larger travel and vacation-club search strategy.</p>
+                    </div>
+                    <span class="home-proof-link">View case study</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-section-white">
         <div class="home-wrap home-proof">
             <div class="home-proof-panel">
                 <h2>Not a template shop. Not another bloated agency.</h2>
