@@ -72,6 +72,8 @@ That keeps the Spanish work tied to revenue instead of becoming a translation pr
 
 For the step-by-step version, see [Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/).
 
+BWS can also use this work as a contract-development path for resort teams that need approved promotional traffic, qualified couples, mini-vac inquiries, or tour-generation conversations. See [How Resorts Can Get More Mini-Vac Contracts With Qualified-Couple Traffic](/blog/how-to-get-mini-vac-contracts-with-qualified-couple-traffic/).
+
 ---
 
 ## What You Own

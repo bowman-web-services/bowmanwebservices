@@ -73,6 +73,8 @@ For a first Spanish rollout, the highest-value pages are usually the offer page,
 
 The dedicated [Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/) path explains how BWS stages that work before scaling into larger Cancun and Riviera Maya content clusters.
 
+For the Cancun-specific service path, see [Cancun Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/cancun/).
+
 ## AI Concierge for Cancun Resorts
 
 An AI concierge answers guest inquiries 24/7 in English and Spanish — before arrival, during stay, and for promotional follow-up. Deployed on Telnyx with custom resort-specific prompts. Captures leads, answers FAQ, and routes booking requests without front desk involvement.

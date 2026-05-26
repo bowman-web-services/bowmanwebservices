@@ -42,6 +42,8 @@ The Spanish side should be launched deliberately. Start with the pages that affe
 
 That first-stage work is now its own service path: [Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/).
 
+For a focused version of that offer in this market, see [Cancun Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/cancun/).
+
 {{< dark-section >}}
 ## Who We Work With In Cancún
 
