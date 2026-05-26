@@ -15,7 +15,7 @@
     margin: 0 auto;
 }
 
-.home-hero {
+.home-specials .home-hero {
     background:
         linear-gradient(135deg, rgba(15, 29, 49, 0.98), rgba(17, 47, 71, 0.94)),
         url("/images/og-default.jpg") center / cover;
@@ -168,6 +168,16 @@
     border-radius: 10px;
     padding: 1.05rem;
     box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
+}
+
+.home-specials .home-video-section {
+    background: #0f1d31;
+    color: #ffffff;
+}
+
+.home-specials .home-video-section .home-video-card {
+    width: min(760px, 100%);
+    margin: 0 auto;
 }
 
 .home-visual-topline {
@@ -387,6 +397,7 @@
 
 .home-section {
     padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+    background: #f4f7fb;
 }
 
 .home-section-header {
@@ -412,7 +423,7 @@
     line-height: 1.5;
 }
 
-.home-section-white {
+.home-specials .home-section-white {
     background: #ffffff;
     border-top: 1px solid #d7e0ea;
     border-bottom: 1px solid #d7e0ea;
@@ -669,7 +680,7 @@
     line-height: 1.5;
 }
 
-.home-final-cta {
+.home-specials .home-final-cta {
     background: #13233a;
     color: #ffffff;
     text-align: center;
@@ -752,9 +763,12 @@
 }
 
 @media (max-width: 940px) {
-    .home-hero-grid,
     .home-proof,
     .home-section-header {
+        grid-template-columns: 1fr;
+    }
+
+    .home-hero-grid {
         grid-template-columns: 1fr;
     }
 
@@ -803,6 +817,11 @@
         right: 0.35rem;
         top: 0.35rem;
     }
+
+    .home-video-section {
+        padding-top: 1.25rem;
+        padding-bottom: 1.25rem;
+    }
 }
 </style>
 {{ end }}
@@ -841,23 +860,32 @@
                     </div>
                 </div>
 
-                <div class="home-video-card">
-                    <div class="home-visual-topline">
-                        <strong>Watch the walkthrough</strong>
-                        <span>Click to play</span>
-                    </div>
-                    <button class="home-video-trigger" type="button" data-video-id="-OnIhsSdDbg" aria-label="Watch the Bowman Web Services walkthrough">
-                        <span class="home-video-play" aria-hidden="true">&#9658;</span>
-                    </button>
-                    <p class="home-video-caption">A quick look at the thinking behind the new build style, lead capture, and AI systems. The video loads only after you click.</p>
-                    <div class="home-signal-grid" aria-label="Quick proof points">
-                        <div class="home-signal"><strong>2.1M+</strong><span>organic impressions</span></div>
-                        <div class="home-signal"><strong>25+</strong><span>years building online</span></div>
-                        <div class="home-signal"><strong>1</strong><span>operator, no layers</span></div>
-                    </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-video-section">
+        <div class="home-wrap">
+            <div class="home-video-card">
+                <div class="home-visual-topline">
+                    <strong>Watch the walkthrough</strong>
+                    <span>Click to play</span>
+                </div>
+                <button class="home-video-trigger" type="button" data-video-id="-OnIhsSdDbg" aria-label="Watch the Bowman Web Services walkthrough">
+                    <span class="home-video-play" aria-hidden="true">&#9658;</span>
+                </button>
+                <p class="home-video-caption">A quick look at the thinking behind the new build style, lead capture, and AI systems. The video loads only after you click.</p>
+                <div class="home-signal-grid" aria-label="Quick proof points">
+                    <div class="home-signal"><strong>2.1M+</strong><span>organic impressions</span></div>
+                    <div class="home-signal"><strong>25+</strong><span>years building online</span></div>
+                    <div class="home-signal"><strong>1</strong><span>operator, no layers</span></div>
                 </div>
             </div>
+        </div>
+    </section>
 
+    <section class="home-section home-section-white">
+        <div class="home-wrap">
             <div class="home-special-grid" aria-label="Featured Bowman Web Services offers">
                 <article class="home-special-card home-special-card-featured">
                     <div class="home-tag home-tag-gold">Lead Offer</div>
