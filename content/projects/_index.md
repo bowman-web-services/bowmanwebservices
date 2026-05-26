@@ -49,6 +49,16 @@ The second BWS content vertical, launched April 2026. 16-player roster, weekly s
 
 ---
 
+## RecoveryTourism.com
+
+**New medical, wellness, and recovery travel authority build.**
+
+A 54-page launch foundation covering medical tourism, recovery stays, wellness retreats, destination research, accreditation questions, and industry organizations. This is not a traffic proof page yet. It is a new niche build designed for multilingual expansion and future products or services.
+
+[Read the full story →](/projects/recovery-tourism/) · [Visit RecoveryTourism.com →](https://recoverytourism.com)
+
+---
+
 ## ⚖️ Fighting Back
 
 **One man vs. the debt collection industry.**
@@ -63,6 +73,6 @@ A pro-se consumer protection case against the debt collectors and credit bureaus
 
 Client work pays the bills. Projects prove the principles.
 
-Every BWS project teaches something — or proves something — that gets folded back into how I build for clients. AllegedFraud taught me content scale at 1,000+ pages. IWTTT taught me organic search at million-impression scale. SGV taught me 14-year content stewardship. RFKTR is teaching me long-form chronicle journalism. Fighting Back is teaching me consumer protection law from the inside.
+Every BWS project teaches something — or proves something — that gets folded back into how I build for clients. AllegedFraud taught me content scale at 1,000+ pages. IWTTT taught me organic search at million-impression scale. Recovery Tourism is teaching the medical, wellness, multilingual, and safety-first side of travel search. SGV taught me 14-year content stewardship. RFKTR is teaching me long-form chronicle journalism. Fighting Back is teaching me consumer protection law from the inside.
 
 The clients get the benefit of all of it.
