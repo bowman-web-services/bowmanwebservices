@@ -80,6 +80,12 @@ This hub organizes the AI side of the BWS stack.
 </div>
 
 <div class="card">
+<h3><a href="/ai/codex/">Codex and AI Workbenches</a></h3>
+<p>Codex-style site, repo, file, and workflow execution connected to GitHub, Netlify, project docs, and human review.</p>
+<a href="/ai/codex/">Browse Codex articles -></a>
+</div>
+
+<div class="card">
 <h3><a href="/ai/hotels/">AI for Hotels and Resorts</a></h3>
 <p>AI front desk, AI concierge, content engines, direct-booking visibility, and answer-engine optimization for hospitality.</p>
 <a href="/ai/hotels/">Browse hotel AI -></a>

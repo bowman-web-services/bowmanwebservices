@@ -251,6 +251,54 @@
     "ctaTitle" "What keeps falling through the cracks?"
     "ctaText" "Send the repeated task, the tools involved, and what should happen automatically."
   }}
+{{ else if eq $type "ai-workbench" }}
+  {{ $data = dict
+    "eyebrow" "AI workbench setup"
+    "title" "Turn AI tools into a working business system."
+    "lede" "A practical setup for owners who want Codex, Claude, ChatGPT, GitHub, Netlify, docs, workflows, and automations arranged so real work can move safely instead of living in random chats."
+    "primaryHref" "/contact/"
+    "primaryText" "Map my workbench"
+    "secondaryHref" "/blog/what-is-codex-for-small-business/"
+    "secondaryText" "Read the Codex guide"
+    "visual" "map"
+    "metric1" "Codex"
+    "metric1Label" "site and file work"
+    "metric2" "Claude"
+    "metric2Label" "content and context"
+    "metric3" "Docs"
+    "metric3Label" "rules and workflows"
+    "proofs" (slice
+      (dict "k" "Control" "v" "AI gets clear folders, instructions, source files, and approval rules instead of wandering through a messy business.")
+      (dict "k" "Ship" "v" "Website updates, content batches, audits, and small code fixes can move through a reviewable workflow.")
+      (dict "k" "Reuse" "v" "Prompts become operating procedures, checklists, project docs, and repeatable agent instructions.")
+      (dict "k" "Connect" "v" "The workbench can sit beside the website, CRM, content calendar, forms, phone system, and automation tools."))
+    "steps" (slice
+      (dict "t" "Map the work" "d" "We list the recurring work: website updates, blog posts, lead follow-up, reports, audits, documents, and automations.")
+      (dict "t" "Build the workspace" "d" "Folders, GitHub, Netlify, project docs, agent rules, review steps, and safe deploy habits get arranged around the business.")
+      (dict "t" "Train the workflow" "d" "We create the first repeatable playbooks so Codex, Claude, ChatGPT, and automations support the owner instead of adding noise."))
+    "bad" (slice "Random AI chats with no memory" "No source of truth for files" "AI edits with no review step" "Prompts lost after every session")
+    "good" (slice "Clear project folders and docs" "Agent instructions for repeat work" "Local review before deploy" "AI stack matched to the business")
+    "fitGood" "Owners, operators, agencies, local service businesses, and hospitality teams that want AI to help with website, content, files, reports, and automation without hiring a full technical staff."
+    "fitBad" "Businesses that want an unsupervised AI to run everything, teams with no owner willing to review output, or regulated work that needs formal compliance controls before any AI touches it."
+    "deliverables" (slice
+      (dict "t" "AI workbench map" "d" "A plain-English map of which AI tool handles which kind of work and where human approval belongs.")
+      (dict "t" "Project folder setup" "d" "A cleaner local or cloud workspace for files, briefs, drafts, approvals, assets, and reusable instructions.")
+      (dict "t" "Codex-ready repo flow" "d" "For website clients, GitHub and Netlify workflows get documented so AI-assisted changes can be reviewed before going live.")
+      (dict "t" "Agent instructions" "d" "Reusable rules for tone, offers, safety, deployment discipline, content formatting, and recurring tasks.")
+      (dict "t" "First workflow pack" "d" "Three to five useful workflows such as blog drafting, page updates, lead summaries, report generation, or audit checklists.")
+      (dict "t" "Training session" "d" "The owner or team learns where to put work, how to request changes, and how to approve output safely."))
+    "cases" (slice
+      (dict "t" "BowmanWebServices.com" "d" "This site is managed through an AI-assisted Hugo, GitHub, Netlify, documentation, audit, and deploy-review workflow.")
+      (dict "t" "Claude Cowork model" "d" "The Cowork-style workspace remains valuable for files, research, and operations. The AI Workbench adds Codex-style site and repo execution.")
+      (dict "t" "WordPress rescue clients" "d" "A static rebuild becomes easier to manage when the business has docs, content workflows, and a controlled update process.")
+      (dict "t" "Local service operators" "d" "The setup can support simple recurring work: blog posts, review requests, lead summaries, weekly reports, and website changes."))
+    "faq" (slice
+      (dict "q" "Is this only Codex?" "a" "No. Codex is strongest for code, files, and site work. Claude and ChatGPT can still be better for planning, content, research, and customer-facing assistants.")
+      (dict "q" "Do I need to know how to code?" "a" "No, but someone needs to approve changes. The setup is built so a business owner can understand the workflow before anything important goes live.")
+      (dict "q" "Can this be added to a website package?" "a" "Yes. It pairs naturally with Website Rescue, AI Automation, and Lead Machine because the workbench becomes the way updates and content keep moving."))
+    "ctaTitle" "Want AI that can actually work on the business?"
+    "ctaText" "Send the current site, the repeated tasks, and the tools you already use. I will map the first practical workbench."
+  }}
 {{ else if eq $type "lead-generation" }}
   {{ $data = dict
     "eyebrow" "Lead generation"

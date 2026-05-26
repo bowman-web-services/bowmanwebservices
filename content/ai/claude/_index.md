@@ -61,8 +61,16 @@ The model is not the product by itself. The product is the system around it: sou
 
 ---
 
+## Where Codex Fits
+
+Claude remains the stronger story for long context, brand voice, careful content, and internal reasoning.
+
+Codex fits beside it when the work touches website files, code repositories, deployment flows, scripts, or technical changes that need a reviewable path. That is why the BWS offer is now framed as an [AI Workbench Setup](/services/ai-workbench-setup/): Claude can help think and write, while Codex-style agents can help execute site and file work inside a controlled workflow.
+
+---
+
 ## Where to Go Next
 
 If you are researching, start with [Claude AI for Hotels](/ai/claude/claude-ai-for-hotels/).
 
-If you want to map a real property or business system, start with [AI Hotel and Resort Marketing](/services/ai-hotel-resort-marketing/) or [AI Automation](/services/ai-automation/).
+If you want to map a real property or business system, start with [AI Hotel and Resort Marketing](/services/ai-hotel-resort-marketing/), [AI Automation](/services/ai-automation/), or [AI Workbench Setup](/services/ai-workbench-setup/).

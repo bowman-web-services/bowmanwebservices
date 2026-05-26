@@ -100,6 +100,14 @@ If your work is primarily on websites, code repositories, or anything where the 
 
 For BWS specifically: I use all three daily. Chat for thinking and writing. Cowork for file ops and document creation across the portfolio. Claude Code for site work, deploys, code fixes, and automation wiring. Each handles its category better than the others would.
 
+## Where Codex fits now
+
+There is now a fourth surface worth watching: Codex from OpenAI.
+
+Codex is closest to Claude Code in business role. It belongs where the work touches a repository, files, scripts, builds, tests, and website changes. The useful small-business frame is not "Claude Code or Codex forever." The useful frame is: which agent can safely do this kind of work inside this project, with the right docs and review process around it?
+
+That is why I now package this as an [AI Workbench Setup](/services/ai-workbench-setup/). Claude and Cowork still matter for content, context, research, and operations. Codex adds another strong lane for technical execution, especially when the website is already organized around GitHub, Netlify, project docs, and local checks.
+
 ## What non-developers can actually do with Claude Code
 
 Concrete use cases — what I actually do, in rough order of how often I use each:

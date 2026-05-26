@@ -129,6 +129,14 @@ The pattern across all of these: chat for thinking, Cowork for doing. The two to
 
 **Where Cowork is roughly tied with alternatives:** Microsoft Copilot for the Microsoft 365 stack, ChatGPT's Operator for browser automation specifically, custom N8N or Zapier flows for predictable repetitive work. Each of those wins in narrower niches. Cowork wins on flexibility and on "I want one tool that handles everything across my filesystem and apps."
 
+## Where Codex fits beside Cowork
+
+Codex is not really a Cowork replacement. It is a different lane.
+
+Cowork is the better mental model for file organization, document drafting, research sessions, reports, and multi-app desktop work. Codex is the better mental model when the task touches a website repository, code files, scripts, build checks, redirects, schema, or deployment prep.
+
+For small businesses, the sellable package is not "buy every AI tool." The package is an [AI Workbench Setup](/services/ai-workbench-setup/) where Claude, Cowork, ChatGPT, Codex, GitHub, Netlify, docs, and automations each have a clear role.
+
 ## Cowork vs other AI agents you might have heard of
 
 Brief tour of the agent landscape, because this is where most people get confused. Cowork is one of several "AI agent" tools that took off in 2025-2026. They're not all the same.

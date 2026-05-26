@@ -86,6 +86,12 @@ Some clients need a fast rebuild and a clean escape from WordPress. Some need AI
 </div>
 
 <div class="card">
+<h3><a href="/services/ai-workbench-setup/">AI Workbench Setup</a></h3>
+<p>Codex, Claude, ChatGPT, GitHub, Netlify, project docs, approval rules, and repeatable workflows arranged so AI can help with real business work.</p>
+<a href="/services/ai-workbench-setup/">Set up the workbench -></a>
+</div>
+
+<div class="card">
 <h3><a href="/services/ai-chat/">AI Chat</a></h3>
 <p>Website chat that knows the business, answers practical questions, qualifies leads, and points visitors toward the right next step.</p>
 <a href="/services/ai-chat/">Add AI chat -></a>
