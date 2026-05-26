@@ -55,6 +55,23 @@ The model works because the assets are owned instead of rented.
 
 ---
 
+## Spanish-Language Opportunity
+
+Spanish is most valuable in vacation club marketing when it supports a real offer and a real follow-up path.
+
+The first Spanish pages should usually be:
+
+- The main promotional offer page
+- Qualification and disclosure FAQs
+- Destination pages for Cancun, Riviera Maya, Playa del Carmen, Los Cabos, Cozumel, and Tulum
+- AI phone and chat scripts
+- Follow-up messages for qualified inquiries
+- Proof pages that show the SandosPromo and VacationClubPromo model
+
+That keeps the Spanish work tied to revenue instead of becoming a translation project with no owner. The goal is bilingual demand generation, not language decoration.
+
+---
+
 ## What You Own
 
 Depending on the scope, the program can own:

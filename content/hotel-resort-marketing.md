@@ -76,6 +76,8 @@ The solution isn't a bigger ad budget. It's owned marketing infrastructure.
 
 **Bilingual Content Engine** — English and Spanish content across all property pages, blog posts, and promotional material. Built for both Google search and AI answer engines.
 
+The Spanish side should start where it can support actual revenue: offer pages, destination pages, direct-booking FAQs, AI phone scripts, and follow-up messages. For Mexico resort markets, that means Mexican Spanish reviewed for local fit, not a generic translation pass.
+
 **Answer Engine Optimization (AEO)** — Structured content that gets your property cited when travelers ask AI assistants about your destination. [What is AEO?](/blog/what-is-aeo/)
 
 **Vacation Club & Timeshare Marketing** — Specialized promotional systems for vacation club programs, owner communication, and minivac lead generation. [Vacation club marketing.](/services/vacation-club-marketing/)
@@ -85,4 +87,3 @@ The solution isn't a bigger ad budget. It's owned marketing infrastructure.
 BWS has active marketing operations for resort properties in Cancun, Los Cabos, Playa del Carmen, Punta Cana, and Florida. [See the SandosPromo case study.](/case-studies/sandos-promo/)
 
 [386-384-8445](tel:386-384-8445) · [Contact us](/contact/) · [Resort Revenue Engine](/services/hotels-resorts/)
-

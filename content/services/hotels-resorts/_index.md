@@ -69,6 +69,8 @@ See the [Resort Revenue Engine promotional offer demo](https://resort-revenue-en
 
 For Mexico, Caribbean, Central America, Florida, and Latin American hospitality markets, bilingual content cannot feel like machine translation pasted into a template.
 
+The safest BWS approach is not to translate the entire business overnight. We start with the pages and workflows that support a real Spanish-language guest path: the offer page, FAQ, phone or chat script, follow-up message, and the destination content most likely to attract qualified travelers.
+
 **What can be built:**
 
 - Parallel English and Spanish pages
@@ -77,6 +79,8 @@ For Mexico, Caribbean, Central America, Florida, and Latin American hospitality 
 - Market-adapted offer copy
 - Spanish content for Spanish-speaking travelers
 - Bilingual follow-up flows
+
+For Mexico resort work, Spanish should be market-aware Mexican Spanish with review checkpoints, not generic neutral Spanish. That matters for trust, booking questions, vacation club qualification, and guest support.
 
 ---
 

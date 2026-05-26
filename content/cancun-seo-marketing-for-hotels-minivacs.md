@@ -67,11 +67,12 @@ Targeting: "Cancun all-inclusive deals," "Cancun resort promotions," "cheap all-
 
 The Cancun market requires English and Spanish SEO executed separately. US and Canadian travelers search in English. Mexican domestic travel and Latin American markets search in Spanish. A single-language strategy misses half the addressable audience.
 
-BWS produces bilingual content, manages bilingual GBP listings, and deploys bilingual AI phone agents (separate EN and ES instances) for Cancun properties.
+BWS builds bilingual content systems, bilingual GBP support, and bilingual AI phone paths for Cancun properties. The important part is separation: English and Spanish pages should not be direct copies of each other, and EN/ES voice agents should have separate scripts, qualification rules, and review steps.
+
+For a first Spanish rollout, the highest-value pages are usually the offer page, qualification FAQ, airport and arrival questions, room and resort FAQs, destination content, and follow-up messages. Those are the places where Spanish can turn into actual bookings or qualified vacation club inquiries.
 
 ## AI Concierge for Cancun Resorts
 
 An AI concierge answers guest inquiries 24/7 in English and Spanish — before arrival, during stay, and for promotional follow-up. Deployed on Telnyx with custom resort-specific prompts. Captures leads, answers FAQ, and routes booking requests without front desk involvement.
 
 [Contact us to discuss your property](/contact/) · [386-384-8445](tel:386-384-8445) · [Resort Revenue Engine](/services/hotels-resorts/) · [Vacation Club Marketing](/services/vacation-club-marketing/)
-

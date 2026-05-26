@@ -24,7 +24,7 @@ This is what we do at Bowman Web Services. We've been ranking websites in the tr
 We don't run paid ads. We rank organically. That means traffic that doesn't disappear the day you stop your ad spend.
 {{< /accent-band >}}
 
-## What Cancún Resort Marketing Actually Looks Like
+## What Cancun Resort Marketing Actually Looks Like
 
 Most agencies will sell you "SEO" that's three blog posts a month and a monthly report nobody reads. That's not what we do.
 
@@ -37,6 +37,8 @@ A real Cancún hospitality marketing program has to win on five fronts at the sa
 - **Direct-booking infrastructure** — every channel that doesn't pay a 25% OTA commission
 
 We build all five at once because they reinforce each other. A blog post that ranks for `things to do in Cancún` becomes an internal link to your `Cancún all-inclusive` landing page. That landing page becomes an internal link to your vacation club presentation page. Each layer feeds the one below it.
+
+The Spanish side should be launched deliberately. Start with the pages that affect money: promotional offer, qualification rules, resort FAQ, airport/arrival questions, follow-up messages, and AI phone scripts. Then expand into destination and activity content once the lead path is working.
 
 {{< dark-section >}}
 ## Who We Work With In Cancún
