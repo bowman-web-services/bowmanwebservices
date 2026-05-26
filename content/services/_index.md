@@ -130,6 +130,12 @@ Some clients need a fast rebuild and a clean escape from WordPress. Some need AI
 </div>
 
 <div class="card">
+<h3><a href="/services/spanish-hospitality-marketing/">Spanish Hospitality Marketing</a></h3>
+<p>EN/ES offer pages, Spanish AI scripts, qualification FAQs, follow-up, and destination content for resorts, vacation clubs, and hospitality campaigns.</p>
+<a href="/services/spanish-hospitality-marketing/">Build the Spanish path -></a>
+</div>
+
+<div class="card">
 <h3><a href="/services/onsite-setup/">Onsite Setup</a></h3>
 <p>Hands-on setup for clients who want systems installed, configured, and explained in person instead of over a long email chain.</p>
 <a href="/services/onsite-setup/">Explore onsite setup -></a>

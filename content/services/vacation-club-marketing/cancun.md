@@ -40,6 +40,8 @@ We build all five at once because they reinforce each other. A blog post that ra
 
 The Spanish side should be launched deliberately. Start with the pages that affect money: promotional offer, qualification rules, resort FAQ, airport/arrival questions, follow-up messages, and AI phone scripts. Then expand into destination and activity content once the lead path is working.
 
+That first-stage work is now its own service path: [Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/).
+
 {{< dark-section >}}
 ## Who We Work With In Cancún
 

@@ -82,6 +82,8 @@ The safest BWS approach is not to translate the entire business overnight. We st
 
 For Mexico resort work, Spanish should be market-aware Mexican Spanish with review checkpoints, not generic neutral Spanish. That matters for trust, booking questions, vacation club qualification, and guest support.
 
+[Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/) breaks this into a practical first batch: offer page, qualification FAQ, AI script, follow-up, and destination content.
+
 ---
 
 <h2 id="concierge-ai">Concierge AI Agents</h2>

@@ -70,6 +70,8 @@ The first Spanish pages should usually be:
 
 That keeps the Spanish work tied to revenue instead of becoming a translation project with no owner. The goal is bilingual demand generation, not language decoration.
 
+For the step-by-step version, see [Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/).
+
 ---
 
 ## What You Own
