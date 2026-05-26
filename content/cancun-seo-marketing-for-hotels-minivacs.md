@@ -75,6 +75,8 @@ The dedicated [Spanish Hospitality Marketing](/services/spanish-hospitality-mark
 
 For the Cancun-specific service path, see [Cancun Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/cancun/).
 
+For resort operators and mini-vac teams evaluating partner traffic, see [Resort Partner Traffic](/services/resort-partner-traffic/).
+
 ## AI Concierge for Cancun Resorts
 
 An AI concierge answers guest inquiries 24/7 in English and Spanish — before arrival, during stay, and for promotional follow-up. Deployed on Telnyx with custom resort-specific prompts. Captures leads, answers FAQ, and routes booking requests without front desk involvement.

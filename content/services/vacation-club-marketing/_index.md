@@ -74,6 +74,8 @@ For the step-by-step version, see [Spanish Hospitality Marketing](/services/span
 
 BWS can also use this work as a contract-development path for resort teams that need approved promotional traffic, qualified couples, mini-vac inquiries, or tour-generation conversations. See [How Resorts Can Get More Mini-Vac Contracts With Qualified-Couple Traffic](/blog/how-to-get-mini-vac-contracts-with-qualified-couple-traffic/).
 
+For the operator-facing version, see [Resort Partner Traffic](/services/resort-partner-traffic/) and the short [Resort Partner Brief](/resort-partner-brief/).
+
 ---
 
 ## What You Own

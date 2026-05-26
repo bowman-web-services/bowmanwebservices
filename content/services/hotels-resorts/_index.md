@@ -86,6 +86,8 @@ For Mexico resort work, Spanish should be market-aware Mexican Spanish with revi
 
 For Cancun-specific EN/ES work, see [Cancun Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/cancun/).
 
+For resort teams that need approved promotional traffic or qualified-couple inquiry routing, see [Resort Partner Traffic](/services/resort-partner-traffic/).
+
 ---
 
 <h2 id="concierge-ai">Concierge AI Agents</h2>

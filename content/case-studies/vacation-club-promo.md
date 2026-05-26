@@ -116,3 +116,5 @@ Visit the site: **[VacationClubPromo.com](https://vacationclubpromo.com)**
 If you're a resort or vacation club looking to be featured on a promotional platform before it scales, now is the time to talk.
 
 Call me: **386-384-8445**
+
+Related: [Resort Partner Traffic](/services/resort-partner-traffic/) and [Resort Partner Brief](/resort-partner-brief/).

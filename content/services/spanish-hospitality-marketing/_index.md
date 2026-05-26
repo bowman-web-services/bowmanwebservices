@@ -117,6 +117,8 @@ For Mexico resort work, BWS treats Mexican Spanish as the default review lens un
 ## Related Hospitality Work
 
 - [Cancun Spanish Hospitality Marketing](/services/spanish-hospitality-marketing/cancun/)
+- [Resort Partner Traffic](/services/resort-partner-traffic/)
+- [Resort Partner Brief](/resort-partner-brief/)
 - [Resort Revenue Engine](/services/hotels-resorts/)
 - [Vacation Club Marketing](/services/vacation-club-marketing/)
 - [Cancun SEO and Marketing](/cancun-seo-marketing-for-hotels-minivacs/)

@@ -222,3 +222,5 @@ No pitch deck. No pressure. Just a real conversation about whether the work fits
 * **[Resort Revenue Engine](/services/hotels-resorts/)** The full BWS hospitality stack
 * **[VacationClubPromo.com Case Study](/case-studies/vacation-club-promo/)** Multi-resort sister property
 * **[IWantToTravelTo.com Case Study](/case-studies/travel-site/)** 1.5M impressions on the regional travel side
+* **[Resort Partner Traffic](/services/resort-partner-traffic/)** Qualified inquiry routing for resort and vacation club partners
+* **[Resort Partner Brief](/resort-partner-brief/)** Short page to send to a resort decision-maker

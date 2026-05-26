@@ -136,6 +136,12 @@ Some clients need a fast rebuild and a clean escape from WordPress. Some need AI
 </div>
 
 <div class="card">
+<h3><a href="/services/resort-partner-traffic/">Resort Partner Traffic</a></h3>
+<p>Owned search, AI phone qualification, qualified-couple inquiry routing, and partner proof for resorts, vacation clubs, mini-vac, and tour-generation teams.</p>
+<a href="/services/resort-partner-traffic/">Review the partner path -></a>
+</div>
+
+<div class="card">
 <h3><a href="/services/onsite-setup/">Onsite Setup</a></h3>
 <p>Hands-on setup for clients who want systems installed, configured, and explained in person instead of over a long email chain.</p>
 <a href="/services/onsite-setup/">Explore onsite setup -></a>

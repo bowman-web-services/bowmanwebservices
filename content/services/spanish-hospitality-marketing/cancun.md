@@ -100,6 +100,8 @@ BWS already has pieces of the model:
 
 The next step is packaging those assets into a clear partner conversation.
 
+The short operator-facing version is here: [Resort Partner Brief](/resort-partner-brief/).
+
 ---
 
 ## Start The Cancun Conversation
