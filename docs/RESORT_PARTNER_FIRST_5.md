@@ -1,40 +1,42 @@
 # Resort Partner First 5
 
-Last updated: 2026-05-27
+Last updated: 2026-05-29
 
-Use this as the first outreach sprint before scaling the whole 25-target tracker.
+Use this as the first outreach sprint before scaling the full tracker.
+
+Royal Elite / Sandos is intentionally excluded from outreach because that relationship is already covered.
 
 The exact ready-to-send messages are in `docs/RESORT_PARTNER_FIRST_5_OUTREACH.md`.
 
 ## First Outreach Targets
 
-### 1. Royal Elite Vacation Club / Sandos
+### 1. Occidental Vacation Club / Barceló Hotel Group
 
-Why first: strongest proof overlap. Bowman Web Services already has SandosPromo history, bilingual content, AI phone, original video, and operating context.
+Why first: a clear vacation club under a major hotel group, with Riviera Maya/Cancun relevance and public contact routes.
 
 First ask:
 
-> Who is the right person for approved promotional traffic or qualified-couple demand conversations inside Royal Elite or the Sandos vacation club program?
+> Who handles approved promotional traffic, qualified-couple demand, or partner inquiry generation for Occidental Vacation Club?
 
 Use links:
 
 - https://bowmanwebservices.com/resort-partner-brief/
-- https://bowmanwebservices.com/case-studies/sandos-promo/
 - https://bowmanwebservices.com/services/resort-partner-traffic/
+- https://bowmanwebservices.com/services/spanish-hospitality-marketing/
 
-### 2. Unlimited Vacation Club / Hyatt Inclusive Collection
+### 2. Vida Vacations / Grupo Vidanta
 
-Why first: large resort footprint, clear vacation club structure, English/Spanish market fit.
+Why first: one of the biggest Mexico resort/vacation club ecosystems and a strong fit for EN/ES qualified inquiry routing.
 
 First ask:
 
-> Who handles approved promotional traffic, qualified inquiry generation, or partner traffic for Unlimited Vacation Club resort programs?
+> Who owns approved partner traffic or qualified inquiry generation for Vida Vacations or Grupo Vidanta resort programs?
 
 Use links:
 
 - https://bowmanwebservices.com/resort-partner-brief/
+- https://bowmanwebservices.com/services/resort-partner-traffic/
 - https://bowmanwebservices.com/services/spanish-hospitality-marketing/
-- https://bowmanwebservices.com/services/vacation-club-marketing/
 
 ### 3. Mexico Destination Club / Grupo Xcaret
 
@@ -50,33 +52,33 @@ Use links:
 - https://bowmanwebservices.com/services/spanish-hospitality-marketing/cancun/
 - https://bowmanwebservices.com/services/resort-partner-traffic/
 
-### 4. Oasis The Leisure Club / Oasis Hotels & Resorts
+### 4. TAFER Residence Club / Villa del Palmar / Garza Blanca
 
-Why first: direct Cancun/Riviera Maya vacation club with published contact paths.
+Why first: Villa del Palmar/Garza Blanca/TAFER gives us a clear Cancun and Mexico vacation ownership path outside the Sandos relationship.
 
 First ask:
 
-> Who owns approved promotional traffic or qualified-couple inquiry flow for Oasis The Leisure Club?
+> Who owns partner traffic or qualified inquiry generation for TAFER Residence Club, Villa del Palmar, or Garza Blanca programs?
 
 Use links:
 
 - https://bowmanwebservices.com/resort-partner-brief/
 - https://bowmanwebservices.com/services/resort-partner-traffic/
-- https://bowmanwebservices.com/blog/how-to-get-mini-vac-contracts-with-qualified-couple-traffic/
+- https://bowmanwebservices.com/services/vacation-club-marketing/
 
-### 5. Club Solaris / Royal Solaris
+### 5. Krystal Grand Cancun / Krystal Hotels
 
-Why first: visible Cancun and Los Cabos all-inclusive club structure with public contact paths and possible tour-generation fit.
+Why first: Cancun hospitality target with public contact routes. This should be treated as a resort marketing/business-development route first, then verified for any club/package angle.
 
 First ask:
 
-> Who handles mini-vac, tour-generation, or approved promotional traffic relationships for Club Solaris?
+> Who handles partner marketing, promotional traffic, or qualified inquiry generation for Krystal Grand Cancun?
 
 Use links:
 
 - https://bowmanwebservices.com/resort-partner-brief/
 - https://bowmanwebservices.com/services/resort-partner-traffic/
-- https://bowmanwebservices.com/services/spanish-hospitality-marketing/
+- https://bowmanwebservices.com/services/spanish-hospitality-marketing/cancun/
 
 ## Outreach Rule
 
@@ -93,6 +95,6 @@ Update `docs/resort-partner-target-tracker.csv` with:
 - person or department reached
 - response
 - next follow-up date
-- objection or useful language heard
+- useful wording heard for the right department
 
 After five live touches, update the public brief and message copy based on the actual responses.
