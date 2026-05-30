@@ -2,7 +2,7 @@
 
 Last updated: 2026-05-30
 
-This is a working v1 list for Bowman Web Services resort partner development. It is not a final complete universe. It separates true vacation club/timeshare targets from hotel chains, loyalty programs, and broader resort marketing opportunities.
+This is a working v2 list for Bowman Web Services resort partner development. It is not a final complete universe. It separates true vacation club/timeshare targets from hotel chains, loyalty programs, broader resort marketing opportunities, and enterprise vacation-ownership ecosystem companies.
 
 ## Why This Exists
 
@@ -41,6 +41,14 @@ A hotel chain with 50 to 200 resorts may still be a good BWS target, but the pit
 - Current outreach tracker: `docs/resort-partner-target-tracker.csv`
 - First-five outreach pack: `docs/RESORT_PARTNER_FIRST_5_OUTREACH.md`
 
+## Current Snapshot
+
+- Total tracked organizations: 81
+- Vacation club / membership targets: 32
+- All-inclusive resort group targets: 28
+- Enterprise vacation ownership / ecosystem targets: 15
+- Hotel chain / loyalty targets: 6
+
 ## Master CSV Columns
 
 - `outreach_lane` is the quick filter for action: vacation club / membership, enterprise vacation ownership, hotel chain / loyalty, all-inclusive resort group, or independent resort.
@@ -58,4 +66,4 @@ Use this master list to create a second-wave outreach sprint from the highest-fi
 4. Palace Elite
 5. Fiesta Americana Vacation Club
 
-Keep RIU, Sandals, Royalton/Blue Diamond, Playa Hotels, Club Med, and similar brands in a hotel-chain lane instead of vacation-club outreach.
+After that second-wave pack, expand the CSV toward 100 to 150 records by geography: Mexico, Dominican Republic, Jamaica, Bahamas, Aruba/ABC, Eastern Caribbean, Central America, and broader Americas. Keep RIU, Sandals, Royalton/Blue Diamond, Playa Hotels, Club Med, and similar brands in a hotel-chain lane unless a separate verified vacation-club route exists.
