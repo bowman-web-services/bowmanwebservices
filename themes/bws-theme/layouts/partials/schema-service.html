@@ -107,6 +107,7 @@
   "name" (printf "%s | Bowman Web Services LLC" .Title)
   "isPartOf" (dict "@id" "https://bowmanwebservices.com/#website")
   "about" (dict "@id" (printf "%s#service" .Permalink))
+  "breadcrumb" (dict "@id" (printf "%s#breadcrumbs" .Permalink))
   "primaryImageOfPage" (dict "@type" "ImageObject" "url" "https://bowmanwebservices.com/images/bws-logo.png")
   "description" (.Description | default .Site.Params.description)
   "inLanguage" "en-US"

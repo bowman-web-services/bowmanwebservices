@@ -27,8 +27,11 @@
     {{ partial "project-chat.html" . }}
 {{ end }}
 
-{{/* Service schema — auto-fires on any /services/* leaf page */}}
-{{ if eq .Section "services" }}
+{{/* Page schema data can enrich service/marketing pages with FAQs, lists, and videos. */}}
+{{ $schemaData := partial "schema-page-data.html" . }}
+{{ if $schemaData }}
+    {{ partial "schema-page.html" (dict "Page" . "Data" $schemaData) }}
+{{ else if eq .Section "services" }}
     {{ partial "schema-service.html" . }}
 {{ end }}
 {{ end }}

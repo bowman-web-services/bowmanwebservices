@@ -16,37 +16,57 @@
     blog posts, and ai-daytona-beach.
 */}}
 {{ if not .IsHome }}
-  {{/* Position 1 is always Home → root URL */}}
-  {{ $items := slice (dict
-    "@type" "ListItem"
-    "position" 1
-    "name" "Home"
-    "item" .Site.BaseURL
-  ) }}
-
-  {{/* Walk ancestors (deepest → home), reverse, drop the home one (we hardcoded it) */}}
-  {{ $position := 2 }}
-  {{ range .Ancestors.Reverse }}
-    {{ if not .IsHome }}
-      {{ $label := .Params.breadcrumb_label | default .LinkTitle | default .Title }}
-      {{ $items = $items | append (dict
-        "@type" "ListItem"
-        "position" $position
-        "name" $label
-        "item" .Permalink
-      ) }}
-      {{ $position = add $position 1 }}
+  {{ $schemaData := partial "schema-page-data.html" . }}
+  {{ $customBreadcrumb := false }}
+  {{ with $schemaData }}
+    {{ with .breadcrumb }}
+      {{ $customBreadcrumb = . }}
     {{ end }}
   {{ end }}
 
-  {{/* Append the current page as the final crumb */}}
-  {{ $selfLabel := .Params.breadcrumb_label | default .LinkTitle | default .Title }}
-  {{ $items = $items | append (dict
-    "@type" "ListItem"
-    "position" $position
-    "name" $selfLabel
-    "item" .Permalink
-  ) }}
+  {{ $items := slice }}
+  {{ if $customBreadcrumb }}
+    {{ range $index, $crumb := $customBreadcrumb }}
+      {{ $items = $items | append (dict
+        "@type" "ListItem"
+        "position" (add $index 1)
+        "name" $crumb.name
+        "item" $crumb.url
+      ) }}
+    {{ end }}
+  {{ else }}
+    {{/* Position 1 is always Home -> root URL */}}
+    {{ $items = slice (dict
+      "@type" "ListItem"
+      "position" 1
+      "name" "Home"
+      "item" .Site.BaseURL
+    ) }}
+
+    {{/* Walk ancestors (deepest -> home), reverse, drop the home one (we hardcoded it) */}}
+    {{ $position := 2 }}
+    {{ range .Ancestors.Reverse }}
+      {{ if not .IsHome }}
+        {{ $label := .Params.breadcrumb_label | default .LinkTitle | default .Title }}
+        {{ $items = $items | append (dict
+          "@type" "ListItem"
+          "position" $position
+          "name" $label
+          "item" .Permalink
+        ) }}
+        {{ $position = add $position 1 }}
+      {{ end }}
+    {{ end }}
+
+    {{/* Append the current page as the final crumb */}}
+    {{ $selfLabel := .Params.breadcrumb_label | default .LinkTitle | default .Title }}
+    {{ $items = $items | append (dict
+      "@type" "ListItem"
+      "position" $position
+      "name" $selfLabel
+      "item" .Permalink
+    ) }}
+  {{ end }}
 
   {{ $bc := dict
     "@context" "https://schema.org"

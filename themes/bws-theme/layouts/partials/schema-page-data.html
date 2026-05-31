@@ -1,0 +1,29 @@
+{{/*
+  Looks up optional page-level schema data from data/schema/service_pages.yaml.
+  Keys may use the content slug or a cleaned URL path with slashes replaced by dashes.
+*/}}
+{{ $data := false }}
+{{ $schemaPages := .Site.Data.schema.service_pages | default dict }}
+
+{{ if .File }}
+  {{ with index $schemaPages .File.TranslationBaseName }}
+    {{ $data = . }}
+  {{ end }}
+  {{ if not $data }}
+    {{ $base := path.Base .File.LogicalName | replaceRE "\\.md$" "" }}
+    {{ with index $schemaPages $base }}
+      {{ $data = . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ if not $data }}
+  {{ $rel := strings.TrimPrefix "/" .RelPermalink }}
+  {{ $rel = strings.TrimSuffix "/" $rel }}
+  {{ $pathKey := $rel | replaceRE "/" "-" }}
+  {{ with index $schemaPages $pathKey }}
+    {{ $data = . }}
+  {{ end }}
+{{ end }}
+
+{{ return $data }}

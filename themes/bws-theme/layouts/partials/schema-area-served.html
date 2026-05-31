@@ -1,0 +1,35 @@
+{{/*
+  Shared service-area mapping for page-level schema.
+*/}}
+{{ $area := . | default "regional" }}
+{{ $areaServed := slice }}
+
+{{ if or (eq $area "local") (eq $area "local-volusia") }}
+  {{ $areaServed = slice
+    (dict "@type" "City" "name" "Daytona Beach")
+    (dict "@type" "City" "name" "Port Orange")
+    (dict "@type" "City" "name" "Ormond Beach")
+    (dict "@type" "City" "name" "New Smyrna Beach")
+    (dict "@type" "City" "name" "Ponce Inlet")
+    (dict "@type" "AdministrativeArea" "name" "Volusia County, Florida")
+    (dict "@type" "State" "name" "Florida")
+  }}
+{{ else if eq $area "hospitality" }}
+  {{ $areaServed = slice
+    (dict "@type" "Country" "name" "United States")
+    (dict "@type" "Country" "name" "Mexico")
+    (dict "@type" "Place" "name" "Caribbean")
+  }}
+{{ else if eq $area "national" }}
+  {{ $areaServed = slice
+    (dict "@type" "Country" "name" "United States")
+  }}
+{{ else }}
+  {{ $areaServed = slice
+    (dict "@type" "AdministrativeArea" "name" "Volusia County, Florida")
+    (dict "@type" "State" "name" "Florida")
+    (dict "@type" "Country" "name" "United States")
+  }}
+{{ end }}
+
+{{ return $areaServed }}

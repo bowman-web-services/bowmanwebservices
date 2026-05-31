@@ -54,6 +54,7 @@ slug: "amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn"
     "https://i.ytimg.com/vi/y3mz0IVm_Ao/hqdefault.jpg"
   ],
   "uploadDate": "2026-05-09T00:00:00-04:00",
+  "duration": "PT12M45S",
   "contentUrl": "https://www.youtube.com/watch?v=y3mz0IVm_Ao",
   "embedUrl": "https://www.youtube.com/embed/y3mz0IVm_Ao",
   "publisher": {
