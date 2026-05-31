@@ -5,7 +5,7 @@ icon: "map-pin"
 weight: 6
 draft: false
 date: 2024-01-01T09:00:00-05:00
-lastmod: 2026-05-31T12:33:36-04:00
+lastmod: 2026-05-31T12:40:53-04:00
 hero_subtitle: "Dominate Your City on Google"
 keywords:
   - local SEO services Daytona Beach

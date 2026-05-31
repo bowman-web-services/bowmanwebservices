@@ -729,6 +729,15 @@
       (dict "t" "DaytonaBeachMassages.com" "d" "Local search proof around a specific service and city demand pattern.")
       (dict "t" "BWS location pages" "d" "Ormond Beach, New Smyrna Beach, Daytona Beach, Ponce Inlet, Port Orange, and Volusia County pages now have Search Console proof behind the local SEO content.")
       (dict "t" "Performance SEO path" "d" "For the right market, local SEO can connect directly into pay-for-results work."))
+    "localLinks" (slice
+      (dict "t" "Ormond Beach SEO services" "d" "Local SEO and web development proof for Ormond Beach searches." "href" "/locations/ormond-beach/")
+      (dict "t" "Ponce Inlet SEO services" "d" "Local SEO and web development proof for Ponce Inlet searches." "href" "/locations/ponce-inlet/")
+      (dict "t" "Port Orange SEO services" "d" "Local SEO support for Port Orange businesses and service-area searches." "href" "/locations/port-orange/")
+      (dict "t" "Daytona Beach SEO services" "d" "Local SEO support for Daytona Beach businesses and service searches." "href" "/locations/daytona-beach/")
+      (dict "t" "New Smyrna Beach SEO services" "d" "Local SEO support for New Smyrna Beach businesses and service searches." "href" "/locations/new-smyrna-beach/")
+      (dict "t" "Volusia County local SEO" "d" "County-wide local SEO coverage for the broader Volusia market." "href" "/locations/volusia-county/")
+      (dict "t" "Ormond Beach SEO and website development" "d" "A dedicated city-and-service page for Ormond Beach SEO and web development." "href" "/ormond-beach-seo-website-development/")
+      (dict "t" "Ponce Inlet website development and SEO" "d" "A dedicated city-and-service page for Ponce Inlet website development and SEO." "href" "/ponce-inlet-website-development-seo/"))
     "faq" (slice
       (dict "q" "How long does local SEO take?" "a" "Most local movement takes 60 to 120 days depending on competition, site condition, and how complete the business signals are.")
       (dict "q" "Do I need city pages?" "a" "Usually yes, but they need real local relevance, not copied paragraphs with the city name swapped.")
@@ -989,6 +998,7 @@
   .service-sales__fit,
   .service-sales__deliverable,
   .service-sales__case,
+  .service-sales__local-link,
   .service-sales__faq {
     border: 1px solid #dbe6f0;
     background: #fff;
@@ -1007,6 +1017,7 @@
   .service-sales__fit p,
   .service-sales__deliverable p,
   .service-sales__case p,
+  .service-sales__local-link p,
   .service-sales__faq p {
     color: #5b6b7b;
     font-size: .92rem;
@@ -1036,11 +1047,31 @@
   .service-sales__fit h3,
   .service-sales__deliverable h3,
   .service-sales__case h3,
+  .service-sales__local-link h3,
   .service-sales__faq h3 {
     font-family: var(--font-body);
     color: #102033;
     font-size: 1rem;
     margin: 0 0 .45rem;
+  }
+  .service-sales__local-link {
+    display: block;
+    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+  .service-sales__local-link:hover {
+    border-color: #2563eb;
+    box-shadow: 0 12px 34px rgba(37, 99, 235, .12);
+    transform: translateY(-2px);
+  }
+  .service-sales__local-link h3 {
+    color: #0f2744;
+  }
+  .service-sales__local-link span {
+    display: inline-flex;
+    margin-top: .8rem;
+    color: #2563eb;
+    font-weight: 800;
+    font-size: .9rem;
   }
   .service-sales__fit--good { border-top: 4px solid #16a34a; }
   .service-sales__fit--bad { border-top: 4px solid #dc2626; }
@@ -1308,6 +1339,21 @@
       {{ end }}
     </div>
   </section>
+
+  {{ with $data.localLinks }}
+  <section class="service-sales__section">
+    <h2>Local SEO pages by city.</h2>
+    <div class="service-sales__grid-3">
+      {{ range . }}
+      <a class="service-sales__local-link" href="{{ .href }}">
+        <h3>{{ .t }}</h3>
+        <p>{{ .d }}</p>
+        <span>Open city page</span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
 
   {{ if eq $type "ai-voice" }}
   <section class="service-sales__section">
