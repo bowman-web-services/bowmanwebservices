@@ -115,7 +115,11 @@ Ormond Beach has its own identity — it's not just "north Daytona." The demogra
 
 Ormond Beach has about 43,000 residents across Granada Boulevard, the US-1 corridor, Ormond-by-the-Sea, West Ormond, the Tomoka State Park edge. Every neighborhood has its own search behavior — beachside customers search differently than mainland customers, new residents search differently than long-timers, and tourists search differently than locals. A well-built Ormond Beach SEO page isn't a template with the city name dropped in. It's content that actually speaks to the people in this market.
 
-Right now, Bowman Web Services ranks at position 20 (page 2) for "local seo services ormond beach florida" in Google Search Console — without paid links, without spam, without content farms. The same methodology works for your business. The difference is whether your website is built to be found or just to look nice.
+Right now, the May 31, 2026 Google Search Console export shows Bowman Web Services averaging position 6.5 for "local seo services ormond beach florida" and earning 208 impressions on the Ormond Beach location page -- without paid links, without spam, without content farms. The same methodology works for your business. The difference is whether your website is built to be found or just to look nice.
+
+## Watch the Local Search Proof
+
+{{< video id="Ljj5lEW-MkI" title="Local SEO and Web Development Search Console Proof for Volusia County" caption="A quick walkthrough of the Search Console movement behind the Ormond Beach, Ponce Inlet, and Volusia County local SEO pages." >}}
 
 ---
 

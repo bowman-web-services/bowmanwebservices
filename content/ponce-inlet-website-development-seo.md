@@ -60,6 +60,10 @@ Ponce Inlet is a small, specific market — a coastal community at the southern 
 
 Bowman Web Services is based in Port Orange, five minutes from Ponce Inlet. This is the local market.
 
+## Watch the Search Console Proof
+
+{{< video id="Ljj5lEW-MkI" title="Ponce Inlet SEO and Web Development Search Console Proof" caption="A quick walkthrough of live Search Console movement for Ponce Inlet SEO, web development, and Volusia County city pages." >}}
+
 ## Website Development for Ponce Inlet
 
 Every BWS website is built on Hugo — a modern static site generator — hosted on Netlify. Load times under one second. No WordPress. No plugin bloat. No $200/month reseller hosting.
@@ -77,4 +81,3 @@ BWS operates on a performance model: you pay when you rank. No retainer required
 After-hours calls are real revenue for service businesses in coastal communities. An AI voice agent answers every call 24/7, qualifies the caller, captures contact information, and logs the lead — while you're off the clock.
 
 [386-384-8445](tel:386-384-8445) · [Contact us online](/contact/)
-

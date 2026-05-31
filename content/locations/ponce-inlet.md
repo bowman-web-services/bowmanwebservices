@@ -115,7 +115,11 @@ Ponce Inlet is small — under 3,000 residents — but the residents are affluen
 
 Ponce Inlet has about 3,000 residents across the Lighthouse area, Harbor Village, the Marina, Lighthouse Point Park. Every neighborhood has its own search behavior — beachside customers search differently than mainland customers, new residents search differently than long-timers, and tourists search differently than locals. A well-built Ponce Inlet SEO page isn't a template with the city name dropped in. It's content that actually speaks to the people in this market.
 
-Right now, Bowman Web Services ranks at position 7 (page 1) for "local seo services ponce inlet florida" in Google Search Console — without paid links, without spam, without content farms. The same methodology works for your business. The difference is whether your website is built to be found or just to look nice.
+Right now, the May 31, 2026 Google Search Console export shows Bowman Web Services averaging position 4.89 for "local seo services ponce inlet florida" -- without paid links, without spam, without content farms. The same methodology works for your business. The difference is whether your website is built to be found or just to look nice.
+
+## Watch the Local Search Proof
+
+{{< video id="Ljj5lEW-MkI" title="Local SEO and Web Development Search Console Proof for Volusia County" caption="A quick walkthrough of the Search Console movement behind the Ponce Inlet, Ormond Beach, and Volusia County local SEO pages." >}}
 
 ---
 
