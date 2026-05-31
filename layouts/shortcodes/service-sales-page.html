@@ -692,7 +692,7 @@
   {{ $data = dict
     "eyebrow" "Local SEO"
     "title" "Own the local searches worth answering."
-    "lede" "Local SEO for Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, and Volusia County businesses that need map visibility, service pages, citations, content depth, and real phone calls."
+    "lede" "Local SEO for Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, Ponce Inlet, and Volusia County businesses that need map visibility, service pages, citations, content depth, and real phone calls."
     "primaryHref" "/contact/"
     "primaryText" "Review my local market"
     "secondaryHref" "/services/performance-seo/"
@@ -727,7 +727,7 @@
     "cases" (slice
       (dict "t" "DaytonaHandy.com" "d" "Local handyman property built around Volusia County service searches and phone intake.")
       (dict "t" "DaytonaBeachMassages.com" "d" "Local search proof around a specific service and city demand pattern.")
-      (dict "t" "BWS location pages" "d" "Ormond Beach, New Smyrna Beach, Daytona Beach, Ponce Inlet, and Port Orange pages support local relevance.")
+      (dict "t" "BWS location pages" "d" "Ormond Beach, New Smyrna Beach, Daytona Beach, Ponce Inlet, Port Orange, and Volusia County pages now have Search Console proof behind the local SEO content.")
       (dict "t" "Performance SEO path" "d" "For the right market, local SEO can connect directly into pay-for-results work."))
     "faq" (slice
       (dict "q" "How long does local SEO take?" "a" "Most local movement takes 60 to 120 days depending on competition, site condition, and how complete the business signals are.")
@@ -1325,6 +1325,22 @@
   </section>
   {{ end }}
 
+  {{ if eq $type "local-seo" }}
+  <section id="video-local-seo-proof" class="service-sales__section">
+    <div class="service-sales__video">
+      <div class="service-sales__video-frame" role="button" tabindex="0" aria-label="Open local SEO proof video" onclick="serviceSalesOpenLocalSeoVideo()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();serviceSalesOpenLocalSeoVideo();}">
+        <img src="https://i.ytimg.com/vi/Ljj5lEW-MkI/hqdefault.jpg" alt="Daytona Handy Operator Opportunity local SEO proof video preview" loading="lazy">
+        <span class="service-sales__play">&#9658;</span>
+      </div>
+      <div>
+        <p class="service-sales__eyebrow">Watch the proof</p>
+        <h2>See the local SEO movement in Search Console.</h2>
+        <p style="color:#5b6b7b;line-height:1.6;margin:0;">This walkthrough shows the local search proof behind the Ormond Beach, Ponce Inlet, Port Orange, Daytona Beach, New Smyrna Beach, and Volusia County pages.</p>
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
   <section class="service-sales__section">
     <h2>Quick answers.</h2>
     <div class="service-sales__grid-3">
@@ -1362,6 +1378,29 @@
     function serviceSalesCloseVoiceVideo() {
       var modal = document.getElementById('voice-video-modal');
       var slot = document.getElementById('voice-video-slot');
+      slot.innerHTML = '';
+      modal.style.display = 'none';
+    }
+  </script>
+  {{ end }}
+
+  {{ if eq $type "local-seo" }}
+  <div id="local-seo-video-modal" class="service-sales__modal" onclick="serviceSalesCloseLocalSeoVideo()">
+    <div class="service-sales__modal-inner" onclick="event.stopPropagation()">
+      <div id="local-seo-video-slot" style="width:100%;height:100%;"></div>
+      <button class="service-sales__close" onclick="serviceSalesCloseLocalSeoVideo()" aria-label="Close video">x</button>
+    </div>
+  </div>
+  <script>
+    function serviceSalesOpenLocalSeoVideo() {
+      var modal = document.getElementById('local-seo-video-modal');
+      var slot = document.getElementById('local-seo-video-slot');
+      slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/Ljj5lEW-MkI?rel=0&modestbranding=1" allow="encrypted-media; fullscreen" allowfullscreen></iframe>';
+      modal.style.display = 'flex';
+    }
+    function serviceSalesCloseLocalSeoVideo() {
+      var modal = document.getElementById('local-seo-video-modal');
+      var slot = document.getElementById('local-seo-video-slot');
       slot.innerHTML = '';
       modal.style.display = 'none';
     }
