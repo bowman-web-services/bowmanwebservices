@@ -19,6 +19,9 @@
         <div class="page-content">
             {{ .Content }}
         </div>
+        {{ if and (eq .Section "blog") (not (in .RawContent "share-rail")) }}
+            {{ partial "share-rail.html" . }}
+        {{ end }}
     </div>
 </section>
 
