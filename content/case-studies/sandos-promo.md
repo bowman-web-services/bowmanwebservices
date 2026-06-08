@@ -164,6 +164,8 @@ These are the kinds of keywords where you're competing against Expedia, Booking.
 
 The site is currently in active rebuild mode and climbing back toward where it was at peak. Some queries are already producing strong results. Others are still recovering. The 15-year SEO equity is intact, and it's compounding again.
 
+For the broader BWS resource hub around this search lane, see [All-Inclusive Timeshare Promotions](/all-inclusive-timeshare-promotions/).
+
 ---
 
 ## The Working Model
@@ -219,6 +221,7 @@ No pitch deck. No pressure. Just a real conversation about whether the work fits
 * **[BWS Growth Partner Fractional CMO + Performance Equity](/services/growth-partnership/)** The model behind long-term partnerships like this one
 * **[Performance Based SEO Services](/services/performance-seo/)** The four pay-for-performance models, when each one fits
 * **[Vacation Club Marketing](/services/vacation-club-marketing/)** Resort and timeshare promotional marketing
+* **[All-Inclusive Timeshare Promotions](/all-inclusive-timeshare-promotions/)** Keyword-facing hub for SandosPromo, VacationClubPromo, compliance, and resort partner traffic
 * **[Resort Revenue Engine](/services/hotels-resorts/)** The full BWS hospitality stack
 * **[VacationClubPromo.com Case Study](/case-studies/vacation-club-promo/)** Multi-resort sister property
 * **[IWantToTravelTo.com Case Study](/case-studies/travel-site/)** 1.5M impressions on the regional travel side

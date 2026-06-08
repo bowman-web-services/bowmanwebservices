@@ -80,6 +80,8 @@ Not every site in the portfolio is fully mature yet. This one is in the authorit
 
 VacationClubPromo.com is being built as a broader promotional platform - not tied to a single resort chain like SandosPromo.com. The goal: capture vacation club promotional searches across multiple programs and destinations.
 
+The keyword-facing hub for this lane is [All-Inclusive Timeshare Promotions](/all-inclusive-timeshare-promotions/), which connects VacationClubPromo, SandosPromo, BWS resort partner traffic, and Seller of Travel disclosure in one place.
+
 ---
 
 ## Current Status
@@ -108,6 +110,8 @@ SandosPromo.com started the same way. Now it has 124,157 impressions. VacationCl
 ## See It Live
 
 Visit the site: **[VacationClubPromo.com](https://vacationclubpromo.com)**
+
+Related BWS hub: [All-Inclusive Timeshare Promotions](/all-inclusive-timeshare-promotions/)
 
 ---
 

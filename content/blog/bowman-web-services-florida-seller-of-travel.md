@@ -77,6 +77,7 @@ BWS has a growing travel and resort promotion footprint:
 - [VacationClubPromo.com](https://vacationclubpromo.com/) - multi-resort vacation club promotion platform.
 - [IWantToTravelTo.com](https://iwanttotravelto.com/) - travel destination and tourism authority property.
 - [MexicanTravelVIP.com demo](https://mexicantravelvip-demo.netlify.app/) - bilingual Mexico travel network reference build.
+- [All-Inclusive Timeshare Promotions](/all-inclusive-timeshare-promotions/) - BWS link hub for travel promotion resources, keyword targets, and public disclosure.
 - [SandosPromo.com case study](/case-studies/sandos-promo/) - long-running resort promotion proof.
 - [BWS Portfolio](/portfolio/) - broader travel, hotel, resort, local, and content properties.
 

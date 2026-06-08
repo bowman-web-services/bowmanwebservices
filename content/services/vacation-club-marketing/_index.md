@@ -53,6 +53,8 @@ The better path is an owned promotional engine.
 
 The model works because the assets are owned instead of rented.
 
+For the public resource page tying together SandosPromo, VacationClubPromo, Seller of Travel disclosure, and keyword targets like all-inclusive timeshare promotions, see [All-Inclusive Timeshare Promotions](/all-inclusive-timeshare-promotions/).
+
 ---
 
 ## Spanish-Language Opportunity

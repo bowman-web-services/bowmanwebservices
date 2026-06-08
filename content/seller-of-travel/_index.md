@@ -60,6 +60,7 @@ This registration gives the travel side of the business a clearer compliance anc
 - [SandosPromo.com case study](/case-studies/sandos-promo/) - disclosure-first qualification, AI phone, automation, video, and SEO.
 - [VacationClubPromo.com](https://vacationclubpromo.com/) - broader multi-resort vacation club promotion platform.
 - [VacationClubPromo.com case study](/case-studies/vacation-club-promo/) - multi-resort authority build and proof page.
+- [All-Inclusive Timeshare Promotions](/all-inclusive-timeshare-promotions/) - short resource hub connecting the travel promotion network, keyword targets, and compliance disclosure.
 - [IWantToTravelTo.com](https://iwanttotravelto.com/) - travel destination and tourism authority property.
 - [BWS Portfolio](/portfolio/) - broader list of BWS travel, hotel, resort, local, and content properties.
 
