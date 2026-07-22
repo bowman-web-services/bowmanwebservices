@@ -24,6 +24,11 @@
 
 # ─────────────────────────────────────────────────────────────
 # WP GHOST PAGE REDIRECTS
+[[redirects]]
+  from = "/category/business-projects/veteran-caretaker-articles/"
+  to = "https://brownwatervet.com/articles/"
+  status = 301
+
 # GHL pages → nearest Hugo equivalent
 # ─────────────────────────────────────────────────────────────
 
@@ -192,7 +197,7 @@
 
 [[redirects]]
   from = "/category/veteran-caretaker-articles/"
-  to = "/blog/"
+  to = "https://brownwatervet.com/articles/"
   status = 301
 
 [[redirects]]
@@ -904,47 +909,47 @@
 
 [[redirects]]
   from = "/patriot-pathfinder-ai-for-veteran-benefits-v1/"
-  to = "/about/"
+  to = "https://brownwatervet.com/articles/patriot-pathfinder-ai-for-veteran-benefits-v1/"
   status = 301
 
 [[redirects]]
   from = "/va-articles-resources/"
-  to = "/about/"
+  to = "https://brownwatervet.com/articles/"
   status = 301
 
 [[redirects]]
   from = "/va-articles-resources/*"
-  to = "/about/"
+  to = "https://brownwatervet.com/articles/"
   status = 301
 
 [[redirects]]
   from = "/denied-va-vehicle-assistance-programs-for-veterans-with-disabilities/"
-  to = "/about/"
+  to = "https://brownwatervet.com/articles/"
   status = 301
 
 [[redirects]]
   from = "/denied-va-vehicle-assistance-programs-for-veterans-with-disabilities/*"
-  to = "/about/"
+  to = "https://brownwatervet.com/articles/"
   status = 301
 
 [[redirects]]
   from = "/huge-list-of-veteran-caretaker-resources-2025/"
-  to = "/about/"
+  to = "https://brownwatervet.com/articles/huge-list-of-veteran-caretaker-resources-2025/"
   status = 301
 
 [[redirects]]
   from = "/huge-list-of-veteran-caretaker-resources-2025/*"
-  to = "/about/"
+  to = "https://brownwatervet.com/articles/huge-list-of-veteran-caretaker-resources-2025/"
   status = 301
 
 [[redirects]]
   from = "/the-va-dental-program-a-system-built-to-fail-veterans/"
-  to = "/about/"
+  to = "https://brownwatervet.com/articles/"
   status = 301
 
 [[redirects]]
   from = "/key-health-tests-for-veterans-cutoff-issues/"
-  to = "/about/"
+  to = "https://brownwatervet.com/articles/"
   status = 301
 
 [[redirects]]
