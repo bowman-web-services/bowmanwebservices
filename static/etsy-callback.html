@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Etsy shop access</title>
+  <style>
+    body { font-family: Georgia, "Times New Roman", serif; background:#f6f1e8; color:#1f1a14; margin:0; padding:32px 16px; }
+    .card { max-width: 720px; margin: 0 auto; background:#fff; border:1px solid #d9cfc0; border-radius:16px; padding:28px; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    p { line-height: 1.5; }
+    .ok { color: #1f6b3a; }
+    .bad { color: #8a1f1f; }
+    textarea { width:100%; min-height:110px; font-size:14px; padding:12px; border-radius:10px; border:1px solid #cbbfae; box-sizing:border-box; }
+    button { background:#1f1a14; color:#fff; border:0; padding:12px 18px; border-radius:999px; font-size:16px; cursor:pointer; }
+    code { background:#efe7db; padding:2px 6px; border-radius:6px; word-break:break-all; }
+    .small { color:#6b6258; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 id="title">Checking Etsy access…</h1>
+    <p id="msg"></p>
+    <p id="codewrap" style="display:none"><strong>Access code:</strong><br><code id="code"></code></p>
+    <textarea id="urlbox" readonly></textarea>
+    <p><button type="button" id="copy">Copy the whole address</button></p>
+    <p class="small">Paste that address back into the Grok chat. That’s how shop access gets finished.</p>
+  </div>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code");
+    const error = params.get("error");
+    const desc = params.get("error_description") || "";
+    const title = document.getElementById("title");
+    const msg = document.getElementById("msg");
+    const box = document.getElementById("urlbox");
+    box.value = window.location.href;
+    if (code) {
+      title.textContent = "Access granted. Now send this back.";
+      title.className = "ok";
+      msg.textContent = "Copy the address below (or the code) and paste it into the Grok chat.";
+      document.getElementById("codewrap").style.display = "block";
+      document.getElementById("code").textContent = code;
+    } else if (error) {
+      title.textContent = "Etsy said no.";
+      title.className = "bad";
+      msg.textContent = error + (desc ? " — " + desc : "") + ". Go back to Grok and we’ll try again.";
+    } else {
+      title.textContent = "This page is ready.";
+      msg.textContent = "If you got here from Grok’s Allow link, you should see a code in the address bar after clicking Allow on Etsy. If this page has no code, go back and use the Allow link again.";
+    }
+    document.getElementById("copy").onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(box.value);
+        document.getElementById("copy").textContent = "Copied";
+      } catch (e) {
+        box.select();
+        document.execCommand("copy");
+      }
+    };
+  </script>
+</body>
+</html>
