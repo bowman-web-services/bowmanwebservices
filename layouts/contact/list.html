@@ -208,7 +208,7 @@
                 <div class="contact-quick">
                     <a href="tel:3863848445">
                         <span class="icon">☎</span>
-                        <span><span class="label">Call Direct</span><span class="value">386-384-8445</span></span>
+                        <span><span class="label">Call Direct</span><span class="value">(386) 384-8445</span></span>
                     </a>
                     <a href="mailto:contact@bowmanwebservices.com">
                         <span class="icon">@</span>
@@ -342,12 +342,32 @@
                       document.getElementById('bws-contact-form-wrap').style.display = 'none';
                       document.getElementById('bws-contact-success').style.display = 'block';
                       document.getElementById('bws-contact-success').scrollIntoView({behavior:'smooth', block:'center'});
+                      try {
+                        window.dataLayer = window.dataLayer || [];
+                        window.dataLayer.push({
+                          event: 'generate_lead',
+                          form_id: 'bws-contact',
+                          form_name: 'bws-contact',
+                          form_location: location.pathname
+                        });
+                        if (typeof window.gtag === 'function') {
+                          window.gtag('event', 'generate_lead', {
+                            form_id: 'bws-contact',
+                            form_name: 'bws-contact',
+                            form_location: location.pathname
+                          });
+                          window.gtag('event', 'form_submit', {
+                            form_id: 'bws-contact',
+                            form_location: location.pathname
+                          });
+                        }
+                      } catch (e) {}
                     } else { throw new Error('non-2xx'); }
                   })
                   .catch(function() {
                     btn.textContent = 'Send Message';
                     btn.disabled = false;
-                    errEl.textContent = 'Something went wrong. Please call 386-384-8445 or email contact@bowmanwebservices.com.';
+                    errEl.textContent = 'Something went wrong. Please call (386) 384-8445 or email contact@bowmanwebservices.com.';
                     errEl.style.display = 'block';
                   });
                 }

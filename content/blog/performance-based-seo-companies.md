@@ -241,6 +241,12 @@ My [performance-based SEO program](/services/performance-seo/) works like this:
 
 Local service businesses, hotels, resorts, and vacation clubs. Any business where a phone call or booking has real dollar value.
 
+Talk to an AI that learns the business. Then it answers the phone. That closer sits on top of the SEO work — so when you rank, someone (or the AI) actually picks up.
+
+**Call [(386) 384-8445](tel:3863848445)** or [send the site](/contact/). Email [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com).
+
+City doors: [Daytona Beach](https://daytonabeachai.com) · [Port Orange](https://portorangeai.com) · [Ormond Beach](https://ormondbeachai.com) · [New Smyrna Beach](https://newsmyrnabeachai.com) · [DeLand](https://delandai.com) · [Volusia AI Network](https://volusiaainetwork.com)
+
 **→ [See the full performance SEO program details and pricing](/services/performance-seo/)**
 
 ---

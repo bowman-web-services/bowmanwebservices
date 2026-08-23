@@ -704,7 +704,7 @@ Our AI voice agents run on [Telnyx](/services/ai-voice-systems/), a purpose-buil
 
 <div class="aid-callout">
   <strong>Want to hear one right now?</strong> Call our DaytonaHandy agent live — no form, no appointment, just dial it.<br>
-  <a href="tel:386-384-8444" class="big-phone">📞 386-384-8444</a>
+  <a href="tel:3863848445" class="big-phone">📞 (386) 384-8445</a>
 </div>
 
 **What we are NOT:** we do not sell robotic press-1-for-sales menus or "chatbots that read from a script." The agent holds real conversations, handles questions it was not explicitly programmed for, and sounds human enough that most callers do not realize they are talking to AI until after the call.
@@ -859,12 +859,12 @@ AI is easy to demo. What matters is what it does in production. Here is what our
   <div class="aid-proof-card">
     <span class="tag">Handyman · Daytona Beach</span>
     <p class="site">DaytonaHandy.com</p>
-    <p><strong>Erica</strong> answers every call at 386-384-8444. Built on Telnyx Kimi-K2.5 + Flux transcription. Post-call async writes the lead to Airtable and fires a Telegram alert within 3 seconds of hangup. Zero missed calls since deployment.</p>
+    <p><strong>Erica</strong> answers every call at (386) 384-8445. Built on Telnyx Kimi-K2.5 + Flux transcription. Post-call async writes the lead to Airtable and fires a Telegram alert within 3 seconds of hangup. Zero missed calls since deployment.</p>
   </div>
   <div class="aid-proof-card">
     <span class="tag">Bilingual · Travel</span>
     <p class="site">SandosPromo.com</p>
-    <p><strong>Erica EN and Erica ES</strong> (separate bilingual agents) handle vacation club inquiries at 855-804-8381. Bookings are qualified and routed automatically. Seamless English and Spanish handling.</p>
+    <p><strong>Erica EN and Erica ES</strong> (separate bilingual agents) handle vacation club inquiries at (386) 384-8445. Bookings are qualified and routed automatically. Seamless English and Spanish handling.</p>
   </div>
   <div class="aid-proof-card">
     <span class="tag">Local service</span>
@@ -874,12 +874,12 @@ AI is easy to demo. What matters is what it does in production. Here is what our
   <div class="aid-proof-card">
     <span class="tag">Contractor · Client Build</span>
     <p class="site">FLFenceAndScreen.com</p>
-    <p>Client build for Jeff at FL Fence & Screen. Lead capture, qualification, and routing to (386) 286-3262. Same production stack, delivered to a local contractor.</p>
+    <p>Client build for Jeff at FL Fence & Screen. Lead capture, qualification, and routing to (386) 384-8445. Same production stack, delivered to a local contractor.</p>
   </div>
 </div>
 
 <div class="aid-callout">
-If you want to actually hear the AI work, call <strong>386-384-8444</strong> right now. It will answer, even if I am asleep. That is not a sales demo. That is the production system.<br>
+If you want to actually hear the AI work, call <strong>(386) 384-8445</strong> right now. It will answer, even if I am asleep. That is not a sales demo. That is the production system.<br>
 <a href="/case-studies/" style="color:var(--blue,#1a365d);font-weight:700;">See all case studies →</a>
 </div>
 
@@ -1018,7 +1018,7 @@ The same AI stack deploys across every Volusia County market. Each city has its 
 No pitch deck. No multi-month "AI readiness assessment." No $50,000 "transformation package." Just a straight conversation about what you need and whether AI actually helps.
 
 <div class="aid-final-cta">
-  <a href="tel:386-384-8445" class="big-phone">📞 386-384-8445</a>
+  <a href="tel:3863848445" class="big-phone">📞 (386) 384-8445</a>
   <div class="email-row">
     or email <a href="mailto:contact@bowmanwebservices.com">contact@bowmanwebservices.com</a>
   </div>
