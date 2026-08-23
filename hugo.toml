@@ -4,11 +4,11 @@ title = 'Bowman Web Services LLC'
 theme = 'bws-theme'
 
 [params]
-  description = "Results-driven SEO and AI automation for local businesses. No retainers. You only pay when you rank."
+  description = "Talk to an AI that learns the business. Then it answers the phone. AI phone agents for Volusia small businesses and hotels."
   author = "Tom Bowman"
   email = "contact@bowmanwebservices.com"
-  tagline = "AI Lead Generation Specialist"
-  phone = "386-384-8445"
+  tagline = "Talk to an AI that learns the business. Then it answers the phone."
+  phone = "(386) 384-8445"
   location = "Volusia County, Florida"
   
 [params.social]
