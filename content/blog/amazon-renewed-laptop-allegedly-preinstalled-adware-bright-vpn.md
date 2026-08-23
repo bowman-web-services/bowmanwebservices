@@ -169,6 +169,8 @@ slug: "amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn"
 
 > **Update — May 6, 2026 (evening):** This matter is now in litigation. *Bowman v. Amazon.com Services LLC*, Volusia County, Florida, Case No. 2026 17782 COCI. Pretrial conference set for August 11, 2026. Summons issued. See update log at the end of this article.
 
+> **Status:** This case is still active. This page is a factual record, not legal advice.
+
 > **Update — May 8, 2026:** Amazon blocked my one-star review of this listing. The review (Amazon Reference **R9NRAS3H4BZB8**, submitted 5/8/2026 at 9:24 AM ET, titled *"Spyware or Adware Injected In laptop"*) stated that the laptop had spyware/adware preinstalled, that the install sequence was visible in PowerShell, and that I had filed a formal complaint and was consulting an attorney. Amazon's stated reason: the review *"doesn't meet our community guidelines."* Amazon will not let me warn other shoppers about this seller through their own review system. The takedown email is preserved as evidence.
 
 I bought a "Renewed" Dell Latitude 7420 from Amazon. Three days after I powered it on, a popup hit my screen telling me to "Choose a recommended antivirus" — branded **PC App Store**, a documented adware family.
