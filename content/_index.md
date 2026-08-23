@@ -1,38 +1,43 @@
 ---
 title: "Bowman Web Services LLC"
-description: "AI-powered websites, 24/7 AI phone agents, and lead automation for local businesses and resorts. Built and run by one operator with 25+ years experience."
+description: "Talk to an AI that learns the business. Then it answers the phone. AI phone agents for Volusia small businesses and hotels."
 draft: false
 ---
 
-# 2.1 Million Impressions. $0 Ad Spend.
+# Talk to an AI that learns the business. Then it answers the phone.
 
-## That's not a pitch. That's my portfolio.
+You teach it how you work. After that, it picks up the line — after hours, on a job, at the front desk.
 
-I build marketing systems that generate leads without paid advertising. Websites that rank. AI that answers your phone. Automations that work while you sleep.
+**Two lanes:** Volusia County small businesses, and hotels.
 
-One guy. 25 years of experience. AI-powered.
+**Call:** [(386) 384-8445](tel:3863848445)
+
+**Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
+
+**City doors:**
+[Daytona Beach](https://daytonabeachai.com) · [Port Orange](https://portorangeai.com) · [Ormond Beach](https://ormondbeachai.com) · [New Smyrna Beach](https://newsmyrnabeachai.com) · [DeLand](https://delandai.com) · [Volusia AI Network](https://volusiaainetwork.com)
 
 ---
 
 ## What I Do
 
-**For Local Businesses**
+**For Volusia small businesses**
 
-Handymen, contractors, HVAC, plumbers, attorneys, medical practices - service businesses that need the phone to ring.
+Handymen, contractors, HVAC, plumbers, clinics — service businesses that need the phone answered.
 
-- Websites built to rank, not just look pretty
-- AI phone systems that answer 24/7 and qualify leads
-- Local SEO that puts you in the map pack
-- Automations that capture every lead and follow up automatically
+- AI that learns your services, hours, and booking rules
+- The same AI answers the phone 24/7 and qualifies the lead
+- Local SEO and a fast site so the phone actually rings
+- Automations that capture every lead and follow up
 
-**For Resorts & Vacation Clubs**
+**For hotels**
 
-Hotels, resorts, and vacation club programs competing against OTAs with million-dollar ad budgets.
+Independent hotels and small properties that miss after-hours reservation calls.
 
-- Bilingual promotional websites (English/Spanish)
-- AI phone agents handling bookings in multiple languages
-- Organic rankings for vacation club and promotional keywords
-- Full booking automation - website to CRM with no manual entry
+- AI that learns the property, rates, and booking rules
+- Phone answering in the same voice you would hire a night clerk for
+- Organic search for the city and the stay, not just the brand
+- Website to CRM with no manual re-entry
 
 ---
 
@@ -48,20 +53,6 @@ Hotels, resorts, and vacation club programs competing against OTAs with million-
 **Total: 2,103,432 impressions. 10,496 clicks. Zero ad spend.**
 
 [See all case studies →](/case-studies/)
-
----
-
-## How I'm Different
-
-**No agency bullshit.** It's just me. No account managers. No layers. You talk to the person doing the work.
-
-**You own everything.** The website, the phone numbers, the AI systems, the content. I don't hold your business hostage.
-
-**Performance-based.** I don't charge you to "work on" your SEO for six months with nothing to show. You pay when results happen.
-
-**AI-powered.** I use AI to do the work of a 10-person agency. You get enterprise-level systems at small business prices.
-
-**25 years of proof.** I've been doing this since before Google existed. The tactics change. The fundamentals don't.
 
 ---
 
@@ -91,33 +82,12 @@ Hotels, resorts, and vacation club programs competing against OTAs with million-
 
 ---
 
-## Who This Is For
-
-**Local service businesses** tired of paying agencies that don't deliver. You want the phone to ring with qualified leads. You're willing to invest in a system that works, not the cheapest option.
-
-**Resorts and vacation clubs** competing against OTAs and hotel chains. You want to own your lead generation instead of renting it from vendors who sell the same leads to your competitors.
-
-**Business owners** who understand that marketing is an investment, not an expense. Who want to build assets, not pay bills.
-
----
-
-## Who This Is NOT For
-
-- People looking for the cheapest option
-- Anyone expecting overnight results
-- Businesses that won't participate in the process
-- Tire-kickers who want to "try it for a month"
-
-I'm selective about who I work with. The clients who commit get massive results. The ones who don't waste both our time.
-
----
-
 ## Ready?
 
-**Call me:** [386-384-8445](tel:386-384-8445)
+Talk to an AI that learns the business. Then it answers the phone.
+
+**Call:** [(386) 384-8445](tel:3863848445)
 
 **Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
 
-No pressure. No pitch deck. Just a straight conversation about whether I can help your business.
-
-If I can't help you, I'll tell you. Life's too short for bad-fit clients.
+No pressure. If I cannot help, I will say so.
