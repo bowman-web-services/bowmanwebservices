@@ -35,7 +35,7 @@ author: "Tom Bowman"
 
 **Claude Code is Anthropic's command-line AI agent — designed for developers but increasingly used by anyone who runs a website, manages a content pipeline, or owns infrastructure they need to maintain. It lives in your terminal, reads your files, edits your code, runs commands, and ships work. The contrarian case is this: most "non-developers" running modern small businesses already manage code, infrastructure, and automation, even if they don't think of themselves as developers. Claude Code makes that work dramatically faster — and for non-coding-but-technical work, it often beats Cowork outright.**
 
-I'm not a traditional developer. I have a trades background, 25 years in business, and spent 15 of those running SEO and web operations. I write some code. I manage 17 websites running on a Hugo + Netlify + GitHub stack. I deploy. I debug. I wire up automations. Most days at BWS, Claude Code is the tool doing the heavy lifting on technical work that I direct in plain English.
+I'm not a traditional developer. I have a trades background and have been building websites since 2011. I write some code. I manage 17 websites running on a Hugo + Netlify + GitHub stack. I deploy. I debug. I wire up automations. Most days at BWS, Claude Code is the tool doing the heavy lifting on technical work that I direct in plain English.
 
 This article is the case for non-developers paying attention to Claude Code. What it actually is, what the terminal is and isn't, when to use it vs Cowork vs the chat product, what it can do in real workflow, what it costs (including the recent pricing controversy you should know about), and where it loses to alternatives. I have no relationship with Anthropic. They don't pay me. This isn't sponsored.
 

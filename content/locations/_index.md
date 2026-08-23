@@ -7,7 +7,7 @@ hero_subtitle: "Volusia County & Beyond"
 ---
 I'm based in the Daytona Beach area, but I work with clients across Florida and nationwide. Most of what I do doesn't require in-person meetings - websites, SEO, and AI systems work the same whether you're down the street or across the country.
 
-That said, there's something to be said for local. I know Volusia County. I've been doing business here for 25+ years. I understand the market, the competition, and what it takes to rank locally.
+That said, there's something to be said for local. I know Volusia County. I have been building websites since 2011. I understand the market, the competition, and what it takes to rank locally.
 
 ---
 

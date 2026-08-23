@@ -4,7 +4,7 @@ description: "20+ websites. 4,000+ pages. Zero ad spend. Built and managed by on
 hero_subtitle: "20+ Websites. 4,000+ Pages. One Person. Zero Ad Spend."
 ---
 
-Every website below is built, managed, and SEO-optimized by Bowman Web Services. No team. No agency overhead. Just one operator with 25+ years of experience and an AI-powered workflow.
+Every website below is built, managed, and SEO-optimized by Bowman Web Services. No team. No agency overhead. Just one operator building websites since 2011, with an AI-powered workflow.
 
 **Total pages across all properties: 4,000+**
 

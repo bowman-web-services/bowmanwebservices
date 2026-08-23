@@ -30,7 +30,7 @@ My portfolio includes Florida-wide rankings:
 - Local business sites ranking across multiple Florida cities
 - Resort and vacation content targeting Florida visitors
 
-**2.1 million impressions. $0 ad spend.** Much of that is Florida-based traffic.
+Labeled case studies for specific other sites live on the proof pages — not a rolled-up Florida or AI-phone total.
 
 ---
 

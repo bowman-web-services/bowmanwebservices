@@ -8,6 +8,10 @@ draft: false
 
 You teach it how you work. After that, it picks up the line — after hours, on a job, at the front desk.
 
+The AI phone is about a year old: talk, it learns, it answers.
+
+Building websites since 2011.
+
 **Two lanes:** Volusia County small businesses, and hotels.
 
 **Call:** [(386) 384-8445](tel:3863848445)
@@ -50,7 +54,7 @@ Independent hotels and small properties that miss after-hours reservation calls.
 | SandosPromo.com | 124,157 | Bilingual resort marketing |
 | DaytonaBeachMassages.com | 64,802 | 5 pages, $12 domain, top 3 rankings |
 
-**Total: 2,103,432 impressions. 10,496 clicks. Zero ad spend.**
+Those numbers belong to the labeled sites above — not to this AI phone offer.
 
 [See all case studies →](/case-studies/)
 

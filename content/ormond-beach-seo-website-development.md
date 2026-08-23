@@ -49,7 +49,7 @@ keywords:
         {
           "@type": "Question",
           "name": "Does Bowman Web Services work with Ormond Beach businesses specifically?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Yes. BWS is based in Port Orange and has been ranking businesses in Volusia County — including Ormond Beach — for over 15 years. Local expertise matters because the competitive landscape, Google Business Profile categories, and citation sources differ by market."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. BWS is based in Port Orange and has been ranking businesses in Volusia County — including Ormond Beach — since 2011. Local expertise matters because the competitive landscape, Google Business Profile categories, and citation sources differ by market."}
         },
         {
           "@type": "Question",

@@ -210,7 +210,7 @@ With modern AI tools, this can be built in a day. In markets outside major citie
 
 ---
 
-{{< stat-bar s1="749K+" l1="Verified GSC Impressions" s2="15+" l2="Active Ranked Sites" s3="$0" l3="Paid Advertising Spent" >}}
+{{< stat-bar s1="2011" l1="Building websites since" s2="15+" l2="Active Ranked Sites" s3="$0" l3="Paid Advertising Spent" >}}
 
 ---
 
@@ -230,7 +230,7 @@ The companies that are running on ads to reach you haven't yet earned organic ra
 
 ## BWS Performance SEO — How It Actually Works
 
-I'm not an agency. No account managers, no junior copywriters billing your hours. One operator with 15+ years of SEO and an AI stack that builds and ranks sites at a fraction of traditional agency cost.
+I'm not an agency. No account managers, no junior copywriters billing your hours. One operator building websites since 2011, with an AI stack that builds and ranks sites at a fraction of traditional agency cost.
 
 My [performance-based SEO program](/services/performance-seo/) works like this:
 

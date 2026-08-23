@@ -50,7 +50,7 @@ keywords:
         {
           "@type": "Question",
           "name": "Why can Bowman Web Services offer pay for performance when most agencies won't?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Two reasons: 15+ years of documented results across 15+ niches, and a solo-operator structure with no agency overhead to carry. Traditional agencies have 10–20 employees to pay whether clients rank or not. BWS operates on AI tooling and proven methodology, which means the economics of performance pricing actually work."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Two reasons: building websites since 2011 across 15+ niches, and a solo-operator structure with no agency overhead to carry. Traditional agencies have 10–20 employees to pay whether clients rank or not. BWS operates on AI tooling and proven methodology, which means the economics of performance pricing actually work."}
         },
         {
           "@type": "Question",
@@ -77,7 +77,7 @@ keywords:
 
 Most SEO agencies charge $1,500–$5,000 per month whether they rank you or not. The retainer model protects the agency, not the client. Bowman Web Services operates differently: the fee structure is tied to verifiable outcomes, not hours billed or deliverables produced.
 
-This isn't a gimmick. It's possible because of how this business is structured and what 15+ years of documented ranking experience looks like when you don't have an agency's overhead to carry.
+This isn't a gimmick. It's possible because of how this business is structured and what documented ranking work since 2011 looks like when you don't have an agency's overhead to carry.
 
 **Short version:** if you are looking for a pay for performance SEO agency, the offer is simple: we agree on the keywords, market, tracking source, and payment trigger before work starts. If the rankings or qualified leads do not arrive, the ongoing performance fee does not start.
 
@@ -102,7 +102,6 @@ Performance triggers are agreed upon before work begins. Three common models:
 
 Bowman Web Services runs 15+ active web properties across multiple niches. Here's what's on the record:
 
-- **749K+ organic impressions** across the portfolio — zero ad spend
 - **DaytonaHandy.com**: 189,000+ impressions, Page 1 for "handyman Daytona Beach" — [see the case study](/case-studies/daytona-handy/)
 - **DaytonaBeachMassages.com**: 5 pages, $12 domain, Position #3 for competitive massage terms — [see the case study](/case-studies/massage-site/)
 - **SandosPromo.com**: 96K+ impressions, bilingual, full AI automation stack

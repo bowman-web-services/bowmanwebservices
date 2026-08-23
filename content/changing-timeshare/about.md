@@ -30,7 +30,7 @@ date: 2026-05-06
           "name": "Who runs Changing Timeshare?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tom Bowman Jr. of Bowman Web Services LLC \u2014 a solo operator based in Daytona Beach, Florida with 15+ years of web and digital marketing experience and active business history in the vacation club space."
+            "text": "Tom Bowman Jr. of Bowman Web Services LLC \u2014 a solo operator based in Daytona Beach, Florida building websites since 2011, with active business history in the vacation club space."
           }
         },
         {
@@ -56,7 +56,7 @@ I'm Tom Bowman Jr., the operator behind **Bowman Web Services LLC** — an AI-fi
 
 ## How I got here
 
-I've been doing SEO and web work since 2009 — fifteen-plus years of organic-only growth across handyman sites, fence companies, vacation club affiliates, travel content networks, and local service businesses. Before that, I had a couple of decades in general business and the trades. Twenty-five years total of figuring out how to actually run something that has to make money on Friday, not just look good in a deck.
+I've been building websites since 2011 — organic-only growth across handyman sites, fence companies, vacation club affiliates, travel content networks, and local service businesses. Before that I was in the trades and general business, figuring out how to actually run something that has to make money on Friday, not just look good in a deck.
 
 I learned SEO the hard way: ranking sites that didn't have venture capital, didn't have agency budgets, and didn't have time. Every algorithm update was a problem I had to debug myself. Every backlink was earned, not bought. That long apprenticeship — building real traffic to real businesses without shortcuts — is what now lets me move fast with AI. I know which corners are safe to cut and which corners get you penalized.
 

@@ -45,7 +45,7 @@ A real AI receptionist **answers** the phone, qualifies the lead, drops it in yo
 
 {{< floating-video id="-OnIhsSdDbg" side="right" caption="The full 24-min walkthrough <small>17 BWS sites · live screen-share · the actual stack</small>" title="Bowman Web Services LLC — For Hire — AI-First — Claude AI / Code / Cowork" >}}
 
-This article is the long-form companion to my [24-minute for-hire walkthrough](https://www.youtube.com/watch?v=-OnIhsSdDbg) on the right. Same story, written for people who want the full picture before they call. I'm Tom Bowman. I run 17 websites as a one-person operation out of Port Orange, Florida. I have 15+ years in SEO and 25+ years in business. The Anthropic Stack is what makes the math actually work.
+This article is the long-form companion to my [24-minute for-hire walkthrough](https://www.youtube.com/watch?v=-OnIhsSdDbg) on the right. Same story, written for people who want the full picture before they call. I'm Tom Bowman. I run 17 websites as a one-person operation out of Port Orange, Florida. I have been building websites since 2011. The Anthropic Stack is what makes the math actually work.
 
 If you're paying $300–$500 a month for a WordPress agency that hasn't returned your call in 60 days, this article is for you.
 
@@ -158,7 +158,7 @@ Most people, when they hear "one operator runs 17 sites," assume those sites are
 * Plus 5 [Volusia AI Network](https://daytonabeachai.com) satellite sites covering Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, and DeLand
 * Plus a handful of project sites, demos, and client builds
 
-Combined, these sites generate 2.1 million GSC impressions per year on $0 in paid advertising. Some of them rank in the top 3 for genuinely competitive local and regional queries.
+Those impression totals belong to the labeled sites above — old SEO on other properties, not a rolled-up BWS or AI-phone number.
 
 The reason this is possible isn't that I work 80-hour weeks. The reason is that the Anthropic Stack does the lossy parts of agency work — context-switching between tools, copy-pasting between systems, rewriting the same content for the third time — for me.
 

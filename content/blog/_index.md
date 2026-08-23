@@ -5,4 +5,4 @@ description: "SEO strategies, AI automation insights, and digital marketing tips
 draft: false
 ---
 
-Practical SEO and AI automation insights from 25+ years in the field. No theory — just what actually works for local service businesses.
+Practical SEO and AI automation insights from building websites since 2011. No theory — just what actually works for local service businesses.
