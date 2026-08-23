@@ -1,7 +1,7 @@
 ---
 title: "Local SEO Services in Daytona Beach, Florida"
 breadcrumb_label: "Daytona Beach"
-description: "Local SEO services in Daytona Beach, FL from Bowman Web Services. AI voice agents, lead gen, performance-based pricing. 15+ years experience. 386-384-8445."
+description: "Local SEO services in Daytona Beach, FL from Bowman Web Services. AI voice agents, lead gen, performance-based pricing. Building websites since 2011. 386-384-8445."
 draft: false
 hero_subtitle: "Local SEO, AI Voice Agents & Lead Generation for Daytona Beach Businesses"
 keywords: ["local seo services daytona beach florida", "daytona beach seo", "seo company daytona beach", "local seo daytona beach", "ai agent daytona beach", "seo agency daytona beach"]

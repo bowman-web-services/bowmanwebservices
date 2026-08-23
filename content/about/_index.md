@@ -1,12 +1,12 @@
 ---
 title: "About"
-description: "Tom Bowman - 25+ years in business. 15+ years building websites that rank. One guy with AI doing the work of a full agency."
+description: "Tom Bowman — building websites since 2011. One guy with AI doing the work of a full agency."
 draft: false
-hero_subtitle: "One Guy. 25+ Years in Business. AI-Powered."
+hero_subtitle: "One Guy. Building websites since 2011."
 ---
 I'm Tom Bowman. I run Bowman Web Services out of the Daytona Beach area.
 
-No team. No office. No account managers. Just me, AI systems, and nearly three decades of figuring out how to make businesses work.
+No team. No office. No account managers. Just me, AI systems, and websites I have been building since 2011.
 
 ---
 
@@ -100,7 +100,7 @@ So I started building sites for other businesses. Ranked those too. Then travel 
 
 ## The Portfolio Now
 
-**2.1 million impressions. 10,000+ clicks. $0 ad spend.**
+Labeled results from specific other sites — not a rolled-up BWS or AI-phone total:
 
 - IWantToTravelTo.com - 1.5M+ impressions, hemisphere-wide travel rankings
 - DaytonaHandy.com - 351K impressions, local handyman domination
@@ -113,7 +113,7 @@ All organic. All built by one person who learned websites because some asshole t
 
 ## Why AI Changes Everything
 
-For 15 years, I've been doing marketing the hard way. Writing content manually. Building links one at a time. Managing sites through WordPress hell - plugins, updates, security patches, Elementor Pro, all of it.
+Since 2011, I've been doing marketing the hard way. Writing content manually. Building links one at a time. Managing sites through WordPress hell - plugins, updates, security patches, Elementor Pro, all of it.
 
 I'm so happy we're getting rid of all that shit.
 
@@ -154,7 +154,7 @@ I don't do that.
 
 You talk to me. I do the work. If something's wrong, I fix it. No layers. No bullshit.
 
-The tradeoff: I can only take so many clients. I'm selective. But the clients I take get my full attention and 25+ years of business experience on their project.
+The tradeoff: I can only take so many clients. I'm selective. But the clients I take get my full attention and the web work I have been doing since 2011.
 
 ---
 
@@ -201,7 +201,7 @@ No pitch. Just a conversation about whether I can help.
       "givenName": "Tom",
       "familyName": "Bowman",
       "jobTitle": "AI Lead Generation Specialist",
-      "description": "Solo operator running Bowman Web Services LLC. 25+ years in business across the trades, handyman work, and digital marketing. 15+ years building websites that rank organically. Now AI-first across SEO, voice agents, and automation.",
+      "description": "Solo operator running Bowman Web Services LLC. Building websites since 2011. The AI phone is about a year old: talk, it learns, it answers. Now AI-first across SEO, voice agents, and automation.",
       "url": "https://bowmanwebservices.com/about/",
       "image": "https://bowmanwebservices.com/images/bws-logo.png",
       "worksFor": { "@id": "https://bowmanwebservices.com/#organization" },
@@ -256,7 +256,7 @@ No pitch. Just a conversation about whether I can help.
       "isPartOf": { "@id": "https://bowmanwebservices.com/#website" },
       "about": { "@id": "https://bowmanwebservices.com/#tom-bowman" },
       "mainEntity": { "@id": "https://bowmanwebservices.com/#tom-bowman" },
-      "description": "Tom Bowman - 25+ years in business. 15+ years building websites that rank. One guy with AI doing the work of a full agency.",
+      "description": "Tom Bowman — building websites since 2011. One guy with AI doing the work of a full agency.",
       "inLanguage": "en-US"
     }
   ]

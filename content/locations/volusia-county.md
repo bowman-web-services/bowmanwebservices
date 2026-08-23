@@ -1,12 +1,12 @@
 ---
 title: "Volusia County SEO & Marketing"
-description: "AI-powered marketing, SEO, and lead generation for Volusia County businesses. 25+ years of local experience."
+description: "AI-powered marketing, SEO, and lead generation for Volusia County businesses. Building websites since 2011."
 draft: false
 hero_subtitle: "Local SEO & Marketing"
 ---
 Some businesses serve all of Volusia County - not just one city. Contractors, HVAC companies, plumbers, attorneys. You need to rank everywhere, not just in Daytona Beach.
 
-I've been doing business in Volusia County for over 25 years. I know every city, every market, every competitive landscape.
+I have been building websites since 2011 and I work this county. I know the cities, the markets, and the competitive landscape.
 
 ---
 

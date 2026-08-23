@@ -227,7 +227,7 @@ So I built a handyman company on the side. I'm pretty handy — 28 years of self
 
 I waited five years to buy a work van. Five years of trying to build income while caring for a disabled veteran and his 91-year-old partner, five years of being told no by lenders because my credit report was destroyed by duplicate tradelines and inflated balances that weren't even accurate.
 
-When I finally got the van in December 2025, I couldn't do it alone — I had to use my 84-year-old disabled father as a cosigner because no one would approve me by myself. Think about that. A grown man with 25 years of self-employment history, forced to ask his elderly disabled father to co-sign a vehicle just so he could work.
+When I finally got the van in December 2025, I couldn't do it alone — I had to use my 84-year-old disabled father as a cosigner because no one would approve me by myself. Think about that. A grown man with a self-employment history, forced to ask his elderly disabled father to co-sign a vehicle just so he could work.
 
 And then, four months later, my father fell seriously ill. He's been hospitalized six times since. The van I waited five years for has barely been used. I'm right back to full-time caregiving instead of building income.
 

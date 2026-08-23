@@ -1,7 +1,7 @@
 ---
 title: "Local SEO Services in Port Orange, Florida"
 breadcrumb_label: "Port Orange"
-description: "Local SEO services in Port Orange, FL from Bowman Web Services. AI voice agents, lead gen, performance-based pricing. 15+ years experience. 386-384-8445."
+description: "Local SEO services in Port Orange, FL from Bowman Web Services. AI voice agents, lead gen, performance-based pricing. Building websites since 2011. 386-384-8445."
 draft: false
 hero_subtitle: "Local SEO, AI Voice Agents & Lead Generation for Port Orange Businesses"
 keywords: ["local seo services port orange florida", "port orange seo", "seo company port orange", "local seo port orange", "ai agent port orange", "seo agency port orange"]

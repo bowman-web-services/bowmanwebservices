@@ -25,7 +25,7 @@ keywords:
       "@type": "ProfessionalService",
       "@id": "https://bowmanwebservices.com/daytona-beach-seo-website-development/#business",
       "name": "Bowman Web Services LLC — Daytona Beach SEO & Web Development",
-      "description": "Local SEO and website development for Daytona Beach businesses. 15+ years in the Volusia County market. Performance-based pricing — pay when you rank.",
+      "description": "Local SEO and website development for Daytona Beach businesses. Building websites since 2011 in the Volusia County market. Performance-based pricing — pay when you rank.",
       "url": "https://bowmanwebservices.com/daytona-beach-seo-website-development/",
       "telephone": "+1-386-384-8445",
       "areaServed": [

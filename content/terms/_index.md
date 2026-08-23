@@ -147,7 +147,7 @@ Marketing, SEO, and lead generation results vary. We do not guarantee:
 - Specific revenue or ROI
 - That results will occur within specific timeframes
 
-We provide our best professional effort based on 25+ years of experience. Results depend on many factors including market conditions, competition, client participation, and algorithm changes.
+We provide our best professional effort based on building websites since 2011. Results depend on many factors including market conditions, competition, client participation, and algorithm changes.
 
 ### AI Limitations
 

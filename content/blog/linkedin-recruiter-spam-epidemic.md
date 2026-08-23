@@ -60,7 +60,7 @@ By April 15 — seven days later — I had received **20 unsolicited recruiter e
 
 I documented every single one. What follows is an industry analysis of what is happening, who is enabling it, and why LinkedIn bears direct responsibility for letting it run unchecked.
 
-I have 15 years of experience in SEO and web development, and 25+ years as a self-employed business operator. I know what legitimate recruiting looks like. This is not it.
+I have been building websites since 2011. I know what legitimate recruiting looks like. This is not it.
 
 ---
 
@@ -182,7 +182,7 @@ If you have received similar outreach, document it. File a BBB complaint. Report
 
 ---
 
-*Tom Bowman is the founder of [Bowman Web Services LLC](https://bowmanwebservices.com), a Port Orange, Florida-based AI-first web development and digital marketing operation. He has 15+ years of SEO experience since 2009, 25+ years as a self-employed operator, and currently runs 20+ live properties.*
+*Tom Bowman is the founder of [Bowman Web Services LLC](https://bowmanwebservices.com), a Port Orange, Florida-based AI-first web development and digital marketing operation. He has been building websites since 2011 and currently runs 20+ live properties.*
 
 *Read the full documented exhibit file: [AllegedFraud.com/linkedin-recruiter-spam](https://allegedfraud.com/linkedin-recruiter-spam/)*
 

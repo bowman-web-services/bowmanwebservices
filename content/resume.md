@@ -1,9 +1,9 @@
 ---
 title: "Tom Bowman Jr. — Resume & Professional Background"
-description: "Professional background, portfolio, and credentials for Tom Bowman Jr. — founder of Bowman Web Services LLC, 15+ years SEO and digital marketing, AI-first operator."
+description: "Professional background, portfolio, and credentials for Tom Bowman Jr. — founder of Bowman Web Services LLC, building websites since 2011, AI-first operator."
 draft: false
 url: "/resume/"
-hero_subtitle: "15+ Years SEO, Web Development & AI Marketing"
+hero_subtitle: "Building websites since 2011. AI-first operator."
 ---
 
 <script type="application/ld+json">
@@ -34,7 +34,7 @@ hero_subtitle: "15+ Years SEO, Web Development & AI Marketing"
 
 ## Summary
 
-Solo operator of an AI-first web development and marketing agency running 15+ active web properties across travel, local services, hospitality, and media verticals. Zero ad spend across the entire portfolio. 749K+ verified organic impressions. 25 years of business experience, 15+ years in SEO and web.
+Solo operator of an AI-first web development and marketing agency running 15+ active web properties across travel, local services, hospitality, and media verticals. Zero ad spend across the entire portfolio. Building websites since 2011. The AI phone is about a year old: talk, it learns, it answers.
 
 The methodology: build fast, structured websites that earn organic positions through content and technical excellence — then layer AI voice agents, lead automation, and bilingual content on top. Everything measurable, everything verified via Google Search Console.
 
@@ -65,13 +65,13 @@ The methodology: build fast, structured websites that earn organic positions thr
 
 ## Experience Timeline
 
-**Bowman Web Services LLC** — Founder & Sole Operator *(2009–present)*
+**Bowman Web Services LLC** — Founder & Sole Operator *(2011–present)*
 Building and ranking web properties across 15+ niches. AI voice agent deployment, lead automation, bilingual content production, Hugo/Netlify infrastructure.
 
 **SandosPromo** — Promotional Partner *(2009–present)*
 15+ year relationship as primary digital marketing operator for Sandos Resorts vacation club promotional program. Built and managed the full digital footprint.
 
-**Earlier Background** — 25 years business experience across sales, operations, and client services prior to the web/SEO focus.
+**Earlier Background** — Trades, handyman work, sales, operations, and client services before the web/SEO focus.
 
 ---
 
