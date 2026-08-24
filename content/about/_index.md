@@ -1,12 +1,16 @@
 ---
 title: "About"
-description: "Tom Bowman — building websites since 2011. One guy with AI doing the work of a full agency."
+description: "Tom Bowman — building websites since 2011. Residual monthly work: rebuild the site so the AI runs it, tags it, captures leads, and answers the phone."
 draft: false
-hero_subtitle: "One Guy. Building websites since 2011."
+hero_subtitle: "Building websites since 2011. Residual AI-first."
 ---
 I'm Tom Bowman. I run Bowman Web Services out of the Daytona Beach area.
 
 No team. No office. No account managers. Just me, AI systems, and websites I have been building since 2011.
+
+This site exists to sell residual monthly work. I rebuild the customer's site as AI-first: AI puts the tags and GTM on it, AI lives on the website, AI answers the phone 24 hours, AI handles lead capture, and AI manages the site. You get rid of the old website fees. You stop logging in to update plugins.
+
+The AI phone is about a year old: talk, it learns, it answers. Two lanes: Volusia County small businesses, and hotels.
 
 ---
 
@@ -117,12 +121,13 @@ Since 2011, I've been doing marketing the hard way. Writing content manually. Bu
 
 I'm so happy we're getting rid of all that shit.
 
-AI changes everything. Now I use it for:
-- Phone systems that answer calls 24/7 and qualify leads
-- Chat systems that respond instantly on every platform
-- Content generation at scale
-- Automation that connects everything together
-- Fast static sites that don't need 47 plugins to function
+AI changes everything. The residual offer is simple: we rebuild the site so the AI runs it.
+- AI puts the tags and GTM on the site
+- AI lives on the website
+- AI answers the phone 24 hours
+- AI handles lead capture
+- AI manages the site — no plugin logins, no webmaster retainers
+- Talk. It learns the business. It answers.
 
 Until AI hit, it was really hard to consistently make money in marketing. Now? One guy with AI can do what used to take a 10-person agency. This is going to revolutionize everything I do.
 
@@ -256,7 +261,7 @@ No pitch. Just a conversation about whether I can help.
       "isPartOf": { "@id": "https://bowmanwebservices.com/#website" },
       "about": { "@id": "https://bowmanwebservices.com/#tom-bowman" },
       "mainEntity": { "@id": "https://bowmanwebservices.com/#tom-bowman" },
-      "description": "Tom Bowman — building websites since 2011. One guy with AI doing the work of a full agency.",
+      "description": "Tom Bowman — building websites since 2011. Residual monthly work: rebuild the site so the AI runs it.",
       "inLanguage": "en-US"
     }
   ]

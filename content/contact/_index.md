@@ -1,21 +1,29 @@
 ---
 title: "Contact Bowman Web Services"
-description: "Send your current website to Bowman Web Services for an honest review of WordPress rescue, AI phone systems, local SEO, and lead automation options."
+description: "Send the current website. We rebuild it AI-first so the same AI runs the site, captures leads, and answers the phone. Residual monthly work for Volusia small businesses and hotels."
 ---
 
 ## What Happens Next
 
-Once you hit Send, the message routes straight to my phone and lands in my lead pipeline. I usually reply within a few hours during business hours, and within 24 hours on weekends.
+Send the current website. I look at the old stack, the fees, and whether an AI-first rebuild is the right residual plan.
 
-If your situation is urgent - site down, hacked, domain problem, or you need a real conversation today - **call 386-384-8445 directly**. The same AI phone workflow I build for local businesses helps qualify the call and page me when it is time-sensitive.
+Once you hit Send, the message routes to my phone and lands in the lead pipeline. I usually reply within a few hours during business hours, and within 24 hours on weekends.
+
+If your situation is urgent — site down, hacked, domain problem, or you need a real conversation today — **call (386) 384-8445**. The same AI that will live on your site and answer your phone helps qualify the call and pages me when it is time-sensitive.
 
 ## Who I Work With
 
-- **Local service businesses** - handymen, contractors, lawn care, HVAC, plumbers, salons, clinics, and professionals that need calls and booked work.
-- **Anyone stuck on WordPress** - if your site is slow, hacked, plugin-heavy, or eating a monthly maintenance budget, the rescue path starts here.
-- **Regional service brands** - multi-location businesses competing across cities, counties, or states with the [Performance SEO pay-when-you-rank model](/services/performance-seo/).
-- **Hotels and resorts** - independent properties, all-inclusives, and small chains looking to escape OTA dependency. [See the resort marketing path](/services/hotels-resorts/).
+Two lanes only:
+
+- **Volusia County small businesses** — handymen, contractors, lawn care, HVAC, plumbers, clinics, and other service shops that want the site rebuilt so the AI can run it.
+- **Hotels** — independent properties that miss after-hours reservation calls and are done paying the old website bill.
+
+## What this residual work is
+
+We rebuild the site as AI-first. AI puts the tags and GTM on it. AI lives on the website. AI answers the phone 24 hours. AI handles lead capture. AI manages the site. You get rid of the old website fees. You stop logging in to update plugins.
+
+Qualifying residual plans start at $399/mo. I will say if you do not qualify.
 
 ## What I Don't Do
 
-I'm not the right person for generic posting packages, vague branding retainers, or projects where nobody can define what a good lead is. If the best next move is smaller than a full rebuild or AI system, I will say that too.
+I'm not the right person for generic posting packages, vague branding retainers, or projects where nobody can define what a good lead is. If the best next move is smaller than a rebuild, I will say that too.
