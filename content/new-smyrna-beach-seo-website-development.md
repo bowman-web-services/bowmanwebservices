@@ -25,7 +25,7 @@ keywords:
       "@type": "ProfessionalService",
       "@id": "https://bowmanwebservices.com/new-smyrna-beach-seo-website-development/#business",
       "name": "Bowman Web Services LLC — New Smyrna Beach SEO & Web Development",
-      "description": "Local SEO, website development, and AI lead generation for New Smyrna Beach businesses. Performance-based pricing.",
+      "description": "Local SEO, website development, and AI lead generation for New Smyrna Beach businesses. Residual AI-first plans from $399/mo.",
       "url": "https://bowmanwebservices.com/new-smyrna-beach-seo-website-development/",
       "telephone": "+1-386-384-8445",
       "areaServed": [
@@ -65,7 +65,7 @@ Bowman Web Services is based in Port Orange, minutes from New Smyrna. We know th
 
 Most small businesses in New Smyrna Beach are invisible on Google despite doing good work. The reason is structural — incomplete Google Business Profiles, missing citations, slow websites, and no local content. These are fixable problems that don't require an ongoing retainer.
 
-BWS uses a performance-based model: you pay when you rank, not before. That means we're aligned with your outcome from day one.
+BWS sells a monthly residual: we rebuild the site so the AI runs it, with tags, lead capture, and a 24/7 AI phone included. Qualifying plans start at $399/mo.
 
 **What local SEO includes:**
 

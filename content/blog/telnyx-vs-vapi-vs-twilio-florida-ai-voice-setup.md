@@ -311,7 +311,7 @@ Not every case is ideal for Telnyx. Where the other two win:
 
 A few war stories from 12 months of Florida production deployments:
 
-**The empty-payload flood.** Early Erica builds had the AI fire webhooks mid-conversation on every tool call. Flooded N8N with 40+ empty payloads per call. Fixed by moving to post-call async webhooks — one consolidated payload after hangup.
+**The empty-payload flood.** Early voice-agent builds had the AI fire webhooks mid-conversation on every tool call. Flooded N8N with 40+ empty payloads per call. Fixed by moving to post-call async webhooks — one consolidated payload after hangup.
 
 **The accent problem.** Deepgram Nova handled most Volusia callers fine but stumbled on heavier Caribbean and Southern-US accents. Moving to Deepgram Flux cut accent misrecognition by roughly 60%.
 
@@ -368,7 +368,7 @@ If you're a developer shipping your own AI voice agent: good luck, happy to trad
 If you want someone to build and run it for your Daytona Beach or Florida business: call me.
 
 **Call:** [386-384-8445](tel:386-384-8445)
-**Or call the demo AI directly:** [386-384-8444](tel:386-384-8444) — it's on Telnyx
+**Or call Alex, the BWS AI phone, directly:** [(386) 384-8445](tel:3863848445) — it's on Telnyx
 
 ---
 

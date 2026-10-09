@@ -230,7 +230,7 @@ May 6, 4:30 AM. The laptop had been running overnight. I came back to this on my
   <figcaption>The Prefetch directory shows the seller's manual install sequence on Feb 10, 2026 — 82 days before I first logged in.</figcaption>
 </figure>
 
-I've been doing web work since 2009. I know what scareware looks like. I know I didn't install PC App Store. So I pulled the Prefetch directory — `C:\Windows\Prefetch` — which logs the first time every executable runs on a Windows install. Prefetch is forensic gold. It can't be easily faked, it's enabled by default, and it survives unless someone wipes it. The seller didn't wipe it.
+I've been doing web work since 2011. I know what scareware looks like. I know I didn't install PC App Store. So I pulled the Prefetch directory — `C:\Windows\Prefetch` — which logs the first time every executable runs on a Windows install. Prefetch is forensic gold. It can't be easily faked, it's enabled by default, and it survives unless someone wipes it. The seller didn't wipe it.
 
 <div class="post-clear"></div>
 

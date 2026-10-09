@@ -151,7 +151,7 @@ A good AI voice agent in Daytona Beach:
 - Sends a structured lead summary by SMS, email, or Telegram
 - Handles Bike Week and Speedweek call spikes without breaking
 
-You can hear one running right now. Call **386-384-8444** and Erica will answer for [DaytonaHandy](/blog/ai-phone-agents-daytona-beach-small-business/). Or call **855-804-8381** for the bilingual SandosPromo deployment.
+You can hear one running right now. Call **(386) 384-8445** and Alex, the BWS AI phone agent, will answer. See [how the AI phone works](/blog/ai-phone-agents-daytona-beach-small-business/).
 
 ---
 
@@ -219,7 +219,7 @@ Here's what the two channels actually capture for a typical 30-calls-per-week, 5
 
 **With AI voice only:**
 
-- Phone: 30 calls/wk, zero missed
+- Phone: 30 calls/wk, answered by AI after hours
 - Site: still 480 lost conversations/wk
 
 **With AI chat only:**
@@ -229,7 +229,7 @@ Here's what the two channels actually capture for a typical 30-calls-per-week, 5
 
 **With both:**
 
-- Phone: zero missed
+- Phone: answered 24/7 by AI
 - Site: 20-40 qualified chats/wk
 - Combined: roughly 3x more pipeline than the cheapest option
 
@@ -317,7 +317,7 @@ Look at your last 90 days of inbound. Count how many came via phone vs how many 
 Free 15-minute call. Tell me how your leads come in and I'll tell you which AI to launch first.
 
 **Call:** [386-384-8445](tel:386-384-8445)
-**Or call the demo AI directly:** [386-384-8444](tel:386-384-8444) — Erica will answer and show you voice in action
+**Or call Alex, the BWS AI phone, directly:** [(386) 384-8445](tel:3863848445) — Alex will answer and show you voice in action
 **Or test the chat widget** on the [AI Daytona Beach overview page](/ai-daytona-beach/)
 
 ---

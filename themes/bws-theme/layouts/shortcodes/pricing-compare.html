@@ -357,7 +357,7 @@
     <div class="pkg-tier-row{{ if .most_popular }} is-popular{{ end }}">
       <div class="pkg-tier-name">{{ .name }}{{ if .most_popular }}<span class="pop-badge">Popular</span>{{ end }}</div>
       <div class="pkg-tier-price">
-        <strong>${{ lang.FormatNumber 0 .setup }}</strong> setup<br>
+        {{ if .setup_label }}<strong>{{ .setup_label }}</strong><br>{{ else }}<strong>${{ lang.FormatNumber 0 .setup }}</strong> setup<br>{{ end }}
         {{ if .monthly_label }}<strong>{{ .monthly_label }}</strong>{{ else }}<strong>${{ lang.FormatNumber 0 .monthly }}/mo</strong>{{ end }}
         <span class="pkg-tier-term">{{ .term_months }}-mo min{{ if .ad_spend_cap }} · ${{ lang.FormatNumber 0 .ad_spend_cap }} ad cap{{ end }}</span>
       </div>
@@ -448,14 +448,20 @@
               {
                 "@type": "Offer",
                 "name": "{{ $pkg.name }} — {{ .name }}",
-                "description": "Setup ${{ .setup }}{{ if .monthly_label }}, {{ .monthly_label }}{{ else }}, ${{ .monthly }}/month{{ end }}. {{ .term_months }}-month minimum.",
+                "description": "{{ if .setup_label }}{{ .setup_label }}{{ else }}Setup ${{ .setup }}{{ end }}{{ if .monthly_label }}, {{ .monthly_label }}{{ else }}, ${{ .monthly }}/month{{ end }}. {{ .term_months }}-month minimum.",
                 "priceSpecification": [
-                  {
+                  {{ if .setup_label }}{
+                    "@type": "UnitPriceSpecification",
+                    "price": "{{ .monthly }}",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1M",
+                    "unitText": "Monthly (starting at)"
+                  }{{ else }}{
                     "@type": "UnitPriceSpecification",
                     "price": "{{ .setup }}",
                     "priceCurrency": "USD",
                     "unitText": "Setup (one-time)"
-                  }{{ if and .monthly (not .monthly_label) }},
+                  }{{ end }}{{ if and .monthly (not .monthly_label) (not .setup_label) }},
                   {
                     "@type": "UnitPriceSpecification",
                     "price": "{{ .monthly }}",

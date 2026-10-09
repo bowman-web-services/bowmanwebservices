@@ -65,7 +65,7 @@ Here's what's currently under management. Sites are mixed across vertical and in
 
 * **BowmanWebServices.com** — the agency main site. Services, pricing, blog (this article lives here), about, contact.
 * **SandosPromo.com** — vacation club promotions for the Sandos Hotels & Resorts portfolio. Bilingual EN/ES with two Telnyx voice agents handling phone leads in both languages.
-* **DaytonaHandy.com** — local handyman lead capture for the Volusia County market. Telnyx AI voice agent (Erica) answering calls 24/7.
+* **DaytonaHandy.com** — local handyman lead capture for the Volusia County market. Telnyx AI voice agent answering calls 24/7.
 * **AllegedFraud.com** — investigative journalism property focused on consumer protection and fraud watchdog work. Citizen-journalism stack with content-reporting workflows.
 * **IWantToTravelTo.com** — travel destination property, 13 years old. Mix of editorial content and lead capture for travel partners.
 * **SelfGrowthVideos.com** — curated personal-development video library. Six teacher profile pages live, more in the pipeline.
@@ -113,7 +113,7 @@ Claude Code does all four in one session. I describe the article, paste the body
 
 **11:00 AM — voice agents handle inbound.**
 
-While I'm in the build, the phone is covered. SandosPromo's English and Spanish lines route to two different Telnyx voice agents. DaytonaHandy's number routes to Erica. The BWS main line routes to Alex. Each agent has a post-call webhook that fires a transcript at N8N, which extracts the lead via Claude Haiku, normalizes the fields, writes to the right Airtable table, and Telegrams me a summary. By the time I look at my phone after the build, I have three new leads with structured data in Airtable and I've read the conversation transcripts already.
+While I'm in the build, the phone is covered. SandosPromo's English and Spanish lines route to two different Telnyx voice agents. DaytonaHandy's number routes to its own agent. The BWS main line routes to Alex. Each agent has a post-call webhook that fires a transcript at N8N, which extracts the lead via Claude Haiku, normalizes the fields, writes to the right Airtable table, and Telegrams me a summary. By the time I look at my phone after the build, I have three new leads with structured data in Airtable and I've read the conversation transcripts already.
 
 **12:30 PM — break, walk, real food.**
 
@@ -145,7 +145,7 @@ Here's the part I have to be careful with, because the temptation is always to i
 * **Five paid Anthropic tools active in the stack.** Claude Max for Chat and Cowork in the desktop app, Claude Code via the same plan, Claude API for production extraction work in N8N, and the API for some heavier enrichment runs in Cowork projects.
 * **About 25 custom Cowork Skills installed.** These are little procedural rulebooks I've written over time — when this kind of work comes up, follow these steps, use these patterns, avoid these traps. Every BWS skill is on file in the BWS Operations Hub on Notion.
 * **137+ active N8N workflows.** Not all of them fire daily. Some are weekly reports, some are on-demand webhooks, some are health checks. But the count is real and growing.
-* **Seven Telnyx voice agents in production.** Two SandosPromo (EN, ES), two MexicanTravelVIP (EN, ES), Erica for DaytonaHandy, Alex for BWS Main, and the Daytona Beach Massages agent.
+* **Seven Telnyx voice agents in production.** Two SandosPromo (EN, ES), two MexicanTravelVIP (EN, ES), one for DaytonaHandy, Alex for BWS Main, and the Daytona Beach Massages agent.
 * **Site builds.** Articles like this one go from draft to live in roughly an hour total. Full website rebuilds (the Volusia Network monorepo with five spokes, for example) used to be a six-week project for a small agency. The five-spoke monorepo went from blank repo to all five sites live and serving 200s in two work-weeks of evenings.
 * **Multi-property campaigns.** A site-wide schema rollout across all 17 properties was three days. Pre-stack, it would have been six weeks of grinding through sites one at a time.
 
@@ -206,7 +206,7 @@ Putting numbers on it for honesty:
 | Domain renewals (averaged) | ~$15 |
 | **Total ballpark** | **$250 to $470 per month** |
 
-Compare that to hiring even one part-time virtual assistant at $25/hour for ten hours a week — that's $1,000 a month, and a VA can't write your code, deploy your sites, or answer your phones in two languages.
+Compare that to hiring even one part-time virtual assistant at $25/hour for ten hours a week — that's $250 a week, and a VA can't write your code, deploy your sites, or answer your phones in two languages.
 
 The math works. It works *because* the stack absorbs the kind of work I'd otherwise be paying multiple humans to do.
 

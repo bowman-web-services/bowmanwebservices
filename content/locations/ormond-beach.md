@@ -1,7 +1,7 @@
 ---
 title: "Local SEO Services in Ormond Beach, Florida"
 breadcrumb_label: "Ormond Beach"
-description: "Local SEO services in Ormond Beach, FL from Bowman Web Services. AI voice agents, lead gen, performance-based pricing. Building websites since 2011. 386-384-8445."
+description: "Local SEO services in Ormond Beach, FL from Bowman Web Services. AI voice agents, lead gen, residual AI-first plans from $399/mo. Building websites since 2011. 386-384-8445."
 draft: false
 hero_subtitle: "Local SEO, AI Voice Agents & Lead Generation for Ormond Beach Businesses"
 keywords: ["local seo services ormond beach florida", "ormond beach seo", "seo company ormond beach", "local seo ormond beach", "ai agent ormond beach", "seo agency ormond beach"]
@@ -77,7 +77,7 @@ keywords: ["local seo services ormond beach florida", "ormond beach seo", "seo c
           "name": "What does local SEO cost for a Ormond Beach business?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bowman Web Services runs on a performance-based model — you pay when you rank, not for promises. We work out a per-keyword or per-result structure during the intake conversation. No monthly retainers unless you specifically want one."
+            "text": "Bowman Web Services sells a monthly residual plan instead of a one-off website fee. We rebuild the site so the AI runs it: GTM and tracking, an AI on the website, a 24/7 AI phone, and lead capture. Qualifying plans start at $399/mo, and specialty work is scoped before anything surprises you."
           }
         },
         {
@@ -103,7 +103,7 @@ keywords: ["local seo services ormond beach florida", "ormond beach seo", "seo c
 }
 </script>
 
-If you own a business in Ormond Beach, Florida and you want the phone to ring without buying ads, you're in the right place. Bowman Web Services LLC builds local SEO, AI voice agents, and lead generation systems for service businesses across Ormond Beach and the rest of Volusia County. Based right here in Port Orange. Been working this market since 2009. No monthly retainers — you pay when the strategy produces results.
+If you own a business in Ormond Beach, Florida and you want the phone to ring without buying ads, you're in the right place. Bowman Web Services LLC builds local SEO, AI voice agents, and lead generation systems for service businesses across Ormond Beach and the rest of Volusia County. We are a Volusia County agency serving Ormond Beach, building websites since 2011. The offer is a monthly residual: we rebuild the site so the AI runs it, with tags, lead capture, and a 24/7 AI phone included. Qualifying plans start at $399/mo.
 
 This isn't a Miami agency pretending to understand Volusia. This isn't a national chain running the same playbook in 500 cities. If you're an Ormond Beach business and your website only targets "Daytona" keywords, you're handing the Ormond customer to whoever did their SEO right.
 
@@ -218,7 +218,7 @@ Most clients see Google Business Profile improvements in 30–60 days and meanin
 Yes. Google treats Ormond Beach and Daytona Beach as distinct local queries. Your customers in Ormond Beach search for "ormond beach" specifically — if your only page targets Daytona, you show up for Daytona searchers but miss every Ormond Beach searcher. A dedicated Ormond Beach page with real local content, proper schema, and internal linking captures that second audience without cannibalizing the first.
 
 ### What does local SEO cost for a Ormond Beach business?
-Performance-based. You pay when you rank, not for promises. We work out a per-keyword or per-result structure during the intake call. No monthly retainers unless you specifically want one.
+Bowman Web Services sells a monthly residual plan instead of a one-off website fee. We rebuild the site so the AI runs it: GTM and tracking, an AI on the website, a 24/7 AI phone, and lead capture. Qualifying plans start at $399/mo, and specialty work is scoped before anything surprises you. Send the current website or call (386) 384-8445.
 
 ### Can the AI voice agent handle calls from Ormond Beach customers after hours?
 Yes — that's the whole point. The agent runs 24/7. Every call gets answered, qualified, and logged. You wake up to a list of leads, not a list of missed calls.

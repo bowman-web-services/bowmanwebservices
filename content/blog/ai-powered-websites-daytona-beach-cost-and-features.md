@@ -71,7 +71,7 @@ slug: "ai-powered-websites-daytona-beach-cost-and-features"
           "name": "How much does an AI-powered website cost for a Volusia County small business?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Typical Daytona Beach deployments run $1,497 to $4,997 one-time for the full build (site plus AI chat plus AI voice plus automation), and $50 to $200 per month to operate. Basic sites without AI typically run $497 to $2,000 build cost, so the AI add-on is generally $1,000 to $3,000 incremental."
+            "text": "Typical Daytona Beach deployments run $1,497 to $4,997 one-time for the full build (site plus AI chat plus AI voice plus automation), and $50 to $200 per month to operate. Basic sites without AI typically run $497 to $2,000 build cost, so the AI add-on is generally a few thousand dollars incremental."
           }
         },
         {
@@ -262,7 +262,7 @@ Numbers scale up for higher-ticket businesses. A $3,500-average-ticket HVAC comp
 
 ### DaytonaHandy.com
 
-Full Tier 2 deployment. AI chat widget, AI voice on 386-384-8444, smart contact form, unified Airtable base, Telegram notifications. Solo handyman, Port Orange-based, serves all of Volusia County. This is my business and it's the canonical reference build.
+Full Tier 2 deployment. AI chat widget, AI voice agent, smart contact form, unified Airtable base, Telegram notifications. Solo handyman, Port Orange-based, serves all of Volusia County. This is my business and it's the canonical reference build.
 
 ### SandosPromo.com
 
@@ -274,7 +274,7 @@ Tier 1 — smart form + SMS follow-up, no voice layer needed since it's a lower-
 
 ### FLFenceAndScreen.com
 
-Tier 2 — full AI chat and voice, smart forms with service-type routing. Jeff at 386-286-3262. Built for a client who wanted zero manual lead entry.
+Tier 2 — full AI chat and voice, smart forms with service-type routing. Leads route to the owner. Built for a client who wanted zero manual lead entry.
 
 ### BowmanWebServices.com
 
@@ -313,7 +313,7 @@ Not for AI-generated text if the content is helpful and accurate. Google cares a
 
 Three ways:
 
-1. Visit [daytonahandy.com](https://daytonahandy.com) — open the chat widget, fill out the form, call 386-384-8444
+1. Visit [daytonahandy.com](https://daytonahandy.com) — open the chat widget, fill out the form. Then call (386) 384-8445 to hear Alex, the BWS AI phone
 2. Visit [sandospromo.com](https://sandospromo.com) — bilingual chat and voice in action
 3. Visit this site — open the chat bottom-right, or call 386-384-8445
 
@@ -352,7 +352,7 @@ Five practical tests:
 Free 15-minute call. Tell me what your current site is, what's broken, and what you want to fix. I'll tell you whether you need Tier 1, 2, or 3 and what it'll cost.
 
 **Call:** [386-384-8445](tel:386-384-8445)
-**Or call the demo AI directly:** [386-384-8444](tel:386-384-8444) — Erica will answer
+**Or call Alex, the BWS AI phone, directly:** [(386) 384-8445](tel:3863848445) — Alex will answer
 
 ---
 

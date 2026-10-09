@@ -25,7 +25,7 @@ keywords:
       "@type": "ProfessionalService",
       "@id": "https://bowmanwebservices.com/daytona-beach-seo-website-development/#business",
       "name": "Bowman Web Services LLC — Daytona Beach SEO & Web Development",
-      "description": "Local SEO and website development for Daytona Beach businesses. Building websites since 2011 in the Volusia County market. Performance-based pricing — pay when you rank.",
+      "description": "Local SEO and website development for Daytona Beach businesses. Building websites since 2011 in the Volusia County market. Residual AI-first plans from $399/mo.",
       "url": "https://bowmanwebservices.com/daytona-beach-seo-website-development/",
       "telephone": "+1-386-384-8445",
       "areaServed": [
@@ -47,12 +47,12 @@ keywords:
         {
           "@type": "Question",
           "name": "How is BWS different from other Daytona Beach SEO companies?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Most agencies charge monthly retainers with no performance guarantee. BWS offers performance-based pricing — clients pay based on verifiable keyword rankings or qualified leads, not hours billed. Tom Bowman does the work directly with no junior staff or account manager layer."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Most agencies charge monthly retainers with no performance guarantee. BWS sells a monthly residual: we rebuild the site so the AI runs it, and the plan replaces the old website and webmaster fees. Qualifying plans start at $399/mo. Tom Bowman does the work directly with no junior staff or account manager layer."}
         },
         {
           "@type": "Question",
           "name": "What does website development for a Daytona Beach business cost?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Static Hugo sites start at $497 setup with $97/month maintenance. AI voice agent integration starts at $497. Full lead machine packages (site + SEO + AI agent) start at $999 setup with $999/month."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Static Hugo sites start at $497 setup with $97/month maintenance. AI voice agent integration starts at $497. The residual AI-first plan (rebuild + tags + on-site AI + 24/7 AI phone + lead capture) starts at $399/month for qualifying businesses, with the rebuild included or discounted."}
         }
       ]
     }
@@ -64,7 +64,7 @@ keywords:
 
 Daytona Beach is the largest market in Volusia County and one of the most competitive local SEO environments on Florida's east coast. Tourism, automotive events, NASCAR, healthcare, and a large service trade economy create constant search demand — and constant competition for the top local positions.
 
-Bowman Web Services is based in Port Orange and has been ranking in the Daytona Beach market since 2009.
+Bowman Web Services is a Volusia County agency that has been building websites for Daytona Beach-area businesses since 2011.
 
 ## Proof: DaytonaHandy.com
 

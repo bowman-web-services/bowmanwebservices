@@ -1,6 +1,7 @@
 ---
 title: "Thanks — Message Received"
 description: "Your message has been received. Tom will reply within a few hours."
+noindex: true
 ---
 
 ## Got it. Message received.

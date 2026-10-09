@@ -74,7 +74,7 @@ Sites are built with proper schema markup, local SEO structure, and mobile optim
 
 The Ponce Inlet search market is dominated by a handful of categories — marine services, waterfront hospitality, real estate, and specialty contractors. Map pack rankings in these categories are achievable because few competitors are doing the technical basics correctly.
 
-BWS operates on a performance model: you pay when you rank. No retainer required to start.
+BWS sells a monthly residual: we rebuild the site so the AI runs it, with tags, lead capture, and a 24/7 AI phone included. Qualifying plans start at $399/mo.
 
 ## AI Phone Answering for Ponce Inlet Businesses
 

@@ -169,16 +169,16 @@ Total elapsed time: one week. Total active work on your end: about 2 hours acros
 ## What Kinds of Daytona Beach Businesses Are Using This Already
 
 ### Handyman / Contractor — DaytonaHandy.com
-Erica, our AI receptionist, answers every call at 386-384-8444. Full post-call async pipeline to Airtable + Telegram. Zero missed calls since deployment. This is my handyman business, and it is the canonical reference build.
+An AI receptionist answers the calls. Full post-call async pipeline to Airtable + Telegram. This is my handyman business, and it is the canonical reference build.
 
 ### Resort booking — SandosPromo.com
-Bilingual (English + Spanish) AI agents handle vacation club inquiries at 855-804-8381. Two separate agents for the two languages. AI qualifies the lead, collects trip dates, and drops the booking request in Airtable for follow-up.
+Bilingual (English + Spanish) AI agents handle vacation club inquiries on their own line. Two separate agents for the two languages. AI qualifies the lead, collects trip dates, and drops the booking request in Airtable for follow-up.
 
 ### Massage therapy — DaytonaBeachMassages.com
 Simple lead capture on a 5-page site that ranks position 3 for "foot massage daytona beach." Web form + SMS notification.
 
 ### Fencing contractor — FLFenceAndScreen.com
-Client build. AI captures inbound inquiries, qualifies by service type and location, routes to Jeff at (386) 286-3262.
+Client build. AI captures inbound inquiries, qualifies by service type and location, routes to the owner.
 
 ### Any service business that gets a ringing phone
 HVAC, plumbing, electrical, pool service, pressure washing, tree service, towing, real estate, auto repair, dental, medical, legal, spa, gym. If you rely on calls, AI agents fit.
@@ -191,7 +191,7 @@ HVAC, plumbing, electrical, pool service, pressure washing, tree service, towing
 
 2. **Named entity capture.** The agent needs to pull out name, phone, address, service type cleanly from natural speech. Not every agent does this well. Ask for sample transcripts with entity extraction before committing.
 
-3. **Post-call async architecture.** The agent should NOT call webhooks mid-call (that creates empty-payload floods). It should hang up, then fire one consolidated webhook with the full structured lead. [We learned this the hard way on the Erica rebuild](/services/ai-voice-systems/).
+3. **Post-call async architecture.** The agent should NOT call webhooks mid-call (that creates empty-payload floods). It should hang up, then fire one consolidated webhook with the full structured lead. [We learned this the hard way on an early voice-agent rebuild](/services/ai-voice-systems/).
 
 4. **Integrations you own.** Airtable, Google Calendar, your CRM, your SMS. Not a black-box dashboard the vendor controls. If you cannot export your call data, you are renting, not owning.
 
@@ -226,7 +226,7 @@ The Telnyx usage fee scales with minutes. A handyman business doing 30 calls/mon
 No pitch deck. No "AI readiness assessment." Just a 15-minute conversation about your business and whether this fits.
 
 **Call:** [386-384-8445](tel:386-384-8445)  
-**Or call the demo AI directly:** [386-384-8444](tel:386-384-8444) — Erica will answer, even if I don't
+**Or call Alex, the BWS AI phone, directly:** [(386) 384-8445](tel:3863848445) — Alex will answer, even if I don't
 
 [Main AI services overview →](/ai-daytona-beach/)
 

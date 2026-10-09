@@ -128,7 +128,7 @@ Bowman Web Services builds painter pages around portfolio proof, seasonal search
 
 | Dimension | DIY Website Builder | Traditional WordPress Agency | BWS AI-First |
 |---|---|---|---|
-| Setup cost | $0 to $50 per month | $3,500 to $11,000 plus $200/month hosting | One-time setup plus performance fee |
+| Setup cost | $0 to $50 per month | $3,500 to $11,000 plus $200/month hosting | Rebuild included or discounted on qualifying plans |
 | Site speed with image-heavy galleries | Painfully slow | Slow despite caching plugins | Hugo + Netlify image optimization, fast |
 | Portfolio gallery architecture | Single dump page | Generic gallery template | Structured before/after with schema |
 | Active workday phone calls | Voicemail | Voicemail | 24/7 AI agent captures every call |
@@ -137,7 +137,7 @@ Bowman Web Services builds painter pages around portfolio proof, seasonal search
 | Schema markup for painters | None | Generic LocalBusiness | Service per-job-type + ImageObject for portfolio |
 | Reporting | None | Vanity dashboard | GSC + GA4 + your CRM (you own all three) |
 | Lead capture | Form to inbox | Form to inbox | Form + AI phone + SMS + Telegram alert |
-| Pricing model | Subscription forever | Retainer forever | Pay when you rank or get leads |
+| Pricing model | Subscription forever | Retainer forever | Monthly residual from $399/mo, you own the assets |
 | Owner of the assets | The builder platform | Often the agency | Always you |
 
 The portfolio architecture is the single biggest differentiator on a painter site. Hugo + Netlify image optimization keeps galleries fast even with hundreds of project photos. WordPress sites with similar gallery sizes get bloated and slow on mobile, which kills conversion regardless of how good the work looks.

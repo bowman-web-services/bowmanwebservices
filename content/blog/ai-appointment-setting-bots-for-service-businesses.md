@@ -84,7 +84,7 @@ Our AI voice systems are built on [Telnyx](https://telnyx.com) for the telephony
 
 We own the phone number. We own the workflow. The client never loses the asset if they change vendors — because there's no vendor lock-in. That's a deliberate design choice.
 
-For a real-world example: our [DaytonaHandy.com](/case-studies/daytona-handy/) deployment uses exactly this stack. AI agent "Erica" answers inbound calls for handyman services in Volusia County, qualifies the job type and location, and routes confirmed leads to the owner's calendar.
+For a real-world example: our [DaytonaHandy.com](/case-studies/daytona-handy/) deployment uses exactly this stack. An AI voice agent answers inbound calls for handyman services in Volusia County, qualifies the job type and location, and routes confirmed leads to the owner's calendar.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Local SEO Services in Daytona Beach, Florida"
 breadcrumb_label: "Daytona Beach"
-description: "Local SEO services in Daytona Beach, FL from Bowman Web Services. AI voice agents, lead gen, performance-based pricing. Building websites since 2011. 386-384-8445."
+description: "Local SEO services in Daytona Beach, FL from Bowman Web Services. AI voice agents, lead gen, residual AI-first plans from $399/mo. Building websites since 2011. 386-384-8445."
 draft: false
 hero_subtitle: "Local SEO, AI Voice Agents & Lead Generation for Daytona Beach Businesses"
 keywords: ["local seo services daytona beach florida", "daytona beach seo", "seo company daytona beach", "local seo daytona beach", "ai agent daytona beach", "seo agency daytona beach"]
@@ -77,7 +77,7 @@ keywords: ["local seo services daytona beach florida", "daytona beach seo", "seo
           "name": "What does local SEO cost for a Daytona Beach business?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bowman Web Services runs on a performance-based model — you pay when you rank, not for promises. We work out a per-keyword or per-result structure during the intake conversation. No monthly retainers unless you specifically want one."
+            "text": "Bowman Web Services sells a monthly residual plan instead of a one-off website fee. We rebuild the site so the AI runs it: GTM and tracking, an AI on the website, a 24/7 AI phone, and lead capture. Qualifying plans start at $399/mo, and specialty work is scoped before anything surprises you."
           }
         },
         {
@@ -103,7 +103,7 @@ keywords: ["local seo services daytona beach florida", "daytona beach seo", "seo
 }
 </script>
 
-If you own a business in Daytona Beach, Florida and you want the phone to ring without buying ads, you're in the right place. Bowman Web Services LLC builds local SEO, AI voice agents, and lead generation systems for service businesses across Daytona Beach and the rest of Volusia County. Based right here in Port Orange. Been working this market since 2009. No monthly retainers — you pay when the strategy produces results.
+If you own a business in Daytona Beach, Florida and you want the phone to ring without buying ads, you're in the right place. Bowman Web Services LLC builds local SEO, AI voice agents, and lead generation systems for service businesses across Daytona Beach and the rest of Volusia County. We are a Volusia County agency serving Daytona Beach, building websites since 2011. The offer is a monthly residual: we rebuild the site so the AI runs it, with tags, lead capture, and a 24/7 AI phone included. Qualifying plans start at $399/mo.
 
 This isn't a Miami agency pretending to understand Volusia. This isn't a national chain running the same playbook in 500 cities. Daytona is the biggest market in Volusia, which means the most searches and the most competition. Ranking here takes a real strategy, not a one-page website with the word "Daytona" sprinkled in.
 
@@ -214,7 +214,7 @@ Most clients see Google Business Profile improvements in 30–60 days and meanin
 Yes. Google treats Daytona Beach and Daytona Beach as distinct local queries. Your customers in Daytona Beach search for "daytona beach" specifically — if your only page targets Daytona, you show up for Daytona searchers but miss every Daytona Beach searcher. A dedicated Daytona Beach page with real local content, proper schema, and internal linking captures that second audience without cannibalizing the first.
 
 ### What does local SEO cost for a Daytona Beach business?
-Performance-based. You pay when you rank, not for promises. We work out a per-keyword or per-result structure during the intake call. No monthly retainers unless you specifically want one.
+Bowman Web Services sells a monthly residual plan instead of a one-off website fee. We rebuild the site so the AI runs it: GTM and tracking, an AI on the website, a 24/7 AI phone, and lead capture. Qualifying plans start at $399/mo, and specialty work is scoped before anything surprises you. Send the current website or call (386) 384-8445.
 
 ### Can the AI voice agent handle calls from Daytona Beach customers after hours?
 Yes — that's the whole point. The agent runs 24/7. Every call gets answered, qualified, and logged. You wake up to a list of leads, not a list of missed calls.

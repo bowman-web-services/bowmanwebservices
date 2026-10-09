@@ -92,7 +92,7 @@ And here is the kicker — those callers didn't stop needing the service. They j
 A Volusia County AI phone agent running 24/7 does five things every time the phone rings:
 
 1. **Picks up before the third ring.** No voicemail. No "please hold." The agent answers in under 2 seconds.
-2. **Greets the caller with your brand.** "Thanks for calling ABC Plumbing, this is Erica — how can I help?"
+2. **Greets the caller with your brand.** "Thanks for calling ABC Plumbing, this is Alex — how can I help?"
 3. **Holds a real conversation.** Not a menu tree. The caller can talk normally and the agent understands.
 4. **Captures the details you need.** Name, phone, service needed, service address, urgency, preferred time.
 5. **Drops the lead into your workflow.** Airtable row, CRM entry, SMS to your cell, Telegram alert — all within seconds of hangup.
@@ -106,21 +106,21 @@ What you see in the morning: a clean list of overnight leads in your inbox with 
 Here is what is actually running on our own properties as of April 2026:
 
 ### DaytonaHandy.com — Handyman services
-AI agent: Erica. Phone: 386-384-8444. Platform: Telnyx, Kimi-K2.5, Deepgram Flux. Handles every call 24/7. Post-call pipeline writes to Airtable and fires Telegram alert within 3 seconds of hangup. **Zero missed calls since deployment.** This is my handyman business — the canonical reference build for Volusia County service AI.
+AI voice agent on Telnyx, Kimi-K2.5, Deepgram Flux. Answers calls 24/7. Post-call pipeline writes to Airtable and fires a Telegram alert after hangup. This is my handyman business — the canonical reference build for Volusia County service AI.
 
 ### SandosPromo.com — Resort booking (bilingual)
-AI agents: Erica EN and Erica ES (separate bilingual agents). Phone: 855-804-8381. Handles vacation club inquiries in English and Spanish. Qualifies booking intent, captures trip dates and resort preference, routes to Airtable for fulfillment.
+Separate English and Spanish AI agents. Handles vacation club inquiries in English and Spanish. Qualifies booking intent, captures trip dates and resort preference, routes to Airtable for fulfillment.
 
 ### DaytonaBeachMassages.com — Massage therapy
 Simple lead capture rather than voice AI. 5-page site ranks position 3 for "foot massage daytona beach." Web form plus SMS.
 
 ### FLFenceAndScreen.com — Fencing and screen contractor (client build)
-Lead capture, qualification by service type and location, human handoff to Jeff Ashburn at (386) 286-3262.
+Lead capture, qualification by service type and location, human handoff to the owner.
 
 ### Bowman Web Services LLC (this business)
 AI agent: Alex. Phone: 386-384-8445. Handles intake calls for BWS clients after hours, during day jobs, and when I am heads-down on deep work.
 
-**Live reference: call 386-384-8444 right now.** Doesn't matter what time it is. Erica will answer. That is not a sales demo — that is the production handyman business.
+**Live reference: call (386) 384-8445 right now.** Doesn't matter what time it is. Alex, the BWS AI phone agent, will answer. That is the production system, not a recording.
 
 ---
 
@@ -147,7 +147,7 @@ If you bring an existing CRM (HubSpot, Pipedrive, Zoho, HighLevel, whatever), we
 Walking through the 9:47 p.m. scenario from the intro:
 
 **0:00** — Phone rings at the plumber's business number.  
-**0:01** — AI agent picks up. "Thanks for calling Port Orange Plumbing, this is Erica — sounds like you might have something urgent going on?"  
+**0:01** — AI agent picks up. "Thanks for calling Port Orange Plumbing, this is Alex — sounds like you might have something urgent going on?"  
 **0:05** — Caller explains the water heater is leaking.  
 **0:10** — Agent asks for name, service address, and cross-street. Captures each cleanly.  
 **0:40** — Agent asks if the water is shut off yet. If no, walks caller through the valve location.  
@@ -214,7 +214,7 @@ You keep your phone number. You keep your lead data (it lives in systems you own
 One-week setup. $497 base. Usage costs $30-150/month for a typical small service business. No contracts. No pitch deck.
 
 **Call me direct:** [386-384-8445](tel:386-384-8445)  
-**Or call the demo AI:** [386-384-8444](tel:386-384-8444) — answers day, night, weekends, holidays.
+**Or call Alex, the BWS AI phone:** [(386) 384-8445](tel:3863848445) — answers day, night, weekends, holidays.
 
 Covering **Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, Ponce Inlet,** and the rest of Volusia County, Florida.
 

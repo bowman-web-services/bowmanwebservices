@@ -68,7 +68,7 @@ I have been building websites since 2011. I know what legitimate recruiting look
 
 My LinkedIn headline reads:
 
-> *"25 yrs SEO, now AI-first | 20+ sites, 4,000+ pages, $0 ad spend | Bilingual Telnyx AI agents, Hugo, N8N, Airtable | Resort + local + media | Hire me"*
+> *"Building websites since 2011, now AI-first | 20+ sites, 4,000+ pages, $0 ad spend | Bilingual Telnyx AI agents, Hugo, N8N, Airtable | Resort + local + media | Hire me"*
 
 That headline is specific, technical, and detailed. Within hours of adding #OpenToWork, AI scraping tools harvested every keyword in it — Hugo, N8N, Airtable, Telnyx, bilingual AI agents, 20+ sites, 4,000+ pages, $0 ad spend — and began generating "personalized" outreach emails that mirror my own profile back at me disguised as job descriptions.
 

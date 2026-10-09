@@ -208,7 +208,7 @@ Properties serving the Daytona Beach / Volusia County market. All cross-linked a
 
 **66 pages** | Handyman Service Business | [Visit Site →](https://daytonahandy.com)
 
-351K impressions. 1,615 clicks. **$0 ad spend.** Ranking #3-5 for "handyman daytona beach" and surrounding-area terms. AI phone agent "Erica" answers calls 24/7. This site turns away work — the phone rings from organic search alone. Currently available for licensing to a working handyman who can handle the call volume.
+351K impressions. 1,615 clicks. **$0 ad spend.** Ranking #3-5 for "handyman daytona beach" and surrounding-area terms. An AI phone agent answers calls 24/7. This site turns away work — the phone rings from organic search alone. Currently available for licensing to a working handyman who can handle the call volume.
 
 [See Case Study →](/case-studies/daytona-handy/)
 
