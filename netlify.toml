@@ -1137,6 +1137,128 @@
 # ─────────────────────────────────────────────────────────────
 # CATCH-ALL 404 — MUST BE LAST
 # ─────────────────────────────────────────────────────────────
+# Old WordPress URLs that returned 404 (audit 2026-10-09) -> closest current page
+
+[[redirects]]
+  from = "/advertise-your-content-in-my-travel-directory/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-enhanced-recruitment-transforming-talent-acquisition/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/author/thomasirwin/"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/bowman-web-services-ai-marketing-services/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/business-website-marketing-specialist/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/cancun-wedding-strategic-research/"
+  to = "/services/vacation-club-marketing/cancun/"
+  status = 301
+
+[[redirects]]
+  from = "/cart/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/my-account/"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/conversion-rate-optimization-real-time-using-search-console/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/denver-handyman-services-search-results-study/"
+  to = "/industries/handyman/"
+  status = 301
+
+[[redirects]]
+  from = "/google-adwords-setup-management/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/handyman-marketing-strategies-for-lead-generation-study/"
+  to = "/industries/handyman/"
+  status = 301
+
+[[redirects]]
+  from = "/heat-maps-record-visitors-as-they-explore-your-website/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/high-risk-travel-tourism-merchant-services-study/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/i-want-to-travel-to-blog/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/keyword-research-how-important-is-it/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/keyword-stats-show-consumers-searching-for-the-wrong-resort-name/"
+  to = "/services/vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/make-passive-income-using-your-extra-data/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/need-a-custom-gpt-near-daytona-beach/"
+  to = "/ai-daytona-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/ponce-inlet-website-developement-seo/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/product-category/*"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/weatherflow-how-they-can-triple-traffic-in-the-next-7-days/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/weblinks/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/without-search-console-google-analytics-your-blind/"
+  to = "/blog/"
+  status = 301
+
 [[redirects]]
   from = "/*"
   to = "/404.html"

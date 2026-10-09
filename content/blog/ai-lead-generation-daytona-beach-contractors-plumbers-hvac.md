@@ -211,23 +211,23 @@ Full technical rationale for each layer on the [AI voice systems service page](/
 
 Real (lightly anonymized) transcript from a DaytonaHandy call at 8:14pm:
 
-> **Erica (AI):** Thanks for calling DaytonaHandy, this is Erica. What can we help with tonight?
+> **Alex (AI):** Thanks for calling DaytonaHandy, this is Alex. What can we help with tonight?
 > **Caller:** Yeah, my kitchen disposal isn't working. Just makes a humming sound.
-> **Erica:** Got it — disposal humming, won't turn. Could be a jam or a motor. Are you in the Port Orange area?
+> **Alex:** Got it — disposal humming, won't turn. Could be a jam or a motor. Are you in the Port Orange area?
 > **Caller:** Yes, 32127.
-> **Erica:** Perfect, we cover that. Tom usually tries to get out there same-day or first thing next morning for stuff like this. What's the best phone number for him to call you back on in the next hour?
-> **Caller:** 386-555-0142.
-> **Erica:** And your name?
+> **Alex:** Perfect, we cover that. Tom usually tries to get out there same-day or first thing next morning for stuff like this. What's the best phone number for him to call you back on in the next hour?
+> **Caller:** *(gives a callback number)*
+> **Alex:** And your name?
 > **Caller:** Mike.
-> **Erica:** Got it Mike. Address?
+> **Alex:** Got it Mike. Address?
 > **Caller:** 122 Maple Street.
-> **Erica:** Perfect. I'll text Tom right now. If the disposal is a simple jam it's usually a 20-30 minute fix around $95. If the motor's gone, we can get you a new unit installed, probably $280 to $340 parts and labor. He'll give you an exact quote when he sees it. Sound good?
+> **Alex:** Perfect. I'll text Tom right now. If the disposal is a simple jam it's usually a 20-30 minute fix around $95. If the motor's gone, we can get you a new unit installed, probably $280 to $340 parts and labor. He'll give you an exact quote when he sees it. Sound good?
 > **Caller:** Yeah, that works.
-> **Erica:** Great — Tom will be in touch in the next hour. Thanks for calling DaytonaHandy.
+> **Alex:** Great — Tom will be in touch in the next hour. Thanks for calling DaytonaHandy.
 
 That entire call took 72 seconds. Within 3 seconds of hangup, Tom's phone buzzed on Telegram with the full lead: name, address, phone, problem, estimated ticket. Tom called back in 12 minutes and was at the house the next morning. $340 job closed.
 
-You can hear Erica live — call **386-384-8444**.
+You can hear Alex, the BWS AI phone agent, live — call **(386) 384-8445**.
 
 ---
 
@@ -245,7 +245,7 @@ Not all AI agents are built the same. For a trades business, these are the non-n
 
 **Service area awareness.** Daytona, Port Orange, Ormond Beach, New Smyrna Beach, Ponce Inlet, Edgewater, DeLand — the AI has to know what you cover and politely decline what you don't.
 
-**Post-call async webhook.** The AI should fire ONE consolidated webhook after hangup, not stream partial calls during. We learned this the hard way on the Erica rebuild.
+**Post-call async webhook.** The AI should fire ONE consolidated webhook after hangup, not stream partial calls during. We learned this the hard way on an early voice-agent rebuild.
 
 ---
 
@@ -273,7 +273,7 @@ Total time from you on the end of the phone: about 2 hours across the week.
 
 ### DaytonaHandy (Port Orange, handyman services)
 
-Solo handyman. 80 calls/month. Before AI: missed 70 of them while on jobs. After AI: zero missed, 48 qualified Telegram leads the first month, 32 jobs booked. Call Erica live at **386-384-8444**.
+Solo handyman. 80 calls/month. Before AI: missed 70 of them while on jobs. After AI: 48 qualified Telegram leads the first month, 32 jobs booked. Hear the BWS AI phone live: call Alex at **(386) 384-8445**.
 
 ### DaytonaBeachMassages (Daytona Beach, massage therapy)
 
@@ -318,7 +318,7 @@ Two real ones. First, you still have to actually call back the leads the AI capt
 No pitch deck. 15-minute call about your call volume, your average ticket, and your current missed-call rate.
 
 **Call:** [386-384-8445](tel:386-384-8445)
-**Or call the demo AI directly:** [386-384-8444](tel:386-384-8444) — Erica will answer and show you trades AI in action
+**Or call Alex, the BWS AI phone, directly:** [(386) 384-8445](tel:3863848445) — Alex will answer and show you trades AI in action
 
 ---
 

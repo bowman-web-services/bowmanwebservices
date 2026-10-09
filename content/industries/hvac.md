@@ -144,7 +144,7 @@ Bowman Web Services builds HVAC pages around that reality: emergency intent, sea
 | Google Ads dependency | High | High | Reduced or eliminated over 6 to 12 months |
 | Schema markup for HVAC | None | Generic LocalBusiness | Service per-job-type + brand-specific + FAQPage |
 | Reporting | None | Vanity dashboard | GSC + GA4 + your CRM (you own all three) |
-| Pricing model | Subscription forever | Retainer forever | Pay when you rank or get leads |
+| Pricing model | Subscription forever | Retainer forever | Monthly residual from $399/mo, you own the assets |
 | Owner of the assets | The builder platform | Often the agency | Always you |
 
 The real comparison for HVAC is not actually DIY versus agency. It is "keep paying Google Ads forever" versus "build organic dominance and reduce ad spend over time." The BWS model is structured to make the second path work.

@@ -18,7 +18,7 @@ canonical_industry: "Cancún Hospitality"
 
 Cancún hotels, resorts, and vacation clubs are competing against Hotels.com, Expedia, Booking.com, Tripadvisor, every OTA on the planet, and a hundred other resorts running the same Google Ads. If your website ranks on page three for *Cancún all-inclusive resort*, you don't exist.
 
-This is what we do at Bowman Web Services. We've been ranking websites in the travel and vacation-club space since 2009 — long before "AI SEO" was a marketing buzzword. We rank our own travel properties, we rank for our own clients, and now we rank for Cancún operators who want a marketing partner that actually understands the tourism business and the timeshare-presentation business.
+This is what we do at Bowman Web Services. We've been ranking websites in the travel and vacation-club space since 2011 — long before "AI SEO" was a marketing buzzword. We rank our own travel properties, we rank for our own clients, and now we rank for Cancún operators who want a marketing partner that actually understands the tourism business and the timeshare-presentation business.
 
 {{< accent-band >}}
 We don't run paid ads. We rank organically. That means traffic that doesn't disappear the day you stop your ad spend.

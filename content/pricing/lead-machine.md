@@ -1,8 +1,8 @@
 ---
-title: "Lead Machine Growth System Pricing"
-description: "Lead Machine pricing for AI phone answering, fast websites, local SEO, content, lead capture, and follow-up automation."
+title: "Lead Machine: Residual AI-First Plan Pricing"
+description: "The residual AI-first plan: we rebuild the site so the AI runs it. Tags, on-site AI, 24/7 AI phone, and lead capture. Qualifying plans start at $399/mo."
 draft: false
-hero_subtitle: "AI phone, local SEO, content, and lead capture working as one system."
+hero_subtitle: "We rebuild the site so the AI runs it. Qualifying plans start at $399/mo."
 ---
 <script type="application/ld+json">
 {
@@ -11,8 +11,8 @@ hero_subtitle: "AI phone, local SEO, content, and lead capture working as one sy
     {
       "@type": "Service",
       "@id": "https://bowmanwebservices.com/pricing/lead-machine/#service",
-      "name": "The Lead Machine - AI-First Lead Generation System",
-      "description": "Complete AI-powered lead generation system: fast website, AI voice agent, local SEO, content, CRM handoff, and lead automation. Starting at $999 setup / $999 per month.",
+      "name": "The Lead Machine - Residual AI-First Plan",
+      "description": "Residual AI-first plan: we rebuild the site so the AI runs it, with GTM and tracking, an AI on the website, a 24/7 AI phone, and lead capture. Qualifying plans start at $399 per month; the rebuild is included or discounted on qualifying plans.",
       "url": "https://bowmanwebservices.com/pricing/lead-machine/",
       "provider": {
         "@id": "https://bowmanwebservices.com/#organization"
@@ -20,7 +20,7 @@ hero_subtitle: "AI phone, local SEO, content, and lead capture working as one sy
       "offers": {
         "@type": "Offer",
         "priceCurrency": "USD",
-        "price": "999",
+        "price": "399",
         "availability": "https://schema.org/InStock",
         "seller": {
           "@id": "https://bowmanwebservices.com/#organization"
@@ -61,7 +61,7 @@ hero_subtitle: "AI phone, local SEO, content, and lead capture working as one sy
 }
 </script>
 
-The Lead Machine is the full BWS growth system for a local business that needs more than a prettier website.
+The Lead Machine is the residual AI-first plan. We rebuild the site so the AI runs it, and you pay a monthly residual instead of the old website fee plus a webmaster. **Qualifying plans start at $399/mo**, and on qualifying plans the rebuild is included or heavily discounted.
 
 It is for the owner who misses calls while working. The contractor who needs service pages and city visibility. The restaurant or clinic that needs booking or menu connections. The business that wants a website, phone, search, and follow-up system working together.
 
@@ -69,9 +69,9 @@ It is for the owner who misses calls while working. The contractor who needs ser
 
 ## What You Get On Every Tier
 
-**A fast website foundation.** Hugo + Netlify, built for speed, ownership, SEO structure, tracking, and clean conversion paths.
+**An AI-first website foundation.** Hugo + Netlify, built so the AI can live on it and manage it. AI puts the tags and GTM on the site from day one.
 
-**AI phone answering.** A trained phone agent can answer calls, qualify leads, take notes, and notify you while you are working, driving, helping a customer, or closed for the day.
+**AI phone answering, 24/7.** The same AI that lives on the website answers the phone. It can answer calls, qualify leads, take notes, and notify you while you are working, driving, helping a customer, or closed for the day.
 
 **Local SEO structure.** Google Business Profile, citations, schema, service pages, city pages, internal links, and content support the same local search goals.
 
@@ -112,4 +112,4 @@ The question is: what does your business need first?
 
 A small lawn service may need a fast site, AI phone, and simple follow-up. A pizza shop may need menu or ordering connections. A clinic may need booking rules. A larger business may need content, citations, ads, and custom CRM work right away.
 
-[Call 386-384-8445](tel:3863848445) or [send the current website](/contact/). Bring the current URL and the business model, and we will map the practical starting point.
+[Call (386) 384-8445](tel:3863848445) or [send the current website](/contact/). Bring the current URL and the business model, and we will map the practical starting point.

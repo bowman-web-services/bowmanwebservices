@@ -620,7 +620,7 @@ Bowman Web Services LLC builds AI voice agents, chatbots, and automation systems
   </div>
   <div class="aid-video-copy">
     <p class="lede">Skip the sales pitch. Watch the system work.</p>
-    <p>I dial DaytonaHandy.com. <strong>Erica</strong>, our AI voice receptionist, picks up on the first ring, holds a natural two-way conversation, collects the caller's name, phone, email, and service address, logs every field to the Airtable CRM, and fires a text alert to my phone the moment the call ends.</p>
+    <p>I dial DaytonaHandy.com. our AI voice receptionist picks up on the first ring, holds a natural two-way conversation, collects the caller's name, phone, email, and service address, logs every field to the Airtable CRM, and fires a text alert to my phone the moment the call ends.</p>
     <p>No humans touched. No scripts read. No dropped leads. <strong>The exact stack we deploy for every BWS client.</strong></p>
   </div>
 </div>
@@ -859,12 +859,12 @@ AI is easy to demo. What matters is what it does in production. Here is what our
   <div class="aid-proof-card">
     <span class="tag">Handyman · Daytona Beach</span>
     <p class="site">DaytonaHandy.com</p>
-    <p><strong>Erica</strong> answers every call at (386) 384-8445. Built on Telnyx Kimi-K2.5 + Flux transcription. Post-call async writes the lead to Airtable and fires a Telegram alert within 3 seconds of hangup. Zero missed calls since deployment.</p>
+    <p><strong>Alex</strong> answers every call at (386) 384-8445, 24/7. Built on Telnyx Kimi-K2.5 + Flux transcription. Post-call async writes the lead to Airtable and fires a Telegram alert after hangup. The AI phone is about a year old.</p>
   </div>
   <div class="aid-proof-card">
     <span class="tag">Bilingual · Travel</span>
     <p class="site">SandosPromo.com</p>
-    <p><strong>Erica EN and Erica ES</strong> (separate bilingual agents) handle vacation club inquiries at (386) 384-8445. Bookings are qualified and routed automatically. Seamless English and Spanish handling.</p>
+    <p><strong>Separate English and Spanish agents</strong> handle vacation club inquiries on their own line. Bookings are qualified and routed automatically. Seamless English and Spanish handling.</p>
   </div>
   <div class="aid-proof-card">
     <span class="tag">Local service</span>

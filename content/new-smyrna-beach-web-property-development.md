@@ -46,7 +46,7 @@ Bowman Web Services builds web properties for New Smyrna Beach businesses and op
 
 Most websites are built to look good. A web property is built to rank. The difference shows up in URL structure, internal linking, content depth by topic, technical SEO hygiene, and the ongoing content program that builds authority over time.
 
-BWS has built and ranked properties across 15+ niches since 2009 — local service businesses, travel, hospitality, advocacy, and media. The same methodology applies to New Smyrna Beach whether you're a contractor, a restaurant, or a specialty retailer.
+BWS has built and ranked properties across 15+ niches since 2011 — local service businesses, travel, hospitality, advocacy, and media. The same methodology applies to New Smyrna Beach whether you're a contractor, a restaurant, or a specialty retailer.
 
 ## Services Included
 

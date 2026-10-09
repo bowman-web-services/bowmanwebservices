@@ -6,7 +6,7 @@
 # be pulled from this file via a shortcode or partial. If you
 # update a price here, it updates everywhere automatically.
 #
-# Last updated: 2026-04-24
+# Last updated: 2026-10-09 (residual AI-first offer; qualifying plans from $399/mo)
 # ============================================================
 
 meta:
@@ -73,37 +73,38 @@ packages:
 
   lead_machine:
     name: "The Lead Machine"
-    tagline: "AI + SEO + lead gen. The flagship. Makes the phone ring."
+    tagline: "The residual AI-first plan. We rebuild the site so the AI runs it. Qualifying plans start at $399/mo."
     hub_url: "/pricing/lead-machine/"
     best_for: "Local service businesses that want the phone ringing with qualified leads. AI voice agents, ranked content, and a real sales pipeline."
     tiers:
       - slug: "core"
-        name: "Core"
-        setup: 999
-        monthly: 999
+        name: "Core (Residual)"
+        setup: 0
+        setup_label: "Rebuild included or discounted"
+        monthly: 399
+        monthly_label: "from $399/mo"
         term_months: 12
         ad_channels: 0
         ad_spend_cap: 0
         features:
-          - "Full site build or rebuild on Hugo + Netlify"
-          - "AI voice agent (1 language)"
-          - "Local SEO + Google Business Profile"
-          - "2 blog posts per month"
-          - "Review automation"
+          - "AI-first rebuild on Hugo + Netlify (included or discounted on qualifying plans)"
+          - "AI puts the tags and GTM on the site, tracking from day one"
+          - "AI on the website and a 24/7 AI phone, one system"
           - "Lead capture → CRM → Telegram alerts"
-          - "Performance SEO eligible"
+          - "Local SEO + Google Business Profile"
+          - "AI manages the site: no plugin logins, no webmaster retainer"
       - slug: "plus"
         name: "Plus"
         setup: 1499
         monthly: 1299
         term_months: 18
         ad_channels: 1
-        ad_spend_cap: 1000
+        ad_spend_cap: 0
         most_popular: true
         features:
           - "Everything in Core"
           - "1 paid ad channel (Google or Meta)"
-          - "Up to $1,000/mo client-funded ad spend covered"
+          - "Ad campaign management for that channel (client-funded spend, scoped on a call)"
           - "4 blog posts per month"
           - "Landing page builds for campaigns"
           - "Monthly strategy call"
@@ -125,8 +126,8 @@ packages:
       - slug: "rush"
         name: "Rush"
         setup: 4997
-        monthly: 999
-        monthly_label: "then $999/mo (Core)"
+        monthly: 399
+        monthly_label: "then from $399/mo (Core)"
         term_months: 12
         ad_channels: 0
         ad_spend_cap: 0

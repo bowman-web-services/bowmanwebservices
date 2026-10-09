@@ -3,7 +3,7 @@ title: "Pay for Performance SEO Agency | Results-Based SEO"
 description: "Pay for performance SEO for service businesses: rankings, leads, and Google Search Console proof before ongoing fees."
 draft: false
 url: "/pay-for-performance-seo-marketing-agency/"
-hero_subtitle: "You Pay When You Rank. Not Before. Not on a Retainer. On Results."
+hero_subtitle: "How pay-for-performance SEO works, and why BWS now sells a $399/mo residual AI-first plan instead."
 keywords:
   - pay for performance seo
   - pay for performance seo company

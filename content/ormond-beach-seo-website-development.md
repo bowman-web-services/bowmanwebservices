@@ -25,7 +25,7 @@ keywords:
       "@type": "ProfessionalService",
       "@id": "https://bowmanwebservices.com/ormond-beach-seo-website-development/#business",
       "name": "Bowman Web Services LLC — Ormond Beach SEO & Web Development",
-      "description": "Local SEO, website development, and AI lead generation for Ormond Beach businesses. Performance-based pricing — you pay when you rank.",
+      "description": "Local SEO, website development, and AI lead generation for Ormond Beach businesses. Residual AI-first plans from $399/mo.",
       "url": "https://bowmanwebservices.com/ormond-beach-seo-website-development/",
       "telephone": "+1-386-384-8445",
       "email": "contact@bowmanwebservices.com",
@@ -66,7 +66,7 @@ keywords:
 
 Ormond Beach sits in a competitive slice of Volusia County — established service businesses, tourism-adjacent hospitality, and a steady stream of residents searching locally for everything from HVAC to massage therapy. Ranking here requires specificity, citation depth, and a site that loads fast enough to hold the visitor once they click.
 
-Bowman Web Services has been building and ranking sites in the Volusia County market since 2009. The methodology hasn't changed: earn organic positions through content and structure, not ad spend.
+Bowman Web Services has been building and ranking sites in the Volusia County market since 2011. The methodology hasn't changed: earn organic positions through content and structure, not ad spend.
 
 If you are comparing **Ormond Beach SEO services**, the important question is not whether someone can write a city page. The question is whether the page, Google Business Profile, citations, service content, and call tracking all support the same local search intent. That is the work.
 
@@ -78,7 +78,7 @@ If you are comparing **Ormond Beach SEO services**, the important question is no
 
 Getting into the Google Map pack for Ormond Beach service terms requires three things working together: a properly configured Google Business Profile, consistent NAP citations across 40+ directories, and a fast website with locally-relevant content.
 
-Most agencies charge $800–$2,000/month for this work whether they deliver results or not. BWS operates on a performance model — you pay when the rankings land.
+Most agencies charge $800–$2,000/month for this work whether they deliver results or not. BWS sells a monthly residual instead: we rebuild the site so the AI runs it, with tags, lead capture, and a 24/7 AI phone included. Qualifying plans start at $399/mo.
 
 **Core services for Ormond Beach businesses:**
 

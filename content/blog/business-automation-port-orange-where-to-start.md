@@ -121,7 +121,7 @@ slug: "business-automation-port-orange-where-to-start"
 
 If you run a small business in Port Orange, Florida, you've probably hit the wall already. You're wearing five hats. You're copying leads from your email into a spreadsheet at 9pm. You're forgetting to follow up with a customer from three weeks ago because it fell through the cracks.
 
-Business automation is the way out of that wall. Not "let's hire a full IT department" automation — the kind a solo operator or a two-person shop in Volusia County can deploy in a week for under $1,000.
+Business automation is the way out of that wall. Not "let's hire a full IT department" automation — the kind a solo operator or a two-person shop in Volusia County can deploy in a week without hiring anyone.
 
 This article is the practical roadmap: where to start, what to automate first, what the stack looks like, and what it actually costs to run in Port Orange.
 
@@ -217,13 +217,13 @@ After these five are running, you've automated the entire top of your funnel. Yo
 DaytonaHandy is my handyman business, based in Port Orange. The exact stack above runs it.
 
 - Lead hits the website contact form → N8N workflow fires → Airtable logs it → Telegram sends me a notification in under 3 seconds
-- Customer calls the business number → Erica (AI voice) answers 24/7, qualifies the caller, texts me the lead details
+- Customer calls the business number → the AI voice agent answers 24/7, qualifies the caller, texts me the lead details
 - Job books on Google Calendar → customer gets a confirmation SMS → 24-hour reminder fires automatically
 - Job completes → 48 hours later, customer gets the review-request text
 
 Before automating: I was losing 70% of calls because I was on a ladder. I was forgetting to follow up with customers. I was manually sending reminder texts.
 
-After automating: Zero missed calls. Zero dropped leads. Review count jumped from 2 to 47 in the first year. My phone no longer rings while I'm on a job unless it's something I actually need to answer.
+After automating: calls get answered after hours and leads land in one place. Review count jumped from 2 to 47 in the first year. My phone no longer rings while I'm on a job unless it's something I actually need to answer.
 
 ---
 
@@ -315,7 +315,7 @@ Most Port Orange deployments pay back setup cost in 30-60 days from recovered le
 
 ### Can I see this running somewhere before I commit?
 
-Yes. Call **386-384-8444** to hear the live AI phone agent. Text the same number to see the SMS auto-response. Visit [daytonahandy.com](https://daytonahandy.com) to see the chat widget and the full lead-capture loop in action.
+Yes. Call **(386) 384-8445** to hear Alex, the live BWS AI phone agent. Visit [daytonahandy.com](https://daytonahandy.com) to see the chat widget and the full lead-capture loop in action.
 
 ---
 
@@ -324,7 +324,7 @@ Yes. Call **386-384-8444** to hear the live AI phone agent. Text the same number
 15-minute call. No pitch deck. We look at your three most annoying manual tasks and I tell you which one to automate first.
 
 **Call:** [386-384-8445](tel:386-384-8445)
-**Or call the demo AI directly:** [386-384-8444](tel:386-384-8444)
+**Or call Alex, the BWS AI phone, directly:** [(386) 384-8445](tel:3863848445)
 
 ---
 
