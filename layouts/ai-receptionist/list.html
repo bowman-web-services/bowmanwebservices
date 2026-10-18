@@ -1,0 +1,138 @@
+{{ define "main" }}
+<section class="rcpt-hero">
+  <div class="rcpt-container">
+    <p class="rcpt-eyebrow">Bowman Web Services · Daytona Beach, FL</p>
+    <h1 class="rcpt-h1">Your website, answering its own phone.</h1>
+    <p class="rcpt-sub">Paste your website below. We build an AI receptionist from it — live, right now — and it calls <strong>your</strong> cell phone to prove it. It takes a test booking in English. Then it does it again in Spanish. Same call.</p>
+
+    <div class="rcpt-formcard">
+      <form id="demo-form" class="rcpt-form" autocomplete="on">
+        <div class="rcpt-field">
+          <label for="business_name">Business name</label>
+          <input type="text" id="business_name" name="business_name" placeholder="Sunshine Coast Plumbing" autocomplete="organization" required>
+        </div>
+        <div class="rcpt-field">
+          <label for="website_url">Your website</label>
+          <input type="text" id="website_url" name="website_url" placeholder="yourbusiness.com" inputmode="url" required>
+        </div>
+        <div class="rcpt-field">
+          <label for="cell">Your cell phone</label>
+          <input type="tel" id="cell" name="cell" placeholder="(386) 555-0123" autocomplete="tel" required>
+        </div>
+        <button type="submit" id="submit-btn" class="rcpt-btn">Build my AI &amp; call me</button>
+      </form>
+      <p id="status" class="rcpt-status" aria-live="polite"></p>
+      <div id="ringing" class="rcpt-ringing" hidden>
+        <p class="rcpt-ringing-title">📞 Your phone is about to ring</p>
+        <p>Your AI receptionist is built and calling you from <strong>(386) 251-1037</strong>. Answer it — it will take a test booking in English, then the same booking again in Spanish. Takes about two minutes.</p>
+      </div>
+      <p class="rcpt-microtrust">One demo call, to the number you enter, recorded like every call it takes. No sales rep follows up unless you ask. One demo per number per day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rcpt-steps">
+  <div class="rcpt-container">
+    <h2 class="rcpt-section-h">How the demo works</h2>
+    <div class="rcpt-grid3">
+      <div class="rcpt-step">
+        <p class="rcpt-step-num">1</p>
+        <h3 class="rcpt-step-h">We read your website</h3>
+        <p>Your services, hours, prices, and area — pulled from your own site in seconds. The AI only ever quotes what is actually there. Nothing invented.</p>
+      </div>
+      <div class="rcpt-step">
+        <p class="rcpt-step-num">2</p>
+        <h3 class="rcpt-step-h">It calls your phone</h3>
+        <p>You play the customer. It takes a booking in English — name, need, callback number read back digit by digit — then does the whole thing again in Spanish.</p>
+      </div>
+      <div class="rcpt-step">
+        <p class="rcpt-step-num">3</p>
+        <h3 class="rcpt-step-h">Pick your rung</h3>
+        <p>Like what you heard? Choose how much of your phone you want it answering, below. Live versions can be running this week.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rcpt-why">
+  <div class="rcpt-container rcpt-prose">
+    {{ .Content }}
+  </div>
+</section>
+
+<section class="rcpt-ladder" id="plans">
+  <div class="rcpt-container">
+    <h2 class="rcpt-section-h">Like what you heard? Here&rsquo;s the ladder.</h2>
+    <p class="rcpt-section-sub">Every rung is the same idea: your business stops missing calls and leads. Pick how much of it you want answering.</p>
+    <div class="rcpt-cards">
+      <div class="rcpt-card">
+        <h3 class="rcpt-card-name">Missed-Call Text-Back</h3>
+        <p class="rcpt-card-price">$49/mo</p>
+        <p class="rcpt-card-desc">Miss a call, the caller instantly gets a text from your number and you get the lead. No voice AI — just never lose the call again.</p>
+        <a class="rcpt-card-btn" href="https://square.link/u/tPRyq8t2" target="_blank" rel="noopener">Start Text-Back — $49/mo</a>
+      </div>
+      <div class="rcpt-card">
+        <h3 class="rcpt-card-name">Self-Serve Lite</h3>
+        <p class="rcpt-card-price">$149/mo</p>
+        <p class="rcpt-card-desc">What you just demoed, minus the phone line: the AI on your website chat, capturing leads into a CRM with instant alerts. You set it up from your own site, you edit it anytime from a magic link.</p>
+        <a class="rcpt-card-btn" href="https://square.link/u/q4gKWHea" target="_blank" rel="noopener">Start Self-Serve Lite — $149/mo</a>
+      </div>
+      <div class="rcpt-card rcpt-card-featured">
+        <p class="rcpt-card-flag">Most businesses pick this one</p>
+        <h3 class="rcpt-card-name">AI Front Desk</h3>
+        <p class="rcpt-card-price">$299/mo</p>
+        <p class="rcpt-card-desc">The full thing: your own phone number answered 24/7 by your AI — English and Spanish — plus the website widget, lead CRM, and instant alerts. 300 minutes included. We install it, test-call it, and prove it works before it goes live.</p>
+        <a class="rcpt-card-btn rcpt-card-btn-amber" href="https://square.link/u/j0vRVB0d" target="_blank" rel="noopener">Start AI Front Desk — $299/mo</a>
+        <p class="rcpt-card-note">Or $2,990/yr and the $499 setup fee is waived.</p>
+      </div>
+      <div class="rcpt-card">
+        <h3 class="rcpt-card-name">AI Audit</h3>
+        <p class="rcpt-card-price">$149 one-time</p>
+        <p class="rcpt-card-desc">Want the full written version? A written audit of how your business answers — calls, website, follow-up — and exactly where leads are leaking, with the fix list.</p>
+        <a class="rcpt-card-btn" href="https://square.link/u/9ZBqNnDp" target="_blank" rel="noopener">Get the AI Audit — $149 one-time</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rcpt-faq">
+  <div class="rcpt-container">
+    <h2 class="rcpt-section-h">Questions</h2>
+    <details class="rcpt-faq-item">
+      <summary>Is the demo really built from my website?</summary>
+      <p>Yes. When you submit the form, the system reads your public website — services, hours, prices, service area — and builds the demo receptionist from what it finds, in about a minute. On the call it only quotes what your site actually says. If your site does not list a price, the AI says the team will confirm it. It never makes one up.</p>
+    </details>
+    <details class="rcpt-faq-item">
+      <summary>What happens on the call?</summary>
+      <p>Your phone rings from (386) 251-1037. The AI introduces itself as a demonstration, then takes a test booking as if you were a customer: your name, what you need, and your callback number, read back digit by digit. Then it says, &ldquo;That was English. Now the same booking again in Spanish,&rdquo; and repeats it in Spanish. No real appointment is booked — a live version hands the lead straight to your team.</p>
+    </details>
+    <details class="rcpt-faq-item">
+      <summary>Does it really speak Spanish?</summary>
+      <p>Yes — the full flow, not a greeting and a prayer. Spanish-first callers get the same treatment: questions, prices, and the digit-by-digit number read-back, all in Spanish. We test both languages on real calls before any live install goes out.</p>
+    </details>
+    <details class="rcpt-faq-item">
+      <summary>What does the live version cost?</summary>
+      <p>Plans are on the ladder above: $49/mo for missed-call text-back, $149/mo for the website AI, $299/mo for the full AI Front Desk on your own number. A one-time $499 setup applies to installed plans and is waived on the annual Front Desk plan. No contracts that outlive their usefulness — if it is not catching leads, you should not be paying for it.</p>
+    </details>
+    <details class="rcpt-faq-item">
+      <summary>Who runs this?</summary>
+      <p>Bowman Web Services LLC, Port Orange, Florida — one operator, Tom Bowman Jr., building websites since 2011. The same AI system answers our own phones and runs this website&rsquo;s demo. If you call (386) 384-8445, you will meet it.</p>
+    </details>
+  </div>
+</section>
+
+<section class="rcpt-intake">
+  <div class="rcpt-container">
+    <h2 class="rcpt-section-h rcpt-on-dark">Rather talk it through first?</h2>
+    <p class="rcpt-section-sub rcpt-on-dark-sub">Send us your current website and what you are trying to fix. You will get a straight answer on whether this fits — and if it does not, we will say so.</p>
+    <p class="rcpt-intake-actions">
+      <a class="rcpt-btn rcpt-btn-inline" href="/get-started/">Send your current website</a>
+      <a class="rcpt-intake-link" href="tel:+13863848445">Call (386) 384-8445</a>
+      <a class="rcpt-intake-link" href="mailto:contact@bowmanwebservices.com">contact@bowmanwebservices.com</a>
+    </p>
+  </div>
+</section>
+
+<link rel="stylesheet" href="{{ "/css/ai-receptionist.css" | relURL }}">
+<script src="{{ "/js/ai-receptionist.js" | relURL }}" defer></script>
+{{ end }}

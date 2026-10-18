@@ -1,0 +1,353 @@
+/* ==========================================================================
+   AI Receptionist — BWS styles. Sibling of ai-audit.css (same design system:
+   Deep Slate / Electric Blue / Amber, DM Serif Display + DM Sans).
+   ========================================================================== */
+
+:root {
+  --rcpt-slate: #0B1F3A;
+  --rcpt-slate-2: #14304F;
+  --rcpt-blue: #0EA5E9;
+  --rcpt-blue-ink: #0369A1;
+  --rcpt-amber: #F59E0B;
+  --rcpt-amber-ink: #B45309;
+  --rcpt-ink: #0F172A;
+  --rcpt-body: #334155;
+  --rcpt-muted: #64748B;
+  --rcpt-line: #E2E8F0;
+  --rcpt-surface: #F8FAFC;
+  --rcpt-white: #FFFFFF;
+  --rcpt-success: #10B981;
+  --rcpt-success-bg: #ECFDF5;
+  --rcpt-fail: #EF4444;
+  --rcpt-radius: 12px;
+  --rcpt-radius-sm: 8px;
+}
+
+.rcpt-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ----- Hero ------------------------------------------------------------ */
+.rcpt-hero {
+  background: linear-gradient(180deg, var(--rcpt-slate) 0%, var(--rcpt-slate-2) 100%);
+  color: var(--rcpt-white);
+  padding: 4rem 0 3.5rem;
+}
+.rcpt-eyebrow {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--rcpt-blue);
+  margin: 0 0 1rem;
+}
+.rcpt-h1 {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+  margin: 0 0 1rem;
+  color: var(--rcpt-white);
+  max-width: 900px;
+}
+.rcpt-sub {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin: 0 0 2rem;
+  color: rgba(255,255,255,0.85);
+  max-width: 680px;
+}
+.rcpt-sub strong { color: var(--rcpt-white); }
+
+.rcpt-formcard {
+  width: 100%;
+  max-width: 680px;
+  background: var(--rcpt-white);
+  border-radius: var(--rcpt-radius);
+  padding: 1.75rem;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+  text-align: left;
+}
+.rcpt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.rcpt-field label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--rcpt-ink);
+  margin: 0 0 0.35rem;
+  text-align: left;
+}
+.rcpt-field input {
+  width: 100%;
+  padding: 0.9rem 1.05rem;
+  font-size: 1rem;
+  border: 2px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius-sm);
+  background: var(--rcpt-white);
+  color: var(--rcpt-ink);
+  outline: none;
+  box-sizing: border-box;
+}
+.rcpt-field input:focus {
+  border-color: var(--rcpt-blue);
+  box-shadow: 0 0 0 4px rgba(14,165,233,0.25);
+}
+.rcpt-btn {
+  display: inline-block;
+  padding: 1rem 1.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  background: var(--rcpt-amber);
+  color: var(--rcpt-ink);
+  border: none;
+  border-radius: var(--rcpt-radius-sm);
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+.rcpt-btn:hover { background: var(--rcpt-amber-ink); color: var(--rcpt-white); }
+.rcpt-btn:active { transform: scale(0.99); }
+.rcpt-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.rcpt-btn-inline { width: auto; }
+
+.rcpt-status {
+  margin: 0.9rem 0 0;
+  font-size: 0.9375rem;
+  color: var(--rcpt-body);
+  min-height: 1.2em;
+  text-align: center;
+}
+.rcpt-status.error { color: var(--rcpt-fail); font-weight: 600; }
+
+.rcpt-ringing {
+  margin-top: 1rem;
+  background: var(--rcpt-success-bg);
+  border: 1px solid var(--rcpt-success);
+  border-radius: var(--rcpt-radius-sm);
+  padding: 1.1rem 1.25rem;
+  color: var(--rcpt-body);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  text-align: center;
+}
+.rcpt-ringing-title {
+  font-weight: 700;
+  color: var(--rcpt-ink);
+  font-size: 1.05rem;
+  margin: 0 0 0.35rem;
+}
+.rcpt-microtrust {
+  margin: 1rem 0 0;
+  font-size: 0.8125rem;
+  color: var(--rcpt-muted);
+  text-align: center;
+}
+
+/* ----- Sections ---------------------------------------------------------- */
+.rcpt-section-h {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: var(--rcpt-ink);
+  margin: 0 0 0.75rem;
+}
+.rcpt-section-sub {
+  font-size: 1rem;
+  color: var(--rcpt-body);
+  margin: 0 0 2rem;
+  max-width: 640px;
+}
+.rcpt-on-dark { color: var(--rcpt-white); }
+.rcpt-on-dark-sub { color: rgba(255,255,255,0.85); }
+
+.rcpt-steps { padding: 3.5rem 0; background: var(--rcpt-white); }
+.rcpt-grid3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 980px;
+}
+.rcpt-step {
+  background: var(--rcpt-surface);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius);
+  padding: 1.5rem 1.75rem;
+  text-align: left;
+}
+.rcpt-step-num {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 2rem;
+  color: var(--rcpt-blue);
+  margin: 0 0 0.5rem;
+  line-height: 1;
+}
+.rcpt-step-h {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--rcpt-ink);
+  margin: 0 0 0.5rem;
+}
+.rcpt-step p { font-size: 0.9375rem; line-height: 1.65; color: var(--rcpt-body); margin: 0; }
+
+.rcpt-why { padding: 3.5rem 0; background: var(--rcpt-surface); }
+.rcpt-prose { max-width: 760px; text-align: left; align-items: flex-start; }
+.rcpt-prose p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--rcpt-body);
+  margin: 0 0 1.1rem;
+  text-align: left;
+}
+.rcpt-prose p:last-child { margin-bottom: 0; }
+
+/* ----- Ladder ------------------------------------------------------------ */
+.rcpt-ladder { padding: 3.5rem 0; background: var(--rcpt-white); }
+.rcpt-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 1100px;
+  align-items: stretch;
+}
+.rcpt-card {
+  background: var(--rcpt-white);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius);
+  padding: 1.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  position: relative;
+}
+.rcpt-card-featured {
+  background: linear-gradient(160deg, var(--rcpt-slate) 0%, var(--rcpt-slate-2) 100%);
+  border-color: var(--rcpt-slate);
+  color: var(--rcpt-white);
+}
+.rcpt-card-flag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--rcpt-amber);
+  margin: 0 0 0.75rem;
+}
+.rcpt-card-name {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.35rem;
+  color: var(--rcpt-ink);
+  margin: 0 0 0.5rem;
+}
+.rcpt-card-featured .rcpt-card-name { color: var(--rcpt-white); }
+.rcpt-card-price {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--rcpt-blue-ink);
+  margin: 0 0 0.75rem;
+}
+.rcpt-card-featured .rcpt-card-price { color: var(--rcpt-white); }
+.rcpt-card-desc {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--rcpt-body);
+  margin: 0 0 1.25rem;
+  flex: 1;
+}
+.rcpt-card-featured .rcpt-card-desc { color: rgba(255,255,255,0.88); }
+.rcpt-card-btn {
+  display: block;
+  padding: 0.85rem 1rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  background: var(--rcpt-surface);
+  color: var(--rcpt-blue-ink);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius-sm);
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+.rcpt-card-btn:hover { background: var(--rcpt-line); }
+.rcpt-card-btn-amber { background: var(--rcpt-amber); border-color: var(--rcpt-amber); color: var(--rcpt-ink); }
+.rcpt-card-btn-amber:hover { background: var(--rcpt-amber-ink); color: var(--rcpt-white); }
+.rcpt-card-note {
+  font-size: 0.8125rem;
+  color: rgba(255,255,255,0.7);
+  margin: 0.75rem 0 0;
+  text-align: center;
+}
+
+/* ----- FAQ --------------------------------------------------------------- */
+.rcpt-faq { padding: 3rem 0 3.5rem; background: var(--rcpt-surface); }
+.rcpt-faq-item {
+  width: 100%;
+  max-width: 720px;
+  background: var(--rcpt-white);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius-sm);
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  text-align: left;
+}
+.rcpt-faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--rcpt-ink);
+  font-size: 1rem;
+  list-style: none;
+}
+.rcpt-faq-item summary::-webkit-details-marker { display: none; }
+.rcpt-faq-item summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.25rem;
+  color: var(--rcpt-muted);
+}
+.rcpt-faq-item[open] summary::after { content: "−"; }
+.rcpt-faq-item p {
+  margin: 0.75rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--rcpt-body);
+  text-align: left;
+}
+
+/* ----- Intake band -------------------------------------------------------- */
+.rcpt-intake {
+  padding: 3.5rem 0 4rem;
+  background: linear-gradient(180deg, var(--rcpt-slate-2) 0%, var(--rcpt-slate) 100%);
+  color: var(--rcpt-white);
+}
+.rcpt-intake-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+.rcpt-intake-link {
+  color: var(--rcpt-white);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid rgba(255,255,255,0.35);
+  padding-bottom: 2px;
+}
+.rcpt-intake-link:hover { border-color: var(--rcpt-amber); color: var(--rcpt-white); }
+
+@media (max-width: 640px) {
+  .rcpt-hero { padding: 3rem 0 2.5rem; }
+  .rcpt-formcard { padding: 1.25rem; }
+  .rcpt-intake-actions { flex-direction: column; }
+}
