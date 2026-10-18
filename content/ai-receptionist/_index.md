@@ -1,5 +1,5 @@
 ---
-title: "AI Receptionist — Live Demo | Bowman Web Services LLC"
+title: "AI Receptionist — Live Demo"
 description: "Paste your website. We build an AI receptionist from it, live, and it calls your cell phone to take a test booking in English, then Spanish. Plans from $49/mo."
 date: 2026-10-18
 lastmod: 2026-10-18
