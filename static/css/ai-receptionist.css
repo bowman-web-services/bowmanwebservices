@@ -84,7 +84,7 @@
   font-weight: 600;
   color: var(--rcpt-ink);
   margin: 0 0 0.35rem;
-  text-align: left;
+  text-align: center;
 }
 .rcpt-field input {
   width: 100%;
@@ -162,13 +162,13 @@
   width: 100%;
   max-width: 1020px;
 }
-.rcpt-watch-text { flex: 1 1 auto; text-align: left; }
+.rcpt-watch-text { flex: 1 1 auto; text-align: center; }
 .rcpt-watch-text p {
   font-size: 1rem;
   line-height: 1.65;
   color: var(--rcpt-body);
   margin: 0 0 0.75rem;
-  text-align: left;
+  text-align: center;
 }
 .rcpt-watch-note { font-size: 0.9375rem; }
 .rcpt-video-el {
@@ -215,7 +215,7 @@
   border: 1px solid var(--rcpt-line);
   border-radius: var(--rcpt-radius);
   padding: 1.25rem 1.4rem;
-  text-align: left;
+  text-align: center;
 }
 .rcpt-step-num {
   font-family: "DM Serif Display", Georgia, serif;
@@ -233,13 +233,13 @@
 .rcpt-step p { font-size: 0.9375rem; line-height: 1.65; color: var(--rcpt-body); margin: 0; }
 
 .rcpt-why { padding: 2.5rem 0; background: var(--rcpt-surface); }
-.rcpt-prose { max-width: 760px; text-align: left; align-items: flex-start; }
+.rcpt-prose { max-width: 760px; text-align: center; align-items: center; }
 .rcpt-prose p {
   font-size: 1rem;
   line-height: 1.75;
   color: var(--rcpt-body);
   margin: 0 0 1.1rem;
-  text-align: left;
+  text-align: center;
 }
 .rcpt-prose p:last-child { margin-bottom: 0; }
 
@@ -260,7 +260,7 @@
   padding: 1.4rem 1.25rem;
   display: flex;
   flex-direction: column;
-  text-align: left;
+  text-align: center;
   position: relative;
 }
 .rcpt-card-featured {
@@ -331,7 +331,7 @@
   border-radius: var(--rcpt-radius-sm);
   padding: 1rem 1.25rem;
   margin-bottom: 0.75rem;
-  text-align: left;
+  text-align: center;
 }
 .rcpt-faq-item summary {
   cursor: pointer;
@@ -353,7 +353,7 @@
   font-size: 0.9375rem;
   line-height: 1.7;
   color: var(--rcpt-body);
-  text-align: left;
+  text-align: center;
 }
 
 /* ----- Intake band -------------------------------------------------------- */
@@ -385,3 +385,18 @@
   .rcpt-formcard { padding: 1.25rem; }
   .rcpt-intake-actions { flex-direction: column; }
 }
+
+/* ----- Round-2 fixes (Thomas phone review, 2026-10-18) -------------------
+   design-tokens.css paints every <section> white / light-gray via
+   section:nth-of-type() at specificity (0,1,1), which beats single-class
+   rules - it was painting the slate hero and intake band white, so the
+   white headline text rendered invisible (the "video-sized gap" at the
+   top of the hero). These body+element+class selectors (0,1,2) restore
+   each section's own designed background. */
+body section.rcpt-hero { background: linear-gradient(180deg, var(--rcpt-slate) 0%, var(--rcpt-slate-2) 100%); }
+body section.rcpt-watch { background: var(--rcpt-white); }
+body section.rcpt-steps { background: var(--rcpt-white); }
+body section.rcpt-why { background: var(--rcpt-surface); }
+body section.rcpt-ladder { background: var(--rcpt-white); }
+body section.rcpt-faq { background: var(--rcpt-surface); }
+body section.rcpt-intake { background: linear-gradient(180deg, var(--rcpt-slate-2) 0%, var(--rcpt-slate) 100%); }

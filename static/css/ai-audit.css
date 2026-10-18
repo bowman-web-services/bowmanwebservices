@@ -245,7 +245,7 @@
   background: var(--audit-white);
   border: 1px solid var(--audit-line);
   border-radius: var(--audit-radius-sm);
-  text-align: left;
+  text-align: center;
 }
 .audit-check-icon {
   width: 24px; height: 24px;
@@ -306,7 +306,7 @@
   border-radius: var(--audit-radius);
   padding: 1.5rem 1.75rem;
   margin-top: 2rem;
-  text-align: left;
+  text-align: center;
 }
 .audit-narrative-h {
   font-family: "DM Serif Display", Georgia, serif;
@@ -459,7 +459,7 @@
   border: 1px solid var(--audit-line);
   border-radius: var(--audit-radius);
   padding: 1.5rem 1.75rem;
-  text-align: left;
+  text-align: center;
 }
 .audit-card-label {
   font-size: 0.8125rem;
@@ -501,7 +501,7 @@
   border-radius: var(--audit-radius-sm);
   padding: 1rem 1.25rem;
   margin-bottom: 0.75rem;
-  text-align: left;
+  text-align: center;
 }
 .audit-faq-item summary {
   cursor: pointer;
@@ -533,3 +533,14 @@
   .audit-narrative { padding: 1.25rem 1rem; }
   .audit-gate { padding: 1.5rem 1rem; }
 }
+
+/* ----- Round-2 fixes (Thomas phone review, 2026-10-18) -------------------
+   Same design-tokens.css section:nth-of-type override as the
+   receptionist page: it was painting the slate audit hero white and
+   hiding its headline. These selectors restore the designed section
+   backgrounds, and the blocks above are center-aligned to match. */
+body section.audit-hero { background: linear-gradient(180deg, var(--audit-slate) 0%, var(--audit-slate-2) 100%); }
+body section.audit-workspace { background: var(--audit-white); }
+body section.audit-explainer { background: var(--audit-white); }
+body section.audit-explainer-alt { background: var(--audit-surface); }
+body section.audit-faq { background: var(--audit-white); }
