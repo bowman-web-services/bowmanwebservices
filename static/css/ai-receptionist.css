@@ -37,7 +37,7 @@
 .rcpt-hero {
   background: linear-gradient(180deg, var(--rcpt-slate) 0%, var(--rcpt-slate-2) 100%);
   color: var(--rcpt-white);
-  padding: 4rem 0 3.5rem;
+  padding: 2.75rem 0 2.5rem;
 }
 .rcpt-eyebrow {
   font-size: 0.8125rem;
@@ -58,7 +58,7 @@
 .rcpt-sub {
   font-size: 1.125rem;
   line-height: 1.6;
-  margin: 0 0 2rem;
+  margin: 0 0 1.5rem;
   color: rgba(255,255,255,0.85);
   max-width: 680px;
 }
@@ -69,7 +69,7 @@
   max-width: 680px;
   background: var(--rcpt-white);
   border-radius: var(--rcpt-radius);
-  padding: 1.75rem;
+  padding: 1.5rem;
   box-shadow: 0 24px 60px rgba(0,0,0,0.35);
   text-align: left;
 }
@@ -153,14 +153,37 @@
   text-align: center;
 }
 
-/* ----- Video ------------------------------------------------------------- */
-.rcpt-video { padding: 3.5rem 0 0; background: var(--rcpt-white); }
-.rcpt-video-el {
+/* ----- Watch band (compact: text beside a small video) ------------------- */
+.rcpt-watch { padding: 2.25rem 0; background: var(--rcpt-white); }
+.rcpt-watch-row {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
   width: 100%;
-  max-width: 880px;
+  max-width: 1020px;
+}
+.rcpt-watch-text { flex: 1 1 auto; text-align: left; }
+.rcpt-watch-text p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--rcpt-body);
+  margin: 0 0 0.75rem;
+  text-align: left;
+}
+.rcpt-watch-note { font-size: 0.9375rem; }
+.rcpt-video-el {
+  flex: 0 0 400px;
+  width: 400px;
+  max-width: 100%;
   border-radius: var(--rcpt-radius);
-  box-shadow: 0 18px 50px rgba(11,31,58,0.25);
+  box-shadow: 0 14px 40px rgba(11,31,58,0.22);
   background: #000;
+}
+@media (max-width: 820px) {
+  .rcpt-watch { padding: 1.75rem 0; }
+  .rcpt-watch-row { flex-direction: column; gap: 1.25rem; }
+  .rcpt-watch-text, .rcpt-watch-text p { text-align: center; }
+  .rcpt-video-el { flex: none; width: 100%; max-width: 480px; }
 }
 
 /* ----- Sections ---------------------------------------------------------- */
@@ -173,13 +196,13 @@
 .rcpt-section-sub {
   font-size: 1rem;
   color: var(--rcpt-body);
-  margin: 0 0 2rem;
+  margin: 0 0 1.5rem;
   max-width: 640px;
 }
 .rcpt-on-dark { color: var(--rcpt-white); }
 .rcpt-on-dark-sub { color: rgba(255,255,255,0.85); }
 
-.rcpt-steps { padding: 3.5rem 0; background: var(--rcpt-white); }
+.rcpt-steps { padding: 2.5rem 0; background: var(--rcpt-white); }
 .rcpt-grid3 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -191,7 +214,7 @@
   background: var(--rcpt-surface);
   border: 1px solid var(--rcpt-line);
   border-radius: var(--rcpt-radius);
-  padding: 1.5rem 1.75rem;
+  padding: 1.25rem 1.4rem;
   text-align: left;
 }
 .rcpt-step-num {
@@ -209,7 +232,7 @@
 }
 .rcpt-step p { font-size: 0.9375rem; line-height: 1.65; color: var(--rcpt-body); margin: 0; }
 
-.rcpt-why { padding: 3.5rem 0; background: var(--rcpt-surface); }
+.rcpt-why { padding: 2.5rem 0; background: var(--rcpt-surface); }
 .rcpt-prose { max-width: 760px; text-align: left; align-items: flex-start; }
 .rcpt-prose p {
   font-size: 1rem;
@@ -221,7 +244,7 @@
 .rcpt-prose p:last-child { margin-bottom: 0; }
 
 /* ----- Ladder ------------------------------------------------------------ */
-.rcpt-ladder { padding: 3.5rem 0; background: var(--rcpt-white); }
+.rcpt-ladder { padding: 2.5rem 0; background: var(--rcpt-white); }
 .rcpt-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -234,7 +257,7 @@
   background: var(--rcpt-white);
   border: 1px solid var(--rcpt-line);
   border-radius: var(--rcpt-radius);
-  padding: 1.75rem 1.5rem;
+  padding: 1.4rem 1.25rem;
   display: flex;
   flex-direction: column;
   text-align: left;
@@ -299,7 +322,7 @@
 }
 
 /* ----- FAQ --------------------------------------------------------------- */
-.rcpt-faq { padding: 3rem 0 3.5rem; background: var(--rcpt-surface); }
+.rcpt-faq { padding: 2.5rem 0; background: var(--rcpt-surface); }
 .rcpt-faq-item {
   width: 100%;
   max-width: 720px;
@@ -335,7 +358,7 @@
 
 /* ----- Intake band -------------------------------------------------------- */
 .rcpt-intake {
-  padding: 3.5rem 0 4rem;
+  padding: 2.75rem 0 3rem;
   background: linear-gradient(180deg, var(--rcpt-slate-2) 0%, var(--rcpt-slate) 100%);
   color: var(--rcpt-white);
 }
@@ -357,7 +380,8 @@
 .rcpt-intake-link:hover { border-color: var(--rcpt-amber); color: var(--rcpt-white); }
 
 @media (max-width: 640px) {
-  .rcpt-hero { padding: 3rem 0 2.5rem; }
+  .rcpt-hero { padding: 2.25rem 0 2rem; }
+  .rcpt-steps, .rcpt-why, .rcpt-ladder, .rcpt-faq { padding: 2rem 0; }
   .rcpt-formcard { padding: 1.25rem; }
   .rcpt-intake-actions { flex-direction: column; }
 }

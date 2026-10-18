@@ -48,7 +48,7 @@
 .audit-hero {
   background: linear-gradient(180deg, var(--audit-slate) 0%, var(--audit-slate-2) 100%);
   color: var(--audit-white);
-  padding: 4rem 0 3rem;
+  padding: 2.75rem 0 2.25rem;
 }
 .audit-h1 {
   font-family: "DM Serif Display", Georgia, serif;
@@ -124,7 +124,7 @@
 
 /* ----- Workspace (progress + results) ---------------------------------- */
 .audit-workspace {
-  padding: 3rem 0 1rem;
+  padding: 2.25rem 0 1rem;
   background: var(--audit-white);
 }
 
@@ -422,7 +422,7 @@
 
 /* ----- Explainer sections ---------------------------------------------- */
 .audit-explainer {
-  padding: 3.5rem 0;
+  padding: 2.5rem 0;
   background: var(--audit-white);
 }
 .audit-explainer-alt { background: var(--audit-surface); }
@@ -490,7 +490,7 @@
 
 /* ----- FAQ -------------------------------------------------------------- */
 .audit-faq {
-  padding: 3rem 0 4rem;
+  padding: 2.5rem 0 3rem;
   background: var(--audit-white);
 }
 .audit-faq-item {
@@ -528,7 +528,7 @@
 
 /* ----- Small screens ---------------------------------------------------- */
 @media (max-width: 640px) {
-  .audit-hero { padding: 3rem 0 2.5rem; }
+  .audit-hero { padding: 2.25rem 0 2rem; }
   .audit-score-number { font-size: 4rem; }
   .audit-narrative { padding: 1.25rem 1rem; }
   .audit-gate { padding: 1.5rem 1rem; }

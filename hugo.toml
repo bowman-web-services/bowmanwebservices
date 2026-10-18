@@ -4,7 +4,7 @@ title = 'Bowman Web Services LLC'
 theme = 'bws-theme'
 
 [params]
-  description = "We rebuild the site so the AI runs it. Tags, tracking, and lead capture from day one. Same AI on the website and the phone. Residual monthly work for Volusia small businesses and hotels."
+  description = "We rebuild the site so the AI runs it. Tags, tracking, and lead capture from day one. Same AI on the website and the phone. Residual monthly work for Volusia local businesses."
   author = "Tom Bowman"
   email = "contact@bowmanwebservices.com"
   tagline = "We rebuild the site so the AI runs it."
@@ -35,10 +35,6 @@ theme = 'bws-theme'
     name = "Portfolio"
     url = "/portfolio/"
     weight = 3
-  [[menu.main]]
-    name = "Changing Timeshare"
-    url = "/changing-timeshare/"
-    weight = 4
   [[menu.main]]
     name = "Locations"
     url = "/locations/"
