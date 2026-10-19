@@ -400,3 +400,33 @@ body section.rcpt-why { background: var(--rcpt-surface); }
 body section.rcpt-ladder { background: var(--rcpt-white); }
 body section.rcpt-faq { background: var(--rcpt-surface); }
 body section.rcpt-intake { background: linear-gradient(180deg, var(--rcpt-slate-2) 0%, var(--rcpt-slate) 100%); }
+
+/* ----- Built-by proof strip (2026-10-19) --------------------------------- */
+.rcpt-built { padding: 2.5rem 0; }
+body section.rcpt-built { background: var(--rcpt-white); }
+.rcpt-proof-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  width: 100%;
+  margin: 0.5rem 0 1.25rem;
+}
+.rcpt-proof-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--rcpt-surface);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius);
+  padding: 1.1rem 1rem;
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.rcpt-proof-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15,23,42,0.08); }
+.rcpt-proof-name { font-weight: 700; color: var(--rcpt-ink); font-size: 1rem; text-align: center; }
+.rcpt-proof-count { font-family: "DM Serif Display", Georgia, serif; font-size: 1.45rem; line-height: 1.1; color: var(--rcpt-blue-ink); text-align: center; }
+.rcpt-proof-tags { font-size: 0.8125rem; color: var(--rcpt-muted); text-align: center; }
+.rcpt-proof-more { margin: 0; text-align: center; }
+.rcpt-proof-link { font-weight: 600; color: var(--rcpt-blue-ink); text-decoration: none; }
+.rcpt-proof-link:hover { text-decoration: underline; }
