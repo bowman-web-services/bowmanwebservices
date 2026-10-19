@@ -430,3 +430,7 @@ body section.rcpt-built { background: var(--rcpt-white); }
 .rcpt-proof-more { margin: 0; text-align: center; }
 .rcpt-proof-link { font-weight: 600; color: var(--rcpt-blue-ink); text-decoration: none; }
 .rcpt-proof-link:hover { text-decoration: underline; }
+
+/* ----- Website-check cross band (2026-10-19) ------------------------------ */
+.rcpt-check { padding: 2.5rem 0; }
+body section.rcpt-check { background: var(--rcpt-surface); }
