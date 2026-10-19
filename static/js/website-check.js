@@ -10,6 +10,16 @@
   var results = document.getElementById('results');
   if (!form) return;
 
+  var vid = '';
+  try {
+    vid = localStorage.getItem('bws-vid') || '';
+    if (!vid) {
+      vid = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+        : 'v' + Date.now().toString(36) + Math.random().toString(36).slice(2, 12);
+      localStorage.setItem('bws-vid', vid);
+    }
+  } catch (e) { vid = ''; }
+
   function el(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -102,7 +112,7 @@
     fetch(HOOK, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ url: url })
+      body: JSON.stringify({ url: url, vid: vid })
     }).then(function (r) {
       return r.json().then(function (d) { return { status: r.status, d: d }; });
     }).then(function (res) {
