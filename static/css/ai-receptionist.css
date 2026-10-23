@@ -434,3 +434,15 @@ body section.rcpt-built { background: var(--rcpt-white); }
 /* ----- Website-check cross band (2026-10-19) ------------------------------ */
 .rcpt-check { padding: 2.5rem 0; }
 body section.rcpt-check { background: var(--rcpt-surface); }
+
+/* ----- Content pass (2026-10-23): hero proof line under the form card ----- */
+.rcpt-heroproof {
+  margin: 1.25rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.78);
+  max-width: 680px;
+  text-align: center;
+}
+.rcpt-heroproof a { color: var(--rcpt-blue); font-weight: 600; text-decoration: none; }
+.rcpt-heroproof a:hover { text-decoration: underline; }
