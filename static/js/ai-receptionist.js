@@ -32,8 +32,70 @@
     status.className = "rcpt-status" + (isError ? " error" : "");
   }
 
+  // Engagement tracking (tagged visits only): how long they stayed, how
+  // far they scrolled, and what they clicked — sent to the same visit
+  // webhook as extra beacons the watcher aggregates per business.
+  var t0 = Date.now();
+  var maxScroll = 0;
+  function scrollPct() {
+    var doc = document.documentElement;
+    var h = Math.max(doc.scrollHeight || 1, 1);
+    var y = window.scrollY || doc.scrollTop || 0;
+    var pct = Math.round((100 * (y + window.innerHeight)) / h);
+    return pct > 100 ? 100 : pct;
+  }
+  function beacon(payload) {
+    try {
+      fetch(VISIT_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+        keepalive: true
+      }).catch(function () {});
+    } catch (e) {}
+  }
+  if (srcSlug) {
+    window.addEventListener("scroll", function () {
+      var p = scrollPct();
+      if (p > maxScroll) maxScroll = p;
+    }, { passive: true });
+    var dwellArmed = true;
+    function sendDwell() {
+      if (!dwellArmed) return;
+      dwellArmed = false;
+      beacon({ b: srcSlug, ev: "dwell", secs: Math.round((Date.now() - t0) / 1000), scroll: Math.max(maxScroll, scrollPct()) });
+    }
+    window.addEventListener("pagehide", sendDwell);
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "hidden") sendDwell();
+      else dwellArmed = true;
+    });
+    var vids = document.querySelectorAll("video");
+    for (var vi = 0; vi < vids.length; vi++) {
+      vids[vi].addEventListener("play", function () {
+        beacon({ b: srcSlug, ev: "click", what: "video-play" });
+      });
+    }
+    var sqlinks = document.querySelectorAll('a[href^="https://square.link/"]');
+    for (var si = 0; si < sqlinks.length; si++) {
+      sqlinks[si].addEventListener("click", function () {
+        var seg = (this.getAttribute("href") || "").split("/").pop();
+        beacon({ b: srcSlug, ev: "click", what: seg ? "square:" + seg : "square:link" });
+      });
+    }
+    if (form) {
+      var focusSent = false;
+      form.addEventListener("focusin", function () {
+        if (focusSent) return;
+        focusSent = true;
+        beacon({ b: srcSlug, ev: "click", what: "form-focus" });
+      });
+    }
+  }
+
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
+    if (srcSlug) beacon({ b: srcSlug, ev: "click", what: "form-submit" });
     var business = document.getElementById("business_name").value.trim();
     var url = document.getElementById("website_url").value.trim();
     var cell = document.getElementById("cell").value.trim();
