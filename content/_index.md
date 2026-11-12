@@ -1,122 +1,94 @@
 ---
 title: "Bowman Web Services LLC"
-description: "We rebuild the site so the AI runs it. Tags, tracking, and lead capture from day one. Same AI on the website and the phone. Residual monthly work for Volusia small businesses and hotels."
+description: "Your business, run on AI. We rebuild your WordPress site free as a demo — double the pages, no updates ever — then put an AI on it that answers your phone 24/7 in English and Spanish. $1,500 down, $500/mo, Port Orange, Florida."
 draft: false
 ---
 
-# We rebuild the site so the AI runs it.
+# Your business, run on AI — installed by the guy who runs his whole portfolio on it.
 
-Tags, tracking, and lead capture are in from day one. The AI on the website and the AI on the phone are the same system. No plugin logins. No webmaster retainers.
+I'm Tom Bowman. I operate 18+ live websites — over 51,000 pages — with AI agents answering the phones, automations handling the follow-up, and one database feeding the whole network. I don't sell theory. I install the same machine in your business.
 
-Talk. It learns the business. It answers.
+Your site rebuilt so the AI can run it. Your phone answered 24 hours a day, in English and Spanish. Your leads captured and followed up instead of disappearing into voicemail.
 
-The AI phone is about a year old. Building websites since 2011.
+**Call Alex, my AI, at [(386) 384-8445](tel:3863848445)** — hear the product answer the phone. Then imagine it answering yours, with your prices, your hours, your rules.
 
-This is residual monthly work: we rebuild the site as AI-first, AI puts the tags and GTM on it, AI lives on the website, AI answers the phone 24 hours, AI handles lead capture, and AI manages the site. You get rid of the old website fees. You stop logging in to update plugins.
-
-**Two lanes:** Volusia County small businesses, and hotels.
-
-**Call:** [(386) 384-8445](tel:3863848445)
-
-**Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
-
-**City doors:**
-[Daytona Beach](https://daytonabeachai.com) · [Port Orange](https://portorangeai.com) · [Ormond Beach](https://ormondbeachai.com) · [New Smyrna Beach](https://newsmyrnabeachai.com) · [DeLand](https://delandai.com) · [Volusia AI Network](https://volusiaainetwork.com)
+*Building websites since 2011. One operator. No account managers, no layers, no webmaster retainer.*
 
 ---
 
-## How it actually works
+## Start with a free demo — see your new site before you pay a dime
 
-**1. Talk. It learns the business.**
-You walk through how you work — services, hours, prices, booking rules, what a good lead is.
+Send me your current website. Within about a day you'll get a link to your business rebuilt on the new technology:
 
-**2. We rebuild the site so the AI can run it.**
-The old plugin stack goes away. The new site is built so the AI can live on it and manage it.
+- **Double the site.** Your 5–10 pages become 10–20 — service pages split out, location pages added, built from free competitor research on the top businesses in your market.
+- **No updates. Ever.** No WordPress, no plugins, no "critical update required" emails, no maintenance invoices. The stack doesn't break because there's nothing to patch.
+- **Fast.** Our builds score in the 90s on Google's speed tests. Most WordPress sites we replace score in the 40s–60s.
+- **An AI line to call.** The demo carries a working AI phone number, so you can hear "your" business answered at 9 PM on a Sunday.
 
-**3. Tags, tracking, and lead capture are in from day one.**
-AI puts the tags and GTM on the site. Forms, call tracking, and lead capture are not a later add-on.
+If you don't love it, you've lost nothing. If you do, we put it on your domain and turn the AI loose.
 
-**4. The same AI answers the website and the phone.**
-Chat on the site and the phone line are one system. It answers 24 hours.
+[**Get my free demo →**](/ai-audit/)
 
-**5. You stop paying the old website bill.**
-No plugin logins. No webmaster retainers. Residual monthly work keeps the site and the AI running.
+## The deal
 
----
+**$1,500 down, then $500/mo. Twelve-month minimum. That's the low tier, and most local businesses fit in it.**
 
-## What I Do
+Included:
 
-**For Volusia small businesses**
+- The rebuilt website, hosted, maintained, zero updates forever
+- An AI phone line (your own side number): answers 24/7 in English and Spanish, books appointments, takes messages, texts back missed calls
+- Your Google Business Profile cleaned up and managed
+- Foundational citations across the directories that matter
+- A plain-English monthly report: calls answered, leads captured, rankings moved
 
-Handymen, contractors, HVAC, plumbers, clinics — service businesses that need the phone answered and a site that does not eat a monthly maintenance fee.
+**After month 12, the site is paid for — you keep it.** From then on you only pay for the AI stack that runs it. No hostage hosting, no renewal ambush. Every WordPress shop in town holds your site over your head; we hand you the keys.
 
-- AI that learns your services, hours, and booking rules
-- The same AI on the website and on the phone, 24 hours
-- Tags, GTM, and lead capture built in from day one
-- No plugin updates. No webmaster retainer.
+**Bigger beasts, priced like it:** hotels and hospitality run 2–3× the low tier (booking flows, bigger builds). Pizza shops and phone-order restaurants: we price against whatever you're paying your phone-order company now — and you get the website thrown in. [Full pricing →](/pricing/)
 
-**For hotels**
+## What the AI actually does all day
 
-Independent hotels and small properties that miss after-hours reservation calls and are tired of the old website stack.
+It answers the phone and the website chat as one system. It faxes, emails, and texts. It follows up on estimates, asks for reviews, and alerts your cell the moment a real lead lands. On my own operation it helps run 26 websites — it's filed public records requests, sent the faxes, and kept the books of a one-man company that operates like twenty people. Yours gets scoped to your business: phone, website forms, email triage, follow-up sequences, review requests.
 
-- AI that learns the property, rates, and booking rules
-- Same AI on the site and on the phone — night clerk hours, every night
-- Lead capture and tracking in from day one
-- The site is managed. You do not log in to update plugins.
+## The services behind it
 
----
+- **AI-first website rebuilds** — fast static sites the AI can actually run: tags, tracking, and lead capture from day one. [Website development →](/services/website-development/) · [WordPress escape →](/services/website-rescue/)
+- **AI voice systems** — your own AI on a real phone number, bilingual, built on the stack I run my own businesses on. [AI voice systems →](/services/ai-voice-systems/) · [The AI receptionist →](/ai-receptionist/)
+- **AI automations** — the HighLevel replacement, without the HighLevel fees: voice agents, workflow automations, one catalog database. [AI automation →](/services/ai-automation/)
+- **Local SEO & competitor research** — I run 51,000+ pages of my own as the test lab, so the playbook is proven on my money before it touches yours. [Local SEO →](/services/local-seo/) · [Google Business Profile →](/services/google-business-profile/)
+- **Hotels & hospitality** — 15+ years promoting resorts and vacation clubs, bilingual, with receipts. [Hospitality marketing →](/services/ai-hotel-resort-marketing/)
 
-## The Proof
+## Proof, not promises
 
-Labeled results from specific other sites — not proof of this residual AI-first offer:
+**51,250 pages live across 18 properties · 59 automations running the operation · the flagship SEO results below cost $0 in ads**
 
-| Site | Impressions | What It Proves |
-|------|-------------|----------------|
-| IWantToTravelTo.com | 1,511,731 | Hemisphere-wide travel rankings |
-| DaytonaHandy.com | 351,563 | Local service business domination |
-| SandosPromo.com | 124,157 | Bilingual resort marketing |
-| DaytonaBeachMassages.com | 64,802 | 5 pages, $12 domain, top 3 rankings |
+- **DaytonaHandy** (my own handyman business): 234K+ Google impressions and 1,310+ clicks in the last 12 months — $0 ad spend.
+- **SandosPromo**: 905 Google clicks in the last 90 days alone, bilingual, AI phones on both languages.
+- **Daytona Beach Massages**: a five-page site in the top 3 for its local terms. Structure beats size.
 
-Those numbers belong to the labeled sites above — not to this offer.
+[**See everything we've built →**](/built-by-bowman/) · [Case studies →](/case-studies/)
 
-[See all case studies →](/case-studies/)
+**Want to see the product before the pitch?** Two sample builds: [Coastal Paint Pros](/demos/coastal-paint-pros/) (painting contractor) and [Slice of Daytona](/demos/slice-of-daytona/) (pizza shop with AI phone ordering). Fictional businesses, real technology.
 
----
+## How it works
 
-## Services
+**1. Talk. It learns the business.** You walk through how you work — services, hours, prices, booking rules, what a good lead is.
 
-**AI Systems**
-- [AI Voice Systems](/services/ai-voice-systems/) - Phone answered 24/7
-- [AI Chat & Messaging](/services/ai-chat/) - Instant response everywhere
-- [CRM & Automation](/services/crm-automation/) - Nothing falls through
+**2. Free demo.** We rebuild your site on the AI-first stack and show you before you commit.
 
-**SEO & Websites**
-- [Performance SEO](/services/performance-seo/) - Pay for results
-- [Local SEO](/services/local-seo/) - Dominate your city
-- [Website Development](/services/website-development/) - Fast, modern, ranked
-- [Website Rescue](/services/website-rescue/) - Escape WordPress hell
+**3. Tags, tracking, and lead capture are in from day one.** Not a later add-on, not an upsell.
 
-**Lead Generation**
-- [Lead Generation Systems](/services/lead-generation/) - Own your leads
-- [Google Business Profile](/services/google-business-profile/) - Map pack domination
-- [Booking & Scheduling](/services/booking-systems/) - No more phone tag
-- [Reputation Management](/services/reputation-management/) - 5-star proof
+**4. The same AI answers the website and the phone**, 24 hours, in English and Spanish. You own the site, the number, the accounts, and the data — everything in your name.
 
-**Enterprise**
-- [Vacation Club Marketing](/services/vacation-club-marketing/) - Resort-level systems
+## Questions
 
-[View all services →](/services/)
+- **Is this HighLevel / GoHighLevel?** No. I dropped HighLevel — the fees and the lock-in weren't worth it. My stack is open tools wired together. You own every piece.
+- **Do I talk to a salesperson?** You talk to me. I do the work.
+- **What if my business isn't a fit?** I'll tell you before you pay. I'd rather say so up front.
+- **Why twelve months?** Because that's what it takes to rebuild, rank, and prove it — and after that the site is yours and the price drops to just the AI.
+- **Who owns the phone number and the AI?** You do.
 
----
+## Start here
 
-## Ready?
+**Call (386) 384-8445 and talk to the AI.** Or [send your current website](/ai-audit/) and get your free demo.
 
-We rebuild the site so the AI runs it. Talk. It learns the business. It answers.
-
-Qualifying residual plans start at $399/mo.
-
-**Call:** [(386) 384-8445](tel:3863848445)
-
-**Email:** [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com)
-
-No pressure. If I cannot help, I will say so.
+Email: [contact@bowmanwebservices.com](mailto:contact@bowmanwebservices.com) · Bowman Web Services LLC, Port Orange, FL · Fla. Seller of Travel Ref. No. ST43529

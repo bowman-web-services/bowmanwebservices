@@ -20,38 +20,33 @@ theme = 'bws-theme'
     url = "/services/"
     weight = 1
   [[menu.main]]
-    name = "AI"
-    url = "/ai/"
-    weight = 15
-  [[menu.main]]
-    name = "Blog"
-    url = "/blog/"
+    name = "Our Work"
+    url = "/built-by-bowman/"
     weight = 2
   [[menu.main]]
     name = "Case Studies"
     url = "/case-studies/"
     weight = 3
   [[menu.main]]
-    name = "Portfolio"
-    url = "/portfolio/"
-    weight = 3
-  [[menu.main]]
-    name = "Locations"
-    url = "/locations/"
+    name = "Free Demo"
+    url = "/ai-audit/"
     weight = 4
   [[menu.main]]
-    name = "💰 Pricing"
+    name = "Pricing"
     url = "/pricing/"
     weight = 5
   [[menu.main]]
+    name = "Blog"
+    url = "/blog/"
+    weight = 6
+  [[menu.main]]
     name = "About"
     url = "/about/"
-    weight = 6
+    weight = 7
   [[menu.main]]
     name = "Contact"
     url = "/contact/"
-    weight = 7
-
+    weight = 8
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]

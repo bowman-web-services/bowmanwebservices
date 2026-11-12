@@ -1,8 +1,8 @@
 ---
-title: "AI Readiness Audit — Free Website Scorecard"
-description: "Is your website ready for the AI era? Drop a URL, get a 12-point scorecard in 60 seconds. Free, honest, actionable. No email required for your score."
+title: "Your Free Demo — See Your Business Rebuilt Before You Pay"
+description: "Send us your current website and get two things free: a 12-point AI readiness scorecard, and your site rebuilt as a working demo — double the pages, no WordPress, no updates — within about a day. Decide after you see it."
 date: 2026-04-20
-lastmod: 2026-04-20
+lastmod: 2026-11-11
 layout: "list"
 url: "/ai-audit/"
 sitemap:
@@ -10,12 +10,27 @@ sitemap:
   changefreq: "weekly"
 ---
 
-Most websites were built for the 2018 web. Search engines, a contact form, maybe a phone number in the header. That was enough ten years ago.
+# Two free things. The second one is the pitch.
 
-It is not enough now.
+**First, the audit.** Drop your URL above and get a 12-point scorecard in about 60 seconds: can AI find and understand your site, and does it capture leads like a modern business should? You get a score, a letter grade, and what to fix first. No email required for your score.
 
-AI agents are already booking appointments, pulling business details, comparing competitors, and deciding whether your site gets recommended — all without a human visiting the page. If your site cannot be read by a modern AI agent, you are invisible to an entire new class of customer discovery. If you have not captured a lead in under thirty seconds, a chat widget somewhere else did.
+**Then, the demo.** If you want it, we take your actual website and rebuild it on our stack — free — so you can see exactly what you'd be buying:
 
-The AI Readiness Audit is a free twelve-point check that grades your website honestly on two things — can AI find and understand it, and does it capture leads like a modern business should. You get a score, a letter grade, and a short plan for what to fix first. No email required for your score. No fluff. No upsell that does not come with the math behind it.
+- **Your 5–10 pages become 10–20.** Service pages split out, location pages added, built on free competitor research: we check the top businesses in your market and build in the pages they rank for that you don't have.
+- **No WordPress. No updates. Ever.** Nothing to patch, nothing to break, no maintenance invoice.
+- **Speed in the 90s** on Google's tests, where most WordPress sites we replace sit in the 40s–60s.
+- **A working AI phone number on the demo.** Call it at 9 PM and hear "your" business answer, take a message, and offer to book — in English or Spanish.
 
-Run yours above.
+You get a preview link within about a day. It sits on our preview address, never your domain, until you say go. If you don't love it, you've lost nothing but the ten minutes it took to look.
+
+## Then the deal, if you want it
+
+**$1,500 down, $500/mo, twelve months.** The site goes live on your domain, the AI phone line becomes yours, your Google profile gets cleaned up, citations go out, and a plain-English report lands every month. After month 12 the site is paid for and yours — from then on you only pay for the AI that runs it.
+
+[Full pricing →](/pricing/) · [See what we've built for others →](/built-by-bowman/)
+
+## Why free?
+
+Because a demo closes better than a brochure. We run 26 websites and 51,000+ pages on this stack; rebuilding one more small site is cheap for us and proves more than any sales call. We cap demos at a few a week and offer them to businesses that look like a fit — a live site, a Google listing, real reviews. If that's you, send the URL.
+
+**Prefer to talk first?** Call the AI at [(386) 384-8445](tel:3863848445) — it answers for Bowman Web Services right now, and it's the same system your demo will run on.

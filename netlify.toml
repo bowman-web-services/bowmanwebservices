@@ -1263,3 +1263,498 @@
   from = "/*"
   to = "/404.html"
   status = 404
+
+[[redirects]]
+  from = "/250-ish-marketing-tips-for-hotels-resorts/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-powered-digital-marketing-for-daytona-businesses/"
+  to = "/ai-daytona-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-powered-sales-call-analysis/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/ai-marketing-for-hotels-and-resorts/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/chatgpt/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/chatgpt/custom-gpts-for-hotels/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/claude/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/claude/ai-concierge-for-resorts/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/claude/claude-ai-for-hotels/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/claude/claude-cowork-for-hotel-marketing-teams/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/codex/"
+  to = "/ai-receptionist/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/hotels/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/hotels/ai-content-engines-resort-websites/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/hotels/ai-front-desk-florida-hotels/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/hotels/answer-engine-optimization-for-hotels/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/hotels/cancun-riviera-maya-resorts-ai-direct-booking/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/ai/hotels/daytona-beach-florida-hotels-ai-marketing/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/all-inclusive-timeshare-promotions/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/ai-appointment-setting-bots-for-service-businesses/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/anthropic-stack-17-websites/"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/bowman-web-services-florida-seller-of-travel/"
+  to = "/seller-of-travel/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/business-automation-port-orange-where-to-start/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/claude-code-for-non-developers/"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/claude-vs-chatgpt-small-business/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/geo-vs-seo-vs-aeo/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/how-to-check-refurbished-laptop-malware-forensic-test/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/how-to-get-mini-vac-contracts-with-qualified-couple-traffic/"
+  to = "/case-studies/sandos-promo/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/linkedin-recruiter-spam-epidemic/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/performance-based-seo-companies/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/the-anthropic-stack/"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/what-is-aeo/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/what-is-claude-ai/"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/what-is-claude-cowork/"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/what-is-codex-for-small-business/"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/what-is-geo/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/cancun-seo-marketing-for-hotels-minivacs/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/case-studies/massage-site/"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
+  from = "/case-studies/travel-site/"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
+  from = "/case-studies/vacation-club-promo/"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
+  from = "/changing-timeshare/"
+  to = "/case-studies/sandos-promo/"
+  status = 301
+
+[[redirects]]
+  from = "/changing-timeshare/about/"
+  to = "/case-studies/sandos-promo/"
+  status = 301
+
+[[redirects]]
+  from = "/changing-timeshare/systems/"
+  to = "/case-studies/sandos-promo/"
+  status = 301
+
+[[redirects]]
+  from = "/changing-timeshare/work-with-tom/"
+  to = "/case-studies/sandos-promo/"
+  status = 301
+
+[[redirects]]
+  from = "/cozumel-island-seo-hospitality-marketing-for-minivac/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/daytona-beach-seo-website-development/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/exploring-the-use-of-ai-and-chatbots-in-timeshare-and-vacation-club-marketing/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/front-desk-audit/"
+  to = "/ai-audit/"
+  status = 301
+
+[[redirects]]
+  from = "/get-started/"
+  to = "/ai-audit/"
+  status = 301
+
+[[redirects]]
+  from = "/hotel-resort-marketing/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/localized-seo-by-targeted-area/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/locations/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/locations/daytona-beach/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/locations/florida/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/locations/new-smyrna-beach/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/locations/ormond-beach/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/locations/ponce-inlet/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/locations/port-orange/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/locations/volusia-county/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/los-cabos-cabo-san-lucas-seo-resort-marketing/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/new-smyrna-beach-seo-website-development/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/new-smyrna-beach-web-property-development/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/ormond-beach-seo-website-development/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/pay-for-performance-seo-marketing-agency/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/playa-del-carmen-seo-vacation-club-marketing/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/ponce-inlet-website-development-seo/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio/"
+  to = "/built-by-bowman/"
+  status = 301
+
+[[redirects]]
+  from = "/pricing/clean-slate/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/pricing/lead-machine/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/"
+  to = "/built-by-bowman/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/allegedfraud/"
+  to = "/built-by-bowman/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/fighting-back/"
+  to = "/built-by-bowman/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/iwanttotravelto/"
+  to = "/built-by-bowman/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/recovery-tourism/"
+  to = "/built-by-bowman/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/rfk-team-report/"
+  to = "/built-by-bowman/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/selfgrowthvideos/"
+  to = "/built-by-bowman/"
+  status = 301
+
+[[redirects]]
+  from = "/resort-partner-brief/"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/resume/"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/services/ai-chat/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/ai-workbench-setup/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/booking-systems/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/crm-automation/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/growth-partnership/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/hotels-resorts/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/services/lead-generation/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/onsite-setup/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/performance-seo/"
+  to = "/services/local-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/services/reputation-management/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/resort-partner-traffic/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/services/social-media-setup/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/spanish-hospitality-marketing/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/services/spanish-hospitality-marketing/cancun/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/services/vacation-club-marketing/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/services/vacation-club-marketing/cancun/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/social-media-a-powerful-tool-for-timeshare-marketing/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/specials/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/tulum-resort-marketing-seo-vacation-club-lead-generation/"
+  to = "/services/ai-hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/website-check/"
+  to = "/ai-audit/"
+  status = 301
