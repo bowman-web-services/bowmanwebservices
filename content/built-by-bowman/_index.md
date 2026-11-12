@@ -65,7 +65,7 @@ Safety-first informational platform for medical and recovery travel.
 ## Local business proof
 
 ### [DaytonaHandy.com](https://daytonahandy.com) — 74 pages
-My own handyman business — the original test lab. **234K+ Google impressions and 1,310+ clicks in the last 12 months, $0 ad spend** (Search Console, verified Oct 31, 2026). AI phone answering on a real local number. [Read the case study →](/case-studies/daytona-handy/)
+My own handyman business — the original test lab. **234K+ Google impressions and 1,310+ clicks in the last 12 months, $0 ad spend** (Search Console, verified Oct 31, 2026). AI phone answering on a real local number, plus the first live install of [The Pocket Back Office](/services/pocket-back-office/) — every lead delivered three ways, with a watchdog on the pipelines, built after an $8,250 email inquiry got dropped by the old setup. [Read the case study →](/case-studies/daytona-handy/)
 
 ### DaytonaBeachMassages.com — 5 pages
 A five-page site in the top 3 for its local terms: 64K impressions, 911 clicks. Proof that structure beats size — and the direct ancestor of the demo sites above.

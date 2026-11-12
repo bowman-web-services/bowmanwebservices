@@ -17,6 +17,7 @@ Where most local businesses land: contractors, trades, home services, solo and s
 - AI phone line (your own number): answers 24/7 in English and Spanish, books appointments, takes messages, texts back missed calls
 - Google Business Profile cleaned up and managed
 - Foundational citations across the directories that matter
+- **The Pocket Back Office**: every lead — phone, form, or email — hits your phone three ways (instant alert, email, CRM record) with one-tap status updates, a watchdog that catches a broken lead pipeline in about 15 minutes, and a Monday score line. [How it works →](/services/pocket-back-office/)
 - Plain-English monthly report: calls answered, leads captured, rankings moved
 - Twelve-month minimum. **After month 12, the site is paid for — you keep it, and ongoing is just the AI stack running it.**
 

@@ -139,3 +139,9 @@ Top ranking examples:
 Local service businesses do not always need massive ad budgets. They need a site that answers the search, proves the business is real, and captures the call.
 
 Want a similar review for your market? [Contact Bowman Web Services](/contact/) or call **[386-384-8445](tel:3863848445)**.
+
+## The Pocket Back Office (added November 2026)
+
+DaytonaHandy is also the live proof for the back-office system we now install for service businesses. Every lead — the AI receptionist's calls, the website form, email inquiries — lands with the operator three ways: a Telegram alert, an email ("Lead — Daytona Handy — name / job / city"), and a CRM record, with one-tap status buttons (Called back / Booked / Can't do it) writing back to the CRM. A watchdog alerts within about 15 minutes if any lead pipeline breaks.
+
+It exists because of a miss: an $8,250 job inquiry (a 150-chair assembly) arrived by email and never reached the operator under the old setup. The system above is the fix, productized as [The Pocket Back Office](/services/pocket-back-office/).
