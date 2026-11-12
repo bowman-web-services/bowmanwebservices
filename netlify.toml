@@ -1259,10 +1259,6 @@
   to = "/blog/"
   status = 301
 
-[[redirects]]
-  from = "/*"
-  to = "/404.html"
-  status = 404
 
 [[redirects]]
   from = "/250-ish-marketing-tips-for-hotels-resorts/"
@@ -1758,3 +1754,8 @@
   from = "/website-check/"
   to = "/ai-audit/"
   status = 301
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
