@@ -6,7 +6,7 @@ draft: false
 
 # Your business, run on AI — installed by the guy who runs his whole portfolio on it.
 
-I'm Tom Bowman. I operate 18+ live websites — over 51,000 pages — with AI agents answering the phones, automations handling the follow-up, and one database feeding the whole network. I don't sell theory. I install the same machine in your business.
+I'm Tom Bowman. I operate 27 live websites — over 56,000 pages — with AI agents answering the phones, automations handling the follow-up, and one database feeding the whole network. I don't sell theory. I install the same machine in your business.
 
 Your site rebuilt so the AI can run it. Your phone answered 24 hours a day, in English and Spanish. Your leads captured and followed up instead of disappearing into voicemail.
 
@@ -54,14 +54,14 @@ It answers the phone and the website chat as one system. It faxes, emails, and t
 - **AI-first website rebuilds** — fast static sites the AI can actually run: tags, tracking, and lead capture from day one. [Website development →](/services/website-development/) · [WordPress escape →](/services/website-rescue/)
 - **AI voice systems** — your own AI on a real phone number, bilingual, built on the stack I run my own businesses on. [AI voice systems →](/services/ai-voice-systems/) · [The AI receptionist →](/ai-receptionist/)
 - **AI automations** — the HighLevel replacement, without the HighLevel fees: voice agents, workflow automations, one catalog database. [AI automation →](/services/ai-automation/)
-- **Local SEO & competitor research** — I run 51,000+ pages of my own as the test lab, so the playbook is proven on my money before it touches yours. [Local SEO →](/services/local-seo/) · [Google Business Profile →](/services/google-business-profile/)
+- **Local SEO & competitor research** — I run 56,000+ pages of my own as the test lab, so the playbook is proven on my money before it touches yours. [Local SEO →](/services/local-seo/) · [Google Business Profile →](/services/google-business-profile/)
 - **Hotels & hospitality** — 15+ years promoting resorts and vacation clubs, bilingual, with receipts. [Hospitality marketing →](/services/ai-hotel-resort-marketing/)
 
 Curious what's under the hood? [The stack we run →](/tools/) — Telnyx phones, Muse as the operator, the anti-WordPress website stack, and what we fired to get here.
 
 ## Proof, not promises
 
-**51,250 pages live across 18 properties · 59 automations running the operation · the flagship SEO results below cost $0 in ads**
+**56,455 pages live across 27 properties · 59 automations running the operation · the flagship SEO results below cost $0 in ads**
 
 - **DaytonaHandy** (my own handyman business): 234K+ Google impressions and 1,310+ clicks in the last 12 months — $0 ad spend.
 - **SandosPromo**: 905 Google clicks in the last 90 days alone, bilingual, AI phones on both languages.

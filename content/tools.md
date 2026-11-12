@@ -6,7 +6,7 @@ draft: false
 
 # The stack we run
 
-No mystery, no proprietary lock-in box. This is the actual toolbox that runs 26 websites, 51,000+ pages, AI phone lines in two languages, and a one-man operation that behaves like twenty people. If we install a system in your business, it's built from these same parts — and every account is in **your** name.
+No mystery, no proprietary lock-in box. This is the actual toolbox that runs 27 websites, 56,000+ pages, AI phone lines in two languages, and a one-man operation that behaves like twenty people. If we install a system in your business, it's built from these same parts — and every account is in **your** name.
 
 ## Muse — the operator {#muse}
 
@@ -49,6 +49,10 @@ Contracts go out and come back signed through Docuseal. Payments run through Squ
 ## Resend + Fastmail — email that lands {#email}
 
 Transactional and business email runs on infrastructure we control, in our own domains — the deliverability discipline that keeps client mail out of spam folders.
+
+## Measured, not guessed — Search Console, GA4, Tag Manager, Clarity {#tracking}
+
+Every property on this page is tracked the same way: **Google Search Console** watching what Google thinks of all 56,000+ pages, **Google Analytics 4** delivered through **Google Tag Manager** so tags change without touching code, and **Microsoft Clarity** — heatmaps and session recordings, the Hotjar-style view — on the properties where watching real visitors teaches us something. When a client asks "is it working," we don't have an opinion. We have dashboards.
 
 ## What we fired: HighLevel and WordPress {#fired}
 

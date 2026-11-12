@@ -12,9 +12,9 @@ sitemap:
 
 # Don't take my word for it. Take the sitemaps'.
 
-Every property below is live on the public internet tonight. Page counts are the URLs in each site's own sitemap, counted October 31, 2026 — click through and count them yourself. This portfolio is the machine the sales pitch is about: same stack, same automations, same operator.
+Every property below is live on the public internet tonight. Page counts are the URLs in each site's own sitemap, recounted November 12, 2026 — click through and count them yourself. This portfolio is the machine the sales pitch is about: same stack, same automations, same operator.
 
-**Portfolio total: 51,250 sitemap URLs across 18 properties, 59 live automations, and AI phone agents answering in English and Spanish.**
+**Portfolio total across everything we run: 56,455 sitemap URLs on 27 live properties, 59 live automations, and AI phone agents answering in English and Spanish** — including the Volusia AI city sites, Peptide Clarity (1,493 pages), TimesharePromo, and KratomPassport.
 
 ## Sample builds — see the product
 
@@ -26,10 +26,10 @@ Fictional businesses, real technology. This is what the free demo looks like for
 
 ## Publishing engines
 
-### [AllegedFraud.com](https://allegedfraud.com) — 10,049 pages
+### [AllegedFraud.com](https://allegedfraud.com) — 10,587 pages
 Citizen-journalism video curation documenting alleged fraud across America — every story attributed, embeds not re-uploads, "alleged" discipline throughout. Stack: automated video-curation pipeline, state/sector/creator hub architecture.
 
-### [SelfGrowthVideos.com](https://selfgrowthvideos.com) — 21,466 pages
+### [SelfGrowthVideos.com](https://selfgrowthvideos.com) — 21,468 pages
 Self-improvement video library: thousands of talks organized into author hubs and distilled knowledge bases. Stack: batch AI summarization, a Directus catalog brain, and Sage — its own AI partnerships line.
 
 ### [BeforeTheClaimKit.com](https://beforetheclaimkit.com) — 9,240 pages
@@ -41,7 +41,7 @@ Multi-resort vacation-club promotional platform: resorts, offers, and ~1,400 art
 ### [IWantToTravelTo.com](https://iwanttotravelto.com) — 1,812 pages
 Fun-things-to-do guides for US destinations, built city by city. **172K+ Google impressions and 550+ clicks in the last 12 months, $0 ad spend** (Search Console, verified Oct 31, 2026).
 
-### [TrumpTeamReport.com](https://trumpteamreport.com) — 1,676 pages
+### [TrumpTeamReport.com](https://trumpteamreport.com) — 2,482 pages
 A running chronicle of the Trump team's people, moves, and record. Character-verse content architecture shared with RFK Team Report.
 
 ### [RFKTeamReport.com](https://rfkteamreport.com) — 981 pages
@@ -53,10 +53,10 @@ Bilingual vacation-club promotion for Sandos resorts — a 15+ year operating re
 ### [Muskularity.com](https://muskularity.com) — 507 pages
 Fan chronicle of Elon Musk and his companies, with social distribution.
 
-### [MoldsGym.com](https://moldsgym.com) — 340 pages and growing
+### [MoldsGym.com](https://moldsgym.com) — 364 pages and growing
 Gym-accountability documentation: sourced, labeled, right-of-reply records of mold in gyms. Evidence archive with preserved sources and a public report line.
 
-### [DearDougCollins.com](https://deardougcollins.com) — 286 pages
+### [DearDougCollins.com](https://deardougcollins.com) — 2,571 pages
 A public accountability record to the Secretary of Veterans Affairs, built on documents and deadlines. This is the operation where the AI sends the faxes, files the records requests, and keeps the deadline calendar — the clearest picture anywhere of what the machine does all day.
 
 ### [RecoveryTourism.com](https://recoverytourism.com) — 125 pages
