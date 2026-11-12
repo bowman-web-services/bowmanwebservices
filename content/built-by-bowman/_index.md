@@ -20,6 +20,7 @@ Every property below is live on the public internet tonight. Page counts are the
 
 - **[Coastal Paint Pros](/demos/coastal-paint-pros/)** — a five-minute version of what a painting contractor gets: service pages, estimate booking, an AI receptionist line, and a small blog that ranks locally.
 - **[Slice of Daytona](/demos/slice-of-daytona/)** — a pizza shop with AI phone ordering: the AI takes the order, reads it back, and the ticket prints in the kitchen.
+- **[Harbor Point Law](/demos/harbor-point-law/)** — a small law firm with AI intake: the phone answered at midnight, the details captured, the consultation booked before the office opens.
 
 Fictional businesses, real technology. This is what the free demo looks like for a client.
 

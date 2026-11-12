@@ -57,6 +57,8 @@ It answers the phone and the website chat as one system. It faxes, emails, and t
 - **Local SEO & competitor research** — I run 51,000+ pages of my own as the test lab, so the playbook is proven on my money before it touches yours. [Local SEO →](/services/local-seo/) · [Google Business Profile →](/services/google-business-profile/)
 - **Hotels & hospitality** — 15+ years promoting resorts and vacation clubs, bilingual, with receipts. [Hospitality marketing →](/services/ai-hotel-resort-marketing/)
 
+Curious what's under the hood? [The stack we run →](/tools/) — Telnyx phones, Muse as the operator, the anti-WordPress website stack, and what we fired to get here.
+
 ## Proof, not promises
 
 **51,250 pages live across 18 properties · 59 automations running the operation · the flagship SEO results below cost $0 in ads**
@@ -67,7 +69,7 @@ It answers the phone and the website chat as one system. It faxes, emails, and t
 
 [**See everything we've built →**](/built-by-bowman/) · [Case studies →](/case-studies/)
 
-**Want to see the product before the pitch?** Two sample builds: [Coastal Paint Pros](/demos/coastal-paint-pros/) (painting contractor) and [Slice of Daytona](/demos/slice-of-daytona/) (pizza shop with AI phone ordering). Fictional businesses, real technology.
+**Want to see the product before the pitch?** Three sample builds: [Coastal Paint Pros](/demos/coastal-paint-pros/) (painting contractor), [Slice of Daytona](/demos/slice-of-daytona/) (pizza shop with AI phone ordering), and [Harbor Point Law](/demos/harbor-point-law/) (law firm with AI intake). Fictional businesses, real technology.
 
 ## How it works
 
