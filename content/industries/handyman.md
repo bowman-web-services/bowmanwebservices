@@ -136,7 +136,7 @@ Bowman Web Services uses [DaytonaHandy.com](/case-studies/daytona-handy/) as the
 | Schema markup for handyman | None | Generic LocalBusiness | Service per-job-type + FAQPage + Breadcrumb |
 | Reporting | None | Vanity dashboard | GSC + GA4 + your CRM (you own all three) |
 | Lead capture | Form to inbox | Form to inbox | Form + AI phone + SMS + Telegram alert |
-| Pricing model | Subscription forever | Retainer forever | Monthly residual from $399/mo, you own the assets |
+| Pricing model | Subscription forever | Retainer forever | $500/mo after a free demo — $1,500 down, you own the assets |
 | Owner of the assets | The builder platform | Often the agency | Always you |
 | Comparable proof | None | Variable, often none | DaytonaHandy.com, 189K+ impressions |
 

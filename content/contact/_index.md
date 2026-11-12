@@ -22,7 +22,7 @@ Two lanes only:
 
 We rebuild the site as AI-first. AI puts the tags and GTM on it. AI lives on the website. AI answers the phone 24 hours. AI handles lead capture. AI manages the site. You get rid of the old website fees. You stop logging in to update plugins.
 
-Qualifying residual plans start at $399/mo. I will say if you do not qualify.
+The low tier is $1,500 down and $500/mo after a free demo. If your business is not a fit, I will say so.
 
 ## What I Don't Do
 

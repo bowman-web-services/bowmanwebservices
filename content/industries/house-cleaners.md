@@ -139,7 +139,7 @@ Cleaning is a booking-driven trade. Customers want to book, get a confirmation, 
 | Google Business Profile | Set-and-forget | Generic agency template | Audited, optimized, posted weekly |
 | Schema markup for cleaners | None | Generic LocalBusiness | Service per-cleaning-type + FAQPage + LocalBusiness |
 | Reporting | None | Vanity dashboard | GSC + GA4 + your CRM (you own all three) |
-| Pricing model | Subscription forever | Retainer forever | Monthly residual from $399/mo, you own the assets |
+| Pricing model | Subscription forever | Retainer forever | $500/mo after a free demo — $1,500 down, you own the assets |
 | Owner of the assets | The builder platform | Often the agency | Always you |
 
 The booking flow is the single biggest leak on most cleaning service websites. WordPress booking plugins are notorious for breaking, charging unexpected per-booking fees, and dropping conversions on mobile. The BWS architecture uses tested, dedicated booking platforms (Setmore, Launch27, Jobber) integrated cleanly into the static site without plugin overhead.

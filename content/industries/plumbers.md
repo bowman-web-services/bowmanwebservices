@@ -146,7 +146,7 @@ Three options on the table when a plumbing contractor decides to fix the website
 | Schema markup for plumbing | None | Generic LocalBusiness | Plumber-specific Service + FAQPage + Breadcrumb |
 | Reporting | None | Vanity dashboard | GSC + GA4 + your CRM (you own all three) |
 | Lead capture | Form to inbox | Form to inbox | Form + AI phone + SMS + Telegram alert |
-| Pricing model | Subscription forever | Retainer forever | Monthly residual from $399/mo, you own the assets |
+| Pricing model | Subscription forever | Retainer forever | $500/mo after a free demo — $1,500 down, you own the assets |
 | Owner of the assets | The builder platform | Often the agency | Always you |
 
 The DIY route saves money on day one and bleeds leads every day after. The WordPress agency route delivers a pretty site and a monthly retainer that does not move rankings. The AI-first route is the only one with a 24/7 AI phone agent attached to the website, which is the single biggest unfixed leak in the plumbing trade right now.

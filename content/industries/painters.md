@@ -137,7 +137,7 @@ Bowman Web Services builds painter pages around portfolio proof, seasonal search
 | Schema markup for painters | None | Generic LocalBusiness | Service per-job-type + ImageObject for portfolio |
 | Reporting | None | Vanity dashboard | GSC + GA4 + your CRM (you own all three) |
 | Lead capture | Form to inbox | Form to inbox | Form + AI phone + SMS + Telegram alert |
-| Pricing model | Subscription forever | Retainer forever | Monthly residual from $399/mo, you own the assets |
+| Pricing model | Subscription forever | Retainer forever | $500/mo after a free demo — $1,500 down, you own the assets |
 | Owner of the assets | The builder platform | Often the agency | Always you |
 
 The portfolio architecture is the single biggest differentiator on a painter site. Hugo + Netlify image optimization keeps galleries fast even with hundreds of project photos. WordPress sites with similar gallery sizes get bloated and slow on mobile, which kills conversion regardless of how good the work looks.

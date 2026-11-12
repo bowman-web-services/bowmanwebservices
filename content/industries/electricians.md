@@ -139,7 +139,7 @@ The electricians winning Florida search right now lead with credentials. The one
 | Schema markup for electricians | None | Generic LocalBusiness | Service per-job-type + license credentials + FAQPage |
 | Reporting | None | Vanity dashboard | GSC + GA4 + your CRM (you own all three) |
 | Lead capture | Form to inbox | Form to inbox | Form + AI phone + SMS + Telegram alert |
-| Pricing model | Subscription forever | Retainer forever | Monthly residual from $399/mo, you own the assets |
+| Pricing model | Subscription forever | Retainer forever | $500/mo after a free demo — $1,500 down, you own the assets |
 | Owner of the assets | The builder platform | Often the agency | Always you |
 
 The credibility signals license, insurance, bond, certifications are the single biggest differentiator on an electrician site. The BWS architecture surfaces them via schema markup so search engines and AI Overviews can read them, not just buried as text on an about page.
