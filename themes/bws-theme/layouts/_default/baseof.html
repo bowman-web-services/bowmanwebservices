@@ -331,6 +331,27 @@
         }
         .dropdown-menu a:hover { color: var(--white); background: rgba(255,255,255,0.06); }
 
+        /* NAV FIX (2026-11-12): full-height items + longer close delay so the
+           mouse can actually reach centered panels; nav centered in the bar */
+        nav > ul { height: 58px; }
+        nav > ul > li { display: flex; align-items: center; height: 100%; }
+        .mega-menu, .dropdown-menu { transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0.5s; }
+        .mega-menu::before, .dropdown-menu::before { top: -20px; height: 20px; }
+        nav > ul > li:focus-within .mega-menu,
+        nav > ul > li:focus-within .dropdown-menu {
+            opacity: 1; visibility: visible; pointer-events: auto;
+            transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0s;
+        }
+        nav > ul > li:focus-within .mega-menu { transform: translateX(-50%) translateY(0); }
+        nav > ul > li:focus-within .dropdown-menu { transform: translateX(-50%) translateY(0); }
+        @media (min-width: 769px) {
+            .header-inner { display: grid; grid-template-columns: 1fr auto 1fr; }
+            .header-right { display: contents; }
+            .site-title { justify-self: start; }
+            .header-right nav { justify-self: center; }
+            .header-phone { justify-self: end; margin-left: 1rem; }
+        }
+
         /* Specials highlight */
         .nav-specials > a {
             color: var(--amber) !important;

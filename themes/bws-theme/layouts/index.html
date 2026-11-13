@@ -940,12 +940,34 @@ a.home-pill:hover {
         padding-bottom: 1.25rem;
     }
 }
+
+    /* Hero ghosts + system tree (2026-11-12) */
+    .home-hero { position: relative; overflow: hidden; }
+    .home-hero .home-wrap { position: relative; z-index: 1; }
+    .hero-ghosts { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+    .hero-ghosts span {
+        position: absolute; font-family: var(--font-heading, inherit); font-weight: 800;
+        letter-spacing: 0.04em; color: rgba(255,255,255,0.05); white-space: nowrap;
+        animation: ghostfloat 16s ease-in-out infinite alternate;
+    }
+    @keyframes ghostfloat { from { transform: translateY(0); } to { transform: translateY(-16px); } }
+    @media (prefers-reduced-motion: reduce) { .hero-ghosts span { animation: none; } }
+    .home-tree { background: #0b1526; }
+    .home-tree .tree-svg { width: 100%; height: auto; display: block; }
 </style>
 {{ end }}
 
 {{ define "main" }}
 <div class="home-specials">
     <section class="home-hero">
+        <div class="hero-ghosts" aria-hidden="true">
+            <span style="top:6%;left:3%;font-size:3.2rem;">CLAUDE</span>
+            <span style="top:12%;right:5%;font-size:2.4rem;animation-delay:-4s;">GROK</span>
+            <span style="top:58%;left:6%;font-size:2rem;animation-delay:-8s;">CODEX</span>
+            <span style="top:66%;right:8%;font-size:2.8rem;animation-delay:-2s;">CHATGPT</span>
+            <span style="top:36%;left:42%;font-size:1.6rem;animation-delay:-11s;">AI FIRST</span>
+            <span style="top:82%;left:34%;font-size:1.8rem;animation-delay:-6s;">24/7</span>
+        </div>
         <div class="home-wrap">
             <div class="home-hero-grid">
                 <div>
@@ -954,7 +976,7 @@ a.home-pill:hover {
                     <p>I'm Tom Bowman. I operate 27 live websites — over 56,000 pages — with AI agents answering the phones and automations handling the follow-up. I install the same machine in your business: your site rebuilt so the AI can run it, your phone answered 24 hours in English and Spanish, your leads captured instead of lost.</p>
                     <div class="home-actions">
                         <a class="home-btn home-btn-primary" href="/ai-audit/">Get my free demo</a>
-                        <a class="home-btn home-btn-secondary" href="tel:3863848445">Call (386) 384-8445</a>
+                        <a class="home-btn home-btn-secondary" href="tel:3863848445">Talk to the AI: (386) 384-8445</a>
                     </div>
                     <div class="home-trust-row" aria-label="Volusia city doors">
                         <a class="home-pill" href="https://daytonabeachai.com">Daytona Beach AI</a>
@@ -982,6 +1004,58 @@ a.home-pill:hover {
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section class="home-section home-tree">
+        <div class="home-wrap">
+            <div class="home-section-header">
+                <div>
+                    <h2>One business. One system. Everything flows back to you.</h2>
+                    <p class="home-section-intro">This is the machine we install. Your website, your phone, your forms, and your social all feed one back office — and every lead lands back in your pocket, not in a spam folder.</p>
+                </div>
+            </div>
+            <svg class="tree-svg" viewBox="0 0 920 430" role="img" aria-label="Diagram: your business connected to your website, AI phone, contact form, and social media, with every lead flowing back to your pocket back office">
+                <defs>
+                    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+                </defs>
+                <!-- root -->
+                <rect x="330" y="18" width="260" height="66" rx="12" fill="#1e293b" stroke="#f5a623" stroke-width="2"/>
+                <text x="460" y="48" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">YOUR BUSINESS</text>
+                <text x="460" y="70" text-anchor="middle" fill="#94a3b8" font-size="12.5">you — on the tools, not on the phone</text>
+                <!-- connectors down -->
+                <path d="M460,84 L460,118 M460,118 L115,118 M460,118 L345,118 M460,118 L575,118 M460,118 L805,118" stroke="#475569" stroke-width="2" fill="none"/>
+                <path d="M115,118 L115,140 M345,118 L345,140 M575,118 L575,140 M805,118 L805,140" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+                <!-- channel nodes -->
+                <g>
+                    <rect x="25" y="146" width="180" height="76" rx="12" fill="#1e293b" stroke="rgba(255,255,255,0.16)"/>
+                    <text x="115" y="178" text-anchor="middle" fill="#ffffff" font-size="16.5" font-weight="700">WEBSITE</text>
+                    <text x="115" y="200" text-anchor="middle" fill="#94a3b8" font-size="12">gets you found on Google</text>
+                </g>
+                <g>
+                    <rect x="255" y="146" width="180" height="76" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.6"/>
+                    <text x="345" y="178" text-anchor="middle" fill="#ffffff" font-size="16.5" font-weight="700">AI PHONE</text>
+                    <text x="345" y="200" text-anchor="middle" fill="#94a3b8" font-size="12">answers 24/7, English + Spanish</text>
+                </g>
+                <g>
+                    <rect x="485" y="146" width="180" height="76" rx="12" fill="#1e293b" stroke="rgba(255,255,255,0.16)"/>
+                    <text x="575" y="178" text-anchor="middle" fill="#ffffff" font-size="16.5" font-weight="700">CONTACT FORM</text>
+                    <text x="575" y="200" text-anchor="middle" fill="#94a3b8" font-size="12">captures the lead, day or night</text>
+                </g>
+                <g>
+                    <rect x="715" y="146" width="180" height="76" rx="12" fill="#1e293b" stroke="rgba(255,255,255,0.16)"/>
+                    <text x="805" y="178" text-anchor="middle" fill="#ffffff" font-size="16.5" font-weight="700">SOCIAL MEDIA</text>
+                    <text x="805" y="200" text-anchor="middle" fill="#94a3b8" font-size="12">posts go out, people come in</text>
+                </g>
+                <!-- return flows -->
+                <path d="M115,222 L115,300 M345,222 L345,300 M575,222 L575,300 M805,222 L805,300" stroke="#10b981" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#arr)"/>
+                <path d="M115,300 L805,300" stroke="#10b981" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+                <!-- back office band -->
+                <rect x="180" y="308" width="560" height="70" rx="12" fill="#12291f" stroke="#10b981" stroke-width="2"/>
+                <text x="460" y="338" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700">POCKET BACK OFFICE</text>
+                <text x="460" y="360" text-anchor="middle" fill="#a7f3d0" font-size="12.5">every call, form, and message lands back with you — alert, email, CRM</text>
+                <text x="460" y="412" text-anchor="middle" fill="#64748b" font-size="12.5">Nothing drops. Nothing sits in an inbox. You just get the ping: new lead.</text>
+            </svg>
         </div>
     </section>
 
