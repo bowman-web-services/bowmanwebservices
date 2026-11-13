@@ -313,7 +313,7 @@ a.home-pill:hover {
     cursor: pointer;
     background:
         linear-gradient(145deg, rgba(35, 104, 242, 0.34), rgba(16, 164, 107, 0.22)),
-        url("https://i.ytimg.com/vi/-OnIhsSdDbg/hqdefault.jpg") center / cover;
+        url("/videos/bws-run-on-ai-poster.jpg") center / cover;
     box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
 }
 
@@ -1063,13 +1063,13 @@ a.home-pill:hover {
         <div class="home-wrap">
             <div class="home-video-card">
                 <div class="home-visual-topline">
-                    <strong>Watch the walkthrough</strong>
+                    <strong>Watch the 30-second spot</strong>
                     <span>Click to play</span>
                 </div>
-                <button class="home-video-trigger" type="button" data-video-id="-OnIhsSdDbg" aria-label="Watch the Bowman Web Services walkthrough">
+                <button class="home-video-trigger" type="button" data-video-id="/videos/bws-run-on-ai.mp4" aria-label="Watch the Bowman Web Services spot: Your Business, Run on AI">
                     <span class="home-video-play" aria-hidden="true">&#9658;</span>
                 </button>
-                <p class="home-video-caption">A quick look at the thinking behind the AI-first rebuild, lead capture, and the phone. The video loads only after you click.</p>
+                <p class="home-video-caption">Thirty seconds: the phone rings at 9 PM, the AI answers, the lead lands in your pocket. Our own spot — every scene generated to order, no stock footage. Sound on. It loads only after you click.</p>
                 <div class="home-signal-grid" aria-label="Quick proof points">
                     <div class="home-signal"><strong>Since 2011</strong><span>building websites</span></div>
                     <div class="home-signal"><strong>~1 year</strong><span>AI phone: talk, it learns, it answers</span></div>
@@ -1315,7 +1315,7 @@ a.home-pill:hover {
 </div>
 
 <div class="home-video-modal" id="home-video-modal" aria-hidden="true">
-    <div class="home-video-dialog" role="dialog" aria-modal="true" aria-label="Bowman Web Services walkthrough video">
+    <div class="home-video-dialog" role="dialog" aria-modal="true" aria-label="Bowman Web Services spot: Your Business, Run on AI">
         <button class="home-video-close" type="button" aria-label="Close video">&times;</button>
         <div class="home-video-frame" data-video-slot></div>
     </div>
@@ -1333,7 +1333,7 @@ a.home-pill:hover {
 
     function openVideo(videoId) {
         previousFocus = document.activeElement;
-        slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId) + '?rel=0" title="Bowman Web Services walkthrough" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+        slot.innerHTML = '<video src="' + videoId + '" poster="/videos/bws-run-on-ai-poster.jpg" title="Bowman Web Services — Your Business, Run on AI" controls autoplay playsinline style="width:100%;height:100%;display:block;background:#000;"></video>';
         modal.setAttribute("aria-hidden", "false");
         closeButton.focus();
         document.body.style.overflow = "hidden";
