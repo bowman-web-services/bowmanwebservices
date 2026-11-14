@@ -321,6 +321,22 @@
                   if (marketing) { notesParts.push('Current marketing: ' + marketing); }
                   var notes = notesParts.join('\n\n');
 
+                  fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-desk-intake', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                      contact_name: name,
+                      caller_name: name,
+                      phone: phone,
+                      email: email,
+                      website: website,
+                      service_requested: message,
+                      lead_source: 'Contact Form',
+                      stream: 'FORMS',
+                      notes: notes
+                    })
+                  }).catch(function() {});
+
                   fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-contact', {
                     method: 'POST',
                     headers: {'Content-Type': 'application/json'},

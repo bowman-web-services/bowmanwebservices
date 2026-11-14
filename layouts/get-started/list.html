@@ -578,6 +578,24 @@
                         timestamp: new Date().toISOString()
                     };
 
+                    fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-desk-intake', {
+                        method: 'POST',
+                        headers: {'Content-Type': 'application/json'},
+                        body: JSON.stringify({
+                            company: businessName,
+                            contact_name: payload.contact_name,
+                            email: email,
+                            phone: phone,
+                            town: payload.city,
+                            city: payload.city,
+                            website: payload.existing_website,
+                            service_requested: 'Get Started intake — tier: ' + (payload.tier || 'n/a') + '; services: ' + (payload.services_offered || '') + '; goals: ' + (payload.goals || ''),
+                            lead_source: 'Get Started Form',
+                            stream: 'FORMS',
+                            notes: JSON.stringify(payload)
+                        })
+                    }).catch(function() {});
+
                     fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-client-intake', {
                         method: 'POST',
                         headers: {'Content-Type': 'application/json'},

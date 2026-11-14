@@ -93,6 +93,9 @@ exports.handler = async (event) => {
     notes: ''
   });
 
+  // ---- 1b. Mirror the lead into the BWS back-office desk (non-blocking)
+  await sendToDesk({ first_name, email, business_name, phone, url, score, report_id });
+
   // ---- 2. Fetch the report narrative + checks from the reports table ----
   const report = await fetchReport(report_id);
 
@@ -127,6 +130,36 @@ exports.handler = async (event) => {
     })
   };
 };
+
+/* ============================================================
+   BWS DESK — every audit unlock becomes a card in the back office
+============================================================ */
+
+async function sendToDesk({ first_name, email, business_name, phone, url, score, report_id }) {
+  try {
+    const res = await fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-desk-intake', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        company: business_name,
+        contact_name: first_name,
+        email,
+        phone,
+        website: url,
+        audit_score: score,
+        lead_source: 'AI Audit Gate',
+        source_detail: 'report ' + report_id,
+        stream: 'FORMS',
+        service_requested: 'Unlocked AI Readiness Audit — score ' + score + '/100, report ' + report_id
+      })
+    });
+    if (!res.ok) console.error('Desk intake failed:', res.status, await res.text());
+    return { ok: res.ok };
+  } catch (e) {
+    console.error('Desk intake error:', e);
+    return { ok: false, error: e.message };
+  }
+}
 
 /* ============================================================
    AIRTABLE — lead save + report fetch

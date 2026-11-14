@@ -43,6 +43,21 @@ function submitCTA(e, id) {
   btn.disabled = true;
   btn.textContent = 'Sending...';
   btn.style.opacity = '0.7';
+  fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-desk-intake', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contact_name: name,
+      caller_name: name,
+      phone: phone,
+      email: email,
+      service_requested: notes || 'Blog CTA inquiry',
+      lead_source: 'Blog CTA',
+      source_detail: window.location.pathname,
+      stream: 'FORMS'
+    })
+  }).catch(() => {});
+
   fetch('https://n8n.srv1232181.hstgr.cloud/webhook/b8c14d2e-7a39-4f01-9e6c-d5a8b3c27f91', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
