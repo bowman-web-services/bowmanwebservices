@@ -113,6 +113,8 @@ By providing your mobile number, you expressly consent to:
 
 To opt out of text messages, reply STOP to any message or contact us directly.
 
+**Mobile information will not be shared with third parties or affiliates for marketing or promotional purposes.** All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.
+
 ### Email Communications
 
 By providing your email address, you consent to:
