@@ -3,68 +3,124 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Desks — Bowman Web Services</title>
+<title>The Pocket Back Office — What Your Desk Looks Like | Bowman Web Services</title>
+<meta name="description" content="A sample of the back-office desk Bowman Web Services builds for local businesses: every form, call, and signup becomes a card, and one click researches any business before you call back.">
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f6f7f8; color: #14202b; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 56px; }
-  h1 { font-size: 34px; margin: 8px 0 4px; }
-  p.sub { font-size: 18px; color: #55606a; margin: 0 0 28px; }
-  a.desk { display: block; background: #fff; border: 1px solid #dde2e7; border-radius: 14px; padding: 22px 24px; margin: 0 0 14px; text-decoration: none; color: inherit; }
-  a.desk:active, a.desk:hover { border-color: #0b7285; }
-  .name { font-size: 26px; font-weight: 700; line-height: 1.2; }
-  .what { font-size: 18px; color: #45525e; margin-top: 4px; line-height: 1.35; }
-  .status { display: inline-block; font-size: 14px; font-weight: 700; letter-spacing: .06em; padding: 3px 10px; border-radius: 999px; margin-left: 10px; vertical-align: 4px; }
-  .live { background: #e3f5e9; color: #146c2e; }
-  .demo { background: #fdf0d5; color: #8a6100; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 40px 20px 64px; }
+  .eyebrow { font-size: 14px; font-weight: 700; letter-spacing: .14em; color: #0b7285; text-transform: uppercase; margin: 0 0 10px; }
+  h1 { font-size: 40px; line-height: 1.12; margin: 0 0 14px; }
+  .lede { font-size: 20px; line-height: 1.5; color: #45525e; margin: 0 0 34px; max-width: 640px; }
+  /* --- mock desk --- */
+  .desk { background: #fff; border: 1px solid #d8dee4; border-radius: 16px; overflow: hidden; box-shadow: 0 12px 32px rgba(11,37,48,.10); }
+  .desk-bar { background: #0b2530; color: #fff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; }
+  .desk-bar .brand { font-weight: 700; font-size: 17px; }
+  .desk-bar .who { font-size: 14px; color: #9fd8e8; }
+  .tabs { display: flex; gap: 4px; padding: 10px 14px 0; border-bottom: 2px solid #0b7285; flex-wrap: wrap; }
+  .tab { font-size: 16px; font-weight: 600; padding: 8px 14px; border-radius: 10px 10px 0 0; color: #45525e; }
+  .tab.on { background: #0b7285; color: #fff; }
+  .tab .n { background: #e8eef2; color: #0b2530; border-radius: 999px; font-size: 13px; padding: 1px 8px; margin-left: 6px; }
+  .tab.on .n { background: #fff; }
+  .cards { padding: 18px; display: grid; gap: 14px; }
+  .card { border: 1px solid #dde2e7; border-radius: 12px; padding: 16px 18px; }
+  .card h3 { margin: 0 0 2px; font-size: 20px; }
+  .meta { font-size: 14px; color: #66727d; margin-bottom: 8px; }
+  .next { font-size: 16px; }
+  .pill { display: inline-block; font-size: 12.5px; font-weight: 700; letter-spacing: .04em; padding: 2px 9px; border-radius: 999px; margin-right: 6px; vertical-align: 2px; }
+  .src-form { background: #e7f0fe; color: #174ea6; }
+  .src-call { background: #e3f5e9; color: #146c2e; }
+  .src-signup { background: #fdf0d5; color: #8a6100; }
+  .temp { float: right; width: 13px; height: 13px; border-radius: 50%; margin-top: 6px; }
+  .t-green { background: #2f9e44; } .t-amber { background: #f08c00; }
+  .dossier { background: #f2f7f9; border: 1px dashed #0b7285; border-radius: 12px; padding: 16px 18px; }
+  .dossier h4 { margin: 0 0 8px; font-size: 16px; color: #0b2530; letter-spacing: .02em; }
+  .dossier p { margin: 0 0 8px; font-size: 15.5px; line-height: 1.45; color: #33424f; }
+  .dossier p:last-child { margin-bottom: 0; }
+  .caption { font-size: 14px; color: #66727d; text-align: center; margin: 12px 0 40px; }
+  /* --- sections --- */
+  .trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-bottom: 40px; }
+  .feat { background: #fff; border: 1px solid #dde2e7; border-radius: 14px; padding: 22px; }
+  .feat h3 { margin: 0 0 8px; font-size: 20px; }
+  .feat p { margin: 0; font-size: 16.5px; line-height: 1.5; color: #45525e; }
+  .video { background: #0b2530; color: #fff; border-radius: 16px; padding: 44px 28px; text-align: center; margin-bottom: 40px; }
+  .video h2 { margin: 0 0 8px; font-size: 28px; }
+  .video p { margin: 0; font-size: 17px; color: #c3d4dc; }
+  .cta { text-align: center; }
+  .cta a { display: inline-block; background: #0b7285; color: #fff; font-size: 19px; font-weight: 700; text-decoration: none; padding: 15px 30px; border-radius: 12px; }
+  .cta p { font-size: 15.5px; color: #66727d; margin-top: 14px; }
+  .cta p a { background: none; color: #0b7285; font-size: 15.5px; padding: 0; text-decoration: underline; }
 </style>
 </head>
 <body>
-<main>
-  <h1>Desks</h1>
-  <p class="sub">Every back office, one page. Tap a desk to open it.</p>
+<div class="wrap">
 
-  <a class="desk" href="https://n8n.srv1232181.hstgr.cloud/webhook/isla-desk">
-    <div class="name">ISLA — Vacation Club Promo<span class="status live">LIVE</span></div>
-    <div class="what">Vacation Club Promo back office — signups, callbacks, follow-ups.</div>
-  </a>
+  <p class="eyebrow">Bowman Web Services</p>
+  <h1>Your business, run on AI — this is the desk it runs on.</h1>
+  <p class="lede">When we build a back office for a local business, every phone call, website form, and email signup lands on one board as a card — nothing evaporates, nobody gets forgotten. This page is a sample of that desk, built with fictional businesses.</p>
 
-  <a class="desk" href="https://n8n.srv1232181.hstgr.cloud/webhook/mike-desk-lwmv">
-    <div class="name">Mike's Desk — Effortless + Tri Coast<span class="status live">LIVE</span></div>
-    <div class="what">Mike Bowman's roofing desk — Effortless Roofing and Tri Coast leads.</div>
-  </a>
+  <div class="desk" aria-label="Sample back-office desk">
+    <div class="desk-bar"><span class="brand">Pocket Back Office</span><span class="who">Sample desk — demonstration</span></div>
+    <div class="tabs">
+      <span class="tab on">Forms<span class="n">12</span></span>
+      <span class="tab">Calls<span class="n">8</span></span>
+      <span class="tab">Email Signups<span class="n">34</span></span>
+      <span class="tab">Tools</span>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="temp t-green" title="Happy"></span>
+        <h3>Coastal Paint Pros</h3>
+        <div class="meta"><span class="pill src-form">FORM</span> Website demo request · Today, 9:14 AM · New</div>
+        <div class="next"><strong>Next:</strong> Research ready — call back with the full picture (see below).</div>
+      </div>
+      <div class="card">
+        <span class="temp t-amber" title="Waiting"></span>
+        <h3>Slice of Daytona</h3>
+        <div class="meta"><span class="pill src-call">CALL</span> AI receptionist call · Yesterday · Demo sent</div>
+        <div class="next"><strong>Next:</strong> Follow up Thursday — they asked about online ordering for the Friday rush.</div>
+      </div>
+      <div class="card">
+        <span class="temp t-green" title="Happy"></span>
+        <h3>Harbor Point Law</h3>
+        <div class="meta"><span class="pill src-signup">SIGNUP</span> Joined the mailing list · Monday · New</div>
+        <div class="next"><strong>Next:</strong> On the list — every signup stays reachable, with everything they've ever sent you on one card.</div>
+      </div>
+      <div class="dossier">
+        <h4>RESEARCH — COASTAL PAINT PROS (one click, before you call)</h4>
+        <p><strong>Snapshot:</strong> Painting contractor, 4.8 stars across 96 reviews, no online booking — every job starts with a phone tag.</p>
+        <p><strong>What's broken:</strong> Their site is a single page from 2019; the two competitors above them both take bookings and deposits online.</p>
+        <p><strong>The angle:</strong> "Your work is five-star. Your front door is a voicemail box. We fix the front door."</p>
+      </div>
+    </div>
+  </div>
+  <p class="caption">A representation, not a live system — real desks are private to their owners.</p>
 
-  <a class="desk" href="https://n8n.srv1232181.hstgr.cloud/webhook/rt-desk-k7qm">
-    <div class="name">Recovery Tourism<span class="status live">LIVE</span></div>
-    <div class="what">Recovery Tourism — company directory and outreach desk.</div>
-  </a>
+  <div class="trio">
+    <div class="feat">
+      <h3>Nothing evaporates</h3>
+      <p>Forms, AI-answered calls, and email signups all become cards with names, numbers, and history. A lead that arrives at 2 AM is on the board at 8, with a next step written on it.</p>
+    </div>
+    <div class="feat">
+      <h3>Know before you call</h3>
+      <p>One click researches any business — ratings, reviews, their website, their competitors — and writes the dossier onto the card, so a callback opens informed instead of cold.</p>
+    </div>
+    <div class="feat">
+      <h3>Private by design</h3>
+      <p>Your desk is yours alone. There's no public directory of desks and no shared board — your link is delivered to you privately, and your customers never appear anywhere else.</p>
+    </div>
+  </div>
 
-  <a class="desk" href="https://n8n.srv1232181.hstgr.cloud/webhook/ro-desk">
-    <div class="name">Resort Outreach<span class="status live">LIVE</span></div>
-    <div class="what">Resort outreach pipeline desk.</div>
-  </a>
+  <div class="video">
+    <h2>See it in motion</h2>
+    <p>The demo film — a real desk, worked live, inquiry to informed callback — is in production and premieres here.</p>
+  </div>
 
-  <a class="desk" href="https://n8n.srv1232181.hstgr.cloud/webhook/ddc-desk-3oonwo">
-    <div class="name">Dear Doug Collins<span class="status live">LIVE</span></div>
-    <div class="what">The VA accountability case desk — filings, deadlines, replies owed, intake.</div>
-  </a>
+  <div class="cta">
+    <a href="/ai-audit/">Get the free demo for your business</a>
+    <p>Or read more about the <a href="/services/pocket-back-office/">Pocket Back Office</a>.</p>
+  </div>
 
-  <a class="desk" href="https://n8n.srv1232181.hstgr.cloud/webhook/dh-desk-roo6ti">
-    <div class="name">Daytona Handy<span class="status live">LIVE</span></div>
-    <div class="what">Kevin's handyman desk — leads and his customer book.</div>
-  </a>
-
-  <a class="desk" href="https://n8n.srv1232181.hstgr.cloud/webhook/dbm-desk-q4w8">
-    <div class="name">Daytona Beach Massages<span class="status live">LIVE</span></div>
-    <div class="what">Body &amp; Foot Massage Spa's desk — bookings, calls, signups. Korean owner seat: she writes Korean, customers get English.</div>
-  </a>
-
-  <a class="desk" href="https://vacationclubpromo.com/demo/vcp/">
-    <div class="name">VCP Demo Desk<span class="status demo">DEMO</span></div>
-    <div class="what">Demo lead inbox used in prospect presentations (presenter key).</div>
-  </a>
-
-</main>
+</div>
 </body>
 </html>
