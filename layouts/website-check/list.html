@@ -1,0 +1,99 @@
+{{ define "main" }}
+<section class="chk-hero">
+  <div class="chk-container">
+    <p class="chk-eyebrow">Bowman Web Services · Free AI Website Analysis</p>
+    <h1 class="chk-h1">What is your website telling the world?</h1>
+    <p class="chk-sub">Paste your website address. Our AI reads what your site shows the public — the platform it runs on, the plugins it exposes, the versions it prints, the protections it is missing — and explains it in plain English.</p>
+
+    <div class="chk-formcard">
+      <form id="check-form" class="chk-form" autocomplete="on">
+        <div class="chk-field">
+          <label for="site_url">Your website</label>
+          <input type="text" id="site_url" name="site_url" placeholder="yourbusiness.com" inputmode="url" required>
+        </div>
+        <button type="submit" id="check-btn" class="chk-btn">Analyze my website</button>
+      </form>
+      <p id="check-status" class="chk-status" role="status"></p>
+      <p class="chk-microtrust">We don&rsquo;t hack anything. This scan makes <strong>one ordinary read</strong> of your homepage — the same page every visitor&rsquo;s browser downloads. No logins, no probing, no tricks. What it reports is what your site already shows the world.</p>
+    </div>
+  </div>
+</section>
+
+<section class="chk-results" id="results" hidden>
+  <div class="chk-container">
+    <h2 class="chk-section-h">Your findings</h2>
+    <p class="chk-section-sub" id="results-for"></p>
+
+    <div class="chk-verdict">
+      <p class="chk-verdict-label">What your site is running</p>
+      <p class="chk-verdict-platform" id="v-platform"></p>
+      <p class="chk-verdict-posture"><span id="v-posture"></span></p>
+      <p class="chk-verdict-why" id="v-posture-why"></p>
+      <p class="chk-stats" id="v-stats"></p>
+    </div>
+
+    <div class="chk-group" id="g-site" hidden>
+      <h3 class="chk-group-h">Found on <em>your</em> site, in this scan</h3>
+      <div id="site-findings"></div>
+    </div>
+
+    <div class="chk-group" id="g-platform" hidden>
+      <h3 class="chk-group-h" id="platform-h">True of the platform generally</h3>
+      <p class="chk-group-note">These are not findings from attacking your site — they are standing facts about the platform it runs on, labeled as such.</p>
+      <div id="platform-findings"></div>
+    </div>
+
+    <div class="chk-group" id="g-strengths" hidden>
+      <h3 class="chk-group-h">What&rsquo;s already right</h3>
+      <div id="strengths"></div>
+    </div>
+
+    <div class="chk-fix" id="fix" hidden>
+      <h3 class="chk-fix-h" id="fix-headline"></h3>
+      <p class="chk-fix-body" id="fix-body"></p>
+      <p class="chk-fix-actions"><a class="chk-btn chk-btn-inline" id="fix-cta" href="#" target="_blank" rel="noopener"></a></p>
+    </div>
+
+    <p class="chk-fineprint" id="scanned-at"></p>
+  </div>
+</section>
+
+<section class="chk-explainer">
+  <div class="chk-container">
+    <h2 class="chk-section-h">What gets checked — and what never does</h2>
+    <p class="chk-section-sub">One passive read of your homepage. That is the whole scan.</p>
+    <div class="chk-prose">
+    {{ .Content }}
+    </div>
+    <div class="chk-grid">
+      <div class="chk-mini">
+        <h3 class="chk-mini-h">What we look at</h3>
+        <p>Platform fingerprints (WordPress, Divi, Wix, Squarespace, and more), plugin and theme paths in the public code, version numbers your site prints about itself, the security headers your server sends — or doesn&rsquo;t — page weight, and whether a phone number is one tap away.</p>
+      </div>
+      <div class="chk-mini">
+        <h3 class="chk-mini-h">What we never do</h3>
+        <p>No break-in attempts. No port scans. No password guessing. No testing your plugins for known flaws. If a weakness can only be found by attacking the site, this tool will never claim it — that line is the whole point of the tool.</p>
+      </div>
+      <div class="chk-mini">
+        <h3 class="chk-mini-h">Why it matters</h3>
+        <p>&ldquo;I bet I could not hack it — but as long as you&rsquo;re on WordPress, the vulnerabilities are always going to be there.&rdquo; Most small-business hacks are not aimed at a business. They are scanners reading exactly what this scan reads, looking for a version with a known hole.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chk-foundation">
+  <div class="chk-container">
+    <h2 class="chk-section-h chk-on-dark">The fix is called Foundation.</h2>
+    <p class="chk-section-sub chk-on-dark-sub">We rebuild your website clean — a fast static site with no WordPress, no plugins, nothing to update, and nothing to hack — hosted on our stack. Your domain stays in your name, the setup fee is waived, and your content exports with you if you leave after the term.</p>
+    <p class="chk-fix-actions">
+      <a class="chk-btn chk-btn-inline" href="https://square.link/u/azlBYTkT" target="_blank" rel="noopener">Start Foundation — $50/mo</a>
+      <a class="chk-foundation-link" href="/ai-receptionist/#plans">See the full ladder</a>
+    </p>
+    <p class="chk-on-dark-sub">12-month agreement at $50/mo. Add social accounts for +$25/mo per 2 — set up, branded, connected, baseline posts included. Or start with the other end: <a class="chk-foundation-link" href="/ai-receptionist/">watch a website answer its own phone</a>.</p>
+  </div>
+</section>
+
+<link rel="stylesheet" href="{{ "/css/website-check.css" | relURL }}">
+<script src="{{ "/js/website-check.js" | relURL }}" defer></script>
+{{ end }}

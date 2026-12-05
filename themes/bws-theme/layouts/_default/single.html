@@ -1,0 +1,40 @@
+{{ define "main" }}
+{{/* Determine hero style based on section */}}
+{{ $heroClass := "page-hero" }}
+{{ if or (eq .RelPermalink "/privacy/") (eq .RelPermalink "/terms/") }}
+    {{ $heroClass = "page-hero hero-minimal" }}
+{{ end }}
+
+<div class="{{ $heroClass }}">
+    <div class="container">
+        <h1 class="page-hero-title">{{ .Title }}</h1>
+        {{ with .Params.hero_subtitle }}
+        <p class="page-hero-subtitle">{{ . }}</p>
+        {{ end }}
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <div class="page-content">
+            {{ .Content }}
+        </div>
+        {{ if and (eq .Section "blog") (not (in .RawContent "share-rail")) }}
+            {{ partial "share-rail.html" . }}
+        {{ end }}
+    </div>
+</section>
+
+{{/* Floating AI Chat Widget — enabled via chat_enabled: true in frontmatter */}}
+{{ if .Params.chat_enabled }}
+    {{ partial "project-chat.html" . }}
+{{ end }}
+
+{{/* Page schema data can enrich service/marketing pages with FAQs, lists, and videos. */}}
+{{ $schemaData := partial "schema-page-data.html" . }}
+{{ if $schemaData }}
+    {{ partial "schema-page.html" (dict "Page" . "Data" $schemaData) }}
+{{ else if eq .Section "services" }}
+    {{ partial "schema-service.html" . }}
+{{ end }}
+{{ end }}

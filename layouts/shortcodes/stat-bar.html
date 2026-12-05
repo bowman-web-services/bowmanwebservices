@@ -1,0 +1,16 @@
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      {{ range $index := seq 1 4 }}
+        {{ $stat := $.Get (printf "s%d" $index) }}
+        {{ $label := $.Get (printf "l%d" $index) }}
+        {{ if or $stat $label }}
+          <div>
+            {{ with $stat }}<div class="stat-number">{{ . }}</div>{{ end }}
+            {{ with $label }}<div class="stat-label">{{ . }}</div>{{ end }}
+          </div>
+        {{ end }}
+      {{ end }}
+    </div>
+  </div>
+</div>

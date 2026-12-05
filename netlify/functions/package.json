@@ -1,0 +1,9 @@
+{
+  "name": "ai-audit-functions",
+  "version": "1.0.0",
+  "description": "Netlify functions for the AI Readiness Audit tool",
+  "private": true,
+  "engines": {
+    "node": "18"
+  }
+}

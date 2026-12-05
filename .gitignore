@@ -1,0 +1,26 @@
+# Hugo build output - NEVER COMMIT
+/public/
+/resources/_gen/
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.bak
+.hugo_build.lock

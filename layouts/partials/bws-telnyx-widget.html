@@ -1,0 +1,18 @@
+{{/*
+  Telnyx AI Agent Widget — Alex
+  Assistant ID: assistant-7321e7b4-427f-4d22-b6ca-d153ee784cb8
+
+  Hardening (2026-04-23):
+  - Defensive CSS: hide the custom element until JS upgrades it (:not(:defined)).
+    Prevents the giant unstyled box if the script ever fails to load again.
+  - CDN: jsDelivr instead of unpkg. unpkg.com was throwing intermittent
+    503 "DNS cache overflow" errors (2-of-5 failure rate observed),
+    leaving the custom element undefined and the box showing.
+  - Version pinned to 0.32.4 (was @next, a moving tag that can ship beta
+    breakage without warning). Bump deliberately when Telnyx releases.
+*/}}
+<style>telnyx-ai-agent:not(:defined){display:none!important}</style>
+<telnyx-ai-agent
+	agent-id="assistant-7321e7b4-427f-4d22-b6ca-d153ee784cb8"
+	environment="production"></telnyx-ai-agent>
+<script async src="https://cdn.jsdelivr.net/npm/@telnyx/ai-agent-widget@0.32.4"></script>

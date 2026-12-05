@@ -1,0 +1,153 @@
+{{ define "main" }}
+<section class="audit-hero">
+  <div class="audit-container">
+    <h1 class="audit-h1">How AI-ready is your website?</h1>
+    <p class="audit-sub">Drop a URL. Get a 12-point scorecard in 60 seconds. Free, honest, actionable.</p>
+
+    <form id="audit-form" class="audit-form" autocomplete="off">
+      <label for="audit-url" class="visually-hidden">Website URL</label>
+      <input
+        type="url"
+        id="audit-url"
+        name="url"
+        class="audit-input"
+        placeholder="https://yourbusiness.com"
+        required
+        autocomplete="off"
+        spellcheck="false"
+      >
+      <button type="submit" id="audit-run" class="audit-btn">Run the audit</button>
+    </form>
+    <p class="audit-microtrust">Free. Score is instant. Takes about 60 seconds.</p>
+  </div>
+</section>
+
+<section class="audit-workspace" id="audit-workspace" aria-live="polite">
+  <div class="audit-container">
+
+    <div id="audit-progress" class="audit-progress" hidden>
+      <p class="audit-progress-msg" id="audit-progress-msg">Starting scan…</p>
+      <div class="audit-progress-bar"><div class="audit-progress-fill" id="audit-progress-fill"></div></div>
+    </div>
+
+    <div id="audit-results" class="audit-results is-locked" hidden>
+      <div class="audit-score-hero">
+        <p class="audit-score-number" id="audit-score-number">—</p>
+        <p class="audit-score-grade" id="audit-score-grade">—</p>
+        <p class="audit-score-verdict" id="audit-score-verdict">—</p>
+        <p class="audit-score-url" id="audit-score-url">—</p>
+      </div>
+
+      <div class="audit-preview-wrap">
+        <p class="audit-preview-label">Top 3 findings</p>
+        <div id="audit-preview-findings" class="audit-preview-findings"></div>
+      </div>
+
+      <div class="audit-gate" id="audit-gate">
+        <h2 class="audit-gate-title">Unlock the full 12-point report</h2>
+        <p class="audit-gate-sub">Get the complete scorecard, Tom's custom plan for your site, and the downloadable PDF. No credit card, no sales pitch — just an honest read.</p>
+        <form id="audit-gate-form" class="audit-gate-form" autocomplete="on">
+          <input type="hidden" name="report_id" id="gate-report-id">
+          <input type="text" id="gate-first-name" name="first_name" placeholder="First name" autocomplete="given-name" required>
+          <input type="text" id="gate-business-name" name="business_name" placeholder="Business name" autocomplete="organization" required>
+          <input type="email" id="gate-email" name="email" placeholder="Email address" autocomplete="email" class="full" required>
+          <input type="tel" id="gate-phone" name="phone" placeholder="Phone (optional — if you want a callback)" autocomplete="tel" class="full">
+          <button type="submit" class="audit-btn audit-btn-amber full">Unlock the full report</button>
+        </form>
+        <p class="audit-gate-fine">We'll email your PDF in under 5 minutes. Phone is only used if you want Tom to call you back personally.</p>
+      </div>
+
+      <div class="audit-locked-zone">
+        <h2 class="audit-cat-header">Can AI find and understand this site?</h2>
+        <div id="audit-cat-discover" class="audit-checks"></div>
+
+        <h2 class="audit-cat-header">Does this business capture leads like it's 2026?</h2>
+        <div id="audit-cat-capture" class="audit-checks"></div>
+
+        <div class="audit-narrative">
+          <h2 class="audit-narrative-h">Your AI readiness plan</h2>
+          <div id="audit-narrative-body"></div>
+        </div>
+      </div>
+
+      <p class="audit-share">
+        <span>Share this report:</span>
+        <input type="text" id="audit-share-url" readonly>
+        <button type="button" id="audit-share-copy" class="audit-btn audit-btn-ghost">Copy</button>
+      </p>
+    </div>
+
+    <div id="audit-error" class="audit-error" hidden>
+      <p id="audit-error-msg">Something went wrong. Try again, or drop your URL in the contact form and we'll run it manually.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="audit-explainer">
+  <div class="audit-container">
+    <h2 class="audit-section-h">What we check</h2>
+    <p class="audit-section-sub">Twelve points across two categories. Pass, warn, or fail — with the points that moved the number.</p>
+
+    <div class="audit-grid">
+      <div class="audit-card">
+        <p class="audit-card-label">AI discoverability</p>
+        <ul class="audit-card-list">
+          <li>Schema.org / JSON-LD structured data</li>
+          <li>llms.txt file for AI agents</li>
+          <li>AI crawler access (GPTBot / ClaudeBot)</li>
+          <li>Sitemap.xml present and fresh</li>
+          <li>Meta description and Open Graph tags</li>
+          <li>Core Web Vitals / mobile speed</li>
+          <li>Clean H1 / H2 semantic hierarchy</li>
+        </ul>
+      </div>
+      <div class="audit-card">
+        <p class="audit-card-label">Lead capture stack</p>
+        <ul class="audit-card-list">
+          <li>AI phone agent detected</li>
+          <li>Chat widget on site</li>
+          <li>Real-time contact form alerts</li>
+          <li>Online booking or scheduler</li>
+          <li>Phone, email, hours findable under 3 seconds</li>
+          <li>Content updated in the last 90 days</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="audit-explainer audit-explainer-alt">
+  <div class="audit-container">
+    <h2 class="audit-section-h">Why this matters</h2>
+    <p class="audit-section-body">
+      Google, Bing, ChatGPT, Claude, Perplexity, and every AI agent your prospects use are all reading your website differently than they did five years ago. They are looking for structured data, clear content hierarchy, and signals that you can actually respond to a lead when one shows up. A site that does not have these things gets skipped, deprioritized, or just plain missed. An AI Readiness Audit tells you exactly where you stand — in one number, on one page, in one minute — so you know what to fix first.
+    </p>
+  </div>
+</section>
+
+<section class="audit-faq">
+  <div class="audit-container">
+    <h2 class="audit-section-h">Questions</h2>
+    <details class="audit-faq-item">
+      <summary>Is this actually free?</summary>
+      <p>Yes. The score is instant and free. Unlocking the full scorecard, the custom plan, and the downloadable PDF requires a name, email, and business name so we can send the report and follow up personally. No credit card, no trial, no upsell.</p>
+    </details>
+    <details class="audit-faq-item">
+      <summary>How accurate is the score?</summary>
+      <p>The checks are deterministic — either the file exists or it does not, either the schema validates or it does not. The scoring scale is calibrated to be honest, which means most small business websites land between 35 and 55 the first time. That is not us being harsh — that is what the modern AI era looks like for sites built before 2023. It also means there is real, measurable room to improve.</p>
+    </details>
+    <details class="audit-faq-item">
+      <summary>Who runs this?</summary>
+      <p>Tom Bowman Jr. at Bowman Web Services LLC, Daytona Beach. Building websites since 2011. BWS builds AI-first websites for local service businesses and resorts. The audit is our way of meeting you where you are.</p>
+    </details>
+    <details class="audit-faq-item">
+      <summary>Does running the audit share my data with anyone?</summary>
+      <p>We only fetch your public homepage — the same page any visitor or Google crawler can see. If you unlock the full report, your contact info stays with BWS — we do not sell, share, or spam lists.</p>
+    </details>
+  </div>
+</section>
+
+<link rel="stylesheet" href="{{ "/css/ai-audit.css" | relURL }}">
+<script src="{{ "/js/ai-audit.js" | relURL }}" defer></script>
+{{ end }}

@@ -1,0 +1,139 @@
+{{ define "main" }}
+<section class="aud-hero">
+  <div class="aud-container">
+    <p class="aud-eyebrow">Bowman Web Services · AI Front-Desk Audit · $149</p>
+    <h1 class="aud-h1">Your audit starts with your numbers.</h1>
+    <p class="aud-sub">You paid for a written audit of your front desk: where an AI receptionist saves you hours, the ROI in dollars, and the exact setup we would install. This intake is how we build it — from your call load, your prices, and your real example calls. No sales call, no recordings accessed, nothing invented.</p>
+    <div class="aud-steps">
+      <div class="aud-step"><p class="aud-step-n">1</p><p class="aud-step-t">Fill in this intake — about 15 minutes, estimates are fine.</p></div>
+      <div class="aud-step"><p class="aud-step-n">2</p><p class="aud-step-t">Your draft is generated and scored against your own answers by an automated quality gate.</p></div>
+      <div class="aud-step"><p class="aud-step-n">3</p><p class="aud-step-t">A human approves the report, then it lands in your inbox — with your $149 credited toward setup for 30 days.</p></div>
+    </div>
+    <p class="aud-hero-note">Haven&rsquo;t checked out yet? The audit is $149, credited in full toward the $499 setup if you start within 30 days: <a class="aud-hero-link" href="https://square.link/u/9ZBqNnDp" target="_blank" rel="noopener">Get the AI Front-Desk Audit</a>. Already paid? Fill in the form below.</p>
+  </div>
+</section>
+
+<section class="aud-main">
+  <div class="aud-container">
+    <div class="aud-prose">
+    {{ .Content }}
+    </div>
+
+    <form id="audit-form" class="aud-form" autocomplete="on" novalidate>
+      <fieldset class="aud-fs">
+        <legend>A · Your business</legend>
+        <div class="aud-grid2">
+          <div class="aud-field"><label for="contact_name">Your name</label><input type="text" id="contact_name" required></div>
+          <div class="aud-field"><label for="contact_email">Email for the finished audit</label><input type="email" id="contact_email" required></div>
+        </div>
+        <div class="aud-grid2">
+          <div class="aud-field"><label for="business_name">Business name</label><input type="text" id="business_name" required></div>
+          <div class="aud-field"><label for="trade">Type of business / trade</label><input type="text" id="trade" placeholder="Plumbing, HVAC, salon, law office…" required></div>
+        </div>
+        <div class="aud-grid2">
+          <div class="aud-field"><label for="service_area">Service area</label><input type="text" id="service_area" placeholder="Daytona Beach + 20 miles"></div>
+          <div class="aud-field"><label for="address">Business address</label><input type="text" id="address"></div>
+        </div>
+        <div class="aud-field">
+          <label>Your hours, day by day <span class="aud-opt">(leave closed days blank)</span></label>
+          <div class="aud-hours">
+            <div class="aud-hour"><span>Mon</span><input type="text" id="h_mon" placeholder="8–5"></div>
+            <div class="aud-hour"><span>Tue</span><input type="text" id="h_tue" placeholder="8–5"></div>
+            <div class="aud-hour"><span>Wed</span><input type="text" id="h_wed" placeholder="8–5"></div>
+            <div class="aud-hour"><span>Thu</span><input type="text" id="h_thu" placeholder="8–5"></div>
+            <div class="aud-hour"><span>Fri</span><input type="text" id="h_fri" placeholder="8–5"></div>
+            <div class="aud-hour"><span>Sat</span><input type="text" id="h_sat" placeholder="9–1"></div>
+            <div class="aud-hour"><span>Sun</span><input type="text" id="h_sun" placeholder="Closed"></div>
+          </div>
+        </div>
+        <div class="aud-grid3">
+          <div class="aud-field"><label for="team_size">Team size</label><input type="number" id="team_size" min="1" step="1" placeholder="4"></div>
+          <div class="aud-field"><label for="who_answers">Who answers the phone today?</label><input type="text" id="who_answers" placeholder="Me, an office manager, voicemail…"></div>
+          <div class="aud-field"><label for="phone_setup">Current phone setup</label><input type="text" id="phone_setup" placeholder="Carrier, call forwarding, answering service…"></div>
+        </div>
+        <div class="aud-grid2">
+          <div class="aud-field"><label for="website_url">Website</label><input type="text" id="website_url" placeholder="yourbusiness.com"></div>
+          <div class="aud-field"><label for="order_ref">Square order number <span class="aud-opt">(from your receipt, if handy)</span></label><input type="text" id="order_ref"></div>
+        </div>
+        <div class="aud-grid2">
+          <div class="aud-field"><label for="booking_tool">Booking / scheduling tool</label><input type="text" id="booking_tool" placeholder="Calendly, Square Appointments, Jobber, none…"></div>
+          <div class="aud-field"><label for="booking_link">Booking link</label><input type="text" id="booking_link" placeholder="https://…"></div>
+        </div>
+        <div class="aud-field"><label for="services_prices">Your services + prices <span class="aud-opt">(one per line — the audit may only quote what you list here)</span></label><textarea id="services_prices" rows="5" placeholder="Drain clearing — $149&#10;Water heater install — from $1,200&#10;Leak detection — $99"></textarea></div>
+        <div class="aud-field">
+          <label>Languages your callers need</label>
+          <div class="aud-checks">
+            <label class="aud-check"><input type="checkbox" id="lang_en" checked> English</label>
+            <label class="aud-check"><input type="checkbox" id="lang_es"> Spanish</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="aud-fs">
+        <legend>B · The load — your phone, in numbers</legend>
+        <p class="aud-fs-note">Baselines first: the ROI in your report is computed from these answers and nothing else. Estimates are fine — say so in the notes if they are rough.</p>
+        <div class="aud-grid3">
+          <div class="aud-field"><label for="calls_per_day">Calls per day (est.)</label><input type="number" id="calls_per_day" min="0" step="1" placeholder="25" required></div>
+          <div class="aud-field"><label for="missed_pct">% that go to voicemail / missed</label><input type="number" id="missed_pct" min="0" max="100" step="1" placeholder="30" required></div>
+          <div class="aud-field"><label for="after_hours_per_week">After-hours calls per week</label><input type="number" id="after_hours_per_week" min="0" step="1" placeholder="10"></div>
+        </div>
+        <div class="aud-field"><label for="top_reasons">Top 5 reasons people call <span class="aud-opt">(one per line)</span></label><textarea id="top_reasons" rows="5" placeholder="Are you open?&#10;How much is…?&#10;Can someone come today?"></textarea></div>
+        <div class="aud-grid3">
+          <div class="aud-field"><label for="minutes_per_day_admin">Minutes/day on phone + follow-up admin</label><input type="number" id="minutes_per_day_admin" min="0" step="1" placeholder="45"></div>
+          <div class="aud-field"><label for="total_hours_wk">Total phone/admin hours per week (est.)</label><input type="number" id="total_hours_wk" min="0" step="0.5" placeholder="12"></div>
+          <div class="aud-field"><label for="hourly_rate">Blended hourly rate of whoever does it ($)</label><input type="number" id="hourly_rate" min="1" step="1" placeholder="28" required></div>
+        </div>
+        <div class="aud-grid2">
+          <div class="aud-field"><label for="texts_dms_per_day">Texts / DMs per day</label><input type="number" id="texts_dms_per_day" min="0" step="1" placeholder="8"></div>
+          <div class="aud-field"><label for="when_missed">What happens today when a call is missed?</label><input type="text" id="when_missed" placeholder="They call the next business on Google…"></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="aud-fs">
+        <legend>C · Real calls, in your words</legend>
+        <p class="aud-fs-note">Five to ten things callers actually ask — and how you&rsquo;d ideally want each one handled. This is the most important section on the form: your report maps an AI receptionist onto these exact calls, and the finished system gets measured against them.</p>
+        <div class="aud-examples">
+          <p class="aud-examples-h">Worked examples</p>
+          <p><strong>Callers ask:</strong> &ldquo;What time do you close today?&rdquo; &nbsp;<strong>Ideal handling:</strong> &ldquo;Answer with today&rsquo;s hours from our schedule, offer to book or take a message if we&rsquo;re about to close.&rdquo;</p>
+          <p><strong>Callers ask:</strong> &ldquo;How much is drain clearing?&rdquo; &nbsp;<strong>Ideal handling:</strong> &ldquo;Quote the flat $149 from our price list, then ask for their name and callback number.&rdquo;</p>
+          <p><strong>Callers ask:</strong> &ldquo;My water heater is leaking everywhere.&rdquo; &nbsp;<strong>Ideal handling:</strong> &ldquo;Treat as urgent — get name, address, and callback number first, flag it as a priority callback immediately.&rdquo;</p>
+        </div>
+        <div id="pairs"></div>
+        <p class="aud-pair-actions"><button type="button" id="add-pair" class="aud-btn-ghost">+ Add another call</button> <span class="aud-opt" id="pair-count"></span></p>
+      </fieldset>
+
+      <fieldset class="aud-fs">
+        <legend>D · Guardrails</legend>
+        <div class="aud-field"><label for="never_promises">Things your business NEVER promises</label><textarea id="never_promises" rows="3" placeholder="No same-day guarantees, no quotes on unseen jobs…"></textarea></div>
+        <div class="aud-field"><label for="off_limits">Topics the agent must not touch</label><textarea id="off_limits" rows="3" placeholder="Medical/legal questions, pricing disputes…"></textarea></div>
+        <div class="aud-field"><label for="emergency_definition">What counts as an emergency in your trade?</label><textarea id="emergency_definition" rows="3" placeholder="Burst pipe or active flooding = emergency, priority callback."></textarea></div>
+        <div class="aud-grid2">
+          <div class="aud-field"><label for="alert_channel">Where should lead alerts go?</label>
+            <select id="alert_channel"><option value="email">Email</option><option value="telegram">Telegram</option><option value="both">Both</option></select></div>
+          <div class="aud-field"><label for="alert_destination">Alert email / Telegram handle</label><input type="text" id="alert_destination"></div>
+        </div>
+        <label class="aud-consent"><input type="checkbox" id="consent" required> I understand this audit is generated with AI assistance from my answers on this form, is checked by an automated quality gate and approved by a human before delivery, and that Bowman Web Services does not access my call recordings.</label>
+      </fieldset>
+
+      <button type="submit" id="audit-btn" class="aud-btn">Send my intake — build my audit</button>
+      <p id="audit-status" class="aud-status" role="status"></p>
+      <p class="aud-micro">Your answers go only into your audit. If this form can&rsquo;t reach us, email <a href="mailto:contact@bowmanwebservices.com">contact@bowmanwebservices.com</a> and we&rsquo;ll take it from there.</p>
+    </form>
+  </div>
+</section>
+
+<section class="aud-after">
+  <div class="aud-container">
+    <h2 class="aud-section-h aud-on-dark">What happens to your answers</h2>
+    <p class="aud-on-dark-sub">The draft report is assembled from this intake and the audit template, then scored: every finding must trace to your answers, every dollar must recompute from your numbers, every service named must be one you listed. A draft that fails gets regenerated — twice at most — and if it still fails, a human looks at it before anything reaches you. A generic report never ships.</p>
+    <p class="aud-on-dark-sub">Delivery is by email from Bowman Web Services with the full ladder and your $149 credit stated. Prefer to talk first? A human answers at (386) 384-8445.</p>
+    <p class="aud-fix-actions">
+      <a class="aud-btn aud-btn-inline" href="/ai-receptionist/">See the AI Receptionist it feeds into</a>
+      <a class="aud-after-link" href="https://square.link/u/9ZBqNnDp" target="_blank" rel="noopener">The audit — $149, credited toward setup</a>
+    </p>
+  </div>
+</section>
+
+<link rel="stylesheet" href="{{ "/css/front-desk-audit.css" | relURL }}">
+<script src="{{ "/js/front-desk-audit.js" | relURL }}" defer></script>
+{{ end }}

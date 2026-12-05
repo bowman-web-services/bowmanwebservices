@@ -1,0 +1,160 @@
+{{/*
+  bws-analytics-events.html
+  Fires GA4 / GTM events for the conversion actions Tom actually cares about.
+  Pushes to window.dataLayer (consumed by GTM-TNBL4QW) and ALSO calls
+  gtag() if it exists, so events arrive in GA4 either way.
+
+  Events emitted:
+    tel_click           - any <a href="tel:..."> click
+    email_click         - any <a href="mailto:..."> click
+    audit_start         - #audit-form submit (URL entered, score in flight)
+    audit_lead_submit   - #audit-gate-form submit (name/email/business captured)
+    audit_share_copy    - #audit-share-copy click (user shared their report)
+    form_submit         - any other <form> submit (generic fallback)
+    outbound_click      - <a> to external domain (excluding sub-properties / utility)
+    cta_click           - .btn-cta / .audit-btn / [data-cta] click (hero & inline CTAs)
+    scroll_75           - user scrolled past 75% of the page (engagement signal)
+
+  Mark these as Key Events in GA4:
+    Admin -> Events -> toggle "Mark as key event" on
+      tel_click, audit_start, audit_lead_submit, audit_share_copy, form_submit
+
+  This file is project-side. Do not move it under themes/bws-theme/ — it
+  must override on a per-project basis without touching the theme.
+*/}}
+<script>
+(function(){
+  // -------------------------------------------------------------------------
+  // bws_track : single emit point. Pushes to dataLayer AND gtag if present.
+  // -------------------------------------------------------------------------
+  window.dataLayer = window.dataLayer || [];
+  function bws_track(name, params){
+    try {
+      var p = Object.assign({event: name, send_to: 'default'}, params || {});
+      window.dataLayer.push(p);
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, params || {});
+      }
+    } catch(e){ /* never break the page over analytics */ }
+  }
+  window.bws_track = bws_track;
+
+  // -------------------------------------------------------------------------
+  // Helpers
+  // -------------------------------------------------------------------------
+  var HOST = (location && location.hostname) || '';
+  var INTERNAL_HOSTS = [HOST, 'bowmanwebservices.com', 'www.bowmanwebservices.com'];
+  function isInternal(url){
+    try {
+      var u = new URL(url, location.href);
+      return INTERNAL_HOSTS.indexOf(u.hostname) !== -1;
+    } catch(e){ return true; }
+  }
+  function txt(el, max){
+    var t = (el && (el.getAttribute('aria-label') || el.innerText || el.textContent) || '').trim();
+    return t.slice(0, max || 80);
+  }
+
+  // -------------------------------------------------------------------------
+  // tel: + mailto: clicks (delegated)
+  // -------------------------------------------------------------------------
+  document.addEventListener('click', function(ev){
+    var a = ev.target && ev.target.closest && ev.target.closest('a');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+
+    if (href.indexOf('tel:') === 0) {
+      bws_track('tel_click', {
+        phone_number: href.replace('tel:','').trim(),
+        link_text: txt(a, 50),
+        link_location: a.closest('header') ? 'header'
+                     : a.closest('footer') ? 'footer'
+                     : 'body'
+      });
+      return;
+    }
+    if (href.indexOf('mailto:') === 0) {
+      bws_track('email_click', {
+        email_address: href.replace('mailto:','').split('?')[0].trim(),
+        link_text: txt(a, 50)
+      });
+      return;
+    }
+
+    // outbound link tracking
+    if (/^https?:\/\//i.test(href) && !isInternal(href)) {
+      bws_track('outbound_click', {
+        outbound_url: href,
+        link_text: txt(a, 80),
+        link_domain: (function(){ try { return new URL(href).hostname; } catch(e){ return ''; } })()
+      });
+    }
+
+    // CTA tracking (specific classes / data attribute)
+    if (a.matches && (a.matches('.btn-cta, .audit-btn, [data-cta]') || a.classList.contains('cta'))) {
+      bws_track('cta_click', {
+        cta_text: txt(a, 80),
+        cta_href: href,
+        cta_id: a.id || ''
+      });
+    }
+  }, {passive: true});
+
+  // -------------------------------------------------------------------------
+  // Form submits — specific hooks first, then generic
+  // -------------------------------------------------------------------------
+  document.addEventListener('submit', function(ev){
+    var f = ev.target;
+    if (!f || f.tagName !== 'FORM') return;
+    var id = f.id || '';
+    var url = (f.querySelector('#audit-url') && f.querySelector('#audit-url').value) || '';
+
+    if (id === 'audit-form') {
+      bws_track('audit_start', { audited_url: url.slice(0,200) });
+      return;
+    }
+    if (id === 'audit-gate-form') {
+      var rid = (f.querySelector('#gate-report-id') && f.querySelector('#gate-report-id').value) || '';
+      bws_track('audit_lead_submit', {
+        report_id: rid,
+        has_phone: !!(f.querySelector('#gate-phone') && f.querySelector('#gate-phone').value)
+      });
+      return;
+    }
+
+    // Generic catch-all for any other forms (contact form, newsletter, etc.)
+    bws_track('form_submit', {
+      form_id: id,
+      form_action: f.getAttribute('action') || '',
+      form_location: location.pathname
+    });
+  }, {passive: true});
+
+  // -------------------------------------------------------------------------
+  // Audit-specific extras
+  // -------------------------------------------------------------------------
+  document.addEventListener('click', function(ev){
+    var b = ev.target && ev.target.closest && ev.target.closest('#audit-share-copy');
+    if (!b) return;
+    bws_track('audit_share_copy', {});
+  }, {passive: true});
+
+  // -------------------------------------------------------------------------
+  // 75% scroll engagement signal (one-shot per page load)
+  // -------------------------------------------------------------------------
+  var scrolled75 = false;
+  function onScroll(){
+    if (scrolled75) return;
+    var doc = document.documentElement;
+    var scrollTop = (window.pageYOffset || doc.scrollTop || 0);
+    var height = (doc.scrollHeight || document.body.scrollHeight) - (window.innerHeight || doc.clientHeight);
+    if (height <= 0) return;
+    if ((scrollTop / height) >= 0.75) {
+      scrolled75 = true;
+      bws_track('scroll_75', { page_path: location.pathname });
+      window.removeEventListener('scroll', onScroll);
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive: true});
+})();
+</script>

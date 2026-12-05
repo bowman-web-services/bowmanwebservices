@@ -1,0 +1,7 @@
+{
+  "playlists": [
+    {"topic": "small business website SEO tips 2025", "output": "data/playlists/seo-tips.json", "max_results": 20, "min_views": 10000},
+    {"topic": "local business digital marketing strategy", "output": "data/playlists/local-marketing.json", "max_results": 20, "min_views": 5000},
+    {"topic": "Hugo static site tutorial", "output": "data/playlists/hugo-tutorial.json", "max_results": 15, "min_views": 3000}
+  ]
+}

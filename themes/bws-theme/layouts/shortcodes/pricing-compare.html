@@ -1,0 +1,486 @@
+{{/*
+  Pricing Headline — the big comparison chart at the top of /pricing/
+  Renders Clean Slate + Lead Machine + Resort as a three-column family view,
+  each family with its tier breakdown.
+  Data source: site.Data.pricing.packages
+
+  v2 (2026-04-25): Tinted band backdrop so white cards pop. Card shadows.
+  Popular tier row highlight (amber tint + amber left rule). Pop-badge ribbon.
+  Fixed tier-name left-align (overrides nuclear centering). Term text bumped
+  to 0.85rem / --text-mid / 500 weight for legibility.
+*/}}
+
+{{ $p := site.Data.pricing }}
+
+<style>
+.price-hero {
+  background: linear-gradient(180deg, var(--slate) 0%, #1e293b 100%);
+  color: var(--white);
+  padding: 3rem 0 2rem;
+  margin: 0 -1rem 0;
+  border-radius: 12px 12px 0 0;
+  text-align: center;
+}
+.price-hero-inner { max-width: 1000px; margin: 0 auto; padding: 0 1.5rem; }
+
+/* ============ FIX (2026-04-25 PM): "The Packages" text was invisible ============
+   .page-content h2 from the global stylesheet has a light-blue band
+   (background:var(--blue-light) + border-left + padding + border-radius).
+   Inside .price-hero's dark-navy box, that light-blue band rendered as a
+   washed-out rectangle ON TOP of the dark navy, with white text on top of
+   light-blue → near-invisible. We must explicitly null EVERY inherited
+   property here, not just color/font-size. Same prevention applied to <p>. */
+.price-hero h2 {
+  color: var(--white);
+  font-size: 2.1rem;
+  font-weight: 400;
+  font-family: var(--font-heading);
+  margin: 0 0 0.4rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  letter-spacing: -0.01em;
+}
+.price-hero p {
+  color: rgba(255,255,255,0.92);
+  font-size: 1.05rem;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.55;
+}
+
+/* ======== TINTED BACKDROP BAND ========
+   Pulls the package cards visually off the page background.
+   Sits flush under the dark hero, holds the 3 family cards + footnote. */
+.pkg-band {
+  background: var(--light-gray);
+  border: 1px solid var(--border);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  padding: 2rem 1.25rem 1.75rem;
+  margin: 0 -1rem 2rem;
+}
+
+.pkg-families { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin: 0; }
+@media (min-width: 900px) {
+  .pkg-families { grid-template-columns: 1fr 1fr 1fr; gap: 1.25rem; }
+}
+
+.pkg-family {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--blue);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.pkg-family:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.pkg-family:nth-child(2) { border-top-color: var(--amber); }
+.pkg-family:nth-child(3) { border-top-color: var(--green); }
+
+.pkg-family-head { border-bottom: 2px solid var(--border-light); padding-bottom: 0.9rem; margin-bottom: 1rem; text-align: center; }
+.pkg-family-head h3 { font-size: 1.5rem; margin: 0 0 0.35rem; color: var(--slate); }
+.pkg-family-head .tagline { color: var(--text-mid); font-size: 0.92rem; font-style: italic; margin: 0; line-height: 1.45; }
+
+.pkg-tier-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem 0.75rem;
+  padding: 0.75rem 0.6rem;
+  border-bottom: 1px solid var(--border-light);
+  align-items: center;
+  border-radius: 6px;
+  margin: 0 -0.4rem;
+  transition: background var(--transition);
+}
+.pkg-tier-row:last-of-type { border-bottom: 0; }
+
+/* The flagship tier in each family — amber tint + bold amber rule */
+.pkg-tier-row.is-popular {
+  background: linear-gradient(90deg, rgba(245,158,11,0.10) 0%, rgba(245,158,11,0.02) 100%);
+  border-left: 3px solid var(--amber);
+  padding-left: 0.75rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.pkg-tier-name {
+  font-weight: 700;
+  color: var(--slate);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  text-align: left !important;  /* override nuclear centering */
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.pkg-tier-name .pop-badge {
+  display: inline-block;
+  background: var(--amber);
+  color: var(--slate);
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 4px;
+  vertical-align: middle;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 4px rgba(245,158,11,0.35);
+}
+.pkg-tier-price {
+  text-align: right !important;  /* override nuclear centering */
+  font-size: 0.93rem;
+  color: var(--text-mid);
+  line-height: 1.45;
+  font-family: var(--font-body);
+}
+.pkg-tier-price strong { color: var(--slate); font-weight: 700; }
+
+/* Term line (12-mo min · $X ad cap) — was 0.78rem text-light, now readable */
+.pkg-tier-term {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-mid);
+  font-weight: 500;
+  margin-top: 3px;
+}
+
+.pkg-family-cta { margin-top: auto; padding-top: 1.25rem; }
+.pkg-family-cta a {
+  display: block;
+  text-align: center;
+  background: var(--amber);
+  color: var(--slate);
+  font-weight: 700;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: all var(--transition);
+}
+.pkg-family-cta a:hover { background: var(--amber-hover); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(245,158,11,0.3); }
+.pkg-family-cta a.outline { background: transparent; color: var(--slate); border: 2px solid var(--slate); }
+.pkg-family-cta a.outline:hover { background: var(--slate); color: var(--white); }
+
+.pkg-family-note {
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  margin-top: 0.75rem;
+  text-align: center;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+.price-footnote {
+  margin: 1.5rem 0 0;
+  padding: 1.1rem 1.25rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--blue);
+  border-radius: 6px;
+  font-size: 0.93rem;
+  color: var(--text);
+  line-height: 1.6;
+  text-align: left;
+  box-shadow: var(--shadow-sm);
+}
+.price-footnote strong { color: var(--slate); }
+
+/* ============ PAGE-SCOPED: section rhythm + h3 inheritance cleanup ============
+   This shortcode renders first on /pricing/, so any rules added here cascade
+   to the rest of the page. We use this to:
+     1) Replace the global .page-content h2 light-blue band with a centered,
+        editorial section header for the in-between markdown headings.
+     2) Style the <hr> dividers as decorative section breaks.
+     3) Center the intro paragraphs.
+     4) Strip h3 inheritance noise from .pkg-family-head, .prem-card,
+        and .pm-block-head children.
+
+   ".page-content > h2" only matches DIRECT children of .page-content, which
+   means it targets exactly: Long Game / Premium Engagements / À La Carte /
+   How to Buy. It does NOT match "The Packages" h2 (which lives deep inside
+   .price-hero). */
+
+.page-content > h2 {
+  background: transparent;
+  border: 0;
+  padding: 0 0 1rem;
+  margin: 4rem auto 1.75rem;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--slate);
+  font-family: var(--font-heading);
+  position: relative;
+}
+.page-content > h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--blue) 0%, var(--amber) 100%);
+  margin: 0.85rem auto 0;
+  border-radius: 2px;
+}
+
+/* Decorative section dividers — replace flat 1px gray hairline with a
+   gradient line broken by a centered amber diamond. Adds real visual
+   rhythm between sections without restructuring markdown. */
+.page-content > hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--border) 50%, transparent 100%);
+  margin: 4.5rem auto;
+  max-width: 320px;
+  overflow: visible;
+  position: relative;
+}
+.page-content > hr::before {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--white);
+  padding: 0 1rem;
+  color: var(--amber);
+  font-size: 0.95rem;
+  letter-spacing: 0.4em;
+  text-indent: 0.4em;
+}
+
+/* Center the two intro paragraphs above the package band — they currently
+   sit flush left on a wide page. */
+.page-content > p:first-of-type,
+.page-content > p:nth-of-type(2) {
+  text-align: center;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-mid);
+}
+
+/* Tinted band wrapper for the prose-only sections (Long Game, How to Buy)
+   so they don't read as flat white between the gray pkg-band and the gray
+   pm-section. We can't wrap markdown easily, but we CAN use ::before/::after
+   on the h2 to create a soft band. Subtle slate tint behind body text. */
+
+/* H3 inheritance cleanup — same shape as the H2 bug. The global
+   .page-content h3 sets padding-bottom + border-bottom that leaks into
+   .pkg-family-head h3 / .prem-card h3 / .pm-block-head h3. */
+.pkg-family-head h3,
+.prem-card h3,
+.pm-block-head h3 {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.pkg-family-head h3 { margin: 0 0 0.35rem; }
+.pm-block-head h3 { margin: 0; }
+
+/* "How to Buy" — center the call/email/CTA paragraphs so the page closes
+   strong instead of reading as a left-aligned afterthought. */
+.page-content > h2#how-to-buy ~ p {
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.page-content > h2#how-to-buy ~ p strong { display: inline-block; margin-right: 0.4rem; }
+
+/* The two final card-grid CTA cards (Clean Slate / Lead Machine) — keep
+   them but tighten margin so they hug the "How to Buy" close-out. */
+.page-content > .card-grid { margin-top: 3rem !important; }
+
+@media (max-width: 768px) {
+  .price-hero { padding: 2.25rem 0 1.5rem; }
+  .price-hero h2 { font-size: 1.65rem; }
+  .price-hero p { font-size: 0.98rem; }
+  .page-content > h2 { font-size: 1.55rem; margin: 3rem auto 1.25rem; }
+  .page-content > hr { margin: 3rem auto; }
+}
+</style>
+
+<div class="price-hero">
+  <div class="price-hero-inner">
+    <h2>The Packages</h2>
+    <p>Pick the family that fits where your business is right now. Upgrade anytime.</p>
+  </div>
+</div>
+
+<div class="pkg-band">
+
+<div class="pkg-families">
+
+  {{/* ---------- CLEAN SLATE ---------- */}}
+  {{ with $p.packages.clean_slate }}
+  <div class="pkg-family">
+    <div class="pkg-family-head">
+      <h3>{{ .name }}</h3>
+      <p class="tagline">{{ .tagline }}</p>
+    </div>
+    {{ range .tiers }}
+    <div class="pkg-tier-row{{ if .most_popular }} is-popular{{ end }}">
+      <div class="pkg-tier-name">{{ .name }}{{ if .most_popular }}<span class="pop-badge">Popular</span>{{ end }}</div>
+      <div class="pkg-tier-price">
+        <strong>${{ lang.FormatNumber 0 .setup }}</strong> setup<br>
+        <strong>${{ lang.FormatNumber 0 .monthly }}/mo</strong>
+        <span class="pkg-tier-term">{{ .term_months }}-mo min</span>
+      </div>
+    </div>
+    {{ end }}
+    <div class="pkg-family-cta">
+      <a href="{{ .hub_url }}">See Clean Slate Details →</a>
+    </div>
+  </div>
+  {{ end }}
+
+  {{/* ---------- LEAD MACHINE ---------- */}}
+  {{ with $p.packages.lead_machine }}
+  <div class="pkg-family">
+    <div class="pkg-family-head">
+      <h3>{{ .name }}</h3>
+      <p class="tagline">{{ .tagline }}</p>
+    </div>
+    {{ range .tiers }}
+    <div class="pkg-tier-row{{ if .most_popular }} is-popular{{ end }}">
+      <div class="pkg-tier-name">{{ .name }}{{ if .most_popular }}<span class="pop-badge">Popular</span>{{ end }}</div>
+      <div class="pkg-tier-price">
+        {{ if .setup_label }}<strong>{{ .setup_label }}</strong><br>{{ else }}<strong>${{ lang.FormatNumber 0 .setup }}</strong> setup<br>{{ end }}
+        {{ if .monthly_label }}<strong>{{ .monthly_label }}</strong>{{ else }}<strong>${{ lang.FormatNumber 0 .monthly }}/mo</strong>{{ end }}
+        <span class="pkg-tier-term">{{ .term_months }}-mo min{{ if .ad_spend_cap }} · ${{ lang.FormatNumber 0 .ad_spend_cap }} ad cap{{ end }}</span>
+      </div>
+    </div>
+    {{ end }}
+    <div class="pkg-family-cta">
+      <a href="{{ .hub_url }}">See Lead Machine Details →</a>
+    </div>
+  </div>
+  {{ end }}
+
+  {{/* ---------- RESORT ---------- */}}
+  {{ with $p.packages.resort }}
+  <div class="pkg-family">
+    <div class="pkg-family-head">
+      <h3>{{ .name }}</h3>
+      <p class="tagline">{{ .tagline }}</p>
+    </div>
+    {{ range .tiers }}
+    <div class="pkg-tier-row">
+      <div class="pkg-tier-name">{{ .name }}</div>
+      <div class="pkg-tier-price">
+        <strong>${{ lang.FormatNumber 0 .setup }}{{ if .setup_plus }}+{{ end }}</strong> setup<br>
+        <strong>${{ lang.FormatNumber 0 .monthly }}{{ if .monthly_plus }}+{{ end }}/mo</strong>
+        <span class="pkg-tier-term">{{ .term_months }}-mo min</span>
+      </div>
+    </div>
+    {{ end }}
+    <div class="pkg-family-cta">
+      <a href="{{ .hub_url }}"{{ if .external }} target="_blank" rel="noopener"{{ end }}>Visit Resort Site →</a>
+    </div>
+    <p class="pkg-family-note">Resort Revenue Engine is its own brand on a dedicated site.</p>
+  </div>
+  {{ end }}
+
+</div>
+
+<div class="price-footnote">
+  <strong>Upgrade path:</strong> {{ $p.meta.upgrade_rule }}<br>
+  <strong>About ad spend:</strong> {{ $p.meta.ad_spend_note }}<br>
+  <strong>Need something custom?</strong> See <a href="#premium-engagements">Premium Engagements</a> below for on-location buildouts and Growth Partner roles.
+</div>
+
+</div>
+
+{{/* ============================================================
+     JSON-LD: Service + OfferCatalog
+     Feeds AI search engines (ChatGPT, Perplexity, Claude, Google AI
+     Overviews) clean structured data for citation when someone asks
+     "how much does an AI agency in Daytona Beach charge."
+     One Service per package family with an OfferCatalog of tiers.
+     ============================================================ */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {{ $first := true }}
+    {{ range $key, $pkg := $p.packages }}
+      {{ if not $first }},{{ end }}{{ $first = false }}
+      {
+        "@type": "Service",
+        "@id": "https://bowmanwebservices.com/pricing/#{{ $key }}",
+        "name": "{{ $pkg.name }}",
+        "description": "{{ $pkg.tagline }} {{ $pkg.best_for }}",
+        "provider": {
+          "@type": "LocalBusiness",
+          "name": "Bowman Web Services LLC",
+          "url": "https://bowmanwebservices.com",
+          "telephone": "{{ $p.meta.phone }}",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Port Orange",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          }
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        },
+        "offers": {
+          "@type": "OfferCatalog",
+          "name": "{{ $pkg.name }} Tiers",
+          "itemListElement": [
+            {{ $tFirst := true }}
+            {{ range $pkg.tiers }}
+              {{ if not $tFirst }},{{ end }}{{ $tFirst = false }}
+              {
+                "@type": "Offer",
+                "name": "{{ $pkg.name }} — {{ .name }}",
+                "description": "{{ if .setup_label }}{{ .setup_label }}{{ else }}Setup ${{ .setup }}{{ end }}{{ if .monthly_label }}, {{ .monthly_label }}{{ else }}, ${{ .monthly }}/month{{ end }}. {{ .term_months }}-month minimum.",
+                "priceSpecification": [
+                  {{ if .setup_label }}{
+                    "@type": "UnitPriceSpecification",
+                    "price": "{{ .monthly }}",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1M",
+                    "unitText": "Monthly (starting at)"
+                  }{{ else }}{
+                    "@type": "UnitPriceSpecification",
+                    "price": "{{ .setup }}",
+                    "priceCurrency": "USD",
+                    "unitText": "Setup (one-time)"
+                  }{{ end }}{{ if and .monthly (not .monthly_label) (not .setup_label) }},
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "{{ .monthly }}",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1M",
+                    "unitText": "Monthly"
+                  }{{ end }}
+                ],
+                "eligibleDuration": {
+                  "@type": "QuantitativeValue",
+                  "minValue": {{ .term_months }},
+                  "unitCode": "MON"
+                }
+              }
+            {{ end }}
+          ]
+        }
+      }
+    {{ end }}
+  ]
+}
+</script>

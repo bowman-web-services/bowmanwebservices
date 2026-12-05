@@ -1,0 +1,14 @@
+{
+  "workflow_id": "hIeHZHma7LrkvN4s",
+  "name": "Daytona Handy",
+  "active": true,
+  "server": "https://n8n.srv1232181.hstgr.cloud",
+  "webhook_production": "/webhook/270c3110-9c09-41d9-beca-9a983b568578",
+  "airtable_base": "appqEwHXp5kez3TbC",
+  "airtable_table": "tblWWZdLBWjznkE0r",
+  "telegram_chat_id": "8029817347",
+  "sms_from": "+18558048381",
+  "sms_to": "+17204981989",
+  "flow": "Webhook POST -> Telnyx Conversation Fetch -> Telegram Notification -> Airtable Create Record -> Telnyx SMS -> Respond",
+  "backup_date": "2026-03-12"
+}

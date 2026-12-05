@@ -1,0 +1,42 @@
+{{ define "main" }}
+{{/* Determine hero style */}}
+{{ $heroClass := "page-hero" }}
+{{ if or (eq .RelPermalink "/privacy/") (eq .RelPermalink "/terms/") }}
+    {{ $heroClass = "page-hero hero-minimal" }}
+{{ end }}
+
+<div class="{{ $heroClass }}">
+    <div class="container">
+        <h1 class="page-hero-title">{{ .Title }}</h1>
+        {{ with .Params.hero_subtitle }}
+        <p class="page-hero-subtitle">{{ . }}</p>
+        {{ end }}
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        {{/* If there's content, render it centered */}}
+        {{ if .Content }}
+        <div class="page-content">
+            {{ .Content }}
+        </div>
+        {{ end }}
+
+        {{/* If there are child pages and this isn't a special section, show cards */}}
+        {{/* "pricing" excluded 2026-04-26: child pages are wired into the page */}}
+        {{/* via shortcodes; auto-listing produced duplicate orphan cards. */}}
+        {{ if and .Pages (not (eq .Section "services")) (not (eq .Section "case-studies")) (not (eq .Section "pricing")) }}
+        <div class="card-grid" style="margin-top: 2rem;">
+            {{ range .Pages }}
+            <div class="card">
+                <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
+                {{ with .Description }}<p>{{ . }}</p>{{ end }}
+                <a href="{{ .Permalink }}">Learn more &rarr;</a>
+            </div>
+            {{ end }}
+        </div>
+        {{ end }}
+    </div>
+</section>
+{{ end }}

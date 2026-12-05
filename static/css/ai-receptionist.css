@@ -1,0 +1,448 @@
+/* ==========================================================================
+   AI Receptionist — BWS styles. Sibling of ai-audit.css (same design system:
+   Deep Slate / Electric Blue / Amber, DM Serif Display + DM Sans).
+   ========================================================================== */
+
+:root {
+  --rcpt-slate: #0B1F3A;
+  --rcpt-slate-2: #14304F;
+  --rcpt-blue: #0EA5E9;
+  --rcpt-blue-ink: #0369A1;
+  --rcpt-amber: #F59E0B;
+  --rcpt-amber-ink: #B45309;
+  --rcpt-ink: #0F172A;
+  --rcpt-body: #334155;
+  --rcpt-muted: #64748B;
+  --rcpt-line: #E2E8F0;
+  --rcpt-surface: #F8FAFC;
+  --rcpt-white: #FFFFFF;
+  --rcpt-success: #10B981;
+  --rcpt-success-bg: #ECFDF5;
+  --rcpt-fail: #EF4444;
+  --rcpt-radius: 12px;
+  --rcpt-radius-sm: 8px;
+}
+
+.rcpt-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ----- Hero ------------------------------------------------------------ */
+.rcpt-hero {
+  background: linear-gradient(180deg, var(--rcpt-slate) 0%, var(--rcpt-slate-2) 100%);
+  color: var(--rcpt-white);
+  padding: 2.75rem 0 2.5rem;
+}
+.rcpt-eyebrow {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--rcpt-blue);
+  margin: 0 0 1rem;
+}
+.rcpt-h1 {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+  margin: 0 0 1rem;
+  color: var(--rcpt-white);
+  max-width: 900px;
+}
+.rcpt-sub {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin: 0 0 1.5rem;
+  color: rgba(255,255,255,0.85);
+  max-width: 680px;
+}
+.rcpt-sub strong { color: var(--rcpt-white); }
+
+.rcpt-formcard {
+  width: 100%;
+  max-width: 680px;
+  background: var(--rcpt-white);
+  border-radius: var(--rcpt-radius);
+  padding: 1.5rem;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+  text-align: left;
+}
+.rcpt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.rcpt-field label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--rcpt-ink);
+  margin: 0 0 0.35rem;
+  text-align: center;
+}
+.rcpt-field input {
+  width: 100%;
+  padding: 0.9rem 1.05rem;
+  font-size: 1rem;
+  border: 2px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius-sm);
+  background: var(--rcpt-white);
+  color: var(--rcpt-ink);
+  outline: none;
+  box-sizing: border-box;
+}
+.rcpt-field input:focus {
+  border-color: var(--rcpt-blue);
+  box-shadow: 0 0 0 4px rgba(14,165,233,0.25);
+}
+.rcpt-btn {
+  display: inline-block;
+  padding: 1rem 1.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  background: var(--rcpt-amber);
+  color: var(--rcpt-ink);
+  border: none;
+  border-radius: var(--rcpt-radius-sm);
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+.rcpt-btn:hover { background: var(--rcpt-amber-ink); color: var(--rcpt-white); }
+.rcpt-btn:active { transform: scale(0.99); }
+.rcpt-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.rcpt-btn-inline { width: auto; }
+
+.rcpt-status {
+  margin: 0.9rem 0 0;
+  font-size: 0.9375rem;
+  color: var(--rcpt-body);
+  min-height: 1.2em;
+  text-align: center;
+}
+.rcpt-status.error { color: var(--rcpt-fail); font-weight: 600; }
+
+.rcpt-ringing {
+  margin-top: 1rem;
+  background: var(--rcpt-success-bg);
+  border: 1px solid var(--rcpt-success);
+  border-radius: var(--rcpt-radius-sm);
+  padding: 1.1rem 1.25rem;
+  color: var(--rcpt-body);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  text-align: center;
+}
+.rcpt-ringing-title {
+  font-weight: 700;
+  color: var(--rcpt-ink);
+  font-size: 1.05rem;
+  margin: 0 0 0.35rem;
+}
+.rcpt-microtrust {
+  margin: 1rem 0 0;
+  font-size: 0.8125rem;
+  color: var(--rcpt-muted);
+  text-align: center;
+}
+
+/* ----- Watch band (compact: text beside a small video) ------------------- */
+.rcpt-watch { padding: 2.25rem 0; background: var(--rcpt-white); }
+.rcpt-watch-row {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  width: 100%;
+  max-width: 1020px;
+}
+.rcpt-watch-text { flex: 1 1 auto; text-align: center; }
+.rcpt-watch-text p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--rcpt-body);
+  margin: 0 0 0.75rem;
+  text-align: center;
+}
+.rcpt-watch-note { font-size: 0.9375rem; }
+.rcpt-video-el {
+  flex: 0 0 400px;
+  width: 400px;
+  max-width: 100%;
+  border-radius: var(--rcpt-radius);
+  box-shadow: 0 14px 40px rgba(11,31,58,0.22);
+  background: #000;
+}
+@media (max-width: 820px) {
+  .rcpt-watch { padding: 1.75rem 0; }
+  .rcpt-watch-row { flex-direction: column; gap: 1.25rem; }
+  .rcpt-watch-text, .rcpt-watch-text p { text-align: center; }
+  .rcpt-video-el { flex: none; width: 100%; max-width: 480px; }
+}
+
+/* ----- Sections ---------------------------------------------------------- */
+.rcpt-section-h {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: var(--rcpt-ink);
+  margin: 0 0 0.75rem;
+}
+.rcpt-section-sub {
+  font-size: 1rem;
+  color: var(--rcpt-body);
+  margin: 0 0 1.5rem;
+  max-width: 640px;
+}
+.rcpt-on-dark { color: var(--rcpt-white); }
+.rcpt-on-dark-sub { color: rgba(255,255,255,0.85); }
+
+.rcpt-steps { padding: 2.5rem 0; background: var(--rcpt-white); }
+.rcpt-grid3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 980px;
+}
+.rcpt-step {
+  background: var(--rcpt-surface);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius);
+  padding: 1.25rem 1.4rem;
+  text-align: center;
+}
+.rcpt-step-num {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 2rem;
+  color: var(--rcpt-blue);
+  margin: 0 0 0.5rem;
+  line-height: 1;
+}
+.rcpt-step-h {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--rcpt-ink);
+  margin: 0 0 0.5rem;
+}
+.rcpt-step p { font-size: 0.9375rem; line-height: 1.65; color: var(--rcpt-body); margin: 0; }
+
+.rcpt-why { padding: 2.5rem 0; background: var(--rcpt-surface); }
+.rcpt-prose { max-width: 760px; text-align: center; align-items: center; }
+.rcpt-prose p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--rcpt-body);
+  margin: 0 0 1.1rem;
+  text-align: center;
+}
+.rcpt-prose p:last-child { margin-bottom: 0; }
+
+/* ----- Ladder ------------------------------------------------------------ */
+.rcpt-ladder { padding: 2.5rem 0; background: var(--rcpt-white); }
+.rcpt-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 1100px;
+  align-items: stretch;
+}
+.rcpt-card {
+  background: var(--rcpt-white);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius);
+  padding: 1.4rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+}
+.rcpt-card-featured {
+  background: linear-gradient(160deg, var(--rcpt-slate) 0%, var(--rcpt-slate-2) 100%);
+  border-color: var(--rcpt-slate);
+  color: var(--rcpt-white);
+}
+.rcpt-card-flag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--rcpt-amber);
+  margin: 0 0 0.75rem;
+}
+.rcpt-card-name {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.35rem;
+  color: var(--rcpt-ink);
+  margin: 0 0 0.5rem;
+}
+.rcpt-card-featured .rcpt-card-name { color: var(--rcpt-white); }
+.rcpt-card-price {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--rcpt-blue-ink);
+  margin: 0 0 0.75rem;
+}
+.rcpt-card-featured .rcpt-card-price { color: var(--rcpt-white); }
+.rcpt-card-desc {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--rcpt-body);
+  margin: 0 0 1.25rem;
+  flex: 1;
+}
+.rcpt-card-featured .rcpt-card-desc { color: rgba(255,255,255,0.88); }
+.rcpt-card-btn {
+  display: block;
+  padding: 0.85rem 1rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  background: var(--rcpt-surface);
+  color: var(--rcpt-blue-ink);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius-sm);
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+.rcpt-card-btn:hover { background: var(--rcpt-line); }
+.rcpt-card-btn-amber { background: var(--rcpt-amber); border-color: var(--rcpt-amber); color: var(--rcpt-ink); }
+.rcpt-card-btn-amber:hover { background: var(--rcpt-amber-ink); color: var(--rcpt-white); }
+.rcpt-card-note {
+  font-size: 0.8125rem;
+  color: rgba(255,255,255,0.7);
+  margin: 0.75rem 0 0;
+  text-align: center;
+}
+
+/* ----- FAQ --------------------------------------------------------------- */
+.rcpt-faq { padding: 2.5rem 0; background: var(--rcpt-surface); }
+.rcpt-faq-item {
+  width: 100%;
+  max-width: 720px;
+  background: var(--rcpt-white);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius-sm);
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+.rcpt-faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--rcpt-ink);
+  font-size: 1rem;
+  list-style: none;
+}
+.rcpt-faq-item summary::-webkit-details-marker { display: none; }
+.rcpt-faq-item summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.25rem;
+  color: var(--rcpt-muted);
+}
+.rcpt-faq-item[open] summary::after { content: "−"; }
+.rcpt-faq-item p {
+  margin: 0.75rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--rcpt-body);
+  text-align: center;
+}
+
+/* ----- Intake band -------------------------------------------------------- */
+.rcpt-intake {
+  padding: 2.75rem 0 3rem;
+  background: linear-gradient(180deg, var(--rcpt-slate-2) 0%, var(--rcpt-slate) 100%);
+  color: var(--rcpt-white);
+}
+.rcpt-intake-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+.rcpt-intake-link {
+  color: var(--rcpt-white);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid rgba(255,255,255,0.35);
+  padding-bottom: 2px;
+}
+.rcpt-intake-link:hover { border-color: var(--rcpt-amber); color: var(--rcpt-white); }
+
+@media (max-width: 640px) {
+  .rcpt-hero { padding: 2.25rem 0 2rem; }
+  .rcpt-steps, .rcpt-why, .rcpt-ladder, .rcpt-faq { padding: 2rem 0; }
+  .rcpt-formcard { padding: 1.25rem; }
+  .rcpt-intake-actions { flex-direction: column; }
+}
+
+/* ----- Round-2 fixes (Thomas phone review, 2026-10-18) -------------------
+   design-tokens.css paints every <section> white / light-gray via
+   section:nth-of-type() at specificity (0,1,1), which beats single-class
+   rules - it was painting the slate hero and intake band white, so the
+   white headline text rendered invisible (the "video-sized gap" at the
+   top of the hero). These body+element+class selectors (0,1,2) restore
+   each section's own designed background. */
+body section.rcpt-hero { background: linear-gradient(180deg, var(--rcpt-slate) 0%, var(--rcpt-slate-2) 100%); }
+body section.rcpt-watch { background: var(--rcpt-white); }
+body section.rcpt-steps { background: var(--rcpt-white); }
+body section.rcpt-why { background: var(--rcpt-surface); }
+body section.rcpt-ladder { background: var(--rcpt-white); }
+body section.rcpt-faq { background: var(--rcpt-surface); }
+body section.rcpt-intake { background: linear-gradient(180deg, var(--rcpt-slate-2) 0%, var(--rcpt-slate) 100%); }
+
+/* ----- Built-by proof strip (2026-10-19) --------------------------------- */
+.rcpt-built { padding: 2.5rem 0; }
+body section.rcpt-built { background: var(--rcpt-white); }
+.rcpt-proof-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  width: 100%;
+  margin: 0.5rem 0 1.25rem;
+}
+.rcpt-proof-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--rcpt-surface);
+  border: 1px solid var(--rcpt-line);
+  border-radius: var(--rcpt-radius);
+  padding: 1.1rem 1rem;
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.rcpt-proof-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15,23,42,0.08); }
+.rcpt-proof-name { font-weight: 700; color: var(--rcpt-ink); font-size: 1rem; text-align: center; }
+.rcpt-proof-count { font-family: "DM Serif Display", Georgia, serif; font-size: 1.45rem; line-height: 1.1; color: var(--rcpt-blue-ink); text-align: center; }
+.rcpt-proof-tags { font-size: 0.8125rem; color: var(--rcpt-muted); text-align: center; }
+.rcpt-proof-more { margin: 0; text-align: center; }
+.rcpt-proof-link { font-weight: 600; color: var(--rcpt-blue-ink); text-decoration: none; }
+.rcpt-proof-link:hover { text-decoration: underline; }
+
+/* ----- Website-check cross band (2026-10-19) ------------------------------ */
+.rcpt-check { padding: 2.5rem 0; }
+body section.rcpt-check { background: var(--rcpt-surface); }
+
+/* ----- Content pass (2026-10-23): hero proof line under the form card ----- */
+.rcpt-heroproof {
+  margin: 1.25rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.78);
+  max-width: 680px;
+  text-align: center;
+}
+.rcpt-heroproof a { color: var(--rcpt-blue); font-weight: 600; text-decoration: none; }
+.rcpt-heroproof a:hover { text-decoration: underline; }

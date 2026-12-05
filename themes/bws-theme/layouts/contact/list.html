@@ -1,0 +1,369 @@
+{{ define "main" }}
+<style>
+.contact-hero {
+    background: linear-gradient(135deg, var(--slate) 0%, #1E3A5F 50%, var(--blue) 100%);
+    color: var(--white);
+    padding: 3.5rem 0 4rem;
+    position: relative;
+    overflow: hidden;
+}
+.contact-hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+        radial-gradient(circle at 15% 30%, rgba(245,158,11,0.10) 0%, transparent 45%),
+        radial-gradient(circle at 85% 70%, rgba(37,99,235,0.18) 0%, transparent 50%);
+    pointer-events: none;
+}
+.contact-hero::after {
+    content: '';
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 24px 24px;
+    pointer-events: none;
+}
+.contact-hero .container { position: relative; z-index: 1; }
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.contact-left h1 {
+    font-family: var(--font-heading);
+    font-size: 2.6rem;
+    font-weight: 400;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: 0.75rem;
+}
+.contact-left h1 .accent { color: var(--amber); }
+.contact-left .lede {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+.contact-quick {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+.contact-quick a {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: var(--white);
+    padding: 0.85rem 1.1rem;
+    border-radius: 10px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+.contact-quick a:hover {
+    background: rgba(245,158,11,0.18);
+    border-color: var(--amber);
+    color: var(--white);
+    transform: translateY(-1px);
+}
+.contact-quick .icon { font-size: 1.2rem; }
+.contact-quick .label { font-size: 0.7rem; opacity: 0.7; text-transform: uppercase; letter-spacing: 0.06em; display: block; font-weight: 500; }
+.contact-quick .value { display: block; }
+
+.contact-trust {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.75);
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+.contact-trust strong { color: var(--amber); }
+
+.contact-form-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 2.25rem 2rem;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.contact-form-card h2 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--slate);
+    margin: 0 0 0.35rem;
+    font-weight: 400;
+    text-align: left;
+}
+.contact-form-card .form-sub {
+    color: var(--text-mid);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.contact-form .field { margin-bottom: 1.1rem; text-align: left; }
+.contact-form label {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--slate);
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.01em;
+    text-align: left;
+}
+.contact-form label .req { color: #dc2626; margin-left: 0.15rem; }
+.contact-form label .opt { color: var(--text-light); font-weight: 400; font-size: 0.75rem; margin-left: 0.35rem; }
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form input[type="url"],
+.contact-form textarea {
+    width: 100%;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--text);
+    background: var(--off-white);
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 0.75rem 0.9rem;
+    transition: all 0.18s;
+    box-sizing: border-box;
+    text-align: left;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+    line-height: 1.55;
+}
+.contact-form .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.contact-form button[type="submit"],
+.contact-form button[type="button"] {
+    width: 100%;
+    background: var(--amber);
+    color: var(--slate);
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 0.95rem 1.5rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 0.5rem;
+    letter-spacing: 0.01em;
+}
+.contact-form button[type="submit"]:hover,
+.contact-form button[type="button"]:hover {
+    background: var(--amber-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(245,158,11,0.35);
+}
+.contact-form .privacy-note {
+    font-size: 0.78rem;
+    color: var(--text-light);
+    text-align: center;
+    margin: 1rem 0 0;
+    line-height: 1.5;
+}
+
+.contact-form .hp-field { position: absolute; left: -5000px; width: 1px; height: 1px; overflow: hidden; }
+
+@media (max-width: 900px) {
+    .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .contact-left h1 { font-size: 2rem; text-align: center; }
+    .contact-left .lede { text-align: center; }
+    .contact-form .field-row { grid-template-columns: 1fr; gap: 0; }
+    .contact-form-card { padding: 1.75rem 1.5rem; }
+}
+</style>
+
+<div class="contact-hero">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-left">
+                <h1>Send the Site. Get the <span class="accent">Honest Read</span>.</h1>
+                <p class="lede">Tell me what you are trying to fix: WordPress costs, missed calls, weak local search, messy follow-up, or a site that does not turn visitors into leads. I will tell you the practical next move, even if that means starting smaller.</p>
+
+                <div class="contact-quick">
+                    <a href="tel:3863848445">
+                        <span class="icon">📞</span>
+                        <span><span class="label">Call Direct</span><span class="value">386-384-8445</span></span>
+                    </a>
+                    <a href="mailto:contact@bowmanwebservices.com">
+                        <span class="icon">✉️</span>
+                        <span><span class="label">Email</span><span class="value">contact@bowmanwebservices.com</span></span>
+                    </a>
+                    <a href="/services/website-rescue/">
+                        <span class="icon">→</span>
+                        <span><span class="label">Start Here</span><span class="value">Website Rescue Offer</span></span>
+                    </a>
+                </div>
+
+                <div class="contact-trust">
+                    <strong>One person. One phone.</strong> Every form below comes straight to me — not a call center, not an offshore team, not a junior account manager. I read every submission within a few hours and reply personally.
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <h2>Send Me a Message</h2>
+                <p class="form-sub">Fields marked <span style="color:#dc2626;">*</span> are required. Everything else helps me give you a more useful response.</p>
+
+                <div id="bws-contact-form-wrap">
+                <div class="contact-form" id="bws-contact-fields">
+                    <p class="hp-field" aria-hidden="true">
+                        <label>Don't fill this out if you're human: <input id="bws-bot-field" autocomplete="off" tabindex="-1"></label>
+                    </p>
+
+                    <div class="field">
+                        <label for="bws-name">Name <span class="req">*</span></label>
+                        <input type="text" id="bws-name" name="name" required autocomplete="name">
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="bws-phone">Phone <span class="req">*</span></label>
+                            <input type="tel" id="bws-phone" name="phone" required autocomplete="tel">
+                        </div>
+                        <div class="field">
+                            <label for="bws-email">Email <span class="req">*</span></label>
+                            <input type="email" id="bws-email" name="email" required autocomplete="email">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="bws-website">Website <span class="opt">(if you have one)</span></label>
+                        <input type="url" id="bws-website" name="website" placeholder="https://yourbusiness.com" autocomplete="url">
+                    </div>
+
+                    <div class="field">
+                        <label for="bws-message">What are you looking to accomplish? <span class="req">*</span></label>
+                        <textarea id="bws-message" name="message" required placeholder="Tell me about your business and what you are trying to do: more leads, a new website, AI phone agent, escape from WordPress, better local SEO, or all of the above."></textarea>
+                    </div>
+
+                    <div class="field">
+                        <label for="bws-social">Social profiles <span class="opt">(optional — paste any handles or links)</span></label>
+                        <input type="text" id="bws-social" name="social" placeholder="Facebook, Instagram, X, LinkedIn, TikTok, YouTube — whatever you've got">
+                    </div>
+
+                    <div class="field">
+                        <label for="bws-current-marketing">Current marketing <span class="opt">(optional)</span></label>
+                        <input type="text" id="bws-current-marketing" name="current_marketing" placeholder="Doing it yourself? Working with another agency? Nobody yet? Just tell me what's running.">
+                    </div>
+
+                    <p id="bws-contact-error" style="display:none; color:#dc2626; background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:0.75rem 1rem; margin:0 0 1rem; font-size:0.9rem;"></p>
+
+                    <button type="button" id="bws-contact-submit" onclick="submitBwsContact()">Send Message</button>
+
+                    <p class="privacy-note">Your info goes straight to Tom. No newsletter signup, no third-party sharing, no spam. Ever.</p>
+                </div>
+                </div>
+
+                <div id="bws-contact-success" style="display:none; text-align:center; padding:2rem 1rem;">
+                    <div style="font-size:3rem; line-height:1; margin-bottom:0.5rem;">✅</div>
+                    <h3 style="margin:0 0 0.5rem; color:#0f172a;">Message received.</h3>
+                    <p style="margin:0; color:#475569;">Thanks — your message went straight to Tom's phone. Expect a personal reply within a few hours, usually faster.</p>
+                </div>
+
+                <script>
+                function submitBwsContact() {
+                  var name = document.getElementById('bws-name').value.trim();
+                  var phone = document.getElementById('bws-phone').value.trim();
+                  var email = document.getElementById('bws-email').value.trim();
+                  var website = document.getElementById('bws-website').value.trim();
+                  var message = document.getElementById('bws-message').value.trim();
+                  var social = document.getElementById('bws-social').value.trim();
+                  var marketing = document.getElementById('bws-current-marketing').value.trim();
+                  var hp = document.getElementById('bws-bot-field').value;
+                  var errEl = document.getElementById('bws-contact-error');
+
+                  if (hp) { return; }
+
+                  if (!name || !phone || !email || !message) {
+                    errEl.textContent = 'Please fill in name, phone, email, and message.';
+                    errEl.style.display = 'block';
+                    return;
+                  }
+                  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                    errEl.textContent = 'Please enter a valid email address.';
+                    errEl.style.display = 'block';
+                    return;
+                  }
+                  errEl.style.display = 'none';
+
+                  var btn = document.getElementById('bws-contact-submit');
+                  btn.textContent = 'Sending…';
+                  btn.disabled = true;
+
+                  var notesParts = [message];
+                  if (website) { notesParts.push('Website: ' + website); }
+                  if (social) { notesParts.push('Social: ' + social); }
+                  if (marketing) { notesParts.push('Current marketing: ' + marketing); }
+                  var notes = notesParts.join('\n\n');
+
+                  fetch('https://n8n.srv1232181.hstgr.cloud/webhook/bws-contact', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                      caller_name: name,
+                      phone: phone,
+                      email: email,
+                      business_name: website || '',
+                      location: '',
+                      service_requested: 'Web / AI services inquiry',
+                      urgency: 'bws-main-contact',
+                      lead_source: 'bws-main-contact',
+                      notes: notes,
+                      timestamp: new Date().toISOString()
+                    })
+                  })
+                  .then(function(r) {
+                    if (r.ok) {
+                      document.getElementById('bws-contact-form-wrap').style.display = 'none';
+                      document.getElementById('bws-contact-success').style.display = 'block';
+                      document.getElementById('bws-contact-success').scrollIntoView({behavior:'smooth', block:'center'});
+                    } else { throw new Error('non-2xx'); }
+                  })
+                  .catch(function() {
+                    btn.textContent = 'Send Message';
+                    btn.disabled = false;
+                    errEl.textContent = 'Something went wrong. Please call 386-384-8445 or email contact@bowmanwebservices.com.';
+                    errEl.style.display = 'block';
+                  });
+                }
+                </script>
+            </div>
+        </div>
+    </div>
+</div>
+
+{{ if .Content }}
+<section>
+    <div class="container">
+        <div class="page-content">
+            {{ .Content }}
+        </div>
+    </div>
+</section>
+{{ end }}
+{{ end }}

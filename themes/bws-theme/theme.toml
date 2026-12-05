@@ -1,0 +1,9 @@
+name = "BWS Theme"
+license = "MIT"
+licenselink = "https://github.com/bowman-web-services/bws-site"
+description = "Custom theme for Bowman Web Services"
+homepage = "https://bowmanwebservices.com"
+min_version = "0.112.0"
+
+[author]
+  name = "Tom Bowman"

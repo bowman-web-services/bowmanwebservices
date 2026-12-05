@@ -1,0 +1,1455 @@
+{{ $type := .Get "type" | default "local-seo" }}
+
+{{ $data := dict }}
+{{ if eq $type "website-development" }}
+  {{ $data = dict
+    "eyebrow" "Website development"
+    "title" "A fast website that does the selling before you answer the phone."
+    "lede" "Clean Hugo and Netlify websites for local businesses that need speed, ownership, SEO structure, and fewer headaches than WordPress."
+    "primaryHref" "/contact/"
+    "primaryText" "Talk through the build"
+    "secondaryHref" "/pricing/"
+    "secondaryText" "See website pricing"
+    "visual" "website"
+    "metric1" "<1 sec"
+    "metric1Label" "target load feel"
+    "metric2" "0"
+    "metric2Label" "plugin updates"
+    "metric3" "You own it"
+    "metric3Label" "domain, content, code"
+    "proofs" (slice
+      (dict "k" "Fast" "v" "Static pages load quickly and give search visitors a smoother first impression.")
+      (dict "k" "Clean" "v" "No plugin stack, no mystery hosting, no fragile admin panel.")
+      (dict "k" "Rank" "v" "The site structure is built around services, locations, schema, and intent.")
+      (dict "k" "Own" "v" "The website is an asset, not a rented funnel you lose later."))
+    "steps" (slice
+      (dict "t" "Map the offer" "d" "We define the pages, services, proof, contact paths, and local SEO targets before design starts.")
+      (dict "t" "Build the foundation" "d" "Hugo, Netlify, clean templates, mobile-first layouts, schema, speed, and internal links.")
+      (dict "t" "Launch with a plan" "d" "Redirects, Search Console, analytics, contact tracking, and the next content targets are handled together."))
+    "bad" (slice "Slow WordPress pages" "Plugin and hosting drama" "Pretty pages with no search plan" "No ownership clarity")
+    "good" (slice "Fast static architecture" "Clear service and location pages" "Proof, CTAs, and tracking" "Simple long-term maintenance")
+    "fitGood" "Local businesses, contractors, service companies, and small brands that need a serious website without a fragile WordPress maintenance bill."
+    "fitBad" "Projects that need a huge custom software platform, daily editor workflows, or a site owner who does not want to provide basic business details."
+    "deliverables" (slice
+      (dict "t" "Modern site structure" "d" "Homepage, service pages, contact paths, and local relevance arranged so visitors and Google understand the business.")
+      (dict "t" "Speed-first build" "d" "Static Hugo pages on Netlify with clean markup, responsive layouts, and low maintenance overhead.")
+      (dict "t" "SEO foundation" "d" "Titles, descriptions, schema, internal links, redirects, and Search Console readiness from day one.")
+      (dict "t" "Conversion paths" "d" "Calls, forms, quote requests, booking links, and AI intake can all point into one lead flow.")
+      (dict "t" "Content cleanup" "d" "Old pages can be trimmed, merged, rewritten, or redirected so the site feels focused instead of bloated.")
+      (dict "t" "Ownership" "d" "You keep the site assets, domain direction, copy, and structure. No hostage model."))
+    "cases" (slice
+      (dict "t" "BowmanWebServices.com" "d" "This site runs on the same Hugo/Netlify stack and is being rebuilt into a stronger sales system in public.")
+      (dict "t" "DaytonaHandy.com" "d" "Local service site with city and service structure, phone capture, and organic search intent.")
+      (dict "t" "SandosPromo.com" "d" "Bilingual resort promotion site built around travel search demand and lead capture.")
+      (dict "t" "VacationClubPromo.com" "d" "Large content system with resort pages, schema, and a long-term organic architecture."))
+    "faq" (slice
+      (dict "q" "Do I have to use WordPress?" "a" "No. Most local businesses do better with a faster, simpler static site that does not need plugin maintenance.")
+      (dict "q" "Can you migrate an old site?" "a" "Yes. We can preserve useful content, redirect old URLs, and leave behind the clutter.")
+      (dict "q" "Is hosting expensive?" "a" "Usually no. Netlify is efficient for this kind of site, and there is no bloated hosting reseller model."))
+    "ctaTitle" "Ready for a site that feels like a real business asset?"
+    "ctaText" "Bring the current URL, the services you want to sell, and the cities you want to win."
+  }}
+{{ else if eq $type "website-rescue" }}
+  {{ $data = dict
+    "eyebrow" "WordPress escape"
+    "title" "Trade the maintenance bill for a faster site that can grow."
+    "lede" "A clean rebuild path for business owners stuck with plugin bloat, slow hosting, surprise fees, and a website that still is not producing leads."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my old site"
+    "secondaryHref" "/pricing/"
+    "secondaryText" "See rescue pricing"
+    "visual" "website"
+    "metric1" "10"
+    "metric1Label" "page or blog starter"
+    "metric2" "0"
+    "metric2Label" "plugin treadmill"
+    "metric3" "Preview"
+    "metric3Label" "before DNS cutover"
+    "proofs" (slice
+      (dict "k" "Escape" "v" "Move away from fragile WordPress maintenance, bloated plugins, and unclear ownership.")
+      (dict "k" "Rebuild" "v" "Keep what has value, rewrite what is weak, and redirect old URLs carefully.")
+      (dict "k" "Connect" "v" "Calls, forms, AI phone, booking, email, and CRM can feed one lead path.")
+      (dict "k" "Grow" "v" "The monthly plan can add local SEO, content, citations, automation, and ads when the business is ready."))
+    "steps" (slice
+      (dict "t" "Audit the current mess" "d" "We check pages, search value, plugins, hosting, forms, email, analytics, and anything the business actually depends on.")
+      (dict "t" "Rebuild the foundation" "d" "The public site moves to a faster Hugo and Netlify setup with clean pages, schema, redirects, and tracking.")
+      (dict "t" "Add the growth layer" "d" "AI phone, blog content, citations, GBP, automations, or specialty integrations get scoped around the business model."))
+    "bad" (slice "Monthly maintenance with no leads" "Plugin updates and security anxiety" "Slow pages and bloated themes" "Mystery fees when anything changes")
+    "good" (slice "Static speed and cleaner ownership" "Preview site before launch" "Redirects and SEO preserved" "Monthly plan tied to real growth work")
+    "fitGood" "Small businesses paying for WordPress upkeep, local service companies that need calls, and owners who want one practical system instead of a pile of disconnected tools."
+    "fitBad" "Sites that need a full custom software rebuild before launch, ecommerce catalogs with complex inventory, or owners who want to keep editing inside WordPress every day."
+    "deliverables" (slice
+      (dict "t" "Current-site review" "d" "Pages, plugins, forms, hosting, analytics, Search Console, and hidden dependencies get checked before promises are made.")
+      (dict "t" "Static rebuild" "d" "A faster Hugo and Netlify site with responsive layouts, clean content, schema, sitemap, and launch controls.")
+      (dict "t" "Redirect plan" "d" "Useful old URLs are preserved or redirected so existing search value is not thrown away.")
+      (dict "t" "Lead paths" "d" "Calls, contact forms, quote requests, booking links, and AI intake can support the same follow-up process.")
+      (dict "t" "Content launch pack" "d" "Qualifying plans can include core pages or a 10-post local SEO starter batch.")
+      (dict "t" "Monthly roadmap" "d" "Citations, GBP, blogging, AI phone, automation, ads, and specialty rebuilds get prioritized by impact."))
+    "cases" (slice
+      (dict "t" "BowmanWebServices.com" "d" "The same stack is being used here: fast static pages, proof, offers, and system-based sales paths.")
+      (dict "t" "DaytonaHandy.com" "d" "Local service site structure built around calls, service areas, and organic demand.")
+      (dict "t" "VacationClubPromo.com" "d" "A larger static content system showing how deep SEO architecture can grow without WordPress bloat.")
+      (dict "t" "Support domains" "d" "Local AI domains route authority back to the main BWS brand instead of becoming messy duplicate sites."))
+    "faq" (slice
+      (dict "q" "Is the rebuild really free?" "a" "For qualifying monthly plans, the rebuild can be included or heavily discounted. The exact scope depends on the site and business needs.")
+      (dict "q" "What if my WordPress site uses plugins?" "a" "Simple features may be replaced quickly. Booking, payments, menus, CRM, or specialty workflows are reviewed and scoped separately.")
+      (dict "q" "Can email move too?" "a" "Email is reviewed during planning. Some businesses only need forwarding, while others need a mailbox provider or a separate setup path."))
+    "ctaTitle" "Want to know what can be rescued and what should be rebuilt?"
+    "ctaText" "Send the current URL and the business type. I will separate the quick wins from the custom work."
+  }}
+{{ else if eq $type "ai-voice" }}
+  {{ $data = dict
+    "eyebrow" "AI voice systems"
+    "title" "Stop losing the calls that happen while you are busy working."
+    "lede" "The AI phone is about a year old: talk, it learns, it answers. A 24/7 AI phone agent for Daytona Beach and Volusia County service businesses. It answers, qualifies, routes, and alerts you before the lead disappears."
+    "primaryHref" "/contact/"
+    "primaryText" "Build my phone agent"
+    "secondaryHref" "/blog/ai-appointment-setting-bots-for-service-businesses/"
+    "secondaryText" "Read the breakdown"
+    "visual" "phone"
+    "metric1" "24/7"
+    "metric1Label" "phone coverage"
+    "metric2" "80/mo"
+    "metric2Label" "real call-volume example"
+    "metric3" "EN/ES"
+    "metric3Label" "available when needed"
+    "bubbles" (slice
+      "Thanks for calling. What service do you need?"
+      "AC repair. Today if possible."
+      "Got it. What city are you in?"
+      "Port Orange.")
+    "proofs" (slice
+      (dict "k" "Answer" "v" "The caller gets a real response instead of voicemail.")
+      (dict "k" "Qualify" "v" "Budget, timeline, service type, and location can be captured automatically.")
+      (dict "k" "Alert" "v" "You get the details by text, email, Telegram, or your CRM.")
+      (dict "k" "Book" "v" "For the right business, the agent can move qualified calls straight to scheduling."))
+    "steps" (slice
+      (dict "t" "Write the call brain" "d" "Services, pricing ranges, service areas, FAQs, and handoff rules become the agent's script.")
+      (dict "t" "Connect the number" "d" "Telnyx-powered calling, routing, notifications, and optional calendar or CRM handoff get wired together.")
+      (dict "t" "Tune from real calls" "d" "The agent improves around what callers actually ask, not what we guessed in a planning meeting."))
+    "bad" (slice "Voicemail after hours" "Missed calls on job sites" "No qualification notes" "Slow follow-up")
+    "good" (slice "Every call gets answered" "Lead details arrive instantly" "Only serious calls interrupt you" "Follow-up is easier")
+    "fitGood" "Contractors, handymen, plumbers, HVAC companies, house cleaners, salons, and local businesses where a missed call can mean a lost job."
+    "fitBad" "Businesses that require complex live human support on every call, legal/medical intake without review, or a call center replacement on day one."
+    "deliverables" (slice
+      (dict "t" "AI call flow" "d" "A plain-language call path for greeting, service questions, lead qualification, and handoff.")
+      (dict "t" "Phone routing" "d" "Business number setup, transfer behavior, after-hours rules, and fallback paths.")
+      (dict "t" "Lead alerts" "d" "Instant summaries sent where you actually see them: text, email, Telegram, or CRM.")
+      (dict "t" "Booking logic" "d" "Optional appointment booking or estimate request flow for qualified leads.")
+      (dict "t" "Site connection" "d" "Website CTAs, forms, and the phone agent can support the same lead process.")
+      (dict "t" "Tuning plan" "d" "Review real call patterns and adjust the agent instead of leaving it frozen."))
+    "cases" (slice
+      (dict "t" "Daytona Handy" "d" "Built around a real local-service workflow: missed calls, job-site interruptions, qualification, and instant alerts.")
+      (dict "t" "Service businesses" "d" "Best where callers need quick answers about availability, service area, pricing range, and next steps.")
+      (dict "t" "Resort and travel leads" "d" "The same intake logic can qualify promotional travel inquiries and route them into the right follow-up.")
+      (dict "t" "BWS stack" "d" "Works best when the site, forms, phone, and CRM are treated as one lead system."))
+    "faq" (slice
+      (dict "q" "Will it sound robotic?" "a" "The goal is a conversational intake agent, not a press-1 phone tree. It still needs the right script and tuning.")
+      (dict "q" "Can I still answer live?" "a" "Yes. The agent can transfer, take messages, or cover only missed and after-hours calls.")
+      (dict "q" "Is it included in Lead Machine?" "a" "Yes, AI voice is part of the Lead Machine direction when the business needs phone capture."))
+    "ctaTitle" "Want to hear what your business could sound like?"
+    "ctaText" "Send the services you offer, your service area, and the calls you keep missing."
+  }}
+{{ else if eq $type "ai-chat" }}
+  {{ $data = dict
+    "eyebrow" "AI chat and messaging"
+    "title" "Give website visitors an answer before they disappear."
+    "lede" "AI chat for service questions, lead capture, booking paths, and human handoff. Built as part of the same lead system as the website, phone, forms, and follow-up."
+    "primaryHref" "/contact/"
+    "primaryText" "Plan my chat flow"
+    "secondaryHref" "/services/ai-voice-systems/"
+    "secondaryText" "Pair with AI voice"
+    "visual" "phone"
+    "metric1" "24/7"
+    "metric1Label" "instant answers"
+    "metric2" "5+"
+    "metric2Label" "handoff paths"
+    "metric3" "Lead"
+    "metric3Label" "summary-ready"
+    "bubbles" (slice
+      "Do you service Port Orange?"
+      "Yes. What do you need help with?"
+      "I need a quote this week."
+      "Great. I can collect the details.")
+    "proofs" (slice
+      (dict "k" "Answer" "v" "Visitors get help with services, pricing ranges, areas, hours, booking, and next steps.")
+      (dict "k" "Capture" "v" "Name, contact info, need, location, timeline, and budget can be collected before handoff.")
+      (dict "k" "Route" "v" "Qualified leads can move to email, SMS, CRM, calendar, or a human follow-up.")
+      (dict "k" "Learn" "v" "Real questions reveal what the website needs to explain better."))
+    "steps" (slice
+      (dict "t" "Map the questions" "d" "We collect the questions customers ask before they call, book, or request a quote.")
+      (dict "t" "Build the chat brain" "d" "Services, policies, areas, pricing ranges, objections, and handoff rules become the response system.")
+      (dict "t" "Connect the lead path" "d" "The chat sends useful summaries to the business instead of leaving raw conversations buried in a dashboard."))
+    "bad" (slice "Visitors hunt for answers" "Generic chatbot scripts" "Raw transcripts nobody reads" "Leads vanish after hours")
+    "good" (slice "Clear instant answers" "Structured lead capture" "Useful summaries" "Chat, forms, and phone aligned")
+    "fitGood" "Service businesses, clinics, restaurants, hospitality sites, and appointment-based businesses that answer the same questions repeatedly."
+    "fitBad" "Sensitive professional intake without review, complex support desks, or businesses that need every answer approved live."
+    "deliverables" (slice
+      (dict "t" "Question map" "d" "A practical list of visitor questions, objections, lead details, and handoff rules.")
+      (dict "t" "Chat copy and logic" "d" "A conversational response path that sounds like the business instead of a novelty bot.")
+      (dict "t" "Lead capture" "d" "Name, phone, email, service need, city, timeline, and notes captured when appropriate.")
+      (dict "t" "Human handoff" "d" "When a real person is needed, the business receives a clean summary with next steps.")
+      (dict "t" "Channel planning" "d" "Website chat can later connect with SMS, Facebook, Instagram, WhatsApp, or CRM workflows.")
+      (dict "t" "Tuning loop" "d" "Visitor questions become a roadmap for better pages, FAQs, offers, and automations."))
+    "cases" (slice
+      (dict "t" "Lead Machine stack" "d" "Chat works best when it is part of the site, phone, forms, and follow-up system.")
+      (dict "t" "Local service pages" "d" "Trade-specific pages give the chat better answers and better conversion context.")
+      (dict "t" "Resort inquiries" "d" "Travel and vacation club visitors can be routed by property, dates, language, and offer fit.")
+      (dict "t" "Automation layer" "d" "Chat summaries can trigger alerts, sheets, CRMs, email, or follow-up sequences."))
+    "faq" (slice
+      (dict "q" "Is this a support chatbot?" "a" "No. The first goal is lead capture and useful answers, not replacing a full support department.")
+      (dict "q" "Can it hand off to a person?" "a" "Yes. The handoff can be email, text, CRM, calendar, or a simple instruction to call.")
+      (dict "q" "Can it work with AI voice?" "a" "Yes. The strongest setup lets visitors choose chat, phone, form, or booking without losing context."))
+    "ctaTitle" "Want the site to answer the easy questions for you?"
+    "ctaText" "Send the questions customers ask most and where you want new leads to go."
+  }}
+{{ else if eq $type "ai-automation" }}
+  {{ $data = dict
+    "eyebrow" "AI automation"
+    "title" "Stop letting good leads die in the handoff."
+    "lede" "Simple automations for lead alerts, follow-up, CRM updates, reminders, review requests, and reports. Start small, then connect more when the business is ready."
+    "primaryHref" "/contact/"
+    "primaryText" "Find my first workflow"
+    "secondaryHref" "/pricing/lead-machine/"
+    "secondaryText" "See Lead Machine"
+    "visual" "map"
+    "metric1" "55/mo"
+    "metric1Label" "starter add-on path"
+    "metric2" "1st"
+    "metric2Label" "lead response wins"
+    "metric3" "CRM"
+    "metric3Label" "optional handoff"
+    "proofs" (slice
+      (dict "k" "Alert" "v" "New calls, forms, and chat leads can notify the owner where they actually look.")
+      (dict "k" "Follow" "v" "Confirmations, reminders, review requests, and no-response follow-ups can run automatically.")
+      (dict "k" "Organize" "v" "Leads can move into Airtable, Sheets, HubSpot, GoHighLevel, or another workflow.")
+      (dict "k" "Scale" "v" "Start with one useful workflow before building a larger system."))
+    "steps" (slice
+      (dict "t" "Find the leak" "d" "We identify the moment where leads, appointments, reviews, or follow-up keep getting lost.")
+      (dict "t" "Build one useful workflow" "d" "A small automation proves value before adding more tools or complexity.")
+      (dict "t" "Connect the next piece" "d" "Forms, AI phone, chat, CRM, email, SMS, sheets, bookings, and reports can grow into one system."))
+    "bad" (slice "Manual follow-up gets skipped" "Leads buried in email" "No reminder or review process" "Too many disconnected dashboards")
+    "good" (slice "Instant lead alerts" "Simple follow-up" "Clear owner handoff" "Automation grows only when useful")
+    "fitGood" "Businesses that miss callbacks, repeat the same admin steps, need review requests, or want leads summarized without living in a dashboard."
+    "fitBad" "Teams that want a giant custom platform before proving one workflow, or businesses with regulated workflows that need formal process review first."
+    "deliverables" (slice
+      (dict "t" "Workflow map" "d" "A plain-English picture of the trigger, action, owner, customer message, and expected outcome.")
+      (dict "t" "Lead alert" "d" "Calls, forms, or chat events can send clean summaries by email, SMS, Telegram, CRM, or sheet.")
+      (dict "t" "Customer response" "d" "Confirmations, next steps, reminders, and follow-ups can be automated where appropriate.")
+      (dict "t" "Tool connection" "d" "Telnyx, forms, N8N, Airtable, Sheets, HubSpot, GoHighLevel, booking tools, and APIs can be connected.")
+      (dict "t" "Reporting" "d" "Weekly lead or activity reports keep the business from guessing.")
+      (dict "t" "Expansion plan" "d" "The next automations are prioritized by money saved, leads recovered, and owner time freed."))
+    "cases" (slice
+      (dict "t" "AI voice summaries" "d" "Call details can become owner alerts, CRM notes, appointment requests, or follow-up tasks.")
+      (dict "t" "Website forms" "d" "Quote requests can trigger customer confirmations and owner notifications instantly.")
+      (dict "t" "Local service businesses" "d" "Small automations often matter most when the owner is on a job and cannot respond immediately.")
+      (dict "t" "Growth plan" "d" "Automation becomes more valuable after the site, phone, and lead paths are clean."))
+    "faq" (slice
+      (dict "q" "Do I need a huge system?" "a" "No. Most businesses should start with one workflow that saves a lead or saves owner time.")
+      (dict "q" "Can this connect to my existing tools?" "a" "Usually yes, depending on the tool and API access. We check that before promising the scope.")
+      (dict "q" "Can AI write responses?" "a" "AI can summarize, classify, and draft, but business-critical messages should have clear rules and review where needed."))
+    "ctaTitle" "What keeps falling through the cracks?"
+    "ctaText" "Send the repeated task, the tools involved, and what should happen automatically."
+  }}
+{{ else if eq $type "ai-workbench" }}
+  {{ $data = dict
+    "eyebrow" "AI workbench setup"
+    "title" "Turn AI tools into a working business system."
+    "lede" "A practical setup for owners who want Codex, Claude, ChatGPT, GitHub, Netlify, docs, workflows, and automations arranged so real work can move safely instead of living in random chats."
+    "primaryHref" "/contact/"
+    "primaryText" "Map my workbench"
+    "secondaryHref" "/blog/what-is-codex-for-small-business/"
+    "secondaryText" "Read the Codex guide"
+    "visual" "map"
+    "metric1" "Codex"
+    "metric1Label" "site and file work"
+    "metric2" "Claude"
+    "metric2Label" "content and context"
+    "metric3" "Docs"
+    "metric3Label" "rules and workflows"
+    "proofs" (slice
+      (dict "k" "Control" "v" "AI gets clear folders, instructions, source files, and approval rules instead of wandering through a messy business.")
+      (dict "k" "Ship" "v" "Website updates, content batches, audits, and small code fixes can move through a reviewable workflow.")
+      (dict "k" "Reuse" "v" "Prompts become operating procedures, checklists, project docs, and repeatable agent instructions.")
+      (dict "k" "Connect" "v" "The workbench can sit beside the website, CRM, content calendar, forms, phone system, and automation tools."))
+    "steps" (slice
+      (dict "t" "Map the work" "d" "We list the recurring work: website updates, blog posts, lead follow-up, reports, audits, documents, and automations.")
+      (dict "t" "Build the workspace" "d" "Folders, GitHub, Netlify, project docs, agent rules, review steps, and safe deploy habits get arranged around the business.")
+      (dict "t" "Train the workflow" "d" "We create the first repeatable playbooks so Codex, Claude, ChatGPT, and automations support the owner instead of adding noise."))
+    "bad" (slice "Random AI chats with no memory" "No source of truth for files" "AI edits with no review step" "Prompts lost after every session")
+    "good" (slice "Clear project folders and docs" "Agent instructions for repeat work" "Local review before deploy" "AI stack matched to the business")
+    "fitGood" "Owners, operators, agencies, local service businesses, and hospitality teams that want AI to help with website, content, files, reports, and automation without hiring a full technical staff."
+    "fitBad" "Businesses that want an unsupervised AI to run everything, teams with no owner willing to review output, or regulated work that needs formal compliance controls before any AI touches it."
+    "deliverables" (slice
+      (dict "t" "AI workbench map" "d" "A plain-English map of which AI tool handles which kind of work and where human approval belongs.")
+      (dict "t" "Project folder setup" "d" "A cleaner local or cloud workspace for files, briefs, drafts, approvals, assets, and reusable instructions.")
+      (dict "t" "Codex-ready repo flow" "d" "For website clients, GitHub and Netlify workflows get documented so AI-assisted changes can be reviewed before going live.")
+      (dict "t" "Agent instructions" "d" "Reusable rules for tone, offers, safety, deployment discipline, content formatting, and recurring tasks.")
+      (dict "t" "First workflow pack" "d" "Three to five useful workflows such as blog drafting, page updates, lead summaries, report generation, or audit checklists.")
+      (dict "t" "Training session" "d" "The owner or team learns where to put work, how to request changes, and how to approve output safely."))
+    "cases" (slice
+      (dict "t" "BowmanWebServices.com" "d" "This site is managed through an AI-assisted Hugo, GitHub, Netlify, documentation, audit, and deploy-review workflow.")
+      (dict "t" "Claude Cowork model" "d" "The Cowork-style workspace remains valuable for files, research, and operations. The AI Workbench adds Codex-style site and repo execution.")
+      (dict "t" "WordPress rescue clients" "d" "A static rebuild becomes easier to manage when the business has docs, content workflows, and a controlled update process.")
+      (dict "t" "Local service operators" "d" "The setup can support simple recurring work: blog posts, review requests, lead summaries, weekly reports, and website changes."))
+    "faq" (slice
+      (dict "q" "Is this only Codex?" "a" "No. Codex is strongest for code, files, and site work. Claude and ChatGPT can still be better for planning, content, research, and customer-facing assistants.")
+      (dict "q" "Do I need to know how to code?" "a" "No, but someone needs to approve changes. The setup is built so a business owner can understand the workflow before anything important goes live.")
+      (dict "q" "Can this be added to a website package?" "a" "Yes. It pairs naturally with Website Rescue, AI Automation, and Lead Machine because the workbench becomes the way updates and content keep moving."))
+    "ctaTitle" "Want AI that can actually work on the business?"
+    "ctaText" "Send the current site, the repeated tasks, and the tools you already use. I will map the first practical workbench."
+  }}
+{{ else if eq $type "lead-generation" }}
+  {{ $data = dict
+    "eyebrow" "Lead generation"
+    "title" "Own the lead flow instead of renting attention."
+    "lede" "A lead system connects the website, search, calls, forms, AI qualification, CRM handoff, and follow-up so the business is not dependent on shared lead vendors."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my lead flow"
+    "secondaryHref" "/pricing/lead-machine/"
+    "secondaryText" "See Lead Machine"
+    "visual" "map"
+    "metric1" "Own"
+    "metric1Label" "traffic and leads"
+    "metric2" "Fast"
+    "metric2Label" "follow-up path"
+    "metric3" "Track"
+    "metric3Label" "calls and forms"
+    "proofs" (slice
+      (dict "k" "Find" "v" "Service pages, local SEO, GBP, content, and citations help customers find the business before an ad is needed.")
+      (dict "k" "Capture" "v" "Calls, forms, chat, booking, and landing pages make the next step clear.")
+      (dict "k" "Qualify" "v" "AI phone, forms, and chat can collect the details before the owner follows up.")
+      (dict "k" "Follow" "v" "Leads move into alerts, CRM, email, SMS, or the tool the business already uses."))
+    "steps" (slice
+      (dict "t" "Map the money leads" "d" "We define the services, cities, customer types, and lead quality that actually matter.")
+      (dict "t" "Build the capture paths" "d" "Website pages, phone, forms, booking, and landing pages are connected around clear conversion paths.")
+      (dict "t" "Close the follow-up gap" "d" "Lead alerts, summaries, CRM handoff, and simple follow-up keep opportunities from dying in an inbox."))
+    "bad" (slice "Shared leads everyone bought" "Weak intent and fake numbers" "Vendor owns the channel" "No follow-up system")
+    "good" (slice "Owned website and content" "Calls and forms tracked" "Qualified lead summaries" "Follow-up path you control")
+    "fitGood" "Service businesses, clinics, restaurants, hospitality operators, and regional brands that need more direct inquiries and less dependence on rented lead channels."
+    "fitBad" "Businesses expecting instant volume without offer clarity, proof, local signals, or a realistic follow-up process."
+    "deliverables" (slice
+      (dict "t" "Lead-flow audit" "d" "Current website, traffic, calls, forms, GBP, tracking, and follow-up are reviewed together.")
+      (dict "t" "Offer and page structure" "d" "Services, cities, proof, FAQs, and calls to action are arranged around buying intent.")
+      (dict "t" "Phone and form capture" "d" "AI phone, quote forms, booking requests, or chat can collect useful lead details.")
+      (dict "t" "Tracking" "d" "Calls, forms, and pages become visible enough to make decisions.")
+      (dict "t" "Handoff" "d" "Leads can move to email, SMS, Telegram, CRM, Airtable, HubSpot, GoHighLevel, or Sheets.")
+      (dict "t" "Growth plan" "d" "SEO, content, citations, ads, and automation get prioritized by the market and budget."))
+    "cases" (slice
+      (dict "t" "DaytonaHandy.com" "d" "Local service structure built around search demand, phone capture, and Volusia County intent.")
+      (dict "t" "BWS service stack" "d" "Lead generation works best when site, phone, chat, forms, SEO, and CRM are treated as one system.")
+      (dict "t" "Travel properties" "d" "Large content systems show how organic demand can compound when the site owns the topic.")
+      (dict "t" "Support domains" "d" "Local AI domains can support authority and route attention back to BWS without becoming duplicate doorway sites."))
+    "faq" (slice
+      (dict "q" "Is this the same as buying leads?" "a" "No. The goal is to build assets the business owns: website, content, search visibility, call paths, data, and follow-up.")
+      (dict "q" "Can ads be part of it?" "a" "Yes, but ads work better after the landing page, phone path, and follow-up are not leaking.")
+      (dict "q" "What should a small business start with?" "a" "Usually website rescue, AI phone or form capture, GBP/local SEO, and a simple follow-up workflow."))
+    "ctaTitle" "Want to know where your leads are leaking?"
+    "ctaText" "Send the site, city, and type of leads you want more of. I will look for the first fix."
+  }}
+{{ else if eq $type "google-business-profile" }}
+  {{ $data = dict
+    "eyebrow" "Google Business Profile"
+    "title" "Make the map listing earn trust before they click."
+    "lede" "Google Business Profile cleanup and management for local businesses that need better categories, services, photos, reviews, posts, Q&A, and call paths."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my profile"
+    "secondaryHref" "/services/local-seo/"
+    "secondaryText" "See local SEO"
+    "visual" "map"
+    "metric1" "Map"
+    "metric1Label" "first impression"
+    "metric2" "NAP"
+    "metric2Label" "consistency"
+    "metric3" "Calls"
+    "metric3Label" "profile intent"
+    "proofs" (slice
+      (dict "k" "Own" "v" "Profile access, recovery, and ownership get handled before more work is layered on top.")
+      (dict "k" "Align" "v" "Categories, services, service areas, website pages, and citations support the same search intent.")
+      (dict "k" "Prove" "v" "Photos, posts, Q&A, reviews, and responses make the profile feel active and trustworthy.")
+      (dict "k" "Capture" "v" "Map-pack calls need a website and phone path that can actually handle the demand."))
+    "steps" (slice
+      (dict "t" "Check access and accuracy" "d" "We review ownership, phone, address, hours, service area, categories, and duplicate risks.")
+      (dict "t" "Fill the trust gaps" "d" "Services, photos, posts, Q&A, review patterns, and descriptions get cleaned up.")
+      (dict "t" "Connect the website" "d" "GBP, local pages, citations, AI phone, and review requests support one local search system."))
+    "bad" (slice "Wrong hours or phone" "Thin categories and services" "Old photos and no posts" "Reviews ignored")
+    "good" (slice "Accurate profile data" "Service/category alignment" "Fresh proof and posts" "Calls routed into the lead system")
+    "fitGood" "Local businesses where customers compare map listings before calling: trades, clinics, salons, restaurants, home services, and professional offices."
+    "fitBad" "Businesses that need national SEO first or do not have a real local service area, address, or local customer intent."
+    "deliverables" (slice
+      (dict "t" "Profile access review" "d" "Ownership, managers, recovery risk, duplicate listings, and basic accuracy get checked.")
+      (dict "t" "Category and service cleanup" "d" "Primary category, secondary categories, services, service areas, and description align with real search intent.")
+      (dict "t" "Photo and proof plan" "d" "Real work photos, team photos, branded images, and proof assets make the listing feel alive.")
+      (dict "t" "Posts and Q&A" "d" "Updates and common questions help customers understand the business before they call.")
+      (dict "t" "Review path" "d" "Review request and response patterns improve trust and support local conversion.")
+      (dict "t" "Website alignment" "d" "Service pages, schema, citations, and the phone path back up what GBP promises."))
+    "cases" (slice
+      (dict "t" "Local SEO stack" "d" "GBP works best when the website, citations, reviews, and phone capture all agree.")
+      (dict "t" "Service businesses" "d" "Map-pack visitors often call before reading the full website, so the profile has to carry trust quickly.")
+      (dict "t" "Lead Machine" "d" "GBP cleanup can become part of a larger direct-lead system with AI phone and follow-up.")
+      (dict "t" "Reputation layer" "d" "Reviews and responses support both rankings and conversion."))
+    "faq" (slice
+      (dict "q" "Can you recover access?" "a" "Sometimes. We review the ownership situation and use the correct recovery path where possible.")
+      (dict "q" "Is GBP enough by itself?" "a" "No. The profile matters, but the website, citations, reviews, phone path, and service pages need to support it.")
+      (dict "q" "Do posts matter?" "a" "They are not magic, but fresh, useful updates help the profile feel active and give customers more context."))
+    "ctaTitle" "Want to know why the map listing is not pulling its weight?"
+    "ctaText" "Send the business name, city, and profile link if you have it."
+  }}
+{{ else if eq $type "reputation-management" }}
+  {{ $data = dict
+    "eyebrow" "Reputation"
+    "title" "Turn happy customers into public proof."
+    "lede" "Review requests, response support, monitoring, and trust workflows that help local businesses look safer before the next customer calls."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my reputation"
+    "secondaryHref" "/services/google-business-profile/"
+    "secondaryText" "Fix the map listing"
+    "visual" "website"
+    "metric1" "Proof"
+    "metric1Label" "before the call"
+    "metric2" "Fast"
+    "metric2Label" "review alerts"
+    "metric3" "Trust"
+    "metric3Label" "compounds monthly"
+    "proofs" (slice
+      (dict "k" "Ask" "v" "Happy customers get asked at the right time instead of leaving reviews to chance.")
+      (dict "k" "Respond" "v" "Good reviews get thanked and tough reviews get calm, professional responses.")
+      (dict "k" "Monitor" "v" "New reviews can trigger alerts so nothing sits unanswered.")
+      (dict "k" "Use" "v" "Strong proof can support GBP, website sections, landing pages, and sales conversations."))
+    "steps" (slice
+      (dict "t" "Choose the platforms" "d" "Google usually matters most, but Yelp, Facebook, industry directories, or niche sites may matter too.")
+      (dict "t" "Build the ask" "d" "Email, text, QR, booking, CRM, or follow-up workflows ask customers while the experience is still fresh.")
+      (dict "t" "Close the loop" "d" "Alerts, response patterns, and private feedback help the business improve and protect trust."))
+    "bad" (slice "Reviews left to chance" "No response pattern" "Complaints unanswered" "Proof missing from the website")
+    "good" (slice "Timed review requests" "Calm public responses" "Alerts and feedback loop" "Proof reused across sales pages")
+    "fitGood" "Businesses with happy customers but weak public proof, especially local services, clinics, hospitality, trades, and appointment-based businesses."
+    "fitBad" "Businesses with operational problems they are not willing to fix. Review systems amplify the experience that already exists."
+    "deliverables" (slice
+      (dict "t" "Platform review" "d" "Current review count, rating, response pattern, and platform mix get reviewed.")
+      (dict "t" "Request workflow" "d" "Email, SMS, QR, CRM, booking, or manual workflows ask at the right time.")
+      (dict "t" "Response templates" "d" "Good, neutral, and bad reviews get calm response patterns that sound human.")
+      (dict "t" "Alerts" "d" "New review notifications help the owner respond quickly.")
+      (dict "t" "Proof placement" "d" "Strong reviews can support the website, landing pages, GBP, and sales conversations.")
+      (dict "t" "Feedback loop" "d" "Private complaints become operational signals before they turn into public damage."))
+    "cases" (slice
+      (dict "t" "Google Business Profile" "d" "Reputation is one of the biggest conversion signals on a local profile.")
+      (dict "t" "Landing pages" "d" "Paid and organic pages convert better when visitors can see real trust signals.")
+      (dict "t" "Service businesses" "d" "Home-service customers often decide based on reviews before comparing the full site.")
+      (dict "t" "Lead Machine" "d" "Review requests can connect to booking, CRM, AI phone summaries, or follow-up."))
+    "faq" (slice
+      (dict "q" "Can you remove bad reviews?" "a" "Only platform-violating reviews have a real removal path. Most work is response, process, and earning more honest proof.")
+      (dict "q" "Should every customer get asked?" "a" "The business should ask fairly and consistently, with timing that makes sense for the service.")
+      (dict "q" "Can this be automated?" "a" "Yes, review requests and alerts can often be connected to booking, CRM, email, SMS, or job completion workflows."))
+    "ctaTitle" "Want more proof showing before prospects call?"
+    "ctaText" "Send the business name and the platforms customers use to judge you."
+  }}
+{{ else if eq $type "booking-systems" }}
+  {{ $data = dict
+    "eyebrow" "Booking systems"
+    "title" "Let customers take the next step while they are ready."
+    "lede" "Booking, scheduling, intake, reminders, calendar connections, and payment paths for businesses tired of phone tag and missed appointments."
+    "primaryHref" "/contact/"
+    "primaryText" "Plan my booking flow"
+    "secondaryHref" "/services/ai-chat/"
+    "secondaryText" "Pair with AI chat"
+    "visual" "phone"
+    "metric1" "Less"
+    "metric1Label" "phone tag"
+    "metric2" "Auto"
+    "metric2Label" "reminders"
+    "metric3" "Fit"
+    "metric3Label" "tool or custom"
+    "bubbles" (slice
+      "Do you have openings this week?"
+      "Yes. Which service do you need?"
+      "Estimate for Friday."
+      "I can collect the details.")
+    "proofs" (slice
+      (dict "k" "Book" "v" "Visitors can request an appointment, estimate, consultation, service window, or reservation when intent is high.")
+      (dict "k" "Screen" "v" "Intake questions collect the details before the business starts cold.")
+      (dict "k" "Remind" "v" "Email or text confirmations and reminders reduce confusion and no-shows.")
+      (dict "k" "Connect" "v" "Booking can live on the website, GBP, AI phone, chat, email, ads, and social profiles."))
+    "steps" (slice
+      (dict "t" "Define the appointment rules" "d" "Services, duration, buffers, locations, travel limits, staff, blackout dates, and capacity get mapped.")
+      (dict "t" "Choose the right tool" "d" "Calendly, Cal.com, Square, GoHighLevel, embeds, forms, or custom workflows are chosen by fit.")
+      (dict "t" "Connect reminders and handoff" "d" "Confirmations, intake, calendar sync, deposits, CRM, or lead alerts get wired as needed."))
+    "bad" (slice "Phone tag and delays" "No clear next step" "No reminders" "Booking plugin blocking the rebuild")
+    "good" (slice "Simple booking path" "Useful intake details" "Calendar and alert handoff" "External or custom replacement options")
+    "fitGood" "Appointment-based businesses, service companies, clinics, salons, restaurants, consultations, estimates, and any business losing people between interest and scheduling."
+    "fitBad" "Highly complex scheduling with many constraints that needs custom scoping before a simple package price."
+    "deliverables" (slice
+      (dict "t" "Booking audit" "d" "Current scheduling, forms, calendars, staff rules, no-shows, and tool constraints get reviewed.")
+      (dict "t" "Tool selection" "d" "The booking system is matched to the business instead of forcing one platform.")
+      (dict "t" "Intake questions" "d" "Customers provide the details needed for a useful appointment or estimate.")
+      (dict "t" "Reminders" "d" "Email or text confirmations and reminders reduce friction.")
+      (dict "t" "Website placement" "d" "Booking CTAs are placed where visitors are ready to act.")
+      (dict "t" "Integration plan" "d" "Calendar, CRM, payment, AI phone, chat, or API connections are scoped if needed."))
+    "cases" (slice
+      (dict "t" "Website rescue" "d" "WordPress booking plugins can often be replaced instead of blocking a static rebuild.")
+      (dict "t" "AI phone" "d" "Phone agents can route qualified callers toward scheduling or estimate requests.")
+      (dict "t" "AI chat" "d" "Chat can answer questions and move visitors toward a booking path.")
+      (dict "t" "CRM follow-up" "d" "Booking requests should not sit in a random inbox."))
+    "faq" (slice
+      (dict "q" "Do I need a custom booking system?" "a" "Usually no. Many businesses are better served by a good external tool or embedded workflow.")
+      (dict "q" "Can deposits be added?" "a" "Sometimes. It depends on the business, payment tool, and rules around cancellations or no-shows.")
+      (dict "q" "Can it replace a WordPress plugin?" "a" "Often yes, but the existing plugin needs review before promising the replacement path."))
+    "ctaTitle" "Want customers to book before they cool off?"
+    "ctaText" "Send the services, calendar tool, and how people schedule today."
+  }}
+{{ else if eq $type "crm-automation" }}
+  {{ $data = dict
+    "eyebrow" "CRM and pipeline"
+    "title" "Getting the lead is step one. Follow-up closes the gap."
+    "lede" "CRM setup, lead routing, reminders, pipeline stages, and reporting so calls, forms, chats, and bookings do not die in an inbox."
+    "primaryHref" "/contact/"
+    "primaryText" "Fix my pipeline"
+    "secondaryHref" "/services/ai-automation/"
+    "secondaryText" "See automation"
+    "visual" "map"
+    "metric1" "1"
+    "metric1Label" "clear pipeline"
+    "metric2" "Fast"
+    "metric2Label" "owner alerts"
+    "metric3" "Next"
+    "metric3Label" "step tracked"
+    "proofs" (slice
+      (dict "k" "Route" "v" "Forms, AI phone, chat, booking, and manual leads can land in one usable place.")
+      (dict "k" "Track" "v" "New, contacted, estimate sent, booked, won, lost, and follow-up later become visible stages.")
+      (dict "k" "Remind" "v" "Tasks and reminders reduce the odds that a quote or callback gets forgotten.")
+      (dict "k" "Report" "v" "Lead sources and bottlenecks become easier to see."))
+    "steps" (slice
+      (dict "t" "Choose the simplest usable system" "d" "Airtable, HubSpot, GoHighLevel, Google Sheets, or another tool is selected by how the business actually works.")
+      (dict "t" "Connect lead sources" "d" "Website forms, AI phone summaries, chat, booking, ad forms, and manual entries get routed.")
+      (dict "t" "Add follow-up discipline" "d" "Stages, owner alerts, tasks, reminders, and reports make the next step visible."))
+    "bad" (slice "Leads scattered across inboxes" "No status or owner" "Quotes forgotten" "No source visibility")
+    "good" (slice "One lead destination" "Clear stages and reminders" "Owner alerts" "Simple reporting")
+    "fitGood" "Businesses receiving leads from multiple places and owners who need a practical pipeline before adding more marketing spend."
+    "fitBad" "Teams that want a giant CRM build before agreeing on a simple sales process or who will not use the tool after launch."
+    "deliverables" (slice
+      (dict "t" "Pipeline map" "d" "Stages, owners, statuses, handoff rules, and follow-up timing are defined plainly.")
+      (dict "t" "CRM or database setup" "d" "Airtable, HubSpot, GoHighLevel, Sheets, or another tool gets configured around the process.")
+      (dict "t" "Lead routing" "d" "Forms, AI calls, chats, bookings, ad leads, and manual leads can land where they belong.")
+      (dict "t" "Alerts and reminders" "d" "Email, SMS, Telegram, Slack, or CRM tasks can alert the right person.")
+      (dict "t" "Follow-up workflows" "d" "Quote reminders, appointment follow-up, and no-response sequences can be added.")
+      (dict "t" "Reporting" "d" "Weekly or monthly views show sources, volume, status, and obvious bottlenecks."))
+    "cases" (slice
+      (dict "t" "AI phone summaries" "d" "Call details become usable lead records instead of loose notes.")
+      (dict "t" "Website forms" "d" "Quote forms can route into a pipeline with owner alerts and confirmations.")
+      (dict "t" "Booking systems" "d" "Appointments and estimate requests should connect to follow-up.")
+      (dict "t" "Lead Machine" "d" "A CRM layer makes the rest of the marketing system easier to measure."))
+    "faq" (slice
+      (dict "q" "Which CRM should I use?" "a" "The right answer depends on the business. Airtable or Sheets may be enough for a simple owner-operated business.")
+      (dict "q" "Can you connect my existing CRM?" "a" "Usually, if the tool has workable forms, API access, webhooks, or integration options.")
+      (dict "q" "Do I need this before more marketing?" "a" "If leads are already getting lost, yes. Better follow-up can pay off before buying more traffic."))
+    "ctaTitle" "Want fewer leads disappearing after they arrive?"
+    "ctaText" "Send the current lead sources and what happens after someone contacts you."
+  }}
+{{ else if eq $type "social-media-setup" }}
+  {{ $data = dict
+    "eyebrow" "Social footprint"
+    "title" "Look like the same real business everywhere customers check."
+    "lede" "Professional profile setup, branding, links, starter posts, and trust signals for businesses that need a credible footprint without pretending every company needs a giant social retainer."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my profiles"
+    "secondaryHref" "/services/reputation-management/"
+    "secondaryText" "Build public proof"
+    "visual" "website"
+    "metric1" "Clean"
+    "metric1Label" "profile setup"
+    "metric2" "Same"
+    "metric2Label" "brand and links"
+    "metric3" "Trust"
+    "metric3Label" "before the call"
+    "proofs" (slice
+      (dict "k" "Claim" "v" "Profiles are claimed, cleaned up, created, or connected where they matter.")
+      (dict "k" "Match" "v" "Logo, cover images, descriptions, contact info, links, and service areas match the website.")
+      (dict "k" "Signal" "v" "Customers and Google see a consistent business footprint instead of abandoned pages.")
+      (dict "k" "Connect" "v" "Profiles point back to the website, offers, contact paths, and proof."))
+    "steps" (slice
+      (dict "t" "Pick the right platforms" "d" "We choose the profiles that matter for the business instead of chasing every network.")
+      (dict "t" "Clean up the footprint" "d" "Branding, descriptions, links, contact info, photos, and calls to action are aligned.")
+      (dict "t" "Create a starter system" "d" "Pinned posts, simple prompts, share previews, and website links give the business a practical base."))
+    "bad" (slice "Half-built social pages" "Wrong links or old phone numbers" "Abandoned profiles" "Vanity posting with no lead path")
+    "good" (slice "Consistent business identity" "Profiles connected to the site" "Starter content structure" "Trust signals that support conversion")
+    "fitGood" "Businesses launching, rebuilding, rebranding, or cleaning up a messy footprint before pushing SEO, ads, reputation, or AI lead capture."
+    "fitBad" "Businesses expecting daily social management, influencer campaigns, or full creative production without a separate content scope."
+    "deliverables" (slice
+      (dict "t" "Profile inventory" "d" "Existing profiles, access, ownership, branding, links, and consistency are reviewed.")
+      (dict "t" "Brand cleanup" "d" "Logos, cover images, descriptions, services, hours, contact info, and URLs are aligned.")
+      (dict "t" "Platform setup" "d" "Facebook, Instagram, LinkedIn, Yelp, YouTube, TikTok, Pinterest, or other profiles are handled when relevant.")
+      (dict "t" "Starter posts" "d" "Pinned posts, launch posts, proof posts, or simple prompts give the profiles a professional base.")
+      (dict "t" "Website connection" "d" "Social links, share previews, contact paths, and tracking connect back to the main website.")
+      (dict "t" "Next-step plan" "d" "The business can decide whether ongoing content, paid social, or a light maintenance rhythm makes sense."))
+    "cases" (slice
+      (dict "t" "Website rebuilds" "d" "A new site feels stronger when the outside profiles match it.")
+      (dict "t" "Local SEO" "d" "Consistent name, address, phone, links, and services support trust signals.")
+      (dict "t" "Reputation" "d" "Profiles give customers another place to validate reviews, photos, and proof.")
+      (dict "t" "New offers" "d" "Social profiles can point visitors to specials, pricing, case studies, and contact paths."))
+    "faq" (slice
+      (dict "q" "Do I need every platform?" "a" "No. Most businesses need the right profiles cleaned up, not a scattered presence everywhere.")
+      (dict "q" "Is this ongoing social media management?" "a" "No. This is setup and foundation work. Ongoing social is scoped separately when it makes business sense.")
+      (dict "q" "Can you fix old profiles?" "a" "Often yes, depending on access. Profile recovery or ownership issues are reviewed before promising the path."))
+    "ctaTitle" "Want the outside footprint to match the new website?"
+    "ctaText" "Send the current site and social links. I will tell you what needs cleanup first."
+  }}
+{{ else if eq $type "onsite-setup" }}
+  {{ $data = dict
+    "eyebrow" "BWS Onsite"
+    "title" "When remote setup is not enough, install the system in the room."
+    "lede" "On-location setup, training, account cleanup, phone testing, CRM workflow, booking, automation, and launch support for businesses that need the system made real with the team present."
+    "primaryHref" "/contact/?subject=Onsite%20Setup%20Quote"
+    "primaryText" "Request onsite scope"
+    "secondaryHref" "/services/growth-partnership/"
+    "secondaryText" "See Growth Partner"
+    "visual" "map"
+    "metric1" "1-3"
+    "metric1Label" "day sprint options"
+    "metric2" "Team"
+    "metric2Label" "trained live"
+    "metric3" "Done"
+    "metric3Label" "accounts connected"
+    "proofs" (slice
+      (dict "k" "Install" "v" "The system gets connected with the owner, staff, devices, accounts, and workflows present.")
+      (dict "k" "Train" "v" "The team learns the process in the real environment instead of another abstract screen share.")
+      (dict "k" "Test" "v" "Phone, forms, CRM, booking, alerts, and handoffs can be tested in context.")
+      (dict "k" "Own" "v" "Accounts, numbers, workflows, content, and site assets are set up with clear ownership."))
+    "steps" (slice
+      (dict "t" "Scope the visit" "d" "We define what must be installed, who needs to be present, and what accounts or access are required.")
+      (dict "t" "Run the onsite sprint" "d" "Website, AI phone, CRM, booking, automation, content, local SEO, and training work happen in a focused block.")
+      (dict "t" "Leave an operating rhythm" "d" "The business leaves with procedures, ownership clarity, and a practical next-step plan."))
+    "bad" (slice "Endless screen shares" "Accounts nobody can access" "Tools installed but unused" "No staff training")
+    "good" (slice "Hands-on setup" "Real workflow testing" "Team training" "Ownership and next steps clear")
+    "fitGood" "Local businesses, small teams, hospitality operators, or operationally messy environments where the setup only becomes real when people and tools are in the same room."
+    "fitBad" "Simple remote installs, businesses not ready to gather access, or teams that do not want to commit staff time during the visit."
+    "deliverables" (slice
+      (dict "t" "Pre-visit scope" "d" "Goals, accounts, tools, team members, schedule, and travel details are confirmed before booking.")
+      (dict "t" "System setup" "d" "Website, AI phone, CRM, forms, booking, notifications, and automation can be installed or tuned.")
+      (dict "t" "Access cleanup" "d" "Logins, ownership, managers, recovery paths, and account roles are organized.")
+      (dict "t" "Live testing" "d" "Calls, forms, alerts, bookings, and handoffs are tested with the people who use them.")
+      (dict "t" "Team training" "d" "Owners and staff learn the daily process, not just the tool names.")
+      (dict "t" "Operating notes" "d" "The business gets a practical runbook for what happens next."))
+    "cases" (slice
+      (dict "t" "AI phone launches" "d" "Live testing helps catch call routing and staff handoff issues quickly.")
+      (dict "t" "CRM adoption" "d" "Pipelines work better when the team understands the stages and reminders.")
+      (dict "t" "Website launches" "d" "DNS, forms, contact paths, and proof can be checked with the owner present.")
+      (dict "t" "Growth Partner" "d" "Onsite work can be a focused installation or part of a deeper operating relationship."))
+    "faq" (slice
+      (dict "q" "Do you travel anywhere?" "a" "Onsite is selective and quoted case by case. Travel, lodging, transportation, meals, and day rate are scoped before booking.")
+      (dict "q" "Can one day be enough?" "a" "For focused setup, yes. Deeper builds or staff training may need two to three days or a custom scope.")
+      (dict "q" "What should be ready before onsite?" "a" "Account access, decision makers, staff availability, current tools, and the priority workflow need to be ready."))
+    "ctaTitle" "Need the system installed with the team present?"
+    "ctaText" "Send the business, location, tools, and what needs to be working by the end of the visit."
+  }}
+{{ else if eq $type "growth-partnership" }}
+  {{ $data = dict
+    "eyebrow" "Growth Partner"
+    "title" "For businesses that need an operator, not another vendor."
+    "lede" "Selective fractional CMO and long-term growth partnership for companies where website, SEO, content, AI, automation, ads, and follow-up need one accountable operator tying them together."
+    "primaryHref" "/contact/?subject=Growth%20Partner%20Application"
+    "primaryText" "Apply for partnership"
+    "secondaryHref" "/case-studies/sandos-promo/"
+    "secondaryText" "See proof model"
+    "visual" "website"
+    "metric1" "12-24"
+    "metric1Label" "month horizon"
+    "metric2" "One"
+    "metric2Label" "growth operator"
+    "metric3" "Shared"
+    "metric3Label" "upside possible"
+    "proofs" (slice
+      (dict "k" "Own" "v" "The growth function is treated as one operating system, not a list of vendor tasks.")
+      (dict "k" "Build" "v" "Website, SEO, content, AI phone, CRM, automation, reporting, and offers move together.")
+      (dict "k" "Measure" "v" "Strategy and execution stay connected through the numbers that matter.")
+      (dict "k" "Compound" "v" "The engagement lasts long enough for brand, search, content, and systems to build value."))
+    "steps" (slice
+      (dict "t" "Qualify the opportunity" "d" "We look at revenue stage, market, owner fit, bottlenecks, economics, and whether BWS can create real leverage.")
+      (dict "t" "Define the operating role" "d" "Monthly scope, responsibilities, reporting, channels, systems, and decision rights are clarified.")
+      (dict "t" "Build and adjust" "d" "We plan, ship, measure, tune, and keep pushing the growth system forward over time."))
+    "bad" (slice "Task-only vendor relationship" "Channel silos" "Short-term campaign thinking" "No accountability for the whole system")
+    "good" (slice "Operator-level ownership" "Full growth stack" "Long-term compounding" "Fee plus upside possible")
+    "fitGood" "Established businesses with real revenue, a meaningful growth bottleneck, and owners who want an accountable operator tied to the outcome."
+    "fitBad" "Pre-revenue ideas looking for a cofounder, owners who only want task execution, or businesses where BWS cannot add real operator judgment."
+    "deliverables" (slice
+      (dict "t" "Opportunity review" "d" "Market, revenue stage, current systems, bottlenecks, proof, search demand, and upside are reviewed.")
+      (dict "t" "Growth operating plan" "d" "Website, SEO, content, AI, automation, CRM, reporting, and offer priorities are sequenced.")
+      (dict "t" "Execution rhythm" "d" "The relationship has shipping cadence, measurement, review, and adjustment.")
+      (dict "t" "Stack leadership" "d" "The BWS stack comes with the role: site, phone, content, lead capture, CRM, and automation.")
+      (dict "t" "Reporting" "d" "Useful numbers guide decisions instead of status theater.")
+      (dict "t" "Partnership structure" "d" "Monthly fee, performance upside, or equity-style participation can be discussed when appropriate."))
+    "cases" (slice
+      (dict "t" "SandosPromo.com" "d" "Long-running resort promotion engine with organic search, bilingual content, video, AI phone, automation, and partner-side follow-up.")
+      (dict "t" "VacationClubPromo.com" "d" "Large SEO content architecture built for a multi-resort, long-game organic strategy.")
+      (dict "t" "BWS stack" "d" "The same tools used across the site become a repeatable operating model.")
+      (dict "t" "Selective fit" "d" "This is intentionally not for every business. The economics and relationship have to make sense."))
+    "faq" (slice
+      (dict "q" "Is this a normal retainer?" "a" "No. It is deeper and more selective than a task retainer because the role touches strategy and execution.")
+      (dict "q" "How long does it last?" "a" "Meaningful growth partnerships usually need a 12 to 24 month horizon because SEO, brand, content, and systems compound.")
+      (dict "q" "Can compensation include upside?" "a" "Possibly. Monthly fee plus performance upside or equity-style participation depends on stage, scope, risk, and opportunity."))
+    "ctaTitle" "Think the growth function needs an operator?"
+    "ctaText" "Send the business, current stage, bottleneck, and why partnership beats a normal package."
+  }}
+{{ else }}
+  {{ $data = dict
+    "eyebrow" "Local SEO"
+    "title" "Own the local searches worth answering."
+    "lede" "Local SEO for Daytona Beach, Port Orange, Ormond Beach, New Smyrna Beach, Ponce Inlet, and Volusia County businesses that need map visibility, service pages, citations, content depth, and real phone calls."
+    "primaryHref" "/contact/"
+    "primaryText" "Review my local market"
+    "secondaryHref" "/services/performance-seo/"
+    "secondaryText" "See performance SEO"
+    "visual" "map"
+    "metric1" "Map Pack"
+    "metric1Label" "primary local target"
+    "metric2" "$799+"
+    "metric2Label" "growth campaign path"
+    "metric3" "60-120"
+    "metric3Label" "day movement window"
+    "proofs" (slice
+      (dict "k" "GBP" "v" "Google Business Profile has to match what people actually search.")
+      (dict "k" "Pages" "v" "Service and city pages give Google a reason to rank you.")
+      (dict "k" "Citations" "v" "Name, address, phone, and profile consistency build local trust.")
+      (dict "k" "Calls" "v" "Tracking keeps the focus on searches that can become real leads."))
+    "steps" (slice
+      (dict "t" "Pick the money searches" "d" "We map the services, cities, and neighborhoods where ranking would actually matter.")
+      (dict "t" "Fix the local foundation" "d" "GBP, citations, schema, pages, speed, and internal links all support the same search intent.")
+      (dict "t" "Build the authority layer" "d" "Useful content, citations, reviews, location pages, and campaign pages keep strengthening the business over time."))
+    "bad" (slice "City-name swap pages" "Incomplete GBP fields" "Inconsistent phone/address data" "Reports with no call visibility")
+    "good" (slice "Specific service and city targets" "GBP and website working together" "Citation cleanup and schema" "Calls and forms tied to pages")
+    "fitGood" "Local service businesses, contractors, clinics, salons, restaurants, and professional services that win or lose based on city-level search visibility."
+    "fitBad" "Businesses that want instant rankings, refuse to share real service details, or need national SEO before their local foundation works."
+    "deliverables" (slice
+      (dict "t" "Google Business Profile" "d" "Categories, services, description, photos, posts, review path, and Q&A structure.")
+      (dict "t" "City and service pages" "d" "Focused pages for the work you want and the places you serve.")
+      (dict "t" "Citation consistency" "d" "Directory and local listing cleanup so Google sees one business identity.")
+      (dict "t" "Schema markup" "d" "Structured data that explains your services, location, and business details.")
+      (dict "t" "Internal linking" "d" "Your best pages support each other instead of floating alone.")
+      (dict "t" "Lead tracking" "d" "Calls and forms become the scoreboard, not just traffic charts."))
+    "cases" (slice
+      (dict "t" "DaytonaHandy.com" "d" "Local handyman property built around Volusia County service searches and phone intake.")
+      (dict "t" "DaytonaBeachMassages.com" "d" "Local search proof around a specific service and city demand pattern.")
+      (dict "t" "BWS location pages" "d" "Ormond Beach, New Smyrna Beach, Daytona Beach, Ponce Inlet, Port Orange, and Volusia County pages now have Search Console proof behind the local SEO content.")
+      (dict "t" "Performance SEO path" "d" "For the right market, local SEO can connect directly into pay-for-results work."))
+    "localLinks" (slice
+      (dict "t" "Ormond Beach SEO services" "d" "Local SEO and web development proof for Ormond Beach searches." "href" "/locations/ormond-beach/")
+      (dict "t" "Ponce Inlet SEO services" "d" "Local SEO and web development proof for Ponce Inlet searches." "href" "/locations/ponce-inlet/")
+      (dict "t" "Port Orange SEO services" "d" "Local SEO support for Port Orange businesses and service-area searches." "href" "/locations/port-orange/")
+      (dict "t" "Daytona Beach SEO services" "d" "Local SEO support for Daytona Beach businesses and service searches." "href" "/locations/daytona-beach/")
+      (dict "t" "New Smyrna Beach SEO services" "d" "Local SEO support for New Smyrna Beach businesses and service searches." "href" "/locations/new-smyrna-beach/")
+      (dict "t" "Volusia County local SEO" "d" "County-wide local SEO coverage for the broader Volusia market." "href" "/locations/volusia-county/")
+      (dict "t" "Ormond Beach SEO and website development" "d" "A dedicated city-and-service page for Ormond Beach SEO and web development." "href" "/ormond-beach-seo-website-development/")
+      (dict "t" "Ponce Inlet website development and SEO" "d" "A dedicated city-and-service page for Ponce Inlet website development and SEO." "href" "/ponce-inlet-website-development-seo/"))
+    "faq" (slice
+      (dict "q" "How long does local SEO take?" "a" "Most local movement takes 60 to 120 days depending on competition, site condition, and how complete the business signals are.")
+      (dict "q" "Do I need city pages?" "a" "Usually yes, but they need real local relevance, not copied paragraphs with the city name swapped.")
+      (dict "q" "Is GBP enough by itself?" "a" "No. GBP matters a lot, but the website, citations, reviews, and service pages need to support it."))
+    "ctaTitle" "Want to know if your city is winnable?"
+    "ctaText" "Send your business, city, and top services. I will look at the local search field before we talk scope."
+  }}
+{{ end }}
+
+<style>
+  .service-sales {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 2.75rem;
+    font-family: var(--font-body);
+    overflow-x: clip;
+  }
+  .service-sales * { box-sizing: border-box; }
+  .service-sales h2,
+  .service-sales h3,
+  .service-sales p,
+  .service-sales li,
+  .service-sales span,
+  .service-sales a { overflow-wrap: anywhere; }
+  .service-sales a { text-decoration: none; }
+  .service-sales h2,
+  .service-sales h3 {
+    border: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+  }
+  .service-sales__hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, .82fr);
+    gap: clamp(1rem, 2.5vw, 1.5rem);
+    align-items: center;
+    background:
+      radial-gradient(circle at 82% 18%, rgba(245, 189, 31, .18), transparent 28%),
+      linear-gradient(135deg, #0b1728 0%, #132235 50%, #102a43 100%);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 8px;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    box-shadow: 0 22px 60px rgba(11, 23, 40, .22);
+    overflow: hidden;
+  }
+  .service-sales__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    color: #f5bd1f;
+    font-size: .78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin: 0 0 .85rem;
+  }
+  .service-sales__eyebrow::before {
+    content: "";
+    width: 26px;
+    height: 2px;
+    background: #f5bd1f;
+  }
+  .service-sales__title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3.35rem);
+    line-height: .98;
+    margin: 0 0 1rem;
+    color: #fff;
+    letter-spacing: 0;
+  }
+  .service-sales__lede {
+    color: rgba(255,255,255,.82);
+    font-size: clamp(1rem, 1.6vw, 1.16rem);
+    line-height: 1.65;
+    max-width: 58ch;
+    margin: 0 0 1.35rem;
+  }
+  .service-sales__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: 1.25rem;
+  }
+  .service-sales__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: .75rem 1rem;
+    border-radius: 7px;
+    font-weight: 800;
+    line-height: 1.1;
+  }
+  .service-sales__btn--primary {
+    background: #f5bd1f;
+    color: #122033;
+  }
+  .service-sales__btn--ghost {
+    border: 1px solid rgba(255,255,255,.24);
+    color: #fff;
+    background: rgba(255,255,255,.06);
+  }
+  .service-sales__visual {
+    background: rgba(255,255,255,.96);
+    color: #102033;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 24px 70px rgba(0,0,0,.32);
+  }
+  .service-sales__browser-top,
+  .service-sales__phone-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: .85rem;
+    border-bottom: 1px solid #e5edf5;
+  }
+  .service-sales__dots { display: flex; gap: .35rem; }
+  .service-sales__dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #d9e2ec;
+  }
+  .service-sales__visual-label {
+    font-size: .74rem;
+    color: #627386;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .service-sales__map {
+    position: relative;
+    min-height: 205px;
+    margin: 1rem 0;
+    border-radius: 8px;
+    overflow: hidden;
+    background:
+      linear-gradient(90deg, rgba(219,230,240,.75) 1px, transparent 1px),
+      linear-gradient(rgba(219,230,240,.75) 1px, transparent 1px),
+      #f6f9fc;
+    background-size: 46px 46px;
+  }
+  .service-sales__pin {
+    position: absolute;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #f5bd1f;
+    border: 4px solid #102033;
+    box-shadow: 0 0 0 8px rgba(245,189,31,.22);
+  }
+  .service-sales__pin:nth-child(1) { left: 18%; top: 28%; }
+  .service-sales__pin:nth-child(2) { left: 54%; top: 18%; }
+  .service-sales__pin:nth-child(3) { left: 68%; top: 58%; }
+  .service-sales__pin:nth-child(4) { left: 30%; top: 68%; }
+  .service-sales__route {
+    position: absolute;
+    left: 20%;
+    top: 38%;
+    width: 54%;
+    height: 36%;
+    border: 3px solid #2563eb;
+    border-left: 0;
+    border-bottom: 0;
+    border-radius: 0 40px 0 0;
+    opacity: .75;
+  }
+  .service-sales__site-preview {
+    margin: 1rem 0;
+    border: 1px solid #dbe6f0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f6f9fc;
+  }
+  .service-sales__site-hero {
+    min-height: 78px;
+    background: linear-gradient(135deg, #2563eb, #102033);
+  }
+  .service-sales__site-lines { padding: 1rem; }
+  .service-sales__line {
+    display: block;
+    height: 12px;
+    border-radius: 999px;
+    background: #dbe6f0;
+    margin: .55rem 0;
+  }
+  .service-sales__line:nth-child(1) { width: 72%; background: #f5bd1f; }
+  .service-sales__line:nth-child(2) { width: 92%; }
+  .service-sales__line:nth-child(3) { width: 58%; }
+  .service-sales__phone-screen {
+    margin: 1rem auto;
+    width: min(100%, 250px);
+    min-height: 250px;
+    border-radius: 28px;
+    border: 8px solid #102033;
+    background: #f6f9fc;
+    padding: 1rem .85rem;
+  }
+  .service-sales__bubble {
+    display: block;
+    border-radius: 14px;
+    padding: .65rem .75rem;
+    font-size: .78rem;
+    line-height: 1.35;
+    margin: .65rem 0;
+    color: #102033;
+    background: #e5edf5;
+  }
+  .service-sales__bubble:nth-child(2),
+  .service-sales__bubble:nth-child(4) {
+    margin-left: auto;
+    background: #f5bd1f;
+    max-width: 82%;
+  }
+  .service-sales__metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: .65rem;
+  }
+  .service-sales__metric {
+    background: #f6f9fc;
+    border: 1px solid #e5edf5;
+    border-radius: 7px;
+    padding: .75rem;
+  }
+  .service-sales__metric strong {
+    display: block;
+    color: #102033;
+    font-size: 1.08rem;
+    line-height: 1;
+  }
+  .service-sales__metric span {
+    display: block;
+    color: #627386;
+    font-size: .74rem;
+    margin-top: .35rem;
+  }
+  .service-sales__band,
+  .service-sales__steps,
+  .service-sales__grid-2,
+  .service-sales__grid-3 {
+    display: grid;
+    gap: 1rem;
+  }
+  .service-sales__band {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .9rem;
+    margin: 1rem 0 2.25rem;
+  }
+  .service-sales__steps,
+  .service-sales__grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .service-sales__grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .service-sales__proof,
+  .service-sales__step,
+  .service-sales__fit,
+  .service-sales__deliverable,
+  .service-sales__case,
+  .service-sales__local-link,
+  .service-sales__faq {
+    border: 1px solid #dbe6f0;
+    background: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+  }
+  .service-sales__proof strong {
+    display: block;
+    color: #0f2744;
+    font-size: 1.45rem;
+    line-height: 1;
+    margin-bottom: .45rem;
+  }
+  .service-sales__proof span,
+  .service-sales__step p,
+  .service-sales__fit p,
+  .service-sales__deliverable p,
+  .service-sales__case p,
+  .service-sales__local-link p,
+  .service-sales__faq p {
+    color: #5b6b7b;
+    font-size: .92rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .service-sales__section { margin: 2.25rem 0; }
+  .service-sales__section h2 {
+    font-family: var(--font-heading);
+    color: #102033;
+    font-size: clamp(1.65rem, 3vw, 2.45rem);
+    line-height: 1.07;
+    margin: 0 0 1rem;
+  }
+  .service-sales__step b {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #102033;
+    color: #f5bd1f;
+    margin-bottom: .85rem;
+  }
+  .service-sales__step h3,
+  .service-sales__fit h3,
+  .service-sales__deliverable h3,
+  .service-sales__case h3,
+  .service-sales__local-link h3,
+  .service-sales__faq h3 {
+    font-family: var(--font-body);
+    color: #102033;
+    font-size: 1rem;
+    margin: 0 0 .45rem;
+  }
+  .service-sales__local-link {
+    display: block;
+    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+  .service-sales__local-link:hover {
+    border-color: #2563eb;
+    box-shadow: 0 12px 34px rgba(37, 99, 235, .12);
+    transform: translateY(-2px);
+  }
+  .service-sales__local-link h3 {
+    color: #0f2744;
+  }
+  .service-sales__local-link span {
+    display: inline-flex;
+    margin-top: .8rem;
+    color: #2563eb;
+    font-weight: 800;
+    font-size: .9rem;
+  }
+  .service-sales__fit--good { border-top: 4px solid #16a34a; }
+  .service-sales__fit--bad { border-top: 4px solid #dc2626; }
+  .service-sales__compare {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  .service-sales__compare div {
+    border-radius: 8px;
+    padding: 1rem;
+    border: 1px solid #dbe6f0;
+  }
+  .service-sales__compare h3 {
+    font-size: .92rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    margin: 0 0 .65rem;
+  }
+  .service-sales__compare ul {
+    margin: 0;
+    padding-left: 1.15rem;
+  }
+  .service-sales__compare li { margin: .45rem 0; }
+  .service-sales__bad { background: #fff7f7; }
+  .service-sales__good { background: #f4fbf7; }
+  .service-sales__video {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: 1rem;
+    align-items: center;
+    border-radius: 8px;
+    border: 1px solid #dbe6f0;
+    background: #f6f9fc;
+    padding: 1rem;
+  }
+  .service-sales__video-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #102033;
+    box-shadow: 0 18px 45px rgba(16,32,51,.18);
+    cursor: pointer;
+  }
+  .service-sales__video-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: .82;
+  }
+  .service-sales__play {
+    position: absolute;
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -50%);
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: rgba(245,189,31,.94);
+    color: #102033;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.45rem;
+    padding-left: 3px;
+  }
+  .service-sales__modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0,0,0,.88);
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  .service-sales__modal-inner {
+    position: relative;
+    width: min(960px, 92vw);
+    aspect-ratio: 16 / 9;
+  }
+  .service-sales__modal iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 8px;
+  }
+  .service-sales__close {
+    position: absolute;
+    right: 0;
+    top: -44px;
+    background: transparent;
+    border: 0;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+  }
+  .service-sales__cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background: #f5bd1f;
+    color: #102033;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin: 2rem 0;
+  }
+  .service-sales__cta strong {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: .25rem;
+  }
+  .service-sales__cta span { color: rgba(16,32,51,.78); }
+  .service-sales__cta a {
+    background: #102033;
+    color: #fff;
+    border-radius: 7px;
+    padding: .8rem 1rem;
+    font-weight: 800;
+  }
+  @media (max-width: 860px) {
+    .service-sales__hero,
+    .service-sales__steps,
+    .service-sales__compare,
+    .service-sales__grid-2,
+    .service-sales__grid-3,
+    .service-sales__video {
+      grid-template-columns: 1fr;
+    }
+    .service-sales__band {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .service-sales__visual { order: -1; }
+  }
+  @media (max-width: 520px) {
+    .service-sales { width: 100%; }
+    .service-sales__metrics,
+    .service-sales__band { grid-template-columns: 1fr; }
+    .service-sales__actions,
+    .service-sales__btn,
+    .service-sales__cta a { width: 100%; }
+    .service-sales__hero { padding: 1rem; }
+    .service-sales__visual { padding: .85rem; }
+  }
+</style>
+
+<div class="service-sales service-sales--{{ $type }}">
+  <section class="service-sales__hero">
+    <div>
+      <p class="service-sales__eyebrow">{{ $data.eyebrow }}</p>
+      <h2 class="service-sales__title">{{ $data.title }}</h2>
+      <p class="service-sales__lede">{{ $data.lede }}</p>
+      <div class="service-sales__actions">
+        <a class="service-sales__btn service-sales__btn--primary" href="{{ $data.primaryHref }}">{{ $data.primaryText }}</a>
+        <a class="service-sales__btn service-sales__btn--ghost" href="{{ $data.secondaryHref }}">{{ $data.secondaryText }}</a>
+      </div>
+    </div>
+    <div class="service-sales__visual" aria-label="{{ $data.eyebrow }} visual">
+      <div class="service-sales__browser-top">
+        <div class="service-sales__dots"><span></span><span></span><span></span></div>
+        <div class="service-sales__visual-label">{{ $data.eyebrow }}</div>
+      </div>
+      {{ if eq $data.visual "website" }}
+        <div class="service-sales__site-preview">
+          <div class="service-sales__site-hero"></div>
+          <div class="service-sales__site-lines"><span class="service-sales__line"></span><span class="service-sales__line"></span><span class="service-sales__line"></span></div>
+        </div>
+      {{ else if eq $data.visual "phone" }}
+        <div class="service-sales__phone-screen">
+          {{ range $data.bubbles }}
+            <span class="service-sales__bubble">{{ . }}</span>
+          {{ end }}
+        </div>
+      {{ else }}
+        <div class="service-sales__map"><span class="service-sales__pin"></span><span class="service-sales__pin"></span><span class="service-sales__pin"></span><span class="service-sales__pin"></span><span class="service-sales__route"></span></div>
+      {{ end }}
+      <div class="service-sales__metrics">
+        <div class="service-sales__metric"><strong>{{ $data.metric1 }}</strong><span>{{ $data.metric1Label }}</span></div>
+        <div class="service-sales__metric"><strong>{{ $data.metric2 }}</strong><span>{{ $data.metric2Label }}</span></div>
+        <div class="service-sales__metric"><strong>{{ $data.metric3 }}</strong><span>{{ $data.metric3Label }}</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="service-sales__band">
+    {{ range $data.proofs }}
+      <div class="service-sales__proof"><strong>{{ .k }}</strong><span>{{ .v }}</span></div>
+    {{ end }}
+  </div>
+
+  <section class="service-sales__section">
+    <h2>How this turns into revenue.</h2>
+    <div class="service-sales__steps">
+      {{ range $i, $step := $data.steps }}
+      <div class="service-sales__step">
+        <b>{{ add $i 1 }}</b>
+        <h3>{{ $step.t }}</h3>
+        <p>{{ $step.d }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="service-sales__section">
+    <h2>What we are replacing.</h2>
+    <div class="service-sales__compare">
+      <div class="service-sales__bad">
+        <h3>Old way</h3>
+        <ul>{{ range $data.bad }}<li>{{ . }}</li>{{ end }}</ul>
+      </div>
+      <div class="service-sales__good">
+        <h3>BWS way</h3>
+        <ul>{{ range $data.good }}<li>{{ . }}</li>{{ end }}</ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="service-sales__cta">
+    <div>
+      <strong>{{ $data.ctaTitle }}</strong>
+      <span>{{ $data.ctaText }}</span>
+    </div>
+    <a href="/contact/">Start the review</a>
+  </div>
+
+  <section class="service-sales__section">
+    <h2>Who this is for.</h2>
+    <div class="service-sales__grid-2">
+      <div class="service-sales__fit service-sales__fit--good">
+        <h3>Good fit</h3>
+        <p>{{ $data.fitGood }}</p>
+      </div>
+      <div class="service-sales__fit service-sales__fit--bad">
+        <h3>Bad fit</h3>
+        <p>{{ $data.fitBad }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-sales__section">
+    <h2>What gets built.</h2>
+    <div class="service-sales__grid-3">
+      {{ range $data.deliverables }}
+      <div class="service-sales__deliverable">
+        <h3>{{ .t }}</h3>
+        <p>{{ .d }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="service-sales__section">
+    <h2>Proof and context.</h2>
+    <div class="service-sales__grid-2">
+      {{ range $data.cases }}
+      <div class="service-sales__case">
+        <h3>{{ .t }}</h3>
+        <p>{{ .d }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ with $data.localLinks }}
+  <section class="service-sales__section">
+    <h2>Local SEO pages by city.</h2>
+    <div class="service-sales__grid-3">
+      {{ range . }}
+      <a class="service-sales__local-link" href="{{ .href }}">
+        <h3>{{ .t }}</h3>
+        <p>{{ .d }}</p>
+        <span>Open city page</span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{ if eq $type "ai-voice" }}
+  <section class="service-sales__section">
+    <div class="service-sales__video">
+      <div class="service-sales__video-frame" onclick="serviceSalesOpenVoiceVideo()">
+        <img src="https://i.ytimg.com/vi/BbMETbm7-9Q/hqdefault.jpg" alt="AI voice system video preview" loading="lazy">
+        <span class="service-sales__play">&#9658;</span>
+      </div>
+      <div>
+        <p class="service-sales__eyebrow">Watch the stack</p>
+        <h2>See how the website, phone agent, alerts, and AI work together.</h2>
+        <p style="color:#5b6b7b;line-height:1.6;margin:0;">This is the kind of practical lead-capture system the page is talking about: not a gimmick, a business workflow.</p>
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  {{ if eq $type "local-seo" }}
+  <section id="video-local-seo-proof" class="service-sales__section">
+    <div class="service-sales__video">
+      <div class="service-sales__video-frame" role="button" tabindex="0" aria-label="Open local SEO proof video" onclick="serviceSalesOpenLocalSeoVideo()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();serviceSalesOpenLocalSeoVideo();}">
+        <img src="https://i.ytimg.com/vi/Ljj5lEW-MkI/hqdefault.jpg" alt="Daytona Handy Operator Opportunity local SEO proof video preview" loading="lazy">
+        <span class="service-sales__play">&#9658;</span>
+      </div>
+      <div>
+        <p class="service-sales__eyebrow">Watch the proof</p>
+        <h2>See the local SEO movement in Search Console.</h2>
+        <p style="color:#5b6b7b;line-height:1.6;margin:0;">This walkthrough shows the local search proof behind the Ormond Beach, Ponce Inlet, Port Orange, Daytona Beach, New Smyrna Beach, and Volusia County pages.</p>
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  <section class="service-sales__section">
+    <h2>Quick answers.</h2>
+    <div class="service-sales__grid-3">
+      {{ range $data.faq }}
+      <div class="service-sales__faq">
+        <h3>{{ .q }}</h3>
+        <p>{{ .a }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <div class="service-sales__cta">
+    <div>
+      <strong>Bring me the messy version. I will tell you what to fix first.</strong>
+      <span>No agency theater. We look at the site, the market, the calls, and the economics.</span>
+    </div>
+    <a href="/contact/">Request the review</a>
+  </div>
+
+  {{ if eq $type "ai-voice" }}
+  <div id="voice-video-modal" class="service-sales__modal" onclick="serviceSalesCloseVoiceVideo()">
+    <div class="service-sales__modal-inner" onclick="event.stopPropagation()">
+      <div id="voice-video-slot" style="width:100%;height:100%;"></div>
+      <button class="service-sales__close" onclick="serviceSalesCloseVoiceVideo()" aria-label="Close video">x</button>
+    </div>
+  </div>
+  <script>
+    function serviceSalesOpenVoiceVideo() {
+      var modal = document.getElementById('voice-video-modal');
+      var slot = document.getElementById('voice-video-slot');
+      slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/BbMETbm7-9Q?rel=0" allow="encrypted-media; fullscreen" allowfullscreen></iframe>';
+      modal.style.display = 'flex';
+    }
+    function serviceSalesCloseVoiceVideo() {
+      var modal = document.getElementById('voice-video-modal');
+      var slot = document.getElementById('voice-video-slot');
+      slot.innerHTML = '';
+      modal.style.display = 'none';
+    }
+  </script>
+  {{ end }}
+
+  {{ if eq $type "local-seo" }}
+  <div id="local-seo-video-modal" class="service-sales__modal" onclick="serviceSalesCloseLocalSeoVideo()">
+    <div class="service-sales__modal-inner" onclick="event.stopPropagation()">
+      <div id="local-seo-video-slot" style="width:100%;height:100%;"></div>
+      <button class="service-sales__close" onclick="serviceSalesCloseLocalSeoVideo()" aria-label="Close video">x</button>
+    </div>
+  </div>
+  <script>
+    function serviceSalesOpenLocalSeoVideo() {
+      var modal = document.getElementById('local-seo-video-modal');
+      var slot = document.getElementById('local-seo-video-slot');
+      slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/Ljj5lEW-MkI?rel=0&modestbranding=1" allow="encrypted-media; fullscreen" allowfullscreen></iframe>';
+      modal.style.display = 'flex';
+    }
+    function serviceSalesCloseLocalSeoVideo() {
+      var modal = document.getElementById('local-seo-video-modal');
+      var slot = document.getElementById('local-seo-video-slot');
+      slot.innerHTML = '';
+      modal.style.display = 'none';
+    }
+  </script>
+  {{ end }}
+</div>

@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="page-hero">
+    <div class="container">
+        <h1 class="page-hero-title">{{ .Title }}</h1>
+        {{ with .Params.hero_subtitle }}
+        <p class="page-hero-subtitle">{{ . }}</p>
+        {{ else }}
+        <p class="page-hero-subtitle">AI-Powered Marketing for Local Businesses, Regional Brands, and Resort Operators</p>
+        {{ end }}
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <div class="page-content">
+            {{ .Content }}
+        </div>
+    </div>
+</section>
+{{ end }}

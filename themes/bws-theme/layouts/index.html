@@ -1,0 +1,1424 @@
+{{ define "head" }}
+<style>
+/* Homepage offer redesign */
+.home-specials {
+    background: #f4f7fb;
+    color: #13233a;
+}
+
+.home-specials * {
+    box-sizing: border-box;
+}
+
+.home-wrap {
+    width: min(1180px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.home-specials .home-hero {
+    background:
+        linear-gradient(135deg, rgba(15, 29, 49, 0.98), rgba(17, 47, 71, 0.94)),
+        url("/images/og-default.jpg") center / cover;
+    color: #ffffff;
+    padding: clamp(3rem, 6vw, 5.75rem) 0 2.25rem;
+    overflow: hidden;
+}
+
+.home-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 0.78fr);
+    gap: clamp(2rem, 5vw, 3.5rem);
+    align-items: center;
+}
+
+.home-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #73e0ad;
+    border: 1px solid rgba(115, 224, 173, 0.34);
+    background: rgba(16, 164, 107, 0.11);
+    border-radius: 999px;
+    padding: 0.45rem 0.8rem;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-family: var(--font-body);
+}
+
+.home-kicker::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #10a46b;
+    box-shadow: 0 0 0 6px rgba(16, 164, 107, 0.14);
+}
+
+.home-hero h1 {
+    max-width: 820px;
+    margin: 1.25rem 0 1rem;
+    color: #ffffff;
+    font-size: clamp(2.45rem, 5.4vw, 4.65rem);
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+.home-hero p {
+    max-width: 660px;
+    margin: 0 0 1.55rem;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: clamp(1.05rem, 1.7vw, 1.22rem);
+    line-height: 1.6;
+    font-family: var(--font-body);
+}
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.home-trust-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin: 1.1rem 0 0;
+}
+
+.home-pill {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+    padding: 0.45rem 0.65rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.78);
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+a.home-pill {
+    color: rgba(255, 255, 255, 0.86);
+    text-decoration: none;
+}
+a.home-pill:hover {
+    color: #ffffff;
+    border-color: rgba(115, 224, 173, 0.5);
+    background: rgba(16, 164, 107, 0.16);
+}
+
+.home-rescue-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-top: 1.35rem;
+}
+
+.home-rescue-step {
+    min-height: 96px;
+    padding: 0.85rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.home-rescue-step strong {
+    display: block;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 0.86rem;
+}
+
+.home-rescue-step span {
+    display: block;
+    margin-top: 0.28rem;
+    color: rgba(255, 255, 255, 0.66);
+    font-family: var(--font-body);
+    font-size: 0.76rem;
+    line-height: 1.45;
+}
+
+.home-hero-panel {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    padding: clamp(1.1rem, 2.4vw, 1.8rem);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+}
+
+.home-panel-label {
+    width: fit-content;
+    border-radius: 999px;
+    padding: 0.38rem 0.62rem;
+    background: #fff6d7;
+    color: #8a6000;
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.home-hero-panel h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(1.7rem, 3vw, 2.45rem);
+    line-height: 1.05;
+    letter-spacing: 0;
+}
+
+.home-hero-panel p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+.home-panel-list {
+    display: grid;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    color: rgba(255, 255, 255, 0.86);
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    list-style: none;
+}
+
+.home-panel-list li {
+    display: flex;
+    gap: 0.45rem;
+}
+
+.home-panel-list li::before {
+    content: "\2713";
+    color: #73e0ad;
+    font-weight: 900;
+}
+
+.home-panel-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+}
+
+.home-panel-stat {
+    padding: 0.7rem;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.home-panel-stat strong {
+    display: block;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+}
+
+.home-panel-stat span {
+    display: block;
+    margin-top: 0.18rem;
+    color: rgba(255, 255, 255, 0.62);
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+}
+
+.home-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    border-radius: 7px;
+    padding: 0 1.15rem;
+    border: 1px solid transparent;
+    font-family: var(--font-body);
+    font-weight: 900;
+    text-decoration: none;
+    transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+
+.home-btn:hover {
+    transform: translateY(-1px);
+}
+
+.home-btn-primary {
+    color: #161209;
+    background: #f5bd1f;
+}
+
+.home-btn-secondary {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.28);
+}
+
+.home-btn-secondary:hover {
+    border-color: #f5bd1f;
+    color: #f5bd1f;
+}
+
+.home-video-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    padding: 1.05rem;
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
+}
+
+.home-specials .home-video-section {
+    background: #0f1d31;
+    color: #ffffff;
+}
+
+.home-specials .home-video-section .home-video-card {
+    width: min(760px, 100%);
+    margin: 0 auto;
+}
+
+.home-visual-topline {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.75rem;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    font-family: var(--font-body);
+}
+
+.home-visual-topline strong {
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+.home-visual-topline span {
+    color: #73e0ad;
+    font-size: 0.72rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.home-video-trigger {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    background:
+        linear-gradient(145deg, rgba(35, 104, 242, 0.34), rgba(16, 164, 107, 0.22)),
+        url("https://i.ytimg.com/vi/-OnIhsSdDbg/hqdefault.jpg") center / cover;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.home-video-trigger::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(15, 29, 49, 0.08), rgba(15, 29, 49, 0.42));
+}
+
+.home-video-play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    display: grid;
+    width: 82px;
+    height: 82px;
+    place-items: center;
+    border-radius: 50%;
+    background: #f5bd1f;
+    color: #111111;
+    font-size: 2rem;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+}
+
+.home-video-caption {
+    margin: 0.75rem 0 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    line-height: 1.45;
+}
+
+.home-signal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+    margin-top: 0.8rem;
+}
+
+.home-signal {
+    padding: 0.7rem;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.home-signal strong {
+    display: block;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+}
+
+.home-signal span {
+    display: block;
+    margin-top: 0.2rem;
+    color: rgba(255, 255, 255, 0.65);
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+}
+
+.home-special-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-bottom: 0.25rem;
+}
+
+.home-special-card {
+    display: flex;
+    min-height: 252px;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.25rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 14px 34px rgba(22, 40, 62, 0.08);
+}
+
+.home-special-card-featured {
+    border: 2px solid #f5bd1f;
+    transform: translateY(-8px);
+    box-shadow: 0 22px 52px rgba(22, 40, 62, 0.14);
+}
+
+.home-tag {
+    width: fit-content;
+    border-radius: 999px;
+    padding: 0.4rem 0.6rem;
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.home-tag-gold {
+    color: #8a6000;
+    background: #fff6d7;
+}
+
+.home-tag-green {
+    color: #08764c;
+    background: #e8faf2;
+}
+
+.home-tag-coral {
+    color: #ab321b;
+    background: #fff0ec;
+}
+
+.home-tag-blue {
+    color: #1647a6;
+    background: #ecf3ff;
+}
+
+.home-special-card h2,
+.home-special-card h3 {
+    margin: 0;
+    color: #13233a;
+    font-size: clamp(1.25rem, 2vw, 1.55rem);
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.home-price {
+    color: #0f1d31;
+    font-family: var(--font-body);
+    font-size: 0.98rem;
+    font-weight: 900;
+}
+
+.home-offer-note {
+    margin-top: auto;
+    padding: 0.7rem 0.8rem;
+    border-radius: 8px;
+    background: #f7faff;
+    color: #344760;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.home-special-card p,
+.home-mini-card span,
+.home-step span {
+    margin: 0;
+    color: #5a6b80;
+    font-family: var(--font-body);
+    line-height: 1.5;
+}
+
+.home-special-card p {
+    font-size: 0.9rem;
+}
+
+.home-list {
+    display: grid;
+    gap: 0.48rem;
+    margin: 0;
+    padding: 0;
+    color: #33445a;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    list-style: none;
+}
+
+.home-list li {
+    display: flex;
+    gap: 0.45rem;
+}
+
+.home-list li::before {
+    content: "\2713";
+    color: #10a46b;
+    font-weight: 900;
+}
+
+.home-section {
+    padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+    background: #f4f7fb;
+}
+
+.home-section-header {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(240px, 0.48fr);
+    gap: 1.5rem;
+    align-items: end;
+    margin-bottom: 1.5rem;
+}
+
+.home-section-header h2,
+.home-section-header .home-section-intro {
+    margin-bottom: 0;
+}
+
+.home-small-proof {
+    padding: 1rem;
+    border-left: 4px solid #10a46b;
+    background: #f4fff9;
+    color: #31465d;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.home-specials .home-section-white {
+    background: #ffffff;
+    border-top: 1px solid #d7e0ea;
+    border-bottom: 1px solid #d7e0ea;
+}
+
+.home-section h2 {
+    max-width: 780px;
+    margin: 0 0 1.1rem;
+    color: #13233a;
+    font-size: clamp(1.9rem, 4vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: 0;
+}
+
+.home-section-intro {
+    max-width: 780px;
+    margin: 0 0 1.5rem;
+    color: #5a6b80;
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.home-mini-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.home-mini-card {
+    min-height: 112px;
+    padding: 1rem;
+    border-left: 4px solid #2368f2;
+    background: #f7faff;
+    text-decoration: none;
+}
+
+.home-mini-card:nth-child(2) {
+    border-color: #10a46b;
+    background: #f4fff9;
+}
+
+.home-mini-card:nth-child(3) {
+    border-color: #f5bd1f;
+    background: #fffaf0;
+}
+
+.home-mini-card:nth-child(4) {
+    border-color: #e95f43;
+    background: #fff7f4;
+}
+
+.home-mini-card strong {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #13233a;
+    font-family: var(--font-body);
+    font-size: 0.98rem;
+}
+
+.home-mini-card span {
+    display: block;
+    font-size: 0.84rem;
+}
+
+.home-flow {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.home-package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.home-package {
+    min-height: 250px;
+    padding: 1.1rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.home-package strong {
+    display: block;
+    margin: 0.5rem 0;
+    color: #13233a;
+    font-family: var(--font-body);
+    font-size: 1.08rem;
+}
+
+.home-package p {
+    margin: 0;
+    color: #5a6b80;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.home-package .home-price {
+    margin-top: 0.75rem;
+}
+
+.home-proof-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.home-proof-card {
+    display: grid;
+    min-height: 265px;
+    align-content: space-between;
+    padding: 1.15rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+    text-decoration: none;
+    box-shadow: 0 14px 34px rgba(22, 40, 62, 0.08);
+}
+
+.home-proof-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.home-proof-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    place-items: center;
+    border-radius: 8px;
+    background: #ecf3ff;
+    color: #2368f2;
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 900;
+}
+
+.home-proof-metric {
+    color: #10a46b;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 900;
+    text-align: right;
+}
+
+.home-proof-card h3 {
+    margin: 0 0 0.55rem;
+    color: #13233a;
+    font-size: clamp(1.25rem, 2vw, 1.55rem);
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.home-proof-card p {
+    margin: 0;
+    color: #5a6b80;
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    line-height: 1.52;
+}
+
+.home-proof-link {
+    display: inline-flex;
+    margin-top: 1rem;
+    color: #2368f2;
+    font-family: var(--font-body);
+    font-size: 0.86rem;
+    font-weight: 900;
+}
+
+.home-step {
+    padding: 1.15rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.home-step-num {
+    margin-bottom: 0.65rem;
+    color: #2368f2;
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    font-weight: 900;
+}
+
+.home-step strong {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: #13233a;
+    font-family: var(--font-body);
+}
+
+.home-step span {
+    display: block;
+    font-size: 0.84rem;
+}
+
+.home-proof {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.home-proof-panel {
+    padding: clamp(1.25rem, 3vw, 2rem);
+    border-radius: 8px;
+    background: #0f1d31;
+    color: #ffffff;
+}
+
+.home-proof-panel h2 {
+    color: #ffffff;
+}
+
+.home-proof-panel p {
+    margin: 0 0 1rem;
+    color: rgba(255, 255, 255, 0.76);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+.home-proof-list {
+    display: grid;
+    gap: 0.85rem;
+}
+
+.home-proof-item {
+    padding: 1rem;
+    border: 1px solid #d7e0ea;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.home-proof-item strong {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: #13233a;
+    font-family: var(--font-body);
+}
+
+.home-proof-item span {
+    color: #5a6b80;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.home-specials .home-final-cta {
+    background: #13233a;
+    color: #ffffff;
+    text-align: center;
+}
+
+.home-final-cta h2 {
+    margin-right: auto;
+    margin-left: auto;
+    color: #ffffff;
+}
+
+.home-final-cta p {
+    max-width: 720px;
+    margin: 0 auto 1.5rem;
+    color: rgba(255, 255, 255, 0.78);
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.home-final-cta .home-actions {
+    justify-content: center;
+}
+
+.home-video-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+    background: rgba(8, 15, 25, 0.82);
+}
+
+.home-video-modal[aria-hidden="false"] {
+    display: flex;
+}
+
+.home-video-dialog {
+    position: relative;
+    width: min(960px, 100%);
+    border-radius: 10px;
+    background: #05070b;
+    box-shadow: 0 28px 100px rgba(0, 0, 0, 0.55);
+}
+
+.home-video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.home-video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.home-video-close {
+    position: absolute;
+    z-index: 2;
+    right: -0.75rem;
+    top: -0.75rem;
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: #f5bd1f;
+    color: #111111;
+    cursor: pointer;
+    font-size: 1.35rem;
+    font-weight: 900;
+}
+
+@media (max-width: 940px) {
+    .home-proof,
+    .home-section-header {
+        grid-template-columns: 1fr;
+    }
+
+    .home-hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-special-grid,
+    .home-package-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-special-card-featured {
+        transform: none;
+    }
+
+    .home-mini-grid,
+    .home-flow,
+    .home-rescue-strip,
+    .home-proof-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .home-wrap {
+        width: min(100% - 24px, 1180px);
+    }
+
+    .home-hero {
+        padding-top: 2rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .home-hero h1 {
+        font-size: clamp(2.05rem, 12vw, 2.75rem);
+    }
+
+    .home-hero p {
+        font-size: 1rem;
+    }
+
+    .home-hero-panel {
+        display: none;
+    }
+
+    .home-mini-grid,
+    .home-flow,
+    .home-rescue-strip,
+    .home-proof-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .home-actions {
+        flex-direction: column;
+    }
+
+    .home-btn {
+        width: 100%;
+    }
+
+    .home-signal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-video-close {
+        right: 0.35rem;
+        top: 0.35rem;
+    }
+
+    .home-video-section {
+        padding-top: 1.25rem;
+        padding-bottom: 1.25rem;
+    }
+}
+</style>
+{{ end }}
+
+{{ define "main" }}
+<div class="home-specials">
+    <section class="home-hero">
+        <div class="home-wrap">
+            <div class="home-hero-grid">
+                <div>
+                    <div class="home-kicker">Volusia small businesses &amp; hotels</div>
+                    <h1>We rebuild the site so the AI runs it.</h1>
+                    <p>Tags, tracking, and lead capture are in from day one. The AI on the website and the AI on the phone are the same system. No plugin logins. No webmaster retainers. Talk. It learns the business. It answers.</p>
+                    <div class="home-actions">
+                        <a class="home-btn home-btn-primary" href="/contact/">Send the current website</a>
+                        <a class="home-btn home-btn-secondary" href="tel:3863848445">Call (386) 384-8445</a>
+                    </div>
+                    <div class="home-trust-row" aria-label="Volusia city doors">
+                        <a class="home-pill" href="https://daytonabeachai.com">Daytona Beach AI</a>
+                        <a class="home-pill" href="https://portorangeai.com">Port Orange AI</a>
+                        <a class="home-pill" href="https://ormondbeachai.com">Ormond Beach AI</a>
+                        <a class="home-pill" href="https://newsmyrnabeachai.com">New Smyrna Beach AI</a>
+                        <a class="home-pill" href="https://delandai.com">DeLand AI</a>
+                        <a class="home-pill" href="https://volusiaainetwork.com">Volusia AI Network</a>
+                    </div>
+                </div>
+
+                <div class="home-hero-panel">
+                    <div class="home-panel-label">Residual monthly work</div>
+                    <h2>AI-first site. Same AI on the phone.</h2>
+                    <p>We rebuild the site as AI-first. AI puts the tags and GTM on it. AI lives on the website. AI answers the phone 24 hours. AI handles lead capture. AI manages the site. You drop the old website fees and you stop logging in to update plugins.</p>
+                    <ul class="home-panel-list">
+                        <li>Rebuild so the AI can run the site</li>
+                        <li>Tags, tracking, and lead capture from day one</li>
+                        <li>Same AI on the website and on the phone</li>
+                    </ul>
+                    <div class="home-panel-stats">
+                        <div class="home-panel-stat"><strong>Since 2011</strong><span>building websites</span></div>
+                        <div class="home-panel-stat"><strong>$399+</strong><span>qualifying residual plans</span></div>
+                        <div class="home-panel-stat"><strong>~1 year</strong><span>AI phone: talk, it learns, it answers</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-video-section">
+        <div class="home-wrap">
+            <div class="home-video-card">
+                <div class="home-visual-topline">
+                    <strong>Watch the walkthrough</strong>
+                    <span>Click to play</span>
+                </div>
+                <button class="home-video-trigger" type="button" data-video-id="-OnIhsSdDbg" aria-label="Watch the Bowman Web Services walkthrough">
+                    <span class="home-video-play" aria-hidden="true">&#9658;</span>
+                </button>
+                <p class="home-video-caption">A quick look at the thinking behind the AI-first rebuild, lead capture, and the phone. The video loads only after you click.</p>
+                <div class="home-signal-grid" aria-label="Quick proof points">
+                    <div class="home-signal"><strong>Since 2011</strong><span>building websites</span></div>
+                    <div class="home-signal"><strong>~1 year</strong><span>AI phone: talk, it learns, it answers</span></div>
+                    <div class="home-signal"><strong>1</strong><span>operator, no layers</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-section-white">
+        <div class="home-wrap">
+            <div class="home-special-grid" aria-label="Residual AI-first offer">
+                <article class="home-special-card home-special-card-featured">
+                    <div class="home-tag home-tag-gold">Lead Offer</div>
+                    <h2>Rebuild the site so the AI runs it</h2>
+                    <div class="home-price">$399/mo+ qualifying residual plans</div>
+                    <p>We take the current website and rebuild it AI-first. The AI lives on it, tags it, captures leads, and manages it. You stop paying the old website fee.</p>
+                    <ul class="home-list">
+                        <li>AI-first rebuild, not a plugin patch</li>
+                        <li>Tags, GTM, and tracking in from day one</li>
+                        <li>No plugin logins after launch</li>
+                    </ul>
+                    <div class="home-offer-note">This is residual monthly work, not a one-time build and goodbye.</div>
+                    <a class="home-btn home-btn-primary" href="/contact/">Send the current website</a>
+                </article>
+
+                <article class="home-special-card">
+                    <div class="home-tag home-tag-green">Same system</div>
+                    <h2>The AI on the site and the AI on the phone</h2>
+                    <div class="home-price">One system. 24 hours.</div>
+                    <p>Chat on the website and the phone line are the same AI. You teach it the business once. It answers both places, including after hours.</p>
+                    <ul class="home-list">
+                        <li>Talk. It learns the business. It answers.</li>
+                        <li>Qualifies the lead and pages you when it matters</li>
+                        <li>Hotel night desk or trade-in-the-truck — same closer</li>
+                    </ul>
+                    <div class="home-offer-note">The AI phone is about a year old. Building websites since 2011.</div>
+                    <a class="home-btn home-btn-primary" href="/services/ai-voice-systems/">See the phone lane</a>
+                </article>
+
+                <article class="home-special-card">
+                    <div class="home-tag home-tag-coral">What you drop</div>
+                    <h2>No plugin logins. No webmaster retainers.</h2>
+                    <div class="home-price">Old website fees go away</div>
+                    <p>You do not log in to update plugins. You do not keep a webmaster on retainer to babysit WordPress. The residual plan is the site plus the AI that runs it.</p>
+                    <ul class="home-list">
+                        <li>Lead capture is built in, not bolted on later</li>
+                        <li>AI manages the site after the rebuild</li>
+                        <li>Two lanes: Volusia small business, and hotels</li>
+                    </ul>
+                    <div class="home-offer-note">If a residual plan is not the fit, I will say so.</div>
+                    <a class="home-btn home-btn-primary" href="/contact/">Ask if you qualify</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-section-white">
+        <div class="home-wrap">
+            <div class="home-section-header">
+                <div>
+                    <h2>How it actually works, in plain words.</h2>
+                    <p class="home-section-intro">You talk. The AI learns how the business works. We rebuild the site so that AI can live on it. Tags and lead capture go in on day one. The same AI answers the website and the phone, 24 hours. You pay a monthly residual instead of the old website stack.</p>
+                </div>
+                <div class="home-small-proof">Two lanes only: Volusia County small businesses, and hotels. Building websites since 2011. The AI phone is about a year old.</div>
+            </div>
+            <div class="home-mini-grid">
+                <a class="home-mini-card" href="/services/website-rescue/">
+                    <strong>Rebuild</strong>
+                    <span>We rebuild the site so the AI runs it. The old plugin stack does not come along.</span>
+                </a>
+                <a class="home-mini-card" href="/services/lead-generation/">
+                    <strong>Tags + capture</strong>
+                    <span>AI puts the tags and GTM on it. Tracking and lead capture are in from day one.</span>
+                </a>
+                <a class="home-mini-card" href="/services/ai-voice-systems/">
+                    <strong>Same AI</strong>
+                    <span>The AI on the site and the AI on the phone are the same system. It answers 24 hours.</span>
+                </a>
+                <a class="home-mini-card" href="/contact/">
+                    <strong>Residual</strong>
+                    <span>No plugin logins. No webmaster retainers. Monthly work that keeps the site and the AI running.</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section">
+        <div class="home-wrap">
+            <div class="home-section-header">
+                <div>
+                    <h2>Talk. It learns the business. It answers.</h2>
+                    <p class="home-section-intro">The residual plan is one path. Qualifying plans start at $399/mo. Specialty work — booking rebuilds, menus, CRM, or custom apps — gets scoped before anything surprises you.</p>
+                </div>
+            </div>
+            <div class="home-package-grid" aria-label="Residual AI-first path">
+                <div class="home-package">
+                    <div class="home-tag home-tag-gold">Start</div>
+                    <strong>Qualify the residual plan</strong>
+                    <p>Send the current website. If the monthly plan qualifies, the AI-first rebuild is the foundation — not a separate project you keep paying a webmaster for.</p>
+                    <div class="home-price">$399/mo+ qualifying plans</div>
+                </div>
+                <div class="home-package">
+                    <div class="home-tag home-tag-green">Same AI</div>
+                    <strong>Site + phone, one system</strong>
+                    <p>You teach it once. It lives on the website and it picks up the phone. After hours, on a job, at the front desk.</p>
+                    <div class="home-price">Talk / learns / answers</div>
+                </div>
+                <div class="home-package">
+                    <div class="home-tag home-tag-coral">Stay</div>
+                    <strong>AI manages the site</strong>
+                    <p>Lead capture stays on. Tags stay on. You do not log in to update plugins. Residual monthly work replaces the old website retainer.</p>
+                    <div class="home-price">No plugin logins</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-section-white">
+        <div class="home-wrap">
+            <h2>From old website fees to an AI-first residual.</h2>
+            <div class="home-flow">
+                <div class="home-step">
+                    <div class="home-step-num">01</div>
+                    <strong>Talk. It learns the business.</strong>
+                    <span>Services, hours, prices, booking rules, and what a good lead is. You teach it how you work.</span>
+                </div>
+                <div class="home-step">
+                    <div class="home-step-num">02</div>
+                    <strong>We rebuild the site so the AI runs it.</strong>
+                    <span>AI-first pages. No WordPress plugin stack. The site is built for the AI to live on it and manage it.</span>
+                </div>
+                <div class="home-step">
+                    <div class="home-step-num">03</div>
+                    <strong>Tags and lead capture from day one.</strong>
+                    <span>AI puts the tags and GTM on the site. Tracking and capture are not a later add-on.</span>
+                </div>
+                <div class="home-step">
+                    <div class="home-step-num">04</div>
+                    <strong>Same AI answers the phone 24 hours.</strong>
+                    <span>The AI on the website and the AI on the phone are one system. It answers. You get the lead.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section">
+        <div class="home-wrap">
+            <div class="home-section-header">
+                <div>
+                    <h2>What this offer is — and is not.</h2>
+                    <p class="home-section-intro">This page sells residual monthly work for Volusia small businesses and hotels. Other sites I have built have their own labeled results on the case studies page. Those numbers are not proof of this offer.</p>
+                </div>
+                <div class="home-small-proof">Building websites since 2011. AI phone about a year old. Other-site impression totals are not proof of this residual plan.</div>
+            </div>
+            <div class="home-proof-cards" aria-label="What the residual offer is">
+                <a class="home-proof-card" href="/contact/">
+                    <div>
+                        <div class="home-proof-card-top">
+                            <span class="home-proof-icon">01</span>
+                            <span class="home-proof-metric">Day one</span>
+                        </div>
+                        <h3>Tags, tracking, capture</h3>
+                        <p>GTM and lead capture go on the new site when it launches. You do not wait for a later “marketing install.”</p>
+                    </div>
+                    <span class="home-proof-link">Send the current website</span>
+                </a>
+                <a class="home-proof-card" href="/services/ai-voice-systems/">
+                    <div>
+                        <div class="home-proof-card-top">
+                            <span class="home-proof-icon">02</span>
+                            <span class="home-proof-metric">Same AI</span>
+                        </div>
+                        <h3>Site and phone, one system</h3>
+                        <p>The visitor on the website and the caller after hours talk to the same AI. Talk. It learns the business. It answers.</p>
+                    </div>
+                    <span class="home-proof-link">See the phone lane</span>
+                </a>
+                <a class="home-proof-card" href="/case-studies/">
+                    <div>
+                        <div class="home-proof-card-top">
+                            <span class="home-proof-icon">03</span>
+                            <span class="home-proof-metric">Labeled only</span>
+                        </div>
+                        <h3>Other-site results stay labeled</h3>
+                        <p>DaytonaHandy, travel, and resort pages have their own numbers. Those belong to those sites — not to this residual AI-first offer.</p>
+                    </div>
+                    <span class="home-proof-link">See labeled case studies</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-section-white">
+        <div class="home-wrap home-proof">
+            <div class="home-proof-panel">
+                <h2>One operator. Residual work. No plugin babysitting.</h2>
+                <p>Tom Bowman builds and manages the system directly. Fast AI-first sites, the same AI on the phone, and a monthly residual that replaces the old website fee. Building websites since 2011. The AI phone is about a year old.</p>
+                <div class="home-actions">
+                    <a class="home-btn home-btn-primary" href="/about/">Meet Bowman Web Services</a>
+                    <a class="home-btn home-btn-secondary" href="mailto:contact@bowmanwebservices.com">Email contact@bowmanwebservices.com</a>
+                </div>
+            </div>
+            <div class="home-proof-list">
+                <div class="home-proof-item">
+                    <strong>No plugin logins. No webmaster retainers.</strong>
+                    <span>The residual plan is the site plus the AI that runs it. You are not paying someone to click “update plugins” every month.</span>
+                </div>
+                <div class="home-proof-item">
+                    <strong>Same AI on the site and on the phone</strong>
+                    <span>Talk, it learns, it answers. About a year old on the phone. Built to live on the website you just had rebuilt.</span>
+                </div>
+                <div class="home-proof-item">
+                    <strong>Two lanes. No invented clients.</strong>
+                    <span>Volusia County small businesses, and hotels. City doors stay linked. If I cannot help, I will say so.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section home-final-cta">
+        <div class="home-wrap">
+            <h2>We rebuild the site so the AI runs it.</h2>
+            <p>Talk. It learns the business. It answers. Volusia small businesses and hotels. Call (386) 384-8445 or email contact@bowmanwebservices.com.</p>
+            <div class="home-trust-row" aria-label="Volusia city doors" style="margin:0 0 1.1rem; justify-content:center;">
+                <a class="home-pill" href="https://daytonabeachai.com">Daytona Beach AI</a>
+                <a class="home-pill" href="https://portorangeai.com">Port Orange AI</a>
+                <a class="home-pill" href="https://ormondbeachai.com">Ormond Beach AI</a>
+                <a class="home-pill" href="https://newsmyrnabeachai.com">New Smyrna Beach AI</a>
+                <a class="home-pill" href="https://delandai.com">DeLand AI</a>
+                <a class="home-pill" href="https://volusiaainetwork.com">Volusia AI Network</a>
+            </div>
+            <div class="home-actions">
+                <a class="home-btn home-btn-primary" href="/contact/">Send the current website</a>
+                <a class="home-btn home-btn-secondary" href="tel:3863848445">Call (386) 384-8445</a>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div class="home-video-modal" id="home-video-modal" aria-hidden="true">
+    <div class="home-video-dialog" role="dialog" aria-modal="true" aria-label="Bowman Web Services walkthrough video">
+        <button class="home-video-close" type="button" aria-label="Close video">&times;</button>
+        <div class="home-video-frame" data-video-slot></div>
+    </div>
+</div>
+
+<script>
+(function () {
+    var modal = document.getElementById("home-video-modal");
+    if (!modal) return;
+
+    var slot = modal.querySelector("[data-video-slot]");
+    var closeButton = modal.querySelector(".home-video-close");
+    var triggers = document.querySelectorAll(".home-video-trigger");
+    var previousFocus = null;
+
+    function openVideo(videoId) {
+        previousFocus = document.activeElement;
+        slot.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId) + '?rel=0" title="Bowman Web Services walkthrough" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+        modal.setAttribute("aria-hidden", "false");
+        closeButton.focus();
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeVideo() {
+        modal.setAttribute("aria-hidden", "true");
+        slot.innerHTML = "";
+        document.body.style.overflow = "";
+        if (previousFocus && previousFocus.focus) previousFocus.focus();
+    }
+
+    triggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+            openVideo(trigger.getAttribute("data-video-id"));
+        });
+    });
+
+    closeButton.addEventListener("click", closeVideo);
+    modal.addEventListener("click", function (event) {
+        if (event.target === modal) closeVideo();
+    });
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && modal.getAttribute("aria-hidden") === "false") {
+            closeVideo();
+        }
+    });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://bowmanwebservices.com/#business",
+      "name": "Bowman Web Services LLC",
+      "description": "We rebuild the site so the AI runs it. Tags, tracking, and lead capture from day one. Same AI on the website and the phone. Residual monthly work for Volusia small businesses and hotels.",
+      "url": "https://bowmanwebservices.com/",
+      "telephone": "+1-386-384-8445",
+      "email": "contact@bowmanwebservices.com",
+      "priceRange": "$$",
+      "image": "https://bowmanwebservices.com/images/bws-logo.png",
+      "logo": "https://bowmanwebservices.com/images/bws-logo.png",
+      "foundingDate": "2009",
+      "founder": { "@id": "https://bowmanwebservices.com/#tom-bowman" },
+      "parentOrganization": { "@id": "https://bowmanwebservices.com/#organization" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Port Orange",
+        "addressRegion": "FL",
+        "postalCode": "32129",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.1383,
+        "longitude": -80.9956
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Daytona Beach" },
+        { "@type": "City", "name": "Port Orange" },
+        { "@type": "City", "name": "Ormond Beach" },
+        { "@type": "City", "name": "New Smyrna Beach" },
+        { "@type": "City", "name": "Ponce Inlet" },
+        { "@type": "AdministrativeArea", "name": "Volusia County, Florida" }
+      ],
+      "serviceType": [
+        "AI-First Website Rebuild",
+        "Residual Website Management",
+        "AI Voice Agents",
+        "Lead Capture",
+        "Google Tag Manager Setup",
+        "Website Development",
+        "Local SEO"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Bowman Web Services Offerings",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI-First Website Rebuild", "description": "Rebuild the current website so the AI can run it, with tags, tracking, and lead capture in from day one." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Voice Agents", "description": "The same AI on the website answers the phone 24 hours after it learns the business." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Residual Site Management", "description": "Monthly residual work. No plugin logins. No webmaster retainers." } }
+        ]
+      },
+      "sameAs": [
+        "https://www.facebook.com/HotelMarketingStrategies",
+        "https://www.instagram.com/bowmanwebservices",
+        "https://www.youtube.com/@bowmanwebservices",
+        "https://x.com/WebBowman",
+        "https://www.linkedin.com/company/bowman-web-services/",
+        "https://www.tiktok.com/@bowmanwebservices",
+        "https://rumble.com/user/BowmanWebServices",
+        "https://www.pinterest.com/bowmanwebservices",
+        "https://truthsocial.com/@Bowman_Web_Services"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bowmanwebservices.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Bowman Web Services sell?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Residual monthly work. Bowman Web Services rebuilds the customer's site as AI-first: AI puts tags and GTM on it, AI lives on the website, AI answers the phone 24 hours, AI handles lead capture, and AI manages the site. Two lanes: Volusia small businesses and hotels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the AI-first rebuild work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You talk and the AI learns the business. The site is rebuilt so that AI can run it. Tags, tracking, and lead capture are in from day one. The AI on the website and the AI on the phone are the same system. You stop logging in to update plugins and you stop paying a webmaster retainer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the AI on the website and the AI on the phone the same system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You teach it once. It lives on the website and it answers the phone, 24 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I still log in to update plugins?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The residual plan replaces plugin logins and webmaster retainers. The site is managed as part of the monthly work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long has Bowman Web Services been doing this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Building websites since 2011. The AI phone product is about a year old: talk, it learns, it answers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Bowman Web Services located?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bowman Web Services LLC is based in Port Orange, Florida. Two lanes: Volusia County small businesses, and hotels."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bowmanwebservices.com/#webpage",
+      "url": "https://bowmanwebservices.com/",
+      "name": "Bowman Web Services LLC | We rebuild the site so the AI runs it.",
+      "isPartOf": { "@id": "https://bowmanwebservices.com/#website" },
+      "about": { "@id": "https://bowmanwebservices.com/#business" },
+      "description": "We rebuild the site so the AI runs it. Tags, tracking, and lead capture from day one. Same AI on the website and the phone. Residual monthly work for Volusia small businesses and hotels.",
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+{{ end }}

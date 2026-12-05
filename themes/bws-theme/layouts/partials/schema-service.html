@@ -1,0 +1,122 @@
+{{/*
+  schema-service.html
+  Auto-generates Service JSON-LD for any /services/* leaf page.
+  Fires from layouts/_default/single.html when .Section == "services".
+
+  Behavior:
+  - Title, description, URL pulled from page frontmatter and Hugo context.
+  - areaServed is determined by slug-based lookup below ($areaMap), with
+    fallback to "regional" (Florida + US) for any service not in the map.
+  - serviceType can be overridden per-page via frontmatter param "service_type".
+  - Provider/brand cross-reference the canonical Organization @id at
+    https://bowmanwebservices.com/#organization (defined in schema-sitewide).
+*/}}
+
+{{/* Slug → audience-reach mapping. Default for unmapped slugs is "regional". */}}
+{{ $areaMap := dict
+  "local-seo"                "local"
+  "google-business-profile"  "local"
+  "ai-voice-systems"         "local"
+  "booking-systems"          "local"
+  "reputation-management"    "local"
+  "performance-seo"          "regional"
+  "lead-generation"          "regional"
+  "ai-chat"                  "regional"
+  "ai-automation"            "regional"
+  "crm-automation"           "regional"
+  "social-media-setup"       "regional"
+  "website-rescue"           "regional"
+  "website-development"      "national"
+  "onsite-setup"             "national"
+  "growth-partnership"       "national"
+  "vacation-club-marketing"  "hospitality"
+}}
+
+{{ $slug := path.Base .File.LogicalName | replaceRE "\\.md$" "" }}
+{{ $area := index $areaMap $slug | default (.Params.service_area | default "regional") }}
+
+{{ $areaServed := slice }}
+{{ if eq $area "local" }}
+  {{ $areaServed = slice
+    (dict "@type" "City" "name" "Daytona Beach")
+    (dict "@type" "City" "name" "Port Orange")
+    (dict "@type" "City" "name" "Ormond Beach")
+    (dict "@type" "City" "name" "New Smyrna Beach")
+    (dict "@type" "City" "name" "Ponce Inlet")
+    (dict "@type" "AdministrativeArea" "name" "Volusia County, Florida")
+    (dict "@type" "State" "name" "Florida")
+  }}
+{{ else if eq $area "hospitality" }}
+  {{ $areaServed = slice
+    (dict "@type" "Country" "name" "United States")
+    (dict "@type" "Country" "name" "Mexico")
+    (dict "@type" "Place" "name" "Caribbean")
+  }}
+{{ else if eq $area "national" }}
+  {{ $areaServed = slice
+    (dict "@type" "Country" "name" "United States")
+  }}
+{{ else }}
+  {{/* regional — default */}}
+  {{ $areaServed = slice
+    (dict "@type" "AdministrativeArea" "name" "Volusia County, Florida")
+    (dict "@type" "State" "name" "Florida")
+    (dict "@type" "Country" "name" "United States")
+  }}
+{{ end }}
+
+{{ $serviceType := .Params.service_type | default (slice .Title) }}
+
+{{ $service := dict
+  "@type" "Service"
+  "@id" (printf "%s#service" .Permalink)
+  "name" .Title
+  "description" (.Description | default .Site.Params.description)
+  "url" .Permalink
+  "serviceType" $serviceType
+  "category" "Marketing Services"
+  "provider" (dict "@id" "https://bowmanwebservices.com/#organization")
+  "brand" (dict "@id" "https://bowmanwebservices.com/#organization")
+  "areaServed" $areaServed
+  "audience" (dict
+    "@type" "BusinessAudience"
+    "audienceType" "Local businesses, service operators, hotel and resort owners")
+}}
+
+{{/* Optional makesOffer block when frontmatter declares one */}}
+{{ with .Params.service_offer }}
+  {{ $offer := dict
+    "@type" "Offer"
+    "name" (.name | default $.Title)
+    "description" (.description | default "")
+    "url" $.Permalink
+    "priceCurrency" (.currency | default "USD")
+    "availability" "https://schema.org/InStock"
+    "seller" (dict "@id" "https://bowmanwebservices.com/#organization")
+  }}
+  {{ with .price }}
+    {{ $offer = merge $offer (dict "price" (printf "%v" .)) }}
+  {{ end }}
+  {{ $service = merge $service (dict "offers" $offer) }}
+{{ end }}
+
+{{ $servicePage := dict
+  "@type" "WebPage"
+  "@id" (printf "%s#webpage" .Permalink)
+  "url" .Permalink
+  "name" (printf "%s | Bowman Web Services LLC" .Title)
+  "isPartOf" (dict "@id" "https://bowmanwebservices.com/#website")
+  "about" (dict "@id" (printf "%s#service" .Permalink))
+  "breadcrumb" (dict "@id" (printf "%s#breadcrumbs" .Permalink))
+  "primaryImageOfPage" (dict "@type" "ImageObject" "url" "https://bowmanwebservices.com/images/bws-logo.png")
+  "description" (.Description | default .Site.Params.description)
+  "inLanguage" "en-US"
+}}
+
+{{ $graph := dict
+  "@context" "https://schema.org"
+  "@graph" (slice $service $servicePage)
+}}
+<script type="application/ld+json">
+{{ $graph | jsonify (dict "indent" "  ") | safeJS }}
+</script>

@@ -1,0 +1,35 @@
+{
+  "property": "bowmanwebservices",
+  "domain": "bowmanwebservices.com",
+  "netlify_site_id": "",
+  "github_repo": "bowman-web-services/bws-site",
+  "version": "1.1.0",
+  "last_verified": "2026-05-17",
+  "hugo_version": "0.145.0",
+  "fingerprints": {
+    "ga4_id": "",
+    "phone": "3863848445",
+    "brand_color": "#0F172A",
+    "theme": "bws-theme",
+    "font_strategy": "google-fonts",
+    "fonts": "DM Sans, DM Serif Display"
+  },
+  "expected_pages_min": 50,
+  "expected_redirects_min": 100,
+  "illegal_paths": [],
+  "required_paths": [
+    "/",
+    "/services/",
+    "/case-studies/",
+    "/locations/",
+    "/pricing/",
+    "/about/",
+    "/contact/",
+    "/pay-for-performance-seo-marketing-agency/",
+    "/ormond-beach-seo-website-development/",
+    "/daytona-beach-seo-website-development/",
+    "/hotel-resort-marketing/",
+    "/ai-powered-sales-call-analysis/"
+  ],
+  "notes": "BWS agency site. Custom Hugo theme (bws-theme). Google Fonts (DM Sans + DM Serif Display). No GA4 configured. GitHub repo is bws-site (not bowmanwebservices). Netlify auto-deploy."
+}

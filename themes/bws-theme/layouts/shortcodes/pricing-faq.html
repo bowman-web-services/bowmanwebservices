@@ -1,0 +1,236 @@
+{{/*
+  Pricing FAQ — 8 most-common decision-stoppers + FAQPage JSON-LD.
+
+  This is the highest GEO/AEO leverage block on the page. The
+  direct-answer first sentence on each question is exactly the
+  pattern AI engines (ChatGPT, Perplexity, Claude, Google AI
+  Overviews) cite when answering "how does a Florida AI agency
+  charge" / "what's not included" / "what happens if it doesn't work."
+
+  Native <details>/<summary> accordion — no JavaScript.
+
+  Added 2026-04-26 by Tom + Claude pricing repair pass.
+*/}}
+
+<style>
+.pfaq-band {
+  margin: 0 auto;
+  max-width: 820px;
+}
+.pfaq-intro {
+  text-align: center;
+  margin: 0 auto 1.75rem;
+  max-width: 680px;
+}
+.pfaq-intro p {
+  color: var(--text-mid);
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: 0;
+}
+.pfaq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.pfaq-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.pfaq-item:hover { border-color: var(--blue); }
+.pfaq-item[open] {
+  border-color: var(--blue);
+  box-shadow: var(--shadow-sm);
+}
+.pfaq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  color: var(--slate);
+  font-family: var(--font-heading);
+  font-size: 1.02rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+}
+.pfaq-item summary::-webkit-details-marker { display: none; }
+.pfaq-item summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: var(--amber);
+  flex-shrink: 0;
+  line-height: 1;
+  transition: transform var(--transition);
+}
+.pfaq-item[open] summary::after { content: "−"; }
+.pfaq-answer {
+  padding: 0 1.25rem 1.1rem;
+  color: var(--text);
+  font-size: 0.97rem;
+  line-height: 1.7;
+}
+.pfaq-answer p { margin: 0 0 0.7rem; }
+.pfaq-answer p:last-child { margin: 0; }
+.pfaq-answer strong { color: var(--slate); }
+</style>
+
+<div class="pfaq-band">
+
+<div class="pfaq-intro">
+  <p>Real questions from people deciding whether to work with me. Direct answers, no marketing fluff.</p>
+</div>
+
+<div class="pfaq-list">
+
+  <details class="pfaq-item">
+    <summary>Do I really own everything? What happens if I leave?</summary>
+    <div class="pfaq-answer">
+      <p><strong>Yes — every piece of it is yours.</strong> The domain, the website code, the GitHub repository, the Netlify hosting account, the AI agents, the phone numbers, the content, the analytics. If you decide to walk away, I hand over root access on everything in writing.</p>
+      <p>That's not marketing language. It's how the stack is intentionally built — Hugo + Netlify + GitHub means there's no proprietary platform locking you in. You can take the entire site to any developer in the world and they'll know how to maintain it.</p>
+    </div>
+  </details>
+
+  <details class="pfaq-item">
+    <summary>What's NOT included in the package price?</summary>
+    <div class="pfaq-answer">
+      <p><strong>Three things you pay for separately:</strong> (1) ad spend itself, which goes directly from your card to Google or Meta — I never mark it up; (2) third-party software your business already uses or chooses to add, like a specific CRM, payment processor, or scheduling app; (3) custom integrations beyond the scope of the tier you picked.</p>
+      <p>Everything else — the website, AI agent setup, hosting, SEO work, content production at the volume listed, monitoring — is in the monthly fee. No surprise invoices.</p>
+    </div>
+  </details>
+
+  <details class="pfaq-item">
+    <summary>How does ad spend work? Am I paying you to buy ads?</summary>
+    <div class="pfaq-answer">
+      <p><strong>No. Ad spend goes directly from you to Google or Meta — I never touch it and never mark it up.</strong> Most agencies hide a 15% commission inside their "media management fee." That's not how I work.</p>
+      <p>On the Lead Machine Plus tier, my monthly fee covers managing one paid channel for you; the ad budget itself is yours and gets scoped on a call. On the Max tier, I manage up to three channels with up to <strong>$5,000/month combined.</strong> Above $5K we talk — those scopes are custom.</p>
+    </div>
+  </details>
+
+  <details class="pfaq-item">
+    <summary>What happens after the contract minimum is up?</summary>
+    <div class="pfaq-answer">
+      <p><strong>You go month-to-month at the same rate, no auto-renewal trap.</strong> Cancel with 30 days notice and we wind it down cleanly.</p>
+      <p>The minimums exist because real SEO and lead generation take time to compound — anyone who tells you otherwise is selling. Twelve to twenty-four months is the honest window for you to see results and for me to deliver them. After that, you stay because the work is paying off, not because a clause says you have to.</p>
+    </div>
+  </details>
+
+  <details class="pfaq-item">
+    <summary>Can I upgrade or change tiers later?</summary>
+    <div class="pfaq-answer">
+      <p><strong>Yes, anytime — and there's a built-in incentive.</strong> Move from Clean Slate to Lead Machine and you get <strong>50% off the new setup fee.</strong> Move between Lead Machine tiers (Core → Plus → Max) and we just adjust the monthly going forward, no new setup fee at all.</p>
+      <p>Most clients start where they need to be today and graduate up as the business grows. That's the design.</p>
+    </div>
+  </details>
+
+  <details class="pfaq-item">
+    <summary>What if it's not working? Do I have a way out?</summary>
+    <div class="pfaq-answer">
+      <p><strong>Yes. Two ways, depending on what's not working.</strong> If your AI voice agent doesn't book at least 3 qualified leads in the first 30 days of a Lead Machine engagement, you don't pay for the AI portion — I eat the setup cost. That's the 30-Day AI Trial, available on every tier.</p>
+      <p>If something else isn't working — content quality, response time, strategy fit — we get on a call and fix it. I don't ghost. If we can't make it right, we end the engagement and you keep everything we built. The minimums I quote include this assumption: I'm motivated to make it work because if I don't, you walk and I lose the contract.</p>
+    </div>
+  </details>
+
+  <details class="pfaq-item">
+    <summary>How fast can I be live?</summary>
+    <div class="pfaq-answer">
+      <p><strong>Three days for a Rush build. Two to three weeks for standard.</strong> The Lead Machine Rush tier is a 3-day sprint — site live, AI agent answering calls, lead capture wired, end of week three. After the sprint it rolls into the standard Core monthly.</p>
+      <p>Standard timeline is 14-21 days from the deposit clearing — that's the realistic window for proper SEO foundation, content production, AI agent training on your business, and integration testing. Anyone promising "live tomorrow" without a Rush sprint is cutting corners somewhere.</p>
+    </div>
+  </details>
+
+  <details class="pfaq-item">
+    <summary>Do you take credit cards? How do payments work?</summary>
+    <div class="pfaq-answer">
+      <p><strong>Yes — credit card, ACH, or wire.</strong> Setup fee is paid up front when we sign. Monthly fee bills on the same day each month from when we go live. No long-form invoices, no net-60 games.</p>
+      <p>For larger Resort Revenue Engine engagements I can do quarterly billing if it fits your accounting cycle better. We work that out on the scoping call.</p>
+    </div>
+  </details>
+
+</div>
+</div>
+
+{{/* ============================================================
+     JSON-LD: FAQPage schema
+     Direct-answer pattern citable by AI engines and eligible for
+     Google FAQ rich results. Mirror of the visible questions above.
+     ============================================================ */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://bowmanwebservices.com/pricing/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I really own everything? What happens if I leave?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — every piece of it is yours. The domain, the website code, the GitHub repository, the Netlify hosting account, the AI agents, the phone numbers, the content, the analytics. If you decide to walk away, I hand over root access on everything in writing. The stack is intentionally built on Hugo, Netlify, and GitHub so there's no proprietary platform locking you in — any developer in the world can maintain it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's NOT included in the package price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Three things you pay for separately: (1) ad spend itself, which goes directly from your card to Google or Meta — I never mark it up; (2) third-party software your business already uses or chooses to add, like a specific CRM, payment processor, or scheduling app; (3) custom integrations beyond the scope of the tier you picked. Everything else — the website, AI agent setup, hosting, SEO work, content production at the volume listed, monitoring — is in the monthly fee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does ad spend work? Am I paying you to buy ads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Ad spend goes directly from you to Google or Meta — I never touch it and never mark it up. Most agencies hide a 15% commission inside their media management fee. On the Lead Machine Plus tier, the monthly fee covers managing one paid channel; the ad budget is yours and is scoped on a call. On the Max tier I manage up to three channels with up to $5,000 per month combined. Above $5,000 the scope is custom."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after the contract minimum is up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You go month-to-month at the same rate, no auto-renewal trap. Cancel with 30 days notice and we wind it down cleanly. The minimums exist because real SEO and lead generation take time to compound — twelve to twenty-four months is the honest window for results to show. After that, you stay because the work is paying off, not because a clause says you have to."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I upgrade or change tiers later?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, anytime. Move from Clean Slate to Lead Machine and you get 50% off the new setup fee. Move between Lead Machine tiers — Core to Plus to Max — and we just adjust the monthly going forward with no new setup fee at all. Most clients start where they need to be today and graduate up as the business grows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if it's not working? Do I have a way out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. If your AI voice agent doesn't book at least 3 qualified leads in the first 30 days of a Lead Machine engagement, you don't pay for the AI portion — I eat the setup cost. That's the 30-Day AI Trial, available on every Lead Machine tier. If something else isn't working — content quality, response time, strategy fit — we get on a call and fix it. If we can't make it right, we end the engagement and you keep everything we built."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How fast can I be live?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Three days for a Rush build, two to three weeks for standard. The Lead Machine Rush tier is a 3-day sprint — site live, AI agent answering calls, lead capture wired, end of week three. Standard timeline is 14 to 21 days from the deposit clearing, which is the realistic window for proper SEO foundation, content production, AI agent training on your business, and integration testing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you take credit cards? How do payments work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — credit card, ACH, or wire. Setup fee is paid up front when we sign. Monthly fee bills on the same day each month from when we go live. No long-form invoices, no net-60 games. For larger Resort Revenue Engine engagements I can do quarterly billing if it fits your accounting cycle better."
+      }
+    }
+  ]
+}
+</script>

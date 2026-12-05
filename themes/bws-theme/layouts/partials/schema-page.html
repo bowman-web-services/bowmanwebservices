@@ -1,0 +1,174 @@
+{{/*
+  Data-driven page schema for richer marketing and service pages.
+  Expects dict: Page = current page, Data = matching data/schema/service_pages.yaml entry.
+*/}}
+{{ $p := .Page }}
+{{ $data := .Data }}
+{{ $pageURL := $data.page_url | default $p.Permalink }}
+{{ $pageID := printf "%s#webpage" $pageURL }}
+{{ $serviceID := printf "%s#service" $pageURL }}
+{{ $contactURL := $data.contact_url | default "https://bowmanwebservices.com/contact/" }}
+{{ $description := $data.description | default $p.Description | default $p.Site.Params.description }}
+{{ with $data.service }}
+  {{ $description = .description | default $description }}
+{{ end }}
+
+{{ $graph := slice }}
+{{ $hasPart := slice }}
+{{ $about := slice }}
+
+{{ with $data.service }}
+  {{ $areaServed := partial "schema-area-served.html" (.area_served | default "regional") }}
+  {{ $service := dict
+    "@type" "Service"
+    "@id" $serviceID
+    "name" (.name | default $p.Title)
+    "description" (.description | default $description)
+    "url" $pageURL
+    "category" "Marketing Services"
+    "mainEntityOfPage" (dict "@id" $pageID)
+    "provider" (dict "@id" "https://bowmanwebservices.com/#organization")
+    "brand" (dict "@id" "https://bowmanwebservices.com/#organization")
+    "areaServed" $areaServed
+    "potentialAction" (dict
+      "@type" "ContactAction"
+      "name" "Contact Bowman Web Services"
+      "target" $contactURL)
+    "audience" (dict
+      "@type" "BusinessAudience"
+      "audienceType" "Local businesses, service operators, hotel and resort owners")
+  }}
+  {{ with .service_type }}
+    {{ $service = merge $service (dict "serviceType" .) }}
+  {{ end }}
+  {{ $graph = $graph | append $service }}
+  {{ $about = $about | append (dict "@id" $serviceID) }}
+{{ end }}
+
+{{ with $data.component_services }}
+  {{ $items := slice }}
+  {{ range $index, $item := . }}
+    {{ $itemService := dict
+      "@type" "Service"
+      "name" $item.name
+      "url" $item.url
+      "provider" (dict "@id" "https://bowmanwebservices.com/#organization")
+    }}
+    {{ with $item.service_type }}
+      {{ $itemService = merge $itemService (dict "serviceType" .) }}
+    {{ end }}
+    {{ with $item.description }}
+      {{ $itemService = merge $itemService (dict "description" .) }}
+    {{ end }}
+    {{ $items = $items | append (dict
+      "@type" "ListItem"
+      "position" (add $index 1)
+      "item" $itemService
+    ) }}
+  {{ end }}
+  {{ $listID := printf "%s#service-list" $pageURL }}
+  {{ $graph = $graph | append (dict
+    "@type" "ItemList"
+    "@id" $listID
+    "name" (printf "%s service list" $p.Title)
+    "itemListElement" $items
+  ) }}
+  {{ $hasPart = $hasPart | append (dict "@id" $listID) }}
+{{ end }}
+
+{{ with $data.tools }}
+  {{ $items := slice }}
+  {{ range $index, $tool := . }}
+    {{ $software := dict
+      "@type" "SoftwareApplication"
+      "name" $tool.name
+      "url" $tool.url
+    }}
+    {{ with $tool.application_category }}
+      {{ $software = merge $software (dict "applicationCategory" .) }}
+    {{ end }}
+    {{ $items = $items | append (dict
+      "@type" "ListItem"
+      "position" (add $index 1)
+      "item" $software
+    ) }}
+  {{ end }}
+  {{ $listID := printf "%s#tools-list" $pageURL }}
+  {{ $graph = $graph | append (dict
+    "@type" "ItemList"
+    "@id" $listID
+    "name" (printf "%s tools and platforms" $p.Title)
+    "itemListElement" $items
+  ) }}
+  {{ $hasPart = $hasPart | append (dict "@id" $listID) }}
+{{ end }}
+
+{{ with $data.videos }}
+  {{ range . }}
+    {{ $anchor := .anchor | default (printf "video-%s" .id) }}
+    {{ $videoID := printf "%s#%s" $pageURL $anchor }}
+    {{ $video := dict
+      "@type" "VideoObject"
+      "@id" $videoID
+      "name" .name
+      "description" .description
+      "thumbnailUrl" .thumbnail_url
+      "uploadDate" .upload_date
+      "duration" .duration
+      "embedUrl" .embed_url
+      "contentUrl" .content_url
+      "url" $videoID
+      "mainEntityOfPage" (dict "@id" $pageID)
+      "publisher" (dict "@id" "https://bowmanwebservices.com/#organization")
+    }}
+    {{ $graph = $graph | append $video }}
+    {{ $hasPart = $hasPart | append (dict "@id" $videoID) }}
+  {{ end }}
+{{ end }}
+
+{{ with $data.faqs }}
+  {{ $questions := slice }}
+  {{ range . }}
+    {{ $questions = $questions | append (dict
+      "@type" "Question"
+      "name" .question
+      "acceptedAnswer" (dict "@type" "Answer" "text" .answer)
+    ) }}
+  {{ end }}
+  {{ $faqID := printf "%s#faq" $pageURL }}
+  {{ $graph = $graph | append (dict
+    "@type" "FAQPage"
+    "@id" $faqID
+    "name" (printf "%s FAQ" $p.Title)
+    "mainEntity" $questions
+  ) }}
+  {{ $hasPart = $hasPart | append (dict "@id" $faqID) }}
+{{ end }}
+
+{{ $webPage := dict
+  "@type" ($data.page_type | default "WebPage")
+  "@id" $pageID
+  "url" $pageURL
+  "name" (printf "%s | Bowman Web Services LLC" $p.Title)
+  "description" $description
+  "isPartOf" (dict "@id" "https://bowmanwebservices.com/#website")
+  "publisher" (dict "@id" "https://bowmanwebservices.com/#organization")
+  "breadcrumb" (dict "@id" (printf "%s#breadcrumbs" $pageURL))
+  "primaryImageOfPage" (dict "@type" "ImageObject" "url" "https://bowmanwebservices.com/images/bws-logo.png")
+  "inLanguage" "en-US"
+}}
+{{ if gt (len $about) 0 }}
+  {{ $webPage = merge $webPage (dict "about" $about "mainEntity" (index $about 0)) }}
+{{ end }}
+{{ if gt (len $hasPart) 0 }}
+  {{ $webPage = merge $webPage (dict "hasPart" $hasPart) }}
+{{ end }}
+{{ $graph = $graph | append $webPage }}
+
+{{ $schema := dict
+  "@context" "https://schema.org"
+  "@graph" $graph
+}}
+<script type="application/ld+json">
+{{ $schema | jsonify (dict "indent" "  ") | safeJS }}
+</script>

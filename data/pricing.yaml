@@ -1,0 +1,330 @@
+# ============================================================
+# BOWMAN WEB SERVICES — Canonical Pricing
+# ============================================================
+# THIS IS THE SINGLE SOURCE OF TRUTH.
+# Every pricing number displayed anywhere on the site should
+# be pulled from this file via a shortcode or partial. If you
+# update a price here, it updates everywhere automatically.
+#
+# Last updated: 2026-10-09 (residual AI-first offer; qualifying plans from $399/mo)
+# ============================================================
+
+meta:
+  phone: "386-384-8445"
+  phone_link: "tel:3863848445"
+  upgrade_rule: "Upgrade from Clean Slate to Lead Machine anytime and get 50% off the new setup fee."
+  currency: "$"
+  ad_spend_note: "Ad spend always goes directly from you to Google/Meta. BWS never marks up or manages a media fee on top."
+
+# ----------------------------------------------------------------
+# HEADLINE PACKAGES — the big comparison chart at the top
+# ----------------------------------------------------------------
+packages:
+
+  clean_slate:
+    name: "The Clean Slate"
+    tagline: "WordPress escape. Keep your site live without the monthly nightmare."
+    hub_url: "/pricing/clean-slate/"
+    best_for: "Small businesses paying too much for a slow WordPress site and want a cleaner foundation — without a full marketing program."
+    tiers:
+      - slug: "escape"
+        name: "Escape"
+        setup: 497
+        monthly: 97
+        term_months: 12
+        ad_channels: 0
+        ad_spend_cap: 0
+        features:
+          - "Migrate your site off WordPress to Hugo + Netlify"
+          - "Up to 10 pages rebuilt"
+          - "Basic SEO hygiene (meta, schema, sitemap)"
+          - "Free SSL, CDN, hosting"
+          - "Monthly uptime + security monitoring"
+          - "You own everything"
+      - slug: "escape-plus"
+        name: "Escape+"
+        setup: 997
+        monthly: 147
+        term_months: 12
+        ad_channels: 0
+        ad_spend_cap: 0
+        most_popular: true
+        features:
+          - "Everything in Escape"
+          - "Up to 25 pages"
+          - "Google Business Profile setup & optimization"
+          - "Basic on-page SEO tune-up"
+          - "1 blog post per month"
+          - "Quarterly site health report"
+      - slug: "escape-pro"
+        name: "Escape Pro"
+        setup: 1997
+        monthly: 247
+        term_months: 18
+        ad_channels: 0
+        ad_spend_cap: 0
+        features:
+          - "Everything in Escape+"
+          - "Up to 50 pages"
+          - "Local citation cleanup (starter batch)"
+          - "2 blog posts per month"
+          - "Basic review automation"
+          - "Monthly performance report"
+
+  lead_machine:
+    name: "The Lead Machine"
+    tagline: "The residual AI-first plan. We rebuild the site so the AI runs it. Qualifying plans start at $399/mo."
+    hub_url: "/pricing/lead-machine/"
+    best_for: "Local service businesses that want the phone ringing with qualified leads. AI voice agents, ranked content, and a real sales pipeline."
+    tiers:
+      - slug: "core"
+        name: "Core (Residual)"
+        setup: 0
+        setup_label: "Rebuild included or discounted"
+        monthly: 399
+        monthly_label: "from $399/mo"
+        term_months: 12
+        ad_channels: 0
+        ad_spend_cap: 0
+        features:
+          - "AI-first rebuild on Hugo + Netlify (included or discounted on qualifying plans)"
+          - "AI puts the tags and GTM on the site, tracking from day one"
+          - "AI on the website and a 24/7 AI phone, one system"
+          - "Lead capture → CRM → Telegram alerts"
+          - "Local SEO + Google Business Profile"
+          - "AI manages the site: no plugin logins, no webmaster retainer"
+      - slug: "plus"
+        name: "Plus"
+        setup: 1499
+        monthly: 1299
+        term_months: 18
+        ad_channels: 1
+        ad_spend_cap: 0
+        most_popular: true
+        features:
+          - "Everything in Core"
+          - "1 paid ad channel (Google or Meta)"
+          - "Ad campaign management for that channel (client-funded spend, scoped on a call)"
+          - "4 blog posts per month"
+          - "Landing page builds for campaigns"
+          - "Monthly strategy call"
+      - slug: "max"
+        name: "Max"
+        setup: 1999
+        monthly: 1599
+        term_months: 24
+        ad_channels: 3
+        ad_spend_cap: 5000
+        features:
+          - "Everything in Plus"
+          - "Up to 3 paid ad channels"
+          - "Up to $5,000/mo combined client-funded ad spend covered"
+          - "Bilingual AI agent (EN + ES)"
+          - "8 blog posts per month"
+          - "Priority support"
+          - "Custom terms available above $5K ad spend"
+      - slug: "rush"
+        name: "Rush"
+        setup: 4997
+        monthly: 399
+        monthly_label: "then from $399/mo (Core)"
+        term_months: 12
+        ad_channels: 0
+        ad_spend_cap: 0
+        features:
+          - "3-day build sprint to ship fast"
+          - "Rolls into Core after launch (12 mo minimum)"
+          - "Can upgrade to Plus or Max anytime"
+          - "For people who need it live NOW"
+
+  resort:
+    name: "Resort Revenue Engine"
+    tagline: "Premium tier. For hotels, resorts, and vacation clubs."
+    hub_url: "https://resort-revenue-engine.netlify.app/"
+    external: true
+    best_for: "Resorts, vacation clubs, and multi-property hospitality brands."
+    tiers:
+      - slug: "starter"
+        name: "Starter"
+        setup: 9997
+        monthly: 1997
+        term_months: 24
+      - slug: "pro"
+        name: "Pro"
+        setup: 17997
+        monthly: 2997
+        term_months: 24
+      - slug: "enterprise"
+        name: "Enterprise"
+        setup: 29997
+        setup_plus: true
+        monthly: 4997
+        monthly_plus: true
+        term_months: 36
+
+# ----------------------------------------------------------------
+# PREMIUM ENGAGEMENTS — quote-only, off the public pricing grid
+# ----------------------------------------------------------------
+premium:
+
+  onsite:
+    name: "BWS Onsite"
+    tagline: "Hands-on, on-location buildout. Tom flies to you."
+    page_url: "/services/onsite-setup/"
+    cta: "Request a Quote"
+    best_for: "Business owners who want everything installed in person — software, agents, training, and the full stack — without the learning curve."
+    note: "Client covers travel, lodging, and meals. Daily rate on top. All engagements scoped on a call."
+    scales:
+      - name: "Onsite Essentials"
+        blurb: "1-day visit. Install Cowork on your machine, scaffold your Hugo site, set up core automations, walk you through how to use it."
+      - name: "Onsite Full Build"
+        blurb: "2-3 day engagement. Everything in Essentials plus brand setup, content stocking, AI voice agent deployment, and staff training."
+      - name: "Onsite Immersion"
+        blurb: "Multi-day embedded engagement. Full system rollout across multiple locations or departments. Scope + pricing custom."
+
+  growth_partner:
+    name: "BWS Growth Partner"
+    tagline: "Fractional CMO. Blended fee plus equity."
+    page_url: "/services/growth-partnership/"
+    cta: "Apply for Partnership"
+    best_for: "Founders and operators running companies with real revenue momentum who want a CMO-level marketing partner — not an agency."
+    note: "Application only. Rare slots. Compensation is a blended monthly fee plus performance equity, up to 30% depending on scope and stage."
+
+# ----------------------------------------------------------------
+# PIECEMEAL / À LA CARTE — the "I just need X" bottom section
+# ----------------------------------------------------------------
+# These are evaluated on a per-client basis — what someone actually
+# needs depends on where they are in the trust threshold journey.
+# ----------------------------------------------------------------
+
+piecemeal:
+
+  citations:
+    name: "Local Citations"
+    page_url: "/services/local-seo/"
+    blurb: "Get your business listed accurately across the directories Google trusts. Every level drives more local authority."
+    tiers:
+      - name: "Starter"
+        price: "$297"
+        detail: "15 core directories. NAP consistency check. Good for brand-new businesses."
+      - name: "Foundation"
+        price: "$597"
+        detail: "40 directories including industry-specific. Duplicate cleanup. Best for most local businesses."
+      - name: "Growth"
+        price: "$997"
+        detail: "75 directories + premium placements. Aggregator submissions (Data Axle, Foursquare, Neustar)."
+      - name: "Authority"
+        price: "$1,497"
+        detail: "150+ directories + industry-specific premium. Local press citations."
+      - name: "Maxout"
+        price: "$2,497"
+        detail: "300+ directories, full aggregator network, hyper-local press, .gov/.edu outreach. Dominant coverage."
+
+  link_building:
+    name: "Link Building"
+    page_url: "/services/performance-seo/"
+    blurb: "Quality backlinks from real sites. Monthly programs. No PBNs, no spam, no shortcuts that get you penalized."
+    tiers:
+      - name: "Starter"
+        price: "$497/mo"
+        detail: "2-3 quality links per month. DR 20-40 range. Good for new sites getting off the ground."
+      - name: "Steady"
+        price: "$997/mo"
+        detail: "4-6 quality links per month. DR 30-60 range. Mix of guest posts, niche edits, resource links."
+      - name: "Authority"
+        price: "$1,997/mo"
+        detail: "8-10 links per month. DR 40-70+ range. Strategic anchor text distribution."
+      - name: "Dominant"
+        price: "$2,997/mo"
+        detail: "12-15 links per month. DR 50-80+ range. Press mentions, .edu links, competitive niche replication."
+
+  content:
+    name: "Content Packs"
+    page_url: "/services/local-seo/"
+    blurb: "Real, SEO-optimized content that ranks. Researched, written, published, and internally linked."
+    tiers:
+      - name: "Blog Posts"
+        price: "$149/each"
+        detail: "1,500+ words, keyword-researched, internally linked, schema-marked up."
+      - name: "City Pages"
+        price: "$297/each"
+        detail: "Local landing pages for each city you serve. Built to rank for 'service + city' queries."
+      - name: "Cornerstone Pieces"
+        price: "$497/each"
+        detail: "3,000+ words, deep-research pillar pages. The ones your whole site links back to."
+      - name: "Monthly Content Pack"
+        price: "$997/mo"
+        detail: "4 blog posts + 1 city page or pillar refresh. Includes topic research, publishing, and internal linking."
+
+  technical_seo:
+    name: "Technical SEO"
+    page_url: "/services/performance-seo/"
+    blurb: "The plumbing. Fixes the invisible problems keeping your site from ranking."
+    tiers:
+      - name: "Site Audit"
+        price: "$497"
+        detail: "Full technical crawl, issues prioritized, fix-it playbook. DIY or hand it to us."
+      - name: "Audit + Fix"
+        price: "$1,497"
+        detail: "Audit + we execute every fix. Schema, speed, Core Web Vitals, broken links, redirects."
+      - name: "WordPress Rescue"
+        price: "from $1,997"
+        detail: "Full migration off WordPress to Hugo + Netlify. Faster, cheaper, more secure. Scope varies by site size."
+      - name: "Schema Package"
+        price: "$397"
+        detail: "Full schema markup buildout — LocalBusiness, FAQ, Review, Breadcrumb, Article. Rich results eligible."
+
+  gbp:
+    name: "Google Business Profile"
+    page_url: "/services/google-business-profile/"
+    blurb: "The single highest-leverage marketing asset for any local business. Most agencies barely touch it."
+    tiers:
+      - name: "Setup & Optimization"
+        price: "$397"
+        detail: "One-time. Full optimization — every field, photo, category, attribute, service, Q&A. Fixes what's hurting you."
+      - name: "Management (Light)"
+        price: "$97/mo"
+        detail: "Weekly GBP posts, photo uploads, Q&A monitoring, monthly report."
+      - name: "Management (Active)"
+        price: "$197/mo"
+        detail: "Everything in Light + review response, review generation campaigns, post boosting, quarterly strategy."
+      - name: "Review Generation"
+        price: "$147/mo"
+        detail: "Automated SMS + email review requests after every job. Disputes handled for unfair reviews."
+
+  ai_addons:
+    name: "AI Add-Ons"
+    page_url: "/services/ai-voice-systems/"
+    blurb: "The BWS differentiator. Real working AI agents — not FAQ bots."
+    tiers:
+      - name: "Extra AI Voice Agent"
+        price: "$497 setup + $97/mo"
+        detail: "Additional agent for a second department, brand, or location. Full training, own number."
+      - name: "Spanish Language Variant"
+        price: "$397 setup + $47/mo"
+        detail: "ES-language twin of your existing agent. Separate phone number, same CRM pipeline."
+      - name: "Custom Agent Training"
+        price: "$297/session"
+        detail: "Retraining session when your business changes — new services, new prices, new staff, new hours."
+      - name: "AI Chat Widget"
+        price: "$397 setup + $47/mo"
+        detail: "Same brain as your voice agent, but on your website. Chat + call = unified pipeline."
+
+# ----------------------------------------------------------------
+# SEASONAL / PROMO DISCOUNTS - powers the /specials/ page
+# ----------------------------------------------------------------
+
+specials:
+  active:
+    - name: "Free Website Rescue Review"
+      blurb: "Send the current site. I will check WordPress bloat, speed, broken lead paths, local search basics, and whether a static rebuild makes sense."
+      price: "FREE"
+      url: "/contact/"
+    - name: "Free AI Phone Fit Check"
+      blurb: "I will look at the business, missed-call risk, service flow, and whether AI phone answering would help or just add noise."
+      price: "FREE"
+      url: "/contact/"
+    - name: "Qualifying Static Rebuild"
+      blurb: "For qualifying monthly plans, a static Hugo and Netlify rebuild can be included or heavily discounted after the current site is reviewed."
+      price: "$399/mo+ qualifying plans"
+      url: "/services/website-rescue/"

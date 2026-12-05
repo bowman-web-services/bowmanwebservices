@@ -1,0 +1,224 @@
+<!-- BWS Project AI Assistant — Floating Chat Widget -->
+<style>
+    .fb-float-btn {
+        position: fixed;
+        bottom: 1.5rem;
+        right: 1.5rem;
+        background: linear-gradient(135deg, #2563EB 0%, #1E3A5F 100%);
+        color: #FFFFFF;
+        border: none;
+        border-radius: 50px;
+        padding: 0.85rem 1.4rem 0.85rem 1.1rem;
+        font-family: 'DM Sans', -apple-system, sans-serif;
+        font-size: 0.85rem;
+        font-weight: 700;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        box-shadow: 0 4px 20px rgba(37,99,235,0.35), 0 2px 8px rgba(0,0,0,0.15);
+        transition: all 0.3s ease;
+        z-index: 9998;
+    }
+    .fb-float-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 28px rgba(37,99,235,0.45), 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .fb-float-btn svg { width: 20px; height: 20px; fill: #FFFFFF; flex-shrink: 0; }
+    .fb-float-btn .fb-pulse {
+        position: absolute; top: -3px; right: -3px;
+        width: 12px; height: 12px; background: #F59E0B;
+        border-radius: 50%; border: 2px solid #FFFFFF;
+        animation: fb-pulse-ring 2s ease-in-out infinite;
+    }
+    @keyframes fb-pulse-ring {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.3); opacity: 0.7; }
+    }
+
+    .fb-panel {
+        position: fixed; bottom: 1.5rem; right: 1.5rem;
+        width: 400px; max-height: 550px;
+        background: #FFFFFF; border-radius: 16px;
+        box-shadow: 0 12px 48px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08);
+        z-index: 9999; display: none; flex-direction: column;
+        overflow: hidden; font-family: 'DM Sans', -apple-system, sans-serif;
+        animation: fb-slide-up 0.3s ease;
+    }
+    .fb-panel.fb-open { display: flex; }
+    @keyframes fb-slide-up {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fb-panel-header {
+        background: linear-gradient(135deg, #0F172A 0%, #1E3A5F 50%, #2563EB 100%);
+        padding: 1.1rem 1.25rem; color: #FFFFFF;
+        display: flex; align-items: center; justify-content: space-between; flex-shrink: 0;
+    }
+    .fb-panel-header-text h3 {
+        font-family: 'DM Serif Display', Georgia, serif;
+        font-size: 1.05rem; margin: 0; color: #FFFFFF; font-weight: 400;
+    }
+    .fb-panel-header-text p { font-size: 0.72rem; opacity: 0.7; margin: 0.2rem 0 0 0; }
+    .fb-panel-close {
+        background: rgba(255,255,255,0.15); border: none; color: #FFFFFF;
+        width: 30px; height: 30px; border-radius: 50%; cursor: pointer;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 1.1rem; transition: background 0.2s ease; flex-shrink: 0;
+    }
+    .fb-panel-close:hover { background: rgba(255,255,255,0.25); }
+
+    .fb-chat-body {
+        flex: 1; overflow-y: auto; padding: 1rem; background: #F8FAFC;
+        scroll-behavior: smooth; min-height: 280px; max-height: 350px;
+    }
+    .fb-msg { margin-bottom: 0.85rem; display: flex; gap: 0.6rem; align-items: flex-start; }
+    .fb-msg-user { flex-direction: row-reverse; }
+    .fb-msg-avatar {
+        width: 28px; height: 28px; border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 0.65rem; font-weight: 700; flex-shrink: 0;
+    }
+    .fb-msg-ai .fb-msg-avatar { background: #2563EB; color: #FFFFFF; }
+    .fb-msg-user .fb-msg-avatar { background: #F59E0B; color: #0F172A; }
+    .fb-msg-bubble {
+        max-width: 78%; padding: 0.7rem 0.95rem; border-radius: 12px;
+        font-size: 0.82rem; line-height: 1.6; color: #1E293B;
+    }
+    .fb-msg-ai .fb-msg-bubble { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 2px 12px 12px 12px; }
+    .fb-msg-user .fb-msg-bubble { background: #2563EB; color: #FFFFFF; border-radius: 12px 2px 12px 12px; }
+    .fb-msg-bubble p { margin: 0 0 0.4rem 0; text-align: left; }
+    .fb-msg-bubble p:last-child { margin-bottom: 0; }
+    .fb-msg-bubble strong { font-weight: 700; }
+
+    .fb-typing { display: flex; gap: 4px; padding: 0.4rem 0; align-items: center; }
+    .fb-typing span { width: 6px; height: 6px; background: #94A3B8; border-radius: 50%; animation: fb-bounce 1.4s ease-in-out infinite; }
+    .fb-typing span:nth-child(2) { animation-delay: 0.2s; }
+    .fb-typing span:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes fb-bounce { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-5px); } }
+
+    .fb-suggestions { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.6rem; }
+    .fb-suggestion {
+        background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 16px;
+        padding: 0.3rem 0.7rem; font-size: 0.7rem; color: #2563EB;
+        cursor: pointer; transition: all 0.2s ease;
+    }
+    .fb-suggestion:hover { background: #2563EB; color: #FFFFFF; border-color: #2563EB; }
+
+    .fb-chat-input-area {
+        border-top: 1px solid #E2E8F0; padding: 0.75rem;
+        display: flex; gap: 0.5rem; background: #FFFFFF; flex-shrink: 0;
+    }
+    .fb-chat-input {
+        flex: 1; border: 1px solid #E2E8F0; border-radius: 8px;
+        padding: 0.6rem 0.85rem; font-size: 0.82rem;
+        font-family: 'DM Sans', -apple-system, sans-serif; outline: none;
+        transition: border-color 0.25s ease; background: #F8FAFC; color: #1E293B;
+    }
+    .fb-chat-input:focus { border-color: #2563EB; background: #FFFFFF; }
+    .fb-chat-input::placeholder { color: #94A3B8; }
+    .fb-chat-send {
+        background: #F59E0B; color: #0F172A; border: none; border-radius: 8px;
+        padding: 0.6rem 1rem; font-family: 'DM Sans', -apple-system, sans-serif;
+        font-weight: 700; font-size: 0.8rem; cursor: pointer; transition: all 0.25s ease;
+    }
+    .fb-chat-send:hover { background: #D97706; }
+    .fb-chat-send:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .fb-panel-footer {
+        padding: 0.4rem 0.75rem; text-align: center; font-size: 0.65rem;
+        color: #94A3B8; background: #FFFFFF; border-top: 1px solid #F1F5F9; flex-shrink: 0;
+    }
+
+    @media (max-width: 480px) {
+        .fb-panel { width: calc(100vw - 1.5rem); right: 0.75rem; bottom: 0.75rem; max-height: 80vh; }
+        .fb-float-btn { bottom: 1rem; right: 1rem; padding: 0.7rem 1rem 0.7rem 0.8rem; font-size: 0.78rem; }
+        .fb-chat-body { min-height: 220px; max-height: 45vh; }
+    }
+</style>
+
+<button class="fb-float-btn" id="fb-float-btn" onclick="fbToggle()">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/><path d="M7 9h10v2H7zm0-3h10v2H7zm0 6h7v2H7z"/></svg>
+    Discuss This Project with AI
+    <span class="fb-pulse"></span>
+</button>
+
+<div class="fb-panel" id="fb-panel">
+    <div class="fb-panel-header">
+        <div class="fb-panel-header-text">
+            <h3>{{ .Params.chat_title | default (printf "Ask About %s" .Title) }}</h3>
+            <p>Powered by Claude AI</p>
+        </div>
+        <button class="fb-panel-close" onclick="fbToggle()" title="Close">&times;</button>
+    </div>
+    <div class="fb-chat-body" id="fb-chat-body">
+        <div class="fb-msg fb-msg-ai">
+            <div class="fb-msg-avatar">AI</div>
+            <div>
+                <div class="fb-msg-bubble">
+                    <p>{{ .Params.chat_greeting | default (printf "I know the details of this project. Ask me anything about %s." .Title) }}</p>
+                </div>
+                {{ with .Params.chat_suggestions }}
+                <div class="fb-suggestions">
+                    {{ range . }}<span class="fb-suggestion" onclick="fbAskSuggestion(this)">{{ . }}</span>{{ end }}
+                </div>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+    <div class="fb-chat-input-area">
+        <input type="text" class="fb-chat-input" id="fb-chat-input" placeholder="{{ .Params.chat_placeholder | default "Ask a question..." }}" onkeydown="if(event.key==='Enter')fbSend()">
+        <button class="fb-chat-send" id="fb-chat-send" onclick="fbSend()">Send</button>
+    </div>
+    <div class="fb-panel-footer">{{ .Params.chat_disclaimer | default "AI-generated responses — not professional advice." }}</div>
+</div>
+
+<script>
+const FB_SYSTEM = {{ .Params.chat_context | jsonify }};
+let fbHistory = [], fbBusy = false;
+function fbToggle() {
+    const p = document.getElementById('fb-panel'), b = document.getElementById('fb-float-btn');
+    if (p.classList.contains('fb-open')) { p.classList.remove('fb-open'); b.style.display = 'flex'; }
+    else { p.classList.add('fb-open'); b.style.display = 'none'; document.getElementById('fb-chat-input').focus(); }
+}
+function fbAskSuggestion(el) { document.getElementById('fb-chat-input').value = el.textContent; fbSend(); }
+function fbAddMsg(role, text) {
+    const body = document.getElementById('fb-chat-body'), div = document.createElement('div'), isUser = role === 'user';
+    div.className = 'fb-msg ' + (isUser ? 'fb-msg-user' : 'fb-msg-ai');
+    const av = document.createElement('div'); av.className = 'fb-msg-avatar'; av.textContent = isUser ? 'You' : 'AI';
+    const bub = document.createElement('div'); bub.className = 'fb-msg-bubble';
+    text.split('\n\n').filter(p => p.trim()).forEach(p => {
+        const pEl = document.createElement('p');
+        pEl.innerHTML = p.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+        bub.appendChild(pEl);
+    });
+    div.appendChild(av); div.appendChild(bub); body.appendChild(div); body.scrollTop = body.scrollHeight;
+}
+function fbShowTyping() {
+    const body = document.getElementById('fb-chat-body'), div = document.createElement('div');
+    div.className = 'fb-msg fb-msg-ai'; div.id = 'fb-typing';
+    const av = document.createElement('div'); av.className = 'fb-msg-avatar'; av.textContent = 'AI';
+    const t = document.createElement('div'); t.className = 'fb-msg-bubble';
+    t.innerHTML = '<div class="fb-typing"><span></span><span></span><span></span></div>';
+    div.appendChild(av); div.appendChild(t); body.appendChild(div); body.scrollTop = body.scrollHeight;
+}
+function fbRemoveTyping() { const el = document.getElementById('fb-typing'); if (el) el.remove(); }
+async function fbSend() {
+    if (fbBusy) return;
+    const input = document.getElementById('fb-chat-input'), msg = input.value.trim();
+    if (!msg) return;
+    input.value = ''; fbBusy = true; document.getElementById('fb-chat-send').disabled = true;
+    fbAddMsg('user', msg); fbHistory.push({ role: 'user', content: msg }); fbShowTyping();
+    try {
+        const r = await fetch('https://api.anthropic.com/v1/messages', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ model: 'claude-sonnet-4-20250514', max_tokens: 1000, system: FB_SYSTEM, messages: fbHistory.slice(-10) })
+        });
+        const data = await r.json();
+        const reply = data.content.filter(b => b.type === 'text').map(b => b.text).join('\n\n');
+        fbRemoveTyping(); fbAddMsg('assistant', reply); fbHistory.push({ role: 'assistant', content: reply });
+    } catch (err) { fbRemoveTyping(); fbAddMsg('assistant', 'Sorry, I had trouble connecting. Please try again.'); }
+    fbBusy = false; document.getElementById('fb-chat-send').disabled = false; input.focus();
+}
+</script>

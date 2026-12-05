@@ -1,0 +1,148 @@
+{{/*
+  Pricing Guarantee — risk-reversal trust anchors
+  Renders 3 cards directly under the comparison chart (and decision
+  helper) so the moment of "should I do this" is bracketed by trust
+  signals rather than a wall of prices.
+
+  Three anchors:
+    1) 30-Day AI Trial — performance promise
+    2) You Own Everything — no hostages
+    3) Easy Upgrade — 50% off setup when you graduate Clean Slate → Lead Machine
+
+  Added 2026-04-26 by Tom + Claude pricing repair pass.
+*/}}
+
+<style>
+.pgua-band {
+  margin: 2rem -1rem 0;
+  padding: 2rem 1.25rem 2.25rem;
+  background: linear-gradient(160deg, var(--slate) 0%, #1a2540 100%);
+  color: var(--white);
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.pgua-band::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgba(245,189,31,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.pgua-head {
+  text-align: center;
+  margin: 0 auto 1.75rem;
+  max-width: 720px;
+  position: relative;
+  z-index: 1;
+}
+.pgua-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin: 0 0 0.6rem;
+}
+.pgua-head h3 {
+  font-size: 1.65rem;
+  margin: 0 0 0.5rem;
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  /* h3 inheritance cleanup */
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.pgua-head p {
+  color: rgba(255,255,255,0.82);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+.pgua-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  position: relative;
+  z-index: 1;
+}
+@media (min-width: 800px) {
+  .pgua-grid { grid-template-columns: 1fr 1fr 1fr; gap: 1.25rem; }
+}
+.pgua-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: var(--radius);
+  padding: 1.4rem 1.25rem 1.5rem;
+  backdrop-filter: blur(8px);
+}
+.pgua-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--amber);
+  color: var(--slate);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin: 0 0 0.85rem;
+  font-family: var(--font-heading);
+}
+.pgua-card h4 {
+  font-size: 1.08rem;
+  margin: 0 0 0.55rem;
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  /* h4 inheritance cleanup */
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.pgua-card p {
+  color: rgba(255,255,255,0.85);
+  font-size: 0.93rem;
+  line-height: 1.6;
+  margin: 0;
+}
+.pgua-card p strong { color: var(--amber); }
+</style>
+
+<div class="pgua-band">
+  <div class="pgua-head">
+    <p class="pgua-eyebrow">Why You Can Say Yes</p>
+    <h3>The Risk Is Mine, Not Yours</h3>
+    <p>I can charge real prices because the work delivers. If it doesn't, you have a way out — built into every package.</p>
+  </div>
+
+  <div class="pgua-grid">
+
+    <div class="pgua-card">
+      <div class="pgua-icon">30</div>
+      <h4>30-Day AI Trial</h4>
+      <p>If your AI agent doesn't book at least <strong>3 qualified leads</strong> in the first 30 days, you pay nothing for the AI portion. <strong>I eat the setup cost.</strong> Available on every Lead Machine tier.</p>
+    </div>
+
+    <div class="pgua-card">
+      <div class="pgua-icon">★</div>
+      <h4>You Own Everything</h4>
+      <p>Site, content, domain, AI agents, phone numbers, GitHub repo, Netlify account. <strong>If you leave, you take it all.</strong> No hostages. No proprietary platform you can't extract from.</p>
+    </div>
+
+    <div class="pgua-card">
+      <div class="pgua-icon">↗</div>
+      <h4>Easy Upgrade Path</h4>
+      <p>Start on Clean Slate, graduate to Lead Machine when you're ready, and get <strong>50% off the new setup fee.</strong> One sentence, no spreadsheets, no fine print.</p>
+    </div>
+
+  </div>
+</div>

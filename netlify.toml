@@ -1,0 +1,1265 @@
+[build]
+  publish = "public"
+  command = "hugo --gc --minify"
+
+[build.environment]
+  HUGO_VERSION = "0.145.0"
+
+[context.production.environment]
+  HUGO_ENV = "production"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    Permissions-Policy = "microphone=(self), camera=(), geolocation=(), payment=()"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://widget.telnyx.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.anthropic.com https://api.telnyx.com https://www.google-analytics.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self';"
+
+# ─────────────────────────────────────────────────────────────
+# WP GHOST PAGE REDIRECTS
+[[redirects]]
+  from = "/category/business-projects/veteran-caretaker-articles/"
+  to = "https://brownwatervet.com/articles/"
+  status = 301
+
+# GHL pages → nearest Hugo equivalent
+# ─────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/gohighlevel-service-for-daytona-beach-fl/"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/gohighlevel-service-for-daytona-beach-fl/*"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/common-pricing-for-seo-website-and-gohighlevel-services/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/common-pricing-for-seo-website-and-gohighlevel-services/*"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/what-can-gohighlevel-offer-daytona-beach-businesses/"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/gohighlevel-helps-businesses-nurture-leads-customers/"
+  to = "/services/crm-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/missed-call-text-back-by-gohighlevel/"
+  to = "/services/ai-voice-systems/"
+  status = 301
+
+[[redirects]]
+  from = "/missed-call-text-back-by-gohighlevel/*"
+  to = "/services/ai-voice-systems/"
+  status = 301
+
+[[redirects]]
+  from = "/go-high-level-services/"
+  to = "/services/ai-automation/"
+  status = 301
+
+# ─────────────────────────────────────────────────────────────
+# DEAD NAV LINK FIX
+# ─────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/performance-based-seo-companies/"
+  to = "/blog/performance-based-seo-companies/"
+  status = 301
+
+[[redirects]]
+  from = "/hire-me/"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-powered-sales-call-analysis/*"
+  to = "/ai-powered-sales-call-analysis/"
+  status = 301
+
+# ─────────────────────────────────────────────────────────────
+# WP CATEGORY PAGES → NEAREST HUGO
+# ─────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/category/local-seo/"
+  to = "/services/local-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/category/local-seo/*"
+  to = "/services/local-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/category/digital-marketing-services/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/category/digital-marketing-services/*"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/category/digital-marketing/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/category/digital-marketing/*"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/category/hotel-resort-marketing-strategy/"
+  to = "/hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/category/hotel-resort-marketing-strategy/*"
+  to = "/hotel-resort-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/category/ai-assistants/"
+  to = "/services/ai-chat/"
+  status = 301
+
+[[redirects]]
+  from = "/category/ai-assistants/*"
+  to = "/services/ai-chat/"
+  status = 301
+
+[[redirects]]
+  from = "/category/ai-automations/"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/category/ai-automations/*"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/category/ai-tools/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/category/ai-tools/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/category/gohighlevel-services/"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/category/gohighlevel-services/*"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/category/how-to-strategy/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/category/how-to-strategy/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/category/neil-patel-videos/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/category/veteran-caretaker-articles/"
+  to = "https://brownwatervet.com/articles/"
+  status = 301
+
+[[redirects]]
+  from = "/category/business-projects/"
+  to = "/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/category/business-projects/*"
+  to = "/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/category/*"
+  to = "/blog/"
+  status = 301
+
+# ─────────────────────────────────────────────────────────────
+# WP TAG PAGES → NEAREST HUGO LOCATION OR SERVICE
+# ─────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/tag/ormond-beach-digital-marketing/"
+  to = "/locations/ormond-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ormond-beach-seo-strategist/"
+  to = "/locations/ormond-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ormond-beach-seo/"
+  to = "/locations/ormond-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ormond-beach-web-development/"
+  to = "/ormond-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ormond-beach-website-builder/"
+  to = "/ormond-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ormond-beach-website-development/"
+  to = "/ormond-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ormond-beach-marketing-firm/"
+  to = "/locations/ormond-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ormond-beach-internet-marketing/"
+  to = "/locations/ormond-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-search-engine-optimization/"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-marketing-firm/"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-website-development/"
+  to = "/new-smyrna-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-website-development/"
+  to = "/new-smyrna-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/advertising-firm-new-smyrna-beach/"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-advertising-firm/"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-business-strategist/"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/website-development-new-smyrna-beach/"
+  to = "/new-smyrna-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ponce-inlet-web-design/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ponce-inlet-content-marketing/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/digital-marketing-ponce-inlet/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/strategy-consultant-ponce-inlet/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ponce-inlet-strategy-consultant/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ponce-inlet-website-builder/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/website-design-ponce-inlet/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ponce-inlet-website-builder/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/strategy-consultant-daytona-beach-shores/"
+  to = "/daytona-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/website-builder-daytona-beach/"
+  to = "/daytona-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/website-development-south-daytona/"
+  to = "/daytona-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/seo-specialist-south-daytona/"
+  to = "/daytona-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/local-website-development/"
+  to = "/services/website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/pay-for-performance-seo-company/"
+  to = "/pay-for-performance-seo-marketing-agency/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/pay-for-performance-seo-services/"
+  to = "/pay-for-performance-seo-marketing-agency/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/pay-for-performance-digital-marketing-agency/"
+  to = "/pay-for-performance-seo-marketing-agency/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/pay-for-performance-agency/"
+  to = "/pay-for-performance-seo-marketing-agency/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/pay-for-performance-marketing/"
+  to = "/pay-for-performance-seo-marketing-agency/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/pay-for-performance-advertising/"
+  to = "/pay-for-performance-seo-marketing-agency/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/seo-pay-for-performance/"
+  to = "/pay-for-performance-seo-marketing-agency/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/seo-services/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/content-marketing-ponce-inlet/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/website-builder-ormond-beach/"
+  to = "/ormond-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ormond-beach-google-adwords/"
+  to = "/locations/ormond-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/construction-business-marketing/"
+  to = "/services/lead-generation/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/after-hours/"
+  to = "/services/ai-voice-systems/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/ai-agency/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/job-search/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/tapestry-app/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/tapestri-app-review/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/daytona-beach-seo/"
+  to = "/daytona-beach-seo-website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/seo-services/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/gohighlevel-alternative/"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/geo/"
+  to = "/blog/what-is-geo/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/recruiting/"
+  to = "/blog/linkedin-recruiter-spam-epidemic/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/ai-agency/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/job-search/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/after-hours/"
+  to = "/services/ai-voice-systems/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-web-design/"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-web-design"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/*"
+  to = "/blog/"
+  status = 301
+
+# ─────────────────────────────────────────────────────────────
+# WP PRODUCT / SHOP PAGES → PRICING
+# ─────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/product/create-social-property/"
+  to = "/services/social-media-setup/"
+  status = 301
+
+[[redirects]]
+  from = "/product/create-social-property"
+  to = "/services/social-media-setup/"
+  status = 301
+
+[[redirects]]
+  from = "/product/link-building-99/"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/product/link-building-99"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/product/*"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/shop/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/shop/*"
+  to = "/pricing/"
+  status = 301
+
+# ─────────────────────────────────────────────────────────────
+# MISC WP LEFTOVERS
+# ─────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/sample-page/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/thank-you/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/privacy-policy/"
+  to = "/privacy/"
+  status = 301
+
+[[redirects]]
+  from = "/how-to-advice/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-assistants-bots/"
+  to = "/services/ai-chat/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-artificial-intelligence-agents/"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/daytona-beach-artificial-intelligence-ai-services/"
+  to = "/ai-powered-digital-marketing-for-daytona-businesses/"
+  status = 301
+
+[[redirects]]
+  from = "/daytona-beach-artificial-intelligence-ai-services/*"
+  to = "/ai-powered-digital-marketing-for-daytona-businesses/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-for-small-business-growth-in-daytona-beach/"
+  to = "/ai-powered-digital-marketing-for-daytona-businesses/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-assistants-for-daytona-beach-businesses/"
+  to = "/ai-powered-digital-marketing-for-daytona-businesses/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-appointment-setting-bots-for-service-businesses/"
+  to = "/blog/ai-appointment-setting-bots-for-service-businesses/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-in-real-estate-changing-the-game-for-daytona-beach-agents/"
+  to = "/ai-powered-digital-marketing-for-daytona-businesses/"
+  status = 301
+
+[[redirects]]
+  from = "/local-handyman-content-marketing-strategies/"
+  to = "/case-studies/daytona-handy/"
+  status = 301
+
+[[redirects]]
+  from = "/bowman-digital-marketing-seo-packages-2021/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/text-based-customer-support/"
+  to = "/services/ai-chat/"
+  status = 301
+
+[[redirects]]
+  from = "/text-based-customer-support/*"
+  to = "/services/ai-chat/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-personalized-outreach/"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-enhanced-lead-magnets/"
+  to = "/services/lead-generation/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-automated-content-repurposing/"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-for-sales-forecasting/"
+  to = "/ai-powered-sales-call-analysis/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-in-content-creation-revolutionizing-how-we-produce-content/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-appointment-setting/"
+  to = "/blog/ai-appointment-setting-bots-for-service-businesses/"
+  status = 301
+
+[[redirects]]
+  from = "/information-retrieval-with-ai/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/react-and-ai-stack-2025-feature-overview/"
+  to = "/blog/the-anthropic-stack/"
+  status = 301
+
+[[redirects]]
+  from = "/what-is-generative-ai/"
+  to = "/blog/what-is-geo/"
+  status = 301
+
+[[redirects]]
+  from = "/types-of-ai-powered-customer-service/"
+  to = "/services/ai-chat/"
+  status = 301
+
+[[redirects]]
+  from = "/bookvip-a-vanguard-in-timeshare-vacation-promotions/"
+  to = "/services/vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/timeshare-vacation-promotions-lets-talk-about-it/"
+  to = "/services/vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/an-exploration-of-vacation-ownership-models-benefits-and-drawbacks/"
+  to = "/exploring-the-use-of-ai-and-chatbots-in-timeshare-and-vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/a-comparative-analysis-the-shift-from-timeshares-to-vacation-clubs/"
+  to = "/exploring-the-use-of-ai-and-chatbots-in-timeshare-and-vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/embracing-flexibility-open-dated-vacation-promotions/"
+  to = "/services/vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/isla-holbox-seo-marketing-lead-generation/"
+  to = "/cancun-seo-marketing-for-hotels-minivacs/"
+  status = 301
+
+[[redirects]]
+  from = "/isla-mujeres-seo-marketing-for-resorts/"
+  to = "/cancun-seo-marketing-for-hotels-minivacs/"
+  status = 301
+
+[[redirects]]
+  from = "/akumal-seo-resort-minivac-marketing/"
+  to = "/cancun-seo-marketing-for-hotels-minivacs/"
+  status = 301
+
+[[redirects]]
+  from = "/puerto-aventuras-hospitality-seo-for-resort-marketing/"
+  to = "/cancun-seo-marketing-for-hotels-minivacs/"
+  status = 301
+
+[[redirects]]
+  from = "/quintana-roo-seo-business-marketing-services/"
+  to = "/cancun-seo-marketing-for-hotels-minivacs/"
+  status = 301
+
+[[redirects]]
+  from = "/content-marketing-for-hotels-resorts/"
+  to = "/250-ish-marketing-tips-for-hotels-resorts/"
+  status = 301
+
+[[redirects]]
+  from = "/using-pinterest-for-lead-generation/"
+  to = "/services/lead-generation/"
+  status = 301
+
+[[redirects]]
+  from = "/using-pinterest-for-lead-generation/*"
+  to = "/services/lead-generation/"
+  status = 301
+
+[[redirects]]
+  from = "/using-youtube-as-a-search-engine/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/using-youtube-as-a-search-engine/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/reputation-management-business-reviews/"
+  to = "/services/reputation-management/"
+  status = 301
+
+[[redirects]]
+  from = "/business-citations-or-nap-name-address-phone/"
+  to = "/services/google-business-profile/"
+  status = 301
+
+[[redirects]]
+  from = "/business-citations-or-nap-name-address-phone/*"
+  to = "/services/google-business-profile/"
+  status = 301
+
+[[redirects]]
+  from = "/competitor-research-will-reveal-your-next-gain/"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/compettitor-research-will-reveal-your-next-gain/"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/how-to-competitor-market-research/"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/how-to-add-the-position-column-to-search-console/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/how-to-use-search-console-to-increase-website-traffic/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/search-console-google-analytics-a-must-have/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/keyword-research-the-tools-i-use/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/keyword-research-how-important-is-it/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/page-speed-matters-change-your-bounce-rate-overnight/"
+  to = "/services/website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/page-speed-matters-change-your-bounce-rate-overnight/*"
+  to = "/services/website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/all-websites-leave-a-finger-print-that-can-be-seen/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/transfer-website-one-domain-to-another-all-content/"
+  to = "/services/website-rescue/"
+  status = 301
+
+[[redirects]]
+  from = "/are-you-a-youtuber-that-needs-a-website/"
+  to = "/services/website-development/"
+  status = 301
+
+[[redirects]]
+  from = "/revolutionizing-2025-7-ai-tools-changing-everything/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/the-power-of-strategy-why-its-the-backbone-of-business-success/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/8-faceless-youtube-niches-that-will-make-you-rich-in-2025/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/neil-patel-on-local-marketing/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/neil-patel-on-local-marketing/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/heat-maps-record-visitors-as-they-explore-your-website/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/what-are-7-online-marketing-strategies/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/how-to-do-market-or-niche-research/"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/retargeting-remarketing-what-is-it/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/retargeting-remarketing-what-is-it/*"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/president-jimmy-carter-chatgpt-life-history-overview/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/krishna-our-fiverr-guy-for-website-servers-and-cloud-solutions/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/krishna-our-fiverr-guy-for-website-servers-and-cloud-solutions/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/patriot-pathfinder-ai-for-veteran-benefits-v1/"
+  to = "https://brownwatervet.com/articles/patriot-pathfinder-ai-for-veteran-benefits-v1/"
+  status = 301
+
+[[redirects]]
+  from = "/va-articles-resources/"
+  to = "https://brownwatervet.com/articles/"
+  status = 301
+
+[[redirects]]
+  from = "/va-articles-resources/*"
+  to = "https://brownwatervet.com/articles/"
+  status = 301
+
+[[redirects]]
+  from = "/denied-va-vehicle-assistance-programs-for-veterans-with-disabilities/"
+  to = "https://brownwatervet.com/articles/"
+  status = 301
+
+[[redirects]]
+  from = "/denied-va-vehicle-assistance-programs-for-veterans-with-disabilities/*"
+  to = "https://brownwatervet.com/articles/"
+  status = 301
+
+[[redirects]]
+  from = "/huge-list-of-veteran-caretaker-resources-2025/"
+  to = "https://brownwatervet.com/articles/huge-list-of-veteran-caretaker-resources-2025/"
+  status = 301
+
+[[redirects]]
+  from = "/huge-list-of-veteran-caretaker-resources-2025/*"
+  to = "https://brownwatervet.com/articles/huge-list-of-veteran-caretaker-resources-2025/"
+  status = 301
+
+[[redirects]]
+  from = "/the-va-dental-program-a-system-built-to-fail-veterans/"
+  to = "https://brownwatervet.com/articles/"
+  status = 301
+
+[[redirects]]
+  from = "/key-health-tests-for-veterans-cutoff-issues/"
+  to = "https://brownwatervet.com/articles/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-for-property-security-in-high-crime-areas/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-powered-tourism-enhancing-daytona-beach-experiences/"
+  to = "/ai-powered-digital-marketing-for-daytona-businesses/"
+  status = 301
+
+[[redirects]]
+  from = "/professional-home-services-marketing/"
+  to = "/case-studies/daytona-handy/"
+  status = 301
+
+[[redirects]]
+  from = "/professional-home-services-marketing/*"
+  to = "/case-studies/daytona-handy/"
+  status = 301
+
+[[redirects]]
+  from = "/gohighlevel-service-for-daytona-beach-fl/*"
+  to = "/services/ai-automation/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-for-property-security-in-high-crime-areas/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/unlocking-the-power-of-strategic-marketing-analysis-why-its-crucial-for-business-success/"
+  to = "/services/performance-seo/"
+  status = 301
+
+# Confirmed 404 preservation from 2026-05-24 Search Console/backlink audit
+[[redirects]]
+  from = "/contact-us/"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/contact-us"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/varla-scooter-honest-review-fraud-alert/"
+  to = "/projects/allegedfraud/"
+  status = 301
+
+[[redirects]]
+  from = "/varla-scooter-honest-review-fraud-alert"
+  to = "/projects/allegedfraud/"
+  status = 301
+
+[[redirects]]
+  from = "/tapestri-get-paid-for-your-cookie-data/"
+  to = "/cookie-policy/"
+  status = 301
+
+[[redirects]]
+  from = "/tapestri-get-paid-for-your-cookie-data"
+  to = "/cookie-policy/"
+  status = 301
+
+[[redirects]]
+  from = "/vacation-store-miami-how-to-stop-them-from-taking-your-resorts-traffic/"
+  to = "/services/vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/vacation-store-miami-how-to-stop-them-from-taking-your-resorts-traffic"
+  to = "/services/vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/product/create-social-property/"
+  to = "/services/social-media-setup/"
+  status = 301
+
+[[redirects]]
+  from = "/product/create-social-property"
+  to = "/services/social-media-setup/"
+  status = 301
+
+[[redirects]]
+  from = "/product/link-building-99/"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/product/link-building-99"
+  to = "/services/performance-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-content/uploads/2020/11/Revised_2B_Thomas-Bowman-Jr.-Ver-1.pdf"
+  to = "/resume/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-web-design/"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/tag/new-smyrna-beach-web-design"
+  to = "/locations/new-smyrna-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-content/uploads/2020/01/BWS-logo-with-number.png"
+  to = "/images/og-default.jpg"
+  status = 301
+
+# HTTP → HTTPS (catch stray http: references)
+[[redirects]]
+  from = "http://bowmanwebservices.com/*"
+  to = "https://bowmanwebservices.com/:splat"
+  status = 301
+  force = true
+
+# ─────────────────────────────────────────────────────────────
+# WP SECURITY / INFRASTRUCTURE (from static/_redirects cleanup)
+# ─────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/wp-admin"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-admin/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-login.php"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-content/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-includes/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/xmlrpc.php"
+  to = "/"
+  status = 410
+
+[[redirects]]
+  from = "/wp-json/*"
+  to = "/"
+  status = 410
+
+[[redirects]]
+  from = "/feed/"
+  to = "/"
+  status = 410
+
+[[redirects]]
+  from = "/comments/feed/"
+  to = "/"
+  status = 410
+
+[[redirects]]
+  from = "/*/page/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/*/feed/"
+  to = "/"
+  status = 301
+
+# ─────────────────────────────────────────────────────────────
+# CATCH-ALL 404 — MUST BE LAST
+# ─────────────────────────────────────────────────────────────
+# Old WordPress URLs that returned 404 (audit 2026-10-09) -> closest current page
+
+[[redirects]]
+  from = "/advertise-your-content-in-my-travel-directory/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/ai-enhanced-recruitment-transforming-talent-acquisition/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/author/thomasirwin/"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/bowman-web-services-ai-marketing-services/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/business-website-marketing-specialist/"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/cancun-wedding-strategic-research/"
+  to = "/services/vacation-club-marketing/cancun/"
+  status = 301
+
+[[redirects]]
+  from = "/cart/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/my-account/"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/conversion-rate-optimization-real-time-using-search-console/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/denver-handyman-services-search-results-study/"
+  to = "/industries/handyman/"
+  status = 301
+
+[[redirects]]
+  from = "/google-adwords-setup-management/"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/handyman-marketing-strategies-for-lead-generation-study/"
+  to = "/industries/handyman/"
+  status = 301
+
+[[redirects]]
+  from = "/heat-maps-record-visitors-as-they-explore-your-website/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/high-risk-travel-tourism-merchant-services-study/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/i-want-to-travel-to-blog/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/keyword-research-how-important-is-it/*"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/keyword-stats-show-consumers-searching-for-the-wrong-resort-name/"
+  to = "/services/vacation-club-marketing/"
+  status = 301
+
+[[redirects]]
+  from = "/make-passive-income-using-your-extra-data/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/need-a-custom-gpt-near-daytona-beach/"
+  to = "/ai-daytona-beach/"
+  status = 301
+
+[[redirects]]
+  from = "/ponce-inlet-website-developement-seo/"
+  to = "/ponce-inlet-website-development-seo/"
+  status = 301
+
+[[redirects]]
+  from = "/product-category/*"
+  to = "/pricing/"
+  status = 301
+
+[[redirects]]
+  from = "/weatherflow-how-they-can-triple-traffic-in-the-next-7-days/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/weblinks/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/without-search-console-google-analytics-your-blind/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

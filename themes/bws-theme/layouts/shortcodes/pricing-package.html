@@ -1,0 +1,159 @@
+{{/*
+  Pricing Package Detail — renders ONE package family's tiers as feature cards
+  Usage: {{< pricing-package family="lead_machine" >}}
+  Data source: site.Data.pricing.packages.{family}
+*/}}
+
+{{ $family := .Get "family" }}
+{{ $pkg := index site.Data.pricing.packages $family }}
+
+{{ with $pkg }}
+<style>
+.pkd-tiers {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+@media (min-width: 900px) {
+  .pkd-tiers { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 1100px) {
+  .pkd-tiers { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+}
+
+.pkd-tier {
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: all var(--transition);
+}
+.pkd-tier.popular {
+  border-color: var(--amber);
+  box-shadow: 0 8px 28px rgba(245,189,31,0.18);
+}
+.pkd-tier:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.pkd-pop-tag {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--amber);
+  color: var(--slate);
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 12px;
+  letter-spacing: 0.05em;
+}
+
+.pkd-name {
+  font-size: 1.4rem;
+  color: var(--slate);
+  margin: 0 0 0.5rem;
+}
+
+.pkd-price {
+  padding: 1rem 0;
+  margin: 0.5rem 0 1rem;
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+.pkd-setup {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--slate);
+  font-family: var(--font-heading);
+  display: block;
+  line-height: 1.1;
+}
+.pkd-setup-label { font-size: 0.82rem; color: var(--text-light); font-weight: 400; }
+.pkd-monthly {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--green);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+.pkd-term {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.pkd-features {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1.5rem;
+  flex-grow: 1;
+}
+.pkd-features li {
+  padding: 0.55rem 0 0.55rem 1.5rem;
+  position: relative;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--text);
+  border-bottom: 1px solid var(--border-light);
+}
+.pkd-features li:last-child { border-bottom: 0; }
+.pkd-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  color: var(--green);
+  font-weight: 700;
+}
+
+.pkd-cta {
+  display: block;
+  text-align: center;
+  background: var(--amber);
+  color: var(--slate);
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-decoration: none;
+  transition: all var(--transition);
+}
+.pkd-cta:hover { background: var(--amber-hover); transform: translateY(-1px); }
+</style>
+
+<div class="pkd-tiers">
+  {{ range .tiers }}
+  <div class="pkd-tier{{ if .most_popular }} popular{{ end }}">
+    {{ if .most_popular }}<div class="pkd-pop-tag">MOST POPULAR</div>{{ end }}
+    <h3 class="pkd-name">{{ .name }}</h3>
+
+    <div class="pkd-price">
+      {{ if .setup_label }}<span class="pkd-setup">{{ .setup_label }}</span>{{ else }}<span class="pkd-setup">${{ lang.FormatNumber 0 .setup }}{{ if .setup_plus }}+{{ end }}</span>
+      <span class="pkd-setup-label">setup</span>{{ end }}
+      {{ if .monthly_label }}
+      <span class="pkd-monthly">{{ .monthly_label }}</span>
+      {{ else }}
+      <span class="pkd-monthly">${{ lang.FormatNumber 0 .monthly }}{{ if .monthly_plus }}+{{ end }}/month</span>
+      {{ end }}
+      <span class="pkd-term">{{ .term_months }}-month minimum</span>
+    </div>
+
+    {{ with .features }}
+    <ul class="pkd-features">
+      {{ range . }}<li>{{ . }}</li>{{ end }}
+    </ul>
+    {{ end }}
+
+    <a href="/contact/?package={{ $family }}&tier={{ .slug }}" class="pkd-cta">Get Started →</a>
+  </div>
+  {{ end }}
+</div>
+{{ end }}

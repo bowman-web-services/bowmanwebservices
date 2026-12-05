@@ -1,0 +1,61 @@
+baseURL = 'https://bowmanwebservices.com/'
+languageCode = 'en-us'
+title = 'Bowman Web Services LLC'
+theme = 'bws-theme'
+
+[params]
+  description = "We rebuild the site so the AI runs it. Tags, tracking, and lead capture from day one. Same AI on the website and the phone. Residual monthly work for Volusia local businesses."
+  author = "Tom Bowman"
+  email = "contact@bowmanwebservices.com"
+  tagline = "We rebuild the site so the AI runs it."
+  phone = "(386) 384-8445"
+  location = "Volusia County, Florida"
+  
+[params.social]
+  # github = "bowman-web-services"
+  
+[menu]
+  [[menu.main]]
+    name = "Services"
+    url = "/services/"
+    weight = 1
+  [[menu.main]]
+    name = "AI"
+    url = "/ai/"
+    weight = 15
+  [[menu.main]]
+    name = "Blog"
+    url = "/blog/"
+    weight = 2
+  [[menu.main]]
+    name = "Case Studies"
+    url = "/case-studies/"
+    weight = 3
+  [[menu.main]]
+    name = "Portfolio"
+    url = "/portfolio/"
+    weight = 3
+  [[menu.main]]
+    name = "Locations"
+    url = "/locations/"
+    weight = 4
+  [[menu.main]]
+    name = "💰 Pricing"
+    url = "/pricing/"
+    weight = 5
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 6
+  [[menu.main]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 7
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS"]

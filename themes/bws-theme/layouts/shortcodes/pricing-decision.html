@@ -1,0 +1,149 @@
+{{/*
+  Pricing Decision Helper — "Which one is right for me?"
+  Surfaces the `best_for` field from each headline package as a
+  3-card guidance block. Sits directly under pricing-compare to
+  reduce decision paralysis at the moment of looking at the chart.
+
+  Data source: site.Data.pricing.packages.{key}.best_for
+  Added 2026-04-26 by Tom + Claude pricing repair pass.
+*/}}
+
+{{ $p := site.Data.pricing }}
+
+<style>
+.pdec-band {
+  margin: 2.5rem -1rem 0;
+  padding: 2rem 1.25rem 2.25rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.pdec-head {
+  text-align: center;
+  margin: 0 auto 1.75rem;
+  max-width: 720px;
+}
+.pdec-head h3 {
+  font-size: 1.65rem;
+  margin: 0 0 0.5rem;
+  color: var(--slate);
+  font-family: var(--font-heading);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  /* h3 inheritance cleanup — kill global .page-content h3 underline/border */
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.pdec-head h3::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--blue) 0%, var(--amber) 100%);
+  margin: 0.7rem auto 0;
+  border-radius: 2px;
+}
+.pdec-head p {
+  color: var(--text-mid);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+.pdec-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+@media (min-width: 800px) {
+  .pdec-grid { grid-template-columns: 1fr 1fr 1fr; gap: 1.25rem; }
+}
+.pdec-card {
+  background: var(--light-gray);
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--blue);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.25rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+}
+.pdec-card:nth-child(2) { border-left-color: var(--amber); }
+.pdec-card:nth-child(3) { border-left-color: var(--green); }
+.pdec-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+  margin: 0 0 0.4rem;
+}
+.pdec-card h4 {
+  font-size: 1.15rem;
+  margin: 0 0 0.7rem;
+  color: var(--slate);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  /* h4 inheritance cleanup */
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.pdec-card p {
+  color: var(--text);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+  flex: 1;
+}
+.pdec-card a {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--blue);
+  text-decoration: none;
+  align-self: flex-start;
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--transition);
+}
+.pdec-card a:hover { border-bottom-color: var(--blue); }
+.pdec-card:nth-child(2) a { color: var(--amber-hover); }
+.pdec-card:nth-child(2) a:hover { border-bottom-color: var(--amber-hover); }
+.pdec-card:nth-child(3) a { color: var(--green); }
+.pdec-card:nth-child(3) a:hover { border-bottom-color: var(--green); }
+</style>
+
+<div class="pdec-band">
+  <div class="pdec-head">
+    <h3>Which One Is Right For You?</h3>
+    <p>Three families, three different stages of business. Pick the one that matches where you are right now — you can upgrade anytime.</p>
+  </div>
+  <div class="pdec-grid">
+
+    {{ with $p.packages.clean_slate }}
+    <div class="pdec-card">
+      <p class="pdec-eyebrow">Pick Clean Slate If</p>
+      <h4>{{ .name }}</h4>
+      <p>{{ .best_for }}</p>
+      <a href="{{ .hub_url }}">See Clean Slate details →</a>
+    </div>
+    {{ end }}
+
+    {{ with $p.packages.lead_machine }}
+    <div class="pdec-card">
+      <p class="pdec-eyebrow">Pick Lead Machine If</p>
+      <h4>{{ .name }}</h4>
+      <p>{{ .best_for }}</p>
+      <a href="{{ .hub_url }}">See Lead Machine details →</a>
+    </div>
+    {{ end }}
+
+    {{ with $p.packages.resort }}
+    <div class="pdec-card">
+      <p class="pdec-eyebrow">Pick Resort Engine If</p>
+      <h4>{{ .name }}</h4>
+      <p>{{ .best_for }}</p>
+      <a href="{{ .hub_url }}"{{ if .external }} target="_blank" rel="noopener"{{ end }}>Visit the Resort site →</a>
+    </div>
+    {{ end }}
+
+  </div>
+</div>

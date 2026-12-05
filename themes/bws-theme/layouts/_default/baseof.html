@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode }}">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-TNBL4QW');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ if .IsHome }}{{ .Site.Title }} | {{ .Site.Params.tagline }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+    <link rel="canonical" href="{{ .Permalink }}">
+    {{ if .Params.noindex }}<meta name="robots" content="noindex, follow">{{ end }}
+
+    {{/* â”€â”€â”€â”€â”€â”€â”€â”€â”€ Social share cards (Open Graph + Twitter) â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}}
+    {{ $title := cond .IsHome .Site.Title (printf "%s | %s" .Title .Site.Title) }}
+    {{ $desc  := cond (ne .Description "") .Description .Site.Params.description }}
+    {{ $ogtype := cond (or (eq .Section "blog") (eq .Type "blog")) "article" "website" }}
+    {{ $img := "" }}
+    {{ with .Params.images }}{{ $img = index . 0 }}{{ end }}
+    {{ if not $img }}{{ $img = "/images/og-default.jpg" }}{{ end }}
+    {{ $imgAbs := printf "%s%s" (.Site.BaseURL | strings.TrimRight "/") $img }}
+    <!-- Open Graph -->
+    <meta property="og:type"        content="{{ $ogtype }}">
+    <meta property="og:url"         content="{{ .Permalink }}">
+    <meta property="og:title"       content="{{ $title }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:site_name"   content="{{ .Site.Title }}">
+    <meta property="og:image"       content="{{ $imgAbs }}">
+    <meta property="og:image:width"  content="1200">
+    <meta property="og:image:height" content="630">
+    <!-- Twitter -->
+    <meta name="twitter:card"        content="summary_large_image">
+    <meta name="twitter:url"         content="{{ .Permalink }}">
+    <meta name="twitter:title"       content="{{ $title }}">
+    <meta name="twitter:description" content="{{ $desc }}">
+    <meta name="twitter:image"       content="{{ $imgAbs }}">
+    {{/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}}
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#f5bd1f">
+
+    <!-- Fonts: DM Serif Display (headings) + DM Sans (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+    <!-- Design system tokens  -  loads first -->
+    <link rel="stylesheet" href="/css/design-tokens.css">
+
+    <style>
+        /* ===== COMPONENT STYLES (tokens come from design-tokens.css) ===== */
+
+        /* ===== HEADER  -  single-line horizontal bar ===== */
+        /* â”€â”€ TWO-ROW HEADER â”€â”€ */
+        .site-header {
+            background: var(--slate);
+            position: sticky;
+            top: 0;
+            z-index: 200;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.20);
+        }
+
+        /* ROW 1  -  Social bar */
+        .header-top-bar {
+            background: rgba(0,0,0,0.25);
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            padding: 0.35rem 0;
+        }
+        .header-top-inner {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0.5rem;
+        }
+        .header-top-bar .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            color: #94a3b8;
+            transition: all 0.2s;
+        }
+        .header-top-bar .social-link:hover {
+            color: var(--white);
+            background: rgba(255,255,255,0.1);
+        }
+        .header-top-bar .social-link svg {
+            width: 14px;
+            height: 14px;
+            fill: currentColor;
+        }
+        .header-top-sep {
+            width: 1px;
+            height: 16px;
+            background: rgba(255,255,255,0.1);
+            margin: 0 0.25rem;
+        }
+        .header-top-bar .header-tagline {
+            font-size: 0.72rem;
+            color: #94a3b8;
+            font-family: var(--font-body);
+            margin-right: auto;
+            letter-spacing: 0.04em;
+        }
+
+        /* ROW 2  -  Main nav */
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 58px;
+            gap: 0.5rem;
+        }
+
+        .site-title {
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-weight: 400;
+            font-size: 1.15rem;
+            letter-spacing: -0.01em;
+            line-height: 1;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .site-title a { color: var(--white); }
+        .site-title a:hover { color: var(--white); }
+        .site-title .accent { color: var(--amber); }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 0.1rem;
+            flex-shrink: 0;
+            margin-left: auto;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 0;
+            align-items: center;
+        }
+
+        nav > ul > li {
+            position: relative;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 0.82rem;
+            padding: 0.4rem 0.55rem;
+            border-radius: 6px;
+            transition: all var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            white-space: nowrap;
+        }
+        nav a:hover {
+            color: var(--white);
+            background: rgba(255,255,255,0.08);
+        }
+        nav a .caret {
+            font-size: 0.6rem;
+            opacity: 0.6;
+            transition: transform 0.2s;
+        }
+        nav > ul > li:hover > a .caret {
+            transform: rotate(180deg);
+        }
+
+        /* Phone button */
+        .header-phone { flex-shrink: 0; margin-left: 0.5rem; }
+        .header-phone a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: var(--amber);
+            color: var(--slate);
+            font-family: var(--font-body);
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 0.42rem 1rem;
+            border-radius: 6px;
+            transition: all var(--transition);
+            white-space: nowrap;
+        }
+        .header-phone a:hover {
+            background: var(--amber-hover);
+            color: var(--slate);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(245,158,11,0.3);
+        }
+        .header-phone svg { width: 13px; height: 13px; fill: currentColor; }
+
+        /* â”€â”€ MEGA MENU â”€â”€ */
+        .mega-menu {
+            opacity: 0;
+            visibility: hidden;
+            position: absolute;
+            top: calc(100% + 4px);
+            left: 50%;
+            transform: translateX(-50%) translateY(6px);
+            background: #1e293b;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 10px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            padding: 1.25rem;
+            min-width: 640px;
+            z-index: 300;
+            transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0.18s;
+            pointer-events: none;
+        }
+        .mega-menu.mega-menu-wide {
+            min-width: 820px;
+        }
+        /* Invisible bridge so mouse can travel from nav item to menu */
+        .mega-menu::before {
+            content: '';
+            position: absolute;
+            top: -12px;
+            left: 0;
+            right: 0;
+            height: 12px;
+        }
+        nav > ul > li:hover .mega-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+            transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0s;
+            pointer-events: auto;
+        }
+
+        .mega-menu-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.25rem 1.25rem;
+        }
+        .mega-col-title {
+            font-family: var(--font-body);
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: var(--amber);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.5rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .mega-menu a {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.4rem;
+            padding: 0.35rem 0.4rem;
+            border-radius: 6px;
+            color: #94a3b8;
+            font-size: 0.8rem;
+            font-weight: 400;
+            line-height: 1.3;
+            background: none;
+        }
+        .mega-menu a:hover {
+            color: var(--white);
+            background: rgba(255,255,255,0.06);
+        }
+        .mega-menu a .icon { font-size: 0.85rem; flex-shrink: 0; margin-top: 1px; }
+
+        .dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            position: absolute;
+            top: calc(100% + 4px);
+            left: 0;
+            background: #1e293b;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+            padding: 0.5rem;
+            min-width: 200px;
+            z-index: 300;
+            transform: translateY(6px);
+            transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0.18s;
+            pointer-events: none;
+        }
+        .dropdown-menu::before {
+            content: '';
+            position: absolute;
+            top: -12px;
+            left: 0;
+            right: 0;
+            height: 12px;
+        }
+        nav > ul > li:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+            transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0s;
+            pointer-events: auto;
+        }
+        .dropdown-menu a {
+            padding: 0.45rem 0.75rem;
+            border-radius: 5px;
+            color: #94a3b8;
+            font-size: 0.82rem;
+            display: block;
+            background: none;
+        }
+        .dropdown-menu a:hover { color: var(--white); background: rgba(255,255,255,0.06); }
+
+        /* Specials highlight */
+        .nav-specials > a {
+            color: var(--amber) !important;
+            font-weight: 600 !important;
+        }
+        .nav-specials > a:hover { background: rgba(245,158,11,0.1) !important; }
+
+        /* Hamburger */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            gap: 5px;
+            width: 28px;
+            height: 28px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 0;
+        }
+        .hamburger span {
+            display: block;
+            width: 100%;
+            height: 2px;
+            background: #cbd5e1;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+        .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+        .hamburger.active span:nth-child(2) { opacity: 0; }
+        .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+        /* Mobile menu */
+        .mobile-menu {
+            display: none;
+            background: var(--slate);
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding: 1rem 1.5rem 1.25rem;
+        }
+        .mobile-menu.open { display: block; }
+        .mobile-menu ul { list-style: none; }
+        .mobile-menu li { border-bottom: 1px solid rgba(255,255,255,0.04); }
+        .mobile-menu a {
+            display: block;
+            padding: 0.75rem 0;
+            color: #cbd5e1;
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        .mobile-menu a:hover { color: var(--white); }
+        .mobile-phone {
+            display: block;
+            text-align: center;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .mobile-phone a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: var(--amber);
+            color: var(--slate);
+            font-family: var(--font-body);
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 0.6rem 1.5rem;
+            border-radius: 6px;
+        }
+
+        /* ===== STATS BAR ===== */
+        .stats-bar {
+            background: var(--slate);
+            padding: 2.5rem 0;
+            border-top: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-family: var(--font-heading);
+            font-size: 2.25rem;
+            font-weight: 400;
+            color: var(--green);
+            letter-spacing: -0.02em;
+        }
+
+        .stat-label {
+            color: #94a3b8;
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+            font-weight: 500;
+        }
+
+        /* ===== CARDS ===== */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2rem;
+            transition: all var(--transition);
+            position: relative;
+        }
+
+        .card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-3px);
+            border-color: var(--blue);
+        }
+
+        .card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--slate);
+            margin-bottom: 0.65rem;
+            font-weight: 400;
+        }
+
+        .card p {
+            color: var(--text-mid);
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .card a {
+            color: var(--blue);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* ===== SERVICES PAGE ===== */
+        .svc-page-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-mid);
+            font-family: var(--font-body);
+            font-weight: 400;
+            text-align: center;
+            margin-top: -0.5rem;
+            margin-bottom: 0;
+        }
+        .svc-intro {
+            max-width: 720px;
+            margin: 0 auto 2.5rem;
+            text-align: center;
+            color: var(--text-mid);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        .svc-intro p { margin: 0; }
+        .svc-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        .svc-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2rem 1.5rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .svc-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--blue);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+        .svc-card:hover {
+            box-shadow: 0 12px 40px rgba(37, 99, 235, 0.12);
+            transform: translateY(-4px);
+            border-color: var(--blue);
+        }
+        .svc-card:hover::before {
+            transform: scaleX(1);
+        }
+        .svc-card-icon {
+            width: 52px;
+            height: 52px;
+            background: var(--blue-light);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+            color: var(--blue);
+        }
+        .svc-card-title {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: var(--slate);
+            margin-bottom: 0.5rem;
+        }
+        .svc-card-desc {
+            color: var(--text-mid);
+            font-size: 0.88rem;
+            line-height: 1.6;
+            margin-bottom: 1.25rem;
+            flex-grow: 1;
+        }
+        .svc-card-link {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--blue);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .svc-card-link:hover {
+            color: var(--blue-hover);
+        }
+        @media (max-width: 1100px) {
+            .svc-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        @media (max-width: 768px) {
+            .svc-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 500px) {
+            .svc-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ===== PROOF BANNER ===== */
+        .proof-banner {
+            background: var(--light-gray);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.5rem 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .proof-banner .icon {
+            font-size: 2rem;
+        }
+
+        .proof-text strong {
+            color: var(--slate);
+        }
+
+        /* ===== LOCATION BUTTONS ===== */
+        .location-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            justify-content: center;
+        }
+
+        .location-tag {
+            display: inline-block;
+            padding: 0.5rem 1.25rem;
+            border: 2px solid var(--border);
+            border-radius: 50px;
+            color: var(--text-mid);
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all var(--transition);
+        }
+
+        .location-tag:hover {
+            border-color: var(--blue);
+            color: var(--blue);
+            background: var(--blue-light);
+        }
+
+        /* ===== CTA SECTION ===== */
+        .cta-section {
+            background: linear-gradient(135deg, var(--slate) 0%, #1E293B 100%);
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .cta-section .section-title {
+            color: var(--white);
+        }
+
+        .cta-section .section-subtitle {
+            color: rgba(255,255,255,0.85);
+        }
+
+        /* ===== PAGE HERO BANNERS ===== */
+        .page-hero {
+            background: linear-gradient(135deg, var(--slate) 0%, #1E3A5F 50%, var(--blue) 100%);
+            color: var(--white);
+            text-align: center;
+            padding: 3.5rem 0 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Subtle geometric pattern overlay */
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                radial-gradient(circle at 20% 50%, rgba(37,99,235,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(245,158,11,0.08) 0%, transparent 40%),
+                radial-gradient(circle at 60% 80%, rgba(37,99,235,0.1) 0%, transparent 45%);
+            pointer-events: none;
+        }
+
+        /* Grid dot pattern */
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(rgba(255,255,255,0.04) 1px, transparent 1px);
+            background-size: 24px 24px;
+            pointer-events: none;
+        }
+
+        .page-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .page-hero-title {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+            line-height: 1.15;
+            margin-bottom: 0.75rem;
+            color: #FFFFFF;
+        }
+
+        .page-hero-subtitle {
+            font-family: var(--font-body);
+            font-size: 1.15rem;
+            font-weight: 400;
+            opacity: 1;
+            color: #FFFFFF;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .page-hero-cta {
+            margin-top: 1.75rem;
+        }
+
+        /* Homepage hero  -  bigger */
+        .page-hero.hero-home {
+            padding: 5rem 0 4.5rem;
+        }
+
+        .page-hero.hero-home .page-hero-title {
+            font-size: 3rem;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .page-hero.hero-home .page-hero-subtitle {
+            font-size: 1.25rem;
+            max-width: 650px;
+        }
+
+        /* Accent text in hero */
+        .page-hero .accent {
+            color: var(--amber);
+        }
+
+        /* Legal pages  -  smaller hero */
+        .page-hero.hero-minimal {
+            padding: 2rem 0 1.75rem;
+        }
+
+        .page-hero.hero-minimal .page-hero-title {
+            font-size: 1.75rem;
+        }
+
+        /* Abstract decorative SVG shape */
+        .hero-decoration {
+            position: absolute;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero-decoration-right {
+            right: -80px;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0.06;
+        }
+
+        .hero-decoration-left {
+            left: -60px;
+            bottom: -30px;
+            opacity: 0.04;
+        }
+
+        @media (max-width: 768px) {
+            .page-hero {
+                padding: 2.5rem 0 2rem;
+            }
+
+            .page-hero-title {
+                font-size: 1.85rem;
+            }
+
+            .page-hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .page-hero.hero-home {
+                padding: 3.5rem 0 3rem;
+            }
+
+            .page-hero.hero-home .page-hero-title {
+                font-size: 2.25rem;
+            }
+
+            .page-hero.hero-home .page-hero-subtitle {
+                font-size: 1.05rem;
+            }
+
+            .hero-decoration {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-hero-title {
+                font-size: 1.5rem;
+            }
+
+            .page-hero.hero-home .page-hero-title {
+                font-size: 1.85rem;
+            }
+        }
+
+        /* ===== SINGLE PAGE CONTENT ===== */
+        section {
+            padding: 3rem 0;
+        }
+
+        .page-content {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            max-width: 960px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: left;
+        }
+
+        /* Force section wrappers to center properly */
+        section > .container > .page-content,
+        .page-content-wrap {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        /* --- Content H2 headers with left accent border --- */
+        .page-content h2 {
+            font-family: var(--font-heading);
+            font-size: 1.65rem;
+            font-weight: 400;
+            color: var(--slate);
+            margin: 3rem 0 1.25rem;
+            padding: 0.6rem 0 0.6rem 1rem;
+            border-left: 4px solid var(--blue);
+            background: var(--blue-light);
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+
+        .page-content h3 {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 400;
+            color: var(--slate);
+            margin: 2.25rem 0 0.75rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .page-content h4 {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: var(--text);
+            margin: 1.75rem 0 0.5rem;
+        }
+
+        .page-content p {
+            margin-bottom: 1.25rem;
+            color: var(--text-mid);
+        }
+
+        .page-content ul, .page-content ol {
+            margin-bottom: 1.25rem;
+            padding-left: 1.5rem;
+        }
+
+        .page-content li {
+            margin-bottom: 0.5rem;
+            color: var(--text-mid);
+        }
+
+        .page-content strong {
+            color: var(--text);
+        }
+
+        /* --- Content section visual breaks --- */
+        .page-content hr {
+            border: none;
+            height: 1px;
+            background: var(--border);
+            margin: 2.5rem 0;
+        }
+
+        /* --- Styled tables --- */
+        .page-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0 2rem;
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+        }
+
+        .page-content thead {
+            background: var(--slate);
+            color: var(--white);
+        }
+
+        .page-content thead th {
+            padding: 0.85rem 1rem;
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.88rem;
+            text-align: left;
+            letter-spacing: 0.02em;
+        }
+
+        .page-content tbody td {
+            padding: 0.75rem 1rem;
+            font-size: 0.92rem;
+            border-bottom: 1px solid var(--border-light);
+            color: var(--text-mid);
+        }
+
+        .page-content tbody tr:nth-child(even) {
+            background: var(--light-gray);
+        }
+
+        .page-content tbody tr:hover {
+            background: var(--blue-light);
+        }
+
+        .page-content tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* --- CTA buttons for phone/email in content --- */
+        .page-content a[href^="tel:"],
+        .page-content a[href^="mailto:"] {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--amber);
+            color: var(--slate);
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 0.55rem 1.25rem;
+            border-radius: 6px;
+            transition: all var(--transition);
+            margin: 0.15rem 0;
+        }
+
+        .page-content a[href^="tel:"]:hover,
+        .page-content a[href^="mailto:"]:hover {
+            background: var(--amber-hover);
+            color: var(--slate);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* --- Blockquote styling --- */
+        .page-content blockquote {
+            border-left: 4px solid var(--amber);
+            background: #fffbeb;
+            padding: 1.25rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            color: var(--text);
+            font-style: italic;
+        }
+
+        .page-content blockquote p {
+            color: var(--text);
+            margin-bottom: 0;
+        }
+
+        /* --- Code blocks --- */
+        .page-content code {
+            background: var(--light-gray);
+            padding: 0.15rem 0.4rem;
+            border-radius: 4px;
+            font-size: 0.88em;
+            color: var(--blue-hover);
+        }
+
+        .page-content pre {
+            background: var(--slate);
+            color: #e2e8f0;
+            padding: 1.25rem 1.5rem;
+            border-radius: var(--radius);
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+
+        .page-content pre code {
+            background: none;
+            padding: 0;
+            color: inherit;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--slate);
+            color: #94a3b8;
+            padding: 4rem 0 5rem;
+        }
+
+        footer a {
+            color: #cbd5e1;
+            transition: color var(--transition);
+        }
+
+        footer a:hover {
+            color: var(--white);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 0.8fr 1fr;
+            gap: 3rem;
+        }
+
+        .footer-col {
+            padding: 0;
+        }
+
+        .footer-logo {
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-weight: 400;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            display: block;
+            line-height: 1.3;
+        }
+
+        .footer-logo .accent {
+            color: var(--amber);
+        }
+
+        .footer-tagline {
+            color: var(--text-light);
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-contact-item {
+            display: block;
+            margin-bottom: 0.35rem;
+            font-size: 0.88rem;
+        }
+
+        footer h4 {
+            color: var(--white);
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin-bottom: 0.45rem;
+            font-size: 0.88rem;
+        }
+
+        .footer-stat {
+            color: var(--green);
+            font-weight: 700;
+        }
+
+        .social-icons {
+            display: grid;
+            grid-template-columns: repeat(4, 36px);
+            gap: 0.5rem;
+        }
+
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.06);
+            color: #94a3b8;
+            transition: all var(--transition);
+        }
+
+        .social-icon:hover {
+            background: var(--blue);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .social-icon svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        .footer-legal {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            font-size: 0.8rem;
+        }
+        .footer-legal a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .footer-legal a:hover {
+            color: var(--blue);
+        }
+        .footer-legal-sep {
+            color: #334155;
+            margin: 0 0.75rem;
+        }
+        .copyright {
+            padding-top: 0.75rem;
+            text-align: center;
+            font-size: 0.78rem;
+            color: var(--text-mid);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+            }
+
+            .header-phone a {
+                font-size: 0.78rem;
+                padding: 0.4rem 0.9rem;
+            }
+
+            nav a {
+                font-size: 0.78rem;
+                padding: 0.35rem 0.45rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+
+            .stat-number {
+                font-size: 1.75rem;
+            }
+
+            .header-right nav {
+                display: none;
+            }
+
+            .header-phone {
+                margin-left: auto;
+                margin-right: 0.75rem;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-col + .footer-col {
+                padding-top: 1.5rem;
+                border-top: 1px solid rgba(255,255,255,0.06);
+            }
+
+            .page-content h2 {
+                font-size: 1.4rem;
+            }
+
+            .page-content table {
+                font-size: 0.85rem;
+            }
+
+            .page-content thead th,
+            .page-content tbody td {
+                padding: 0.6rem 0.65rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .site-title {
+                font-size: 1rem;
+            }
+
+            .header-inner {
+                gap: 0.35rem;
+            }
+
+            .header-right {
+                min-width: 0;
+            }
+
+            .hamburger {
+                width: 26px;
+            }
+
+            .header-phone a {
+                font-size: 0.75rem;
+                padding: 0.35rem 0.75rem;
+            }
+
+            .header-phone .phone-text {
+                display: none;
+            }
+
+            .header-phone .phone-icon-only {
+                display: inline-flex;
+            }
+        }
+
+        /* Case Studies Cards */
+        .cs-banner {
+            background: linear-gradient(135deg, var(--slate), var(--blue));
+            border-radius: var(--radius);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--white);
+        }
+        .cs-banner h2 {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            opacity: 0.85;
+        }
+        .cs-banner .cs-banner-stats {
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+        .cs-banner .cs-stat {
+            text-align: center;
+        }
+        .cs-banner .cs-stat-number {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            font-weight: 400;
+            display: block;
+            line-height: 1.2;
+            color: var(--green);
+        }
+        .cs-banner .cs-stat-label {
+            font-size: 0.85rem;
+            opacity: 0.8;
+            font-weight: 400;
+        }
+        .cs-proof-intro {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+            gap: 2rem;
+            align-items: center;
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+        }
+        .cs-proof-intro-copy h2 {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+        }
+        .cs-proof-intro-copy p {
+            color: var(--text-mid);
+            font-size: 1rem;
+            line-height: 1.7;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .cs-proof-intro-stats {
+            display: grid;
+            gap: 0.8rem;
+        }
+        .cs-proof-intro-stats div {
+            background: var(--light-gray);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+        }
+        .cs-proof-intro-stats span {
+            display: block;
+            color: var(--green);
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            line-height: 1;
+        }
+        .cs-proof-intro-stats small {
+            color: var(--text-light);
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            margin-top: 0.35rem;
+            text-transform: uppercase;
+        }
+        .cs-lane-heading {
+            margin-bottom: 1.25rem;
+        }
+        .cs-lane-heading span {
+            color: var(--blue);
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 0.35rem;
+        }
+        .cs-lane-heading h2 {
+            font-size: 1.8rem;
+        }
+        .cs-card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        .cs-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2rem;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+        .cs-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(37, 99, 235, 0.12);
+            border-color: var(--blue);
+        }
+        .cs-card-site {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: var(--blue);
+            margin-bottom: 1rem;
+        }
+        .cs-card-hero {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 400;
+            color: var(--green);
+            line-height: 1.1;
+            margin-bottom: 0.25rem;
+        }
+        .cs-card-hero-label {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        .cs-card-stats {
+            font-size: 0.9rem;
+            color: var(--text-mid);
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        .cs-card-summary {
+            font-size: 0.9rem;
+            color: var(--text);
+            line-height: 1.6;
+            margin-bottom: 1.25rem;
+            flex-grow: 1;
+        }
+        .cs-card-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 1.25rem;
+        }
+        .cs-tag {
+            background: var(--blue-light);
+            color: var(--blue);
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.25rem 0.6rem;
+            border-radius: 20px;
+            letter-spacing: 0.02em;
+        }
+        .cs-tag.cs-tag-warning {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        .cs-tag.cs-tag-new {
+            background: var(--green-light);
+            color: #065f46;
+        }
+        .cs-card-btn {
+            display: inline-block;
+            background: var(--amber);
+            color: var(--slate);
+            padding: 0.6rem 1.25rem;
+            border-radius: 6px;
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-decoration: none;
+            text-align: center;
+            transition: all 0.2s;
+        }
+        .cs-card-btn:hover {
+            background: var(--amber-hover);
+            color: var(--slate);
+        }
+        .cs-cta {
+            text-align: center;
+            padding: 2.5rem 1rem;
+        }
+        .cs-cta h2 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--slate);
+            margin-bottom: 0.5rem;
+        }
+        .cs-cta p {
+            color: var(--text-mid);
+            margin-bottom: 1.5rem;
+        }
+        .cs-cta a {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--blue);
+        }
+        @media (max-width: 900px) {
+            .cs-proof-intro {
+                grid-template-columns: 1fr;
+            }
+            .cs-card-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .cs-card-grid {
+                grid-template-columns: 1fr;
+            }
+            .cs-banner .cs-stat-number {
+                font-size: 1.6rem;
+            }
+            .cs-banner .cs-banner-stats {
+                gap: 1.5rem;
+            }
+            .cs-card-hero {
+                font-size: 2rem;
+            }
+        }
+
+        /* ===== CASE STUDY PROOF PAGES ===== */
+        .case-proof-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #16375f 58%, #2563eb 100%);
+            color: var(--white);
+            padding: 4rem 0 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .case-proof-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.055) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.055) 1px, transparent 1px);
+            background-size: 34px 34px;
+            mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
+            pointer-events: none;
+        }
+        .case-proof-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+        .case-proof-kicker {
+            color: var(--amber);
+            font-family: var(--font-body);
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+        }
+        .case-proof-title {
+            color: var(--white);
+            font-size: 3rem;
+            max-width: 880px;
+            margin: 0 auto 0.9rem;
+        }
+        .case-proof-subtitle {
+            max-width: 760px;
+            margin: 0 auto;
+            color: #dbeafe;
+            font-size: 1.15rem;
+            line-height: 1.65;
+        }
+        .case-proof-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.8rem;
+            margin-top: 1.7rem;
+        }
+        .case-proof-actions .btn-secondary {
+            border-color: rgba(255,255,255,0.35);
+        }
+        .case-proof-metrics {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 2.25rem;
+        }
+        .case-proof-metric {
+            background: rgba(255,255,255,0.09);
+            border: 1px solid rgba(255,255,255,0.16);
+            border-radius: 8px;
+            padding: 1.1rem 1rem;
+        }
+        .case-proof-metric-value {
+            display: block;
+            color: #34d399;
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            line-height: 1.1;
+        }
+        .case-proof-metric-label {
+            display: block;
+            margin-top: 0.35rem;
+            color: #cbd5e1;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+        .case-proof-shell {
+            background: linear-gradient(180deg, #f8fafc 0%, #fff 38%);
+        }
+        .case-proof-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 320px;
+            gap: 2rem;
+            align-items: start;
+        }
+        .case-proof-main {
+            min-width: 0;
+        }
+        .case-proof-main .page-content {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            padding: 2rem;
+            max-width: none;
+        }
+        .case-proof-side {
+            display: grid;
+            gap: 1rem;
+            position: sticky;
+            top: 118px;
+        }
+        .case-proof-panel {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            padding: 1.25rem;
+        }
+        .case-proof-panel h2,
+        .case-proof-panel h3 {
+            font-family: var(--font-body);
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--slate);
+            margin: 0 0 0.8rem;
+        }
+        .case-proof-pill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            justify-content: center;
+        }
+        .case-proof-pill {
+            background: var(--blue-light);
+            color: var(--blue);
+            border-radius: 999px;
+            padding: 0.35rem 0.65rem;
+            font-size: 0.76rem;
+            font-weight: 700;
+        }
+        .case-proof-proof {
+            display: grid;
+            gap: 0.7rem;
+        }
+        .case-proof-proof-item {
+            border-left: 3px solid var(--green);
+            background: var(--green-light);
+            border-radius: 0 8px 8px 0;
+            padding: 0.75rem 0.85rem;
+            color: var(--text-mid);
+            font-size: 0.88rem;
+            line-height: 1.55;
+        }
+        .case-proof-cta {
+            background: var(--slate);
+            color: #cbd5e1;
+        }
+        .case-proof-cta h3 {
+            color: var(--white);
+        }
+        .case-proof-cta p {
+            color: #cbd5e1;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        .case-proof-cta .btn {
+            width: 100%;
+        }
+        .case-proof-main .page-content h1 {
+            display: none;
+        }
+        .case-proof-main .page-content h2 {
+            margin-top: 2.4rem;
+        }
+        .case-proof-main .page-content h2:first-child {
+            margin-top: 0;
+        }
+        @media (max-width: 960px) {
+            .case-proof-title {
+                font-size: 2.35rem;
+            }
+            .case-proof-metrics {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .case-proof-layout {
+                grid-template-columns: 1fr;
+            }
+            .case-proof-side {
+                position: static;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (max-width: 620px) {
+            .case-proof-hero {
+                padding: 3rem 0 2.25rem;
+            }
+            .case-proof-title {
+                font-size: 1.9rem;
+            }
+            .case-proof-subtitle {
+                font-size: 1rem;
+            }
+            .case-proof-metrics,
+            .case-proof-side {
+                grid-template-columns: 1fr;
+            }
+            .case-proof-main .page-content {
+                padding: 1.25rem;
+            }
+        }
+
+        /* ===== PROOF HUBS: PORTFOLIO / PROJECTS ===== */
+        .proof-hub-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 54%, #2563eb 100%);
+            color: var(--white);
+            padding: 4.5rem 0 3.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .proof-hub-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 38px 38px;
+            pointer-events: none;
+        }
+        .proof-hub-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+        .proof-hub-title {
+            color: var(--white);
+            font-size: 3rem;
+            max-width: 880px;
+            margin: 0 auto 0.9rem;
+        }
+        .proof-hub-subtitle {
+            color: #dbeafe;
+            font-size: 1.15rem;
+            line-height: 1.7;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        .proof-hub-section {
+            background: linear-gradient(180deg, #f8fafc 0%, #fff 42%);
+        }
+        .proof-hub-intro {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+            gap: 2rem;
+            align-items: center;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            padding: 2rem;
+            margin-bottom: 3rem;
+        }
+        .proof-hub-intro h2 {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+        }
+        .proof-hub-intro p {
+            color: var(--text-mid);
+            max-width: 720px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+        .proof-hub-stats {
+            display: grid;
+            gap: 0.8rem;
+        }
+        .proof-hub-stats div {
+            background: var(--light-gray);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+        }
+        .proof-hub-stats span {
+            display: block;
+            color: var(--green);
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            line-height: 1;
+        }
+        .proof-hub-stats small {
+            color: var(--text-light);
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            margin-top: 0.35rem;
+            text-transform: uppercase;
+        }
+        .proof-lane {
+            margin: 3rem 0 1.25rem;
+        }
+        .proof-lane span {
+            color: var(--blue);
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 0.35rem;
+        }
+        .proof-lane h2 {
+            font-size: 1.8rem;
+        }
+        .proof-card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.25rem;
+        }
+        .proof-card-grid-featured {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            margin-bottom: 1.75rem;
+        }
+        .proof-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            min-height: 100%;
+            padding: 1.5rem;
+            transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+        }
+        .proof-card:hover {
+            border-color: var(--blue);
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-3px);
+        }
+        .proof-card-featured {
+            padding: 1.75rem;
+        }
+        .proof-card-type {
+            color: var(--blue);
+            display: block;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 0.6rem;
+        }
+        .proof-card h2,
+        .proof-card h3 {
+            margin-bottom: 0.75rem;
+        }
+        .proof-card p {
+            color: var(--text-mid);
+            flex-grow: 1;
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+        .proof-card-metrics {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+        .proof-card-metrics span {
+            background: var(--green-light);
+            border-radius: 999px;
+            color: #065f46;
+            font-size: 0.74rem;
+            font-weight: 800;
+            padding: 0.35rem 0.65rem;
+        }
+        .proof-card-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.55rem;
+            justify-content: center;
+            margin-top: auto;
+        }
+        .proof-card-actions a {
+            background: var(--blue-light);
+            border-radius: 6px;
+            color: var(--blue);
+            font-size: 0.82rem;
+            font-weight: 800;
+            padding: 0.55rem 0.8rem;
+        }
+        .proof-card-actions a:hover {
+            background: var(--blue);
+            color: var(--white);
+        }
+        .proof-hub-cta {
+            background: var(--slate);
+            border-radius: 8px;
+            color: #cbd5e1;
+            margin-top: 3rem;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+        }
+        .proof-hub-cta h2 {
+            color: var(--white);
+            margin-bottom: 0.75rem;
+        }
+        .proof-hub-cta p {
+            color: #cbd5e1;
+            margin: 0 auto 1.25rem;
+            max-width: 680px;
+        }
+        @media (max-width: 960px) {
+            .proof-hub-title {
+                font-size: 2.35rem;
+            }
+            .proof-hub-intro,
+            .proof-card-grid,
+            .proof-card-grid-featured {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 620px) {
+            .proof-hub-hero {
+                padding: 3rem 0 2.25rem;
+            }
+            .proof-hub-title {
+                font-size: 1.9rem;
+            }
+            .proof-hub-subtitle {
+                font-size: 1rem;
+            }
+            .proof-hub-intro {
+                padding: 1.25rem;
+            }
+        }
+    </style>
+
+    {{ partial "schema-sitewide.html" . }}
+    {{ partial "schema-breadcrumb.html" . }}
+
+    {{ block "head" . }}{{ end }}
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TNBL4QW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <header class="site-header">
+        <!-- ROW 1: Social bar -->
+        <div class="header-top-bar">
+            <div class="container">
+                <div class="header-top-inner">
+                    <span class="header-tagline">Talk to an AI that learns the business. Then it answers the phone.</span>
+                    <a href="https://www.facebook.com/HotelMarketingStrategies" class="social-link" title="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                    <a href="https://www.instagram.com/bowmanwebservices" class="social-link" title="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+                    <a href="https://x.com/WebBowman" class="social-link" title="X / Twitter" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                    <a href="https://www.linkedin.com/company/bowman-web-services/" class="social-link" title="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                    <a href="https://www.youtube.com/@bowmanwebservices" class="social-link" title="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+                    <a href="https://www.pinterest.com/bowmanwebservices" class="social-link" title="Pinterest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+                    <div class="header-top-sep"></div>
+                    <a href="https://www.tiktok.com/@bowmanwebservices" class="social-link" title="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/></svg></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ROW 2: Main nav -->
+        <div class="container">
+            <div class="header-inner">
+                <div class="site-title">
+                    <a href="/">Bowman <span class="accent">Web Services</span> LLC</a>
+                </div>
+                <div class="header-right">
+                    <nav>
+                        <ul>
+                            <li><a href="/" title="Home" style="display:inline-flex;align-items:center;padding:0.4rem 0.5rem;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></li>
+
+                            <!-- SERVICES MEGA MENU -->
+                            <li>
+                                <a href="/services/">Services <span class="caret">v</span></a>
+                                <div class="mega-menu mega-menu-wide">
+                                    <div class="mega-menu-grid">
+                                        <!-- Col 1: Business  -  Local -->
+                                        <div>
+                                            <div class="mega-col-title">Business &middot; Local</div>
+                                            <a href="/services/local-seo/">Local SEO</a>
+                                            <a href="/services/google-business-profile/">Google Business</a>
+                                            <a href="/services/ai-voice-systems/">AI Voice Agents</a>
+                                            <a href="/services/booking-systems/">Booking Systems</a>
+                                            <a href="/services/reputation-management/">Reputation Mgmt</a>
+                                        </div>
+                                        <!-- Col 2: Business  -  Regional / Multi-Location -->
+                                        <div>
+                                            <div class="mega-col-title">Business &middot; Regional</div>
+                                            <a href="/services/performance-seo/">Performance SEO</a>
+                                            <a href="/services/lead-generation/">Lead Generation</a>
+                                            <a href="/services/ai-chat/">AI Chat</a>
+                                            <a href="/services/ai-automation/">AI Automation</a>
+                                            <a href="/services/crm-automation/">CRM Automation</a>
+                                            <a href="/services/social-media-setup/">Social Media Setup</a>
+                                        </div>
+                                        <!-- Col 3: For Local Business -->
+                                        <div>
+                                            <div class="mega-col-title" style="color:#10B981;">For Local Business</div>
+                                            <a href="/ai-receptionist/"><strong>AI Receptionist — Live Demo</strong></a>
+                                            <a href="/ai-receptionist/#plans">AI Front Desk</a>
+                                            <a href="/ai-receptionist/#plans">Missed-Call Text-Back</a>
+                                            <a href="/services/ai-voice-systems/">AI Voice Agents</a>
+                                            <a href="/services/booking-systems/">Booking Systems</a>
+                                            <a href="/ai-audit/">AI Audit</a>
+                                        </div>
+                                        <!-- Col 4: Web & Tech -->
+                                        <div>
+                                            <div class="mega-col-title">Web &amp; Tech</div>
+                                            <a href="/services/website-development/">Web Development</a>
+                                            <a href="/services/website-rescue/">Website Rescue</a>
+                                            <a href="/services/"><strong>View All Services -&gt;</strong></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <!-- PROOF MEGA MENU - BWS-built site portfolio, each linking to its case study -->
+                            <li>
+                                <a href="/case-studies/">Proof <span class="caret">v</span></a>
+                                <div class="mega-menu mega-menu-wide">
+                                    <div class="mega-menu-grid">
+                                        <!-- Col 1: Local Business -->
+                                        <div>
+                                            <div class="mega-col-title">Local Business</div>
+                                            <a href="/case-studies/daytona-handy/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">DaytonaHandy.com</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">189K impressions &middot; Page 1</span></span>
+                                            </a>
+                                            <a href="/case-studies/massage-site/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">DaytonaBeachMassages</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">5 pages &middot; Position #3</span></span>
+                                            </a>
+                                            <a href="/case-studies/fence-screen/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">FLFenceAndScreen.com</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">Client build &middot; Live</span></span>
+                                            </a>
+                                        </div>
+                                        <!-- Col 2: Volusia city doors -->
+                                        <div>
+                                            <div class="mega-col-title" style="color:#10B981;">Volusia city doors</div>
+                                            <a href="https://daytonabeachai.com" style="line-height:1.4;"><span><strong style="color:#fff;">Daytona Beach AI</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">daytonabeachai.com</span></span></a>
+                                            <a href="https://portorangeai.com" style="line-height:1.4;"><span><strong style="color:#fff;">Port Orange AI</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">portorangeai.com</span></span></a>
+                                            <a href="https://ormondbeachai.com" style="line-height:1.4;"><span><strong style="color:#fff;">Ormond Beach AI</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">ormondbeachai.com</span></span></a>
+                                            <a href="https://newsmyrnabeachai.com" style="line-height:1.4;"><span><strong style="color:#fff;">New Smyrna Beach AI</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">newsmyrnabeachai.com</span></span></a>
+                                            <a href="https://delandai.com" style="line-height:1.4;"><span><strong style="color:#fff;">DeLand AI</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">delandai.com</span></span></a>
+                                            <a href="https://volusiaainetwork.com" style="line-height:1.4;"><span><strong style="color:#fff;">Volusia AI Network</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">volusiaainetwork.com</span></span></a>
+                                        </div>
+                                        <!-- Col 3: Regional / Travel -->
+                                        <div>
+                                            <div class="mega-col-title">Regional / Travel</div>
+                                            <a href="/case-studies/travel-site/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">IWantToTravelTo.com</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">1.5M impressions &middot; Hemisphere</span></span>
+                                            </a>
+                                        </div>
+                                        <!-- Col 4: Browse All & Projects -->
+                                        <div>
+                                            <div class="mega-col-title">Browse Proof</div>
+                                            <a href="/case-studies/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">All Case Studies</strong><br><span style="color:rgba(255,255,255,0.55);font-size:0.7rem;">Deep-dive proof pages</span></span>
+                                            </a>
+                                            <a href="/portfolio/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:var(--amber);">Full Portfolio -&gt;</strong><br><span style="color:rgba(255,255,255,0.55);font-size:0.7rem;">Curated network view</span></span>
+                                            </a>
+                                            <div class="mega-col-title" style="color:#f5bd1f;margin-top:0.85rem;">Operator Proof</div>
+                                            <a href="/projects/allegedfraud/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">AllegedFraud</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">1,722 pages &middot; 8 creators</span></span>
+                                            </a>
+                                            <a href="/projects/rfk-team-report/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">RFK Team Report</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">MAHA chronicle &middot; 16 players</span></span>
+                                            </a>
+                                            <a href="/projects/selfgrowthvideos/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">SelfGrowthVideos</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">850+ videos &middot; since 2012</span></span>
+                                            </a>
+                                            <a href="/projects/iwanttotravelto/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">IWantToTravelTo</strong><br><span style="color:#34d399;font-size:0.7rem;font-weight:600;">1.5M impressions &middot; 36 cities</span></span>
+                                            </a>
+                                            <a href="/projects/fighting-back/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:#fff;">Fighting Back</strong><br><span style="color:rgba(255,255,255,0.55);font-size:0.7rem;">FDCPA case</span></span>
+                                            </a>
+                                            <a href="/projects/" style="line-height:1.4;">
+                                                
+                                                <span><strong style="color:var(--amber);">Project Hub -&gt;</strong></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <!-- SPECIALS MEGA MENU - highlighted -->
+                            <li class="nav-specials">
+                                <a href="/specials/">Specials <span class="caret">v</span></a>
+                                <div class="mega-menu">
+                                    <div class="mega-menu-grid">
+                                        <!-- Col 1: New Client Freebies -->
+                                        <div>
+                                            <div class="mega-col-title">New Client Freebies</div>
+                                            <a href="/specials/#freebies">Website Rescue Review</a>
+                                            <a href="/specials/#freebies">Local SEO Check</a>
+                                            <a href="/specials/#freebies">AI Phone Fit Check</a>
+                                            <a href="/contact/">Send Current Site</a>
+                                        </div>
+                                        <!-- Col 2: AI Specials -->
+                                        <div>
+                                            <div class="mega-col-title">AI Specials</div>
+                                            <a href="/specials/#ai">AI Phone Answering</a>
+                                            <a href="/specials/#ai">Lead Capture Setup</a>
+                                            <a href="/services/ai-chat/">AI Chat Add-On</a>
+                                            <a href="/services/crm-automation/">Follow-Up Automation</a>
+                                        </div>
+                                        <!-- Col 3: SEO Deals -->
+                                        <div>
+                                            <div class="mega-col-title">SEO Deals</div>
+                                            <a href="/specials/#seo">$799+ Local Growth</a>
+                                            <a href="/specials/#seo">Citation Buildout</a>
+                                            <a href="/services/google-business-profile/">GBP Cleanup</a>
+                                            <a href="/services/reputation-management/">Review System</a>
+                                        </div>
+                                        <!-- Col 4: Website Specials -->
+                                        <div>
+                                            <div class="mega-col-title">Website Specials</div>
+                                            <a href="/specials/#web">$399+ Rebuild Plan</a>
+                                            <a href="/services/website-rescue/">Website Rescue</a>
+                                            <a href="/pricing/clean-slate/">Clean Static Foundation</a>
+                                            <a href="/specials/"><strong>View All Specials -&gt;</strong></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li><a href="/ai-receptionist/">AI Receptionist</a></li>
+                            <li><a href="/pricing/" style="color:#f5bd1f;font-weight:600;">Pricing</a></li>
+                            <li><a href="/about/">About</a></li>
+                            <li><a href="/contact/">Contact</a></li>
+                            <li><a href="/blog/">Blog</a></li>
+                        </ul>
+                    </nav>
+                    {{ with .Site.Params.phone }}
+                    <div class="header-phone">
+                        <a href="tel:{{ . }}">
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                            <span>{{ . }}</span>
+                        </a>
+                    </div>
+                    {{ end }}
+                    <button class="hamburger" onclick="document.getElementById('mobile-menu').classList.toggle('open'); this.classList.toggle('active');" aria-label="Menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#f5bd1f;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Start Here</li>
+                <li><a href="/specials/">Current Specials</a></li>
+                <li><a href="/services/website-rescue/">Website Rescue</a></li>
+                <li><a href="/pricing/">Pricing</a></li>
+                <li><a href="/contact/">Contact</a></li>
+                <li><a href="/services/">Services</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#64748b;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Business &middot; Local</li>
+                <li><a href="/services/local-seo/">-  Local SEO</a></li>
+                <li><a href="/services/google-business-profile/">-  Google Business Profile</a></li>
+                <li><a href="/services/ai-voice-systems/">-  AI Voice Agents</a></li>
+                <li><a href="/services/booking-systems/">-  Booking Systems</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#64748b;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Business &middot; Regional</li>
+                <li><a href="/services/performance-seo/">-  Performance SEO</a></li>
+                <li><a href="/services/lead-generation/">-  Lead Generation</a></li>
+                <li><a href="/services/ai-automation/">-  AI Automation</a></li>
+                <li><a href="/services/website-development/">-  Web Development</a></li>
+                <li><a href="/services/website-rescue/">-  Website Rescue</a></li>
+                <li><a href="/specials/">Specials</a></li>
+                <li><a href="/specials/#freebies">-  Free First Looks</a></li>
+                <li><a href="/specials/#ai">-  AI Phone Answering</a></li>
+                <li><a href="/specials/#seo">-  $799+ Local Growth</a></li>
+                <li><a href="/specials/#web">-  $399+ Rebuild Plan</a></li>
+                <li><a href="/pricing/" style="color:#f5bd1f;font-weight:600;">Pricing</a></li>
+                <li><a href="/pricing/clean-slate/">-  The Clean Slate</a></li>
+                <li><a href="/pricing/lead-machine/">-  The Lead Machine</a></li>
+                <li><a href="/services/onsite-setup/">-  BWS Onsite (Hands-On)</a></li>
+                <li><a href="/services/growth-partnership/">-  Growth Partner (CMO)</a></li>
+                <li><a href="/case-studies/">Proof: Case Studies</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#64748b;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Proof &middot; Local Business</li>
+                <li><a href="/case-studies/daytona-handy/">-  DaytonaHandy.com</a></li>
+                <li><a href="/case-studies/massage-site/">-  DaytonaBeachMassages</a></li>
+                <li><a href="/case-studies/fence-screen/">-  FLFenceAndScreen.com</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#10b981;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Volusia city doors</li>
+                <li><a href="https://daytonabeachai.com">-  Daytona Beach AI</a></li>
+                <li><a href="https://portorangeai.com">-  Port Orange AI</a></li>
+                <li><a href="https://ormondbeachai.com">-  Ormond Beach AI</a></li>
+                <li><a href="https://newsmyrnabeachai.com">-  New Smyrna Beach AI</a></li>
+                <li><a href="https://delandai.com">-  DeLand AI</a></li>
+                <li><a href="https://volusiaainetwork.com">-  Volusia AI Network</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#64748b;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Proof &middot; Regional</li>
+                <li><a href="/case-studies/travel-site/">-  IWantToTravelTo.com</a></li>
+                <li><a href="/portfolio/">Proof: Portfolio</a></li>
+                <li style="padding-left:0.5rem;font-size:0.78rem;color:#f5bd1f;text-transform:uppercase;letter-spacing:0.05em;padding-top:0.5rem;">Operator Proof</li>
+                <li><a href="/projects/allegedfraud/">-  AllegedFraud</a></li>
+                <li><a href="/projects/rfk-team-report/">-  RFK Team Report</a></li>
+                <li><a href="/projects/selfgrowthvideos/">-  SelfGrowthVideos</a></li>
+                <li><a href="/projects/iwanttotravelto/">-  IWantToTravelTo</a></li>
+                <li><a href="/projects/fighting-back/">-  Fighting Back</a></li>
+                <li><a href="/projects/">-  Project Hub -&gt;</a></li>
+                <li><a href="/ai-receptionist/">AI Receptionist</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/contact/">Contact</a></li>
+                <li><a href="/blog/">Blog</a></li>
+            </ul>
+            {{ with .Site.Params.phone }}
+            <div class="mobile-phone">
+                <a href="tel:{{ . }}">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    {{ . }}
+                </a>
+            </div>
+            {{ end }}
+        </div>
+    </header>
+
+    <main>
+        {{ block "main" . }}{{ end }}
+    </main>
+
+    {{ partial "network-bar.html" . }}
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: About -->
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <span class="footer-logo">Bowman <span class="accent">Web Services</span> LLC</span>
+                    <div class="footer-tagline">Talk to an AI that learns the business. Then it answers the phone.</div>
+                    <p style="font-size:0.88rem;line-height:1.6;margin-top:0.5rem;">Talk to an AI that learns the business. Then it answers the phone. Built for Volusia local businesses — any trade, any size.</p>
+                    <div class="social-icons" style="margin-top:1rem;">
+                        <a href="https://www.facebook.com/HotelMarketingStrategies" class="social-icon" title="Facebook" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="https://www.youtube.com/@bowmanwebservices" class="social-icon" title="YouTube" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                        <a href="https://x.com/WebBowman" class="social-icon" title="X / Twitter" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="https://rumble.com/user/BowmanWebServices" class="social-icon" title="Rumble" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M16.5 12L10 8v8l6.5-4zM12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+                        </a>
+                        <a href="https://truthsocial.com/@Bowman_Web_Services" class="social-icon" title="Truth Social" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.5 14.5h-3v-4h-1v4h-3v-9h3v3h1v-3h3v9z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/company/bowman-web-services/" class="social-icon" title="LinkedIn" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                        <a href="https://www.yelp.com/biz/bowman-web-services-pt-orange" class="social-icon" title="Yelp" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M20.16 12.594l-4.995 1.433c-.96.276-1.74-.8-1.176-1.63l2.996-4.417c.564-.83 1.956-.353 1.956.673v3.268c0 .27-.1.53-.28.73l-.5-.057zm-8.258 4.39l2.256 4.706c.403.84-.57 1.65-1.357 1.13l-3.237-2.14c-.23-.152-.39-.39-.44-.66l-.75-4.14c-.2-1.12 1.1-1.87 1.96-1.13l1.57 2.234zm-2.93-3.38L4.08 11.88c-.89-.3-.89-1.56 0-1.87l4.892-1.72c1.08-.38 2.07.75 1.49 1.71l-1.49 3.61zm1.21-7.79L7.696 1.706c-.44-.83.43-1.74 1.3-1.36l4.577 2c.25.11.44.32.54.57l1.58 4.02c.42 1.07-.7 2.04-1.69 1.46l-3.82-2.58z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Column 2: Start Here -->
+                <div class="footer-col">
+                    <h4>Start Here</h4>
+                    <ul>
+                        <li><a href="/services/website-rescue/">Website Rescue</a></li>
+                        <li><a href="/specials/">Current Specials</a></li>
+                        <li><a href="/pricing/">Pricing</a></li>
+                        <li><a href="/services/ai-voice-systems/">AI Voice Systems</a></li>
+                        <li><a href="/services/local-seo/">Local SEO</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                    <h4 style="margin-top:1.25rem;">Guides</h4>
+                    <ul>
+                        <li><a href="/ai-daytona-beach/">AI for Daytona Beach</a></li>
+                        <li><a href="/blog/ai-phone-agents-daytona-beach-small-business/">AI Phone Agents (Guide)</a></li>
+                        <li><a href="/blog/volusia-county-ai-24-7-call-answering/">Volusia AI 24/7 Calls</a></li>
+                        <li><a href="/blog/performance-based-seo-companies/">Performance Based SEO</a></li>
+                        <li><a href="/blog/amazon-renewed-laptop-allegedly-preinstalled-adware-bright-vpn/">Amazon Renewed laptop case</a></li>
+                        <li><a href="/blog/ai-appointment-setting-bots-for-service-businesses/">AI Appointment Bots</a></li>
+                        <li><a href="/blog/">All Posts -&gt;</a></li>
+                    </ul>
+                </div>
+                <!-- Column 3: Proof -->
+                <div class="footer-col">
+                    <h4>Proof</h4>
+                    <ul>
+                        <li><a href="/case-studies/">Case Studies</a></li>
+                        <li><a href="/portfolio/">Portfolio</a></li>
+                        <li><a href="/projects/">Project Hub</a></li>
+                        <li><a href="/case-studies/daytona-handy/">DaytonaHandy.com</a></li>
+                    </ul>
+                </div>
+                <!-- Column 4: Contact -->
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:3863848445">(386) 384-8445</a></li>
+                        <li><a href="mailto:contact@bowmanwebservices.com">contact@bowmanwebservices.com</a></li>
+                        <li>Volusia County, Florida</li>
+                        <li><a href="/privacy/">Privacy Policy</a></li>
+                        <li><a href="/terms/">Terms of Service</a></li>
+                    </ul>
+                    <div style="margin-top:1.25rem;">
+                        <h4>Proof</h4>
+                        <ul>
+                            <li><span class="footer-stat">Since 2011</span> Building websites</li>
+                            <li><span class="footer-stat">~1 year</span> AI phone: talk, it learns, it answers</li>
+                            <li><span class="footer-stat">$399+</span> Qualifying plans</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Volusia County Service Areas (all pages) -->
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.45rem 0.85rem;margin:1.15rem 0 0;font-size:0.82rem;">
+                <span style="color:#94a3b8;font-weight:700;letter-spacing:0.04em;">City doors:</span>
+                <a href="https://daytonabeachai.com" style="color:#cbd5e1;">Daytona Beach</a>
+                <a href="https://portorangeai.com" style="color:#cbd5e1;">Port Orange</a>
+                <a href="https://ormondbeachai.com" style="color:#cbd5e1;">Ormond Beach</a>
+                <a href="https://newsmyrnabeachai.com" style="color:#cbd5e1;">New Smyrna Beach</a>
+                <a href="https://delandai.com" style="color:#cbd5e1;">DeLand</a>
+                <a href="https://volusiaainetwork.com" style="color:#cbd5e1;">Volusia AI Network</a>
+            </div>
+
+            <div class="footer-legal" style="text-align:center;">
+                <a href="/">Home</a>
+                <span class="footer-legal-sep">|</span>
+                <a href="/case-studies/">Case Studies</a>
+                <span class="footer-legal-sep">|</span>
+                <a href="/portfolio/">Portfolio</a>
+                <span class="footer-legal-sep">|</span>
+                <a href="/pricing/">Pricing</a>
+                <span class="footer-legal-sep">|</span>
+                <a href="/seller-of-travel/">Seller of Travel</a>
+                <span class="footer-legal-sep">|</span>
+                <a href="/contact/">Contact</a>
+            </div>
+            <div style="text-align:center;margin-top:0.75rem;font-size:0.78rem;color:#94a3b8;line-height:1.7;">
+                <a href="/seller-of-travel/" style="color:#cbd5e1;font-weight:600;">Fla. Seller of Travel Ref. No. ST43529</a>
+                <span style="color:#334155;margin:0 0.45rem;">&middot;</span>
+                <a href="/licenses/bws-fl-seller-of-travel-license.pdf" style="color:#94a3b8;">View license PDF</a>
+            </div>
+            <div class="copyright" style="text-align:center;">
+                &copy; 2026 Bowman Web Services LLC &middot; AI Marketing for Local Businesses &middot; Volusia County, Florida
+            </div>
+        </div>
+    </footer>
+{{ partial "bws-telnyx-widget.html" . }}
+{{ partial "bws-analytics-events.html" . }}
+</body>
+</html>
